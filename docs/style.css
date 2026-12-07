@@ -225,7 +225,7 @@ h1 { margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; letter-spa
 .search input:focus, .mail-row input:focus, .ms-q:focus { background: var(--surface); border-color: var(--line); }
 .selects { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; align-items: end; }
 .selects-2 { grid-template-columns: repeat(4, minmax(0, 1fr)) auto; }
-.selects label, .selects .field, .ki-selects label { display: grid; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); min-width: 0; }
+.selects label, .selects .field { display: grid; gap: 6px; font-size: 12px; font-weight: 600; color: var(--muted); min-width: 0; }
 select {
   width: 100%; min-height: 40px; padding: 9px 34px 9px 12px; font: inherit; font-size: 15px; font-weight: 400; color: var(--ink);
   background: var(--fill) var(--chevron) no-repeat right 13px center / 12px 8px;
@@ -292,7 +292,7 @@ select:hover { background-color: var(--fill-2); }
 .chip[aria-pressed="true"] .n { background: rgba(255, 255, 255, .24); color: inherit; }
 
 /* ---------------------------------------------------------------- Buttons */
-.cta, .ghost, .go, .ki-btn { -webkit-tap-highlight-color: transparent; }
+.cta, .ghost, .go { -webkit-tap-highlight-color: transparent; }
 .cta {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 10px 22px;
   font: inherit; font-size: 15px; font-weight: 600; color: var(--accent-ink); background: var(--accent);
@@ -307,7 +307,7 @@ select:hover { background-color: var(--fill-2); }
   transition: background-color .2s var(--ease), transform .2s var(--ease);
 }
 .ghost:hover { background: var(--fill-2); }
-.cta:active, .ghost:active, .chip:active, .go:active, .ki-btn:active, .to-top:active { transform: scale(.97); }
+.cta:active, .ghost:active, .chip:active, .go:active, .to-top:active { transform: scale(.97); }
 
 /* ---------------------------------------------------------------- Bewerbungsstatus */
 .statusbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
@@ -500,83 +500,6 @@ dialog::backdrop { background: var(--backdrop); -webkit-backdrop-filter: blur(6p
 .watch-banner a { color: var(--ink); font-weight: 600; }
 .watch-banner .hint { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
 
-/* ---------------------------------------------------------------- Bewerbung mit KI */
-.c-actions { display: grid; gap: 6px; justify-items: stretch; }
-.c-actions .go { justify-content: center; }
-.ki-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 6px 12px;
-  font: inherit; font-size: 12.5px; font-weight: 600; color: var(--ink); white-space: nowrap; cursor: pointer;
-  background: var(--fill); border: 0; border-radius: var(--pill);
-  transition: background-color .2s var(--ease), transform .2s var(--ease);
-}
-.ki-btn:hover { background: var(--fill-2); }
-.ki-btn span { font-size: 11px; color: var(--warm); }
-.ki-card { display: none; }
-dialog.ki-dialog { width: min(780px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 0; overflow: hidden; }
-dialog.ki-dialog[open] { display: flex; flex-direction: column; }
-.ki-scroll { overflow-y: auto; overscroll-behavior: contain; padding: 26px 28px 28px; }
-.ki-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
-.ki-eyebrow { margin: 0 0 4px; color: var(--warm); font-size: 14px; font-weight: 600; }
-.ki-top h2 { margin: 0; font-size: 28px; line-height: 1.12; letter-spacing: -.01em; }
-.ki-job { margin: 10px 0 0; display: grid; gap: 1px; font-size: 15px; }
-.ki-job span { color: var(--muted); font-size: 14px; }
-.ki-x {
-  position: relative; flex: none; width: 32px; height: 32px; padding: 0; font-size: 20px; line-height: 1; color: var(--muted);
-  background: var(--fill); border: 0; border-radius: 50%; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease);
-}
-.ki-x:hover { color: var(--ink); background: var(--fill-2); }
-.ki-lead { margin: 16px 0 4px; color: var(--muted); font-size: 15px; max-width: 70ch; }
-.ki-step { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--sep); }
-.ki-step h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 17px; letter-spacing: -.005em; }
-.ki-num {
-  display: inline-grid; place-items: center; width: 24px; height: 24px; flex: none; border-radius: 50%;
-  font-size: 13px; font-weight: 700; color: var(--accent-ink); background: var(--accent); letter-spacing: 0;
-}
-.ki-step-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-bottom: 12px; }
-.ki-step-head h3 { margin: 0; }
-.ki-n { font-size: 13px; color: var(--muted); }
-.ki-link { padding: 0; font: inherit; font-size: 14px; color: var(--link); background: none; border: 0; cursor: pointer; }
-.ki-link:hover { text-decoration: underline; text-underline-offset: 2px; }
-.ki-step-head .ki-link { margin-left: auto; }
-.ki-tones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-.ki-tone {
-  position: relative; display: grid; gap: 2px; padding: 14px 16px 14px 44px; cursor: pointer;
-  background: var(--fill); border: 0; border-radius: var(--r-small);
-  transition: background-color .2s var(--ease), box-shadow .2s var(--ease);
-}
-.ki-tone:hover { background: var(--fill-2); }
-.ki-tone input { position: absolute; left: 16px; top: 16px; width: 18px; height: 18px; margin: 0; accent-color: var(--accent); }
-.ki-tone-name { font-weight: 600; }
-.ki-tone-sub { font-size: 13px; color: var(--muted); line-height: 1.35; }
-.ki-tone:has(input:checked) { background: var(--accent-soft); box-shadow: inset 0 0 0 1.5px var(--link); }
-.ki-tone:has(input:focus-visible) { outline: 2px solid var(--ring); outline-offset: 2px; }
-.ki-selects { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.ki-group { margin: 0 0 14px; padding: 0; border: 0; min-width: 0; }
-.ki-group legend { padding: 0; margin-bottom: 8px; font-size: 13px; font-weight: 600; color: var(--muted); }
-.ki-group legend .hint { display: inline; margin-left: 4px; font-weight: 400; }
-.ki-pills { display: flex; flex-wrap: wrap; gap: 8px; }
-.ki-pill { position: relative; display: inline-flex; cursor: pointer; }
-.ki-pill input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.ki-pill span {
-  display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: var(--pill);
-  background: var(--fill); color: var(--ink); font-size: 14px; line-height: 1.35;
-  transition: background-color .2s var(--ease), color .2s var(--ease);
-}
-.ki-pill:hover span { background: var(--fill-2); }
-.ki-pill input:checked + span { background: var(--accent); color: var(--accent-ink); }
-.ki-pill input:checked + span::before { content: "✓"; font-weight: 700; }
-.ki-pill input:focus-visible + span { outline: 2px solid var(--ring); outline-offset: 2px; }
-.ki-step .mail-row { margin-bottom: 8px; }
-.ki-step .mail-msg, .ki-more { margin: 0 0 8px; font-size: 14px; color: var(--muted); }
-.ki-step .mail-parts { margin-bottom: 8px; }
-.ki-prev { margin-top: 14px; }
-.ki-prev summary { cursor: pointer; font-size: 15px; font-weight: 600; color: var(--link); }
-.ki-prev textarea {
-  width: 100%; margin-top: 10px; padding: 12px 14px; resize: vertical;
-  font: 12.5px/1.5 var(--mono); color: var(--ink);
-  background: var(--fill); border: 0; border-radius: 14px;
-}
-
 /* ---------------------------------------------------------------- Tablet und Handy: Karten statt Tabelle */
 @media (max-width: 980px) {
   .selects, .selects-2 { grid-template-columns: 1fr 1fr; }
@@ -601,15 +524,11 @@ dialog.ki-dialog[open] { display: flex; flex-direction: column; }
   .jobs td.c-title { grid-column: 1 / 3; }
   .jobs td.c-ort { grid-column: 3 / -1; }
   .jobs td.c-link { grid-column: 1 / -1; padding-bottom: 10px; }
-  .c-actions { grid-template-columns: 1fr 1fr; }
   .go { width: 100%; justify-content: center; padding: 12px; font-size: 15px; }
-  .ki-row { display: none; }
-  .ki-card { display: flex; width: 100%; padding: 12px; font-size: 14px; }
 }
 @media (max-width: 760px) {
   .jobs tr { grid-template-columns: 1fr 1fr; gap: 0 14px; }
   .jobs td.c-title, .jobs td.c-ort { grid-column: 1 / -1; }
-  .c-actions { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
   .wrap { padding: 0 16px; }
@@ -624,16 +543,11 @@ dialog.ki-dialog[open] { display: flex; flex-direction: column; }
   .chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(-1 * var(--pad-card)); padding: 2px var(--pad-card); scrollbar-width: none; }
   .chips::-webkit-scrollbar { display: none; }
   .chip { flex: none; }
-  .ki-scroll { padding: 22px 18px 24px; }
-  .ki-tones, .ki-selects { grid-template-columns: 1fr; }
-  .ki-top h2 { font-size: 24px; }
   /* Dialoge als Sheet von unten */
-  dialog, dialog.ki-dialog {
+  dialog {
     width: 100%; max-width: 100%; max-height: 92dvh; margin: auto 0 0;
     border-radius: var(--r-card) var(--r-card) 0 0; padding-bottom: calc(18px + env(safe-area-inset-bottom));
   }
-  dialog.ki-dialog { padding-bottom: 0; }
-  .ki-scroll { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
   dialog[open] { animation: sheet-in .4s var(--ease-spring); }
 }
 @media (max-width: 420px) {
@@ -648,11 +562,9 @@ dialog.ki-dialog[open] { display: flex; flex-direction: column; }
 /* ---------------------------------------------------------------- Touch: Trefferflächen mindestens 44 × 44 */
 @media (pointer: coarse) {
   .tab, .chip, .cta, .ghost, select, .ms-btn, .search input, .mail-row input { min-height: 44px; }
-  .ki-btn { min-height: 40px; }
   select.status { min-height: 36px; }
-  .fav::after, .st-i::after, .ki-x::after { content: ""; position: absolute; inset: -8px; }
+  .fav::after, .st-i::after { content: ""; position: absolute; inset: -8px; }
   .st-i::after { inset: -11px; }
-  .ki-x::after { inset: -6px; }
 }
 
 /* ---------------------------------------------------------------- Barrierefreiheit */
@@ -678,5 +590,5 @@ dialog.ki-dialog[open] { display: flex; flex-direction: column; }
 /* Weniger Bewegung: keine Animationen, keine Skalierungen */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .cta:active, .ghost:active, .chip:active, .go:active, .ki-btn:active, .tab:active, .fav:active, .to-top.is-visible:active { transform: none; }
+  .cta:active, .ghost:active, .chip:active, .go:active, .tab:active, .fav:active, .to-top.is-visible:active { transform: none; }
 }
