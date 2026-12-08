@@ -137,6 +137,30 @@ def main() -> int:
     assert not run.search_warnings({"name": "X"}, "browser", {"gefunden": 20, "praktika": 3}, {"extra": [0]})
     print("Telekom- und Warnungs-Tests bestanden.")
 
+    # Titel von Kartentext befreien (ats: browser)
+    from datetime import date as _d
+    from scraper.common import tidy_title as tt
+    heute = _d(2026, 12, 8)
+    assert tt("Praktikant Marketing MINI Region Europe (w/m/x) Veröffentlicht: 07.12.2026 Neu Digitales Marketing München",
+              "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202447.html", heute) == \
+        "Praktikant Marketing MINI Region Europe (w/m/x)"
+    assert tt("Praktikant Marketing (w/m/d) Marketing Job ID: 78200 Frankfurt am Main, HE, DE (Hybrid) Internship Details",
+              "https://www.ferrerocareers.com/int/en/jobs/praktikant-marketing-wmd", heute) == "Praktikant Marketing (w/m/d)"
+    assert tt("Praktikum Einkauf (all genders) MTU Aero Engines AG München Einkauf Mehr erfahren",
+              "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-einkauf-all-genders", heute) == \
+        "Praktikum Einkauf (all genders)"
+    assert tt("Lufthansa Technik AG Internship Digital Literacy 11/27/2026 Hamburg Full time",
+              "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=136828", heute) == \
+        "Lufthansa Technik AG Internship Digital Literacy"
+    # Echte Titel bleiben unverändert: Starttermin in der Zukunft, Gender-Angabe mitten im Titel, Adresse ohne Bezug
+    for t in ("Praktikum Controlling ab 01.03.2027 (m/w/d)", "Praktikant (w/m/d) im Bereich Einkauf",
+              "Internship Marketing & Communications Details Team"):
+        assert tt(t, "https://jobs.example.com/job/12345", heute) == t, t
+    assert run.better_title("Praktikum Einkauf (all genders) MTU Aero Engines AG München Einkauf Mehr erfahren",
+                            "Praktikum Einkauf (all genders)", "https://x.de/a") == "Praktikum Einkauf (all genders)"
+    assert run.better_title("Praktikum Einkauf", "Praktikum Vertrieb", "https://x.de/a") == "Praktikum Einkauf"
+    print("Titel-Tests bestanden.")
+
     results = {}
     for comp in comps:
         ad = adapters.ADAPTERS[comp["ats"]]

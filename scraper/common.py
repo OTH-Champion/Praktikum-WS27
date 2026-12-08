@@ -206,3 +206,79 @@ def _safe(y: int, m: int, d: int) -> str | None:
         return date(y, m, d).isoformat()
     except ValueError:
         return None
+
+
+# ---------------------------------------------------------------- Titel von Kartentext befreien
+# Bei "ats: browser" ist der Link oft die ganze Stellenkachel. Dann hängen Datum, Firma, Abteilung,
+# Ort oder "Mehr erfahren" am Titel. tidy_title schneidet diesen Rest ab, ohne echte Titel anzufassen.
+
+_SLUG_SKIP = {"a", "an", "the", "of", "for", "from", "to", "and", "with", "at", "on", "in", "im", "am",
+              "der", "die", "das", "den", "dem", "des", "und", "fur", "fuer", "mit", "zum", "zur", "von",
+              "de", "del", "la", "le", "les", "el", "en", "y", "e", "et", "da", "do", "di", "du", "m", "w", "d", "x", "f"}
+_DATE_MARK = re.compile(
+    r"\s+(?:Veröffentlicht|Published|Posted|Publiziert|Online seit|Erstellt|Datum|Date posted)"
+    r"(?:\s+(?:am|on|seit))?\s*:?\s*\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b.*$", re.I)
+_BARE_DATE = re.compile(r"\s+(\d{1,2})([./])(\d{1,2})\2(\d{4})\b.*$")
+_JOB_ID = re.compile(r"\s+(?:Job[- ]?ID|Req(?:uisition)?[- ]?ID|Kennziffer|Ref(?:erence)?\.?(?: No\.?)?)\s*:\s*\S+.*$", re.I)
+_CTA = re.compile(
+    r"\s+(?:Mehr erfahren|Mehr Infos|Zur Stellenbeschreibung|Zur Stellenanzeige|Zur Stelle|Jetzt bewerben|"
+    r"Internship Details|Job Details|Details ansehen|Details|Learn more|Read more|Apply now|View job|See job)\s*[›»→↗>]?\s*$", re.I)
+
+
+def _slug_words(word: str) -> list[str]:
+    w = word.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    return [p for p in slug(w).split("-") if p]
+
+
+def _cut_by_url_slug(title: str, url: str) -> str:
+    """Schneidet den Titel dort ab, wo der sprechende Teil der Stellenadresse endet
+    (z. B. .../stellenanzeige/praktikum-einkauf-all-genders -> "Praktikum Einkauf (all genders)")."""
+    path = re.sub(r"[?#].*$", "", url or "").rstrip("/")
+    last = path.rsplit("/", 1)[-1]
+    last = re.sub(r"\.(html?|php|aspx?)$", "", last)
+    parts = [p for p in last.lower().split("-") if p]
+    if len(parts) < 2 or not any(re.search(r"[a-z]{3}", p) for p in parts):
+        return title
+    words = title.split(" ")
+    variants = (parts, [p for p in parts if not p.isdigit()])  # Kennnummer am Ende der Adresse ignorieren
+    for want in variants:
+        if len(want) < 2:
+            continue
+        target, pos = "".join(want), 0  # zeichenweise, damit "(w/m/d)" zu "wmd" und "3D.aero" zu "3daero" passt
+        for n, word in enumerate(words):
+            piece = "".join(_slug_words(word))
+            if not piece:
+                continue
+            if target.startswith(piece, pos):
+                pos += len(piece)
+            elif piece in _SLUG_SKIP or piece.isdigit():
+                continue
+            else:
+                break
+            if pos == len(target):
+                rest = " ".join(words[n + 1:])
+                return " ".join(words[:n + 1]) if rest else title
+    return title
+
+
+def tidy_title(title: str, url: str = "", today: date | None = None) -> str:
+    t = clean(title)
+    if not t:
+        return t
+    cut = _cut_by_url_slug(t, url)
+    if cut != t and len(cut) >= 8:
+        return cut.rstrip(" -–|·,:")
+    t2 = _DATE_MARK.sub("", t)
+    m = _BARE_DATE.search(t2)
+    if m:  # Datum ohne Beschriftung: nur kürzen, wenn es nicht in der Zukunft liegt (Starttermine bleiben)
+        a, sep, b, y = int(m.group(1)), m.group(2), int(m.group(3)), int(m.group(4))
+        mon, day = (a, b) if sep == "/" else (b, a)
+        try:
+            if date(y, mon, day) <= (today or date.today()):
+                t2 = t2[:m.start()]
+        except ValueError:
+            pass
+    t2 = _JOB_ID.sub("", t2)
+    t2 = _CTA.sub("", t2)
+    t2 = t2.rstrip(" -–|·,:")
+    return t2 if len(t2) >= 8 else t
