@@ -282,14 +282,14 @@
     const label = on ? "Aus Favoriten entfernen" : "Als Favorit markieren";
     const tags = (neuSet.has(j.link) ? '<span class="tag tag-new">Neu</span>' : "")
       + (j.offline ? '<span class="tag tag-off" title="Die Anzeige ist auf der Karriereseite nicht mehr zu finden">nicht mehr online</span>' : "");
-    // Pro Stelle eine eigene Gruppe: oben der Titel als Überschrift über die volle Breite, darunter die Daten.
+    // Pro Stelle eine eigene Gruppe: oben Titel, Firma und Hinweise in einer Zeile, darunter die Daten,
+    // ganz unten links Bewerbungsstatus und „Zur Stelle“.
     return `
       <tbody class="job${j.offline ? " offline" : ""}">
       <tr class="r-head">
-        <th scope="rowgroup" colspan="7" class="c-title"><div class="c-row">
+        <th scope="rowgroup" colspan="6" class="c-title"><div class="c-row">
           <button type="button" class="fav" data-link="${esc(j.link)}" aria-pressed="${on}" aria-label="${label}: ${esc(j.titel)}" title="${label}">${on ? "★" : "☆"}</button>
-          <div class="c-text"><div class="title">${esc(j.titel)}${tags ? ` <span class="tags tags-inline">${tags}</span>` : ""}</div>
-          <div class="sub-line"><span class="company">${esc(j.firma)}${j.arbeitsmodell && j.arbeitsmodell !== "k. A." ? " · " + esc(j.arbeitsmodell) : ""}</span>${statusCell(j)}</div></div>
+          <div class="title-line"><span class="title">${esc(j.titel)}</span><span class="company">${esc(j.firma)}${j.arbeitsmodell && j.arbeitsmodell !== "k. A." ? " · " + esc(j.arbeitsmodell) : ""}</span>${tags ? `<span class="tags tags-inline">${tags}</span>` : ""}</div>
         </div></th>
       </tr>
       <tr class="r-data">
@@ -299,7 +299,9 @@
         <td data-l="Gesamtdauer">${val(j.dauer)}</td>
         <td data-l="Wochenstunden">${stundenCell(j)}</td>
         <td class="c-date" data-l="Veröffentlicht" title="${j.datum_geschaetzt ? "Zuerst erfasst am" : "Veröffentlicht am"}">${j.datum_geschaetzt ? "≈ " : ""}${fmtDate(j.veroeffentlicht)}</td>
-        <td class="c-link"><a class="go" href="${esc(j.link)}" target="_blank" rel="noopener noreferrer">Zur Stelle ↗</a></td>
+      </tr>
+      <tr class="r-foot">
+        <td colspan="6" class="c-foot"><div class="foot-row">${statusCell(j)}<a class="go" href="${esc(j.link)}" target="_blank" rel="noopener noreferrer">Zur Stelle ↗</a></div></td>
       </tr>
       </tbody>`;
   }
