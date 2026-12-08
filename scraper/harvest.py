@@ -16,7 +16,7 @@ from urllib.parse import urljoin, urlparse
 
 from playwright.sync_api import Page, TimeoutError as PWTimeout
 
-from .common import clean, parse_date
+from .common import clean, parse_date, tidy_title
 
 REJECT_COOKIES = re.compile(
     r"^(alle ablehnen|ablehnen|nur notwendige|nur erforderliche|nur essenzielle|"
@@ -421,6 +421,7 @@ def harvest(page: Page, company: dict, debug: dict | None = None) -> list[dict]:
                 if "ort" in m.groupdict() and m.group("ort"):
                     location = m.group("ort").replace("-", " ")
                 card = f"{title} {location}".strip()
+        title = tidy_title(title, url)  # Datum, Ort, Abteilung, "Mehr erfahren" usw. vom Titel abschneiden
         jobs.setdefault(url, {"url": url, "title": title, "location": location, "posted": parse_date(card),
                               "card": card, "source": "link"})
     for j in jobs_from_json(payloads, company, company["list_url"]):

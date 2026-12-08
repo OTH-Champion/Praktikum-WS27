@@ -16,7 +16,8 @@ from datetime import date, datetime, timezone
 from . import classify, textinfo
 from .adapters import ADAPTERS, detect_ats
 from .common import (DEBUG_DIR, KA, LAENDER_OUT, OUTPUT_FILE, STATE_FILE, Http, clean, companies_file,
-                     load_companies, load_settings, load_yaml, slug, title_is_internship)
+                     fold, load_companies, load_settings, load_yaml, slug, tidy_title,
+                     title_is_internship)
 from .geo import Geo
 
 MAX_DETAILS_PER_COMPANY = 800
@@ -137,6 +138,15 @@ def collect_http(comp: dict, http: Http, settings: dict) -> tuple[list[dict], ob
 KEEP_FAILED_RUNS = 4  # bei wöchentlichem Lauf ca. 2 Wochen (zwei Termine je Woche)
 
 PAGE_SIZES = {10, 12, 15, 20, 24, 25, 30, 40, 50, 100}
+
+
+def better_title(old: str, new: str, url: str) -> str:
+    """Gespeicherten Titel bereinigen; den neu gelesenen nur nehmen, wenn er den alten kürzt
+    (alter Titel = neuer Titel + Kartentext) oder der alte offensichtlich kein Titel ist."""
+    old_t, new = tidy_title(old, url), clean(new)
+    if new and new != old_t and (fold(old_t).startswith(fold(new)) or len(old_t) > 150):
+        return new
+    return old_t
 
 
 def search_warnings(comp: dict, ats: str, zahlen: dict, hstats: dict | None) -> list[str]:
@@ -270,6 +280,8 @@ def main() -> int:
                 url = c["url"]
                 if url in state["jobs"] and not args.reclassify:
                     state["jobs"][url]["last_seen"] = today
+                    if ats == "browser":  # gespeicherte Titel nachträglich von Kartentext befreien
+                        state["jobs"][url]["title"] = better_title(state["jobs"][url]["title"], c.get("title", ""), url)
                     active_urls.add(url)
                     continue
                 if url in state["rejected"] and not (args.reclassify or args.recheck_rejected):

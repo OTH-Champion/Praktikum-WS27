@@ -1098,7 +1098,7 @@
   career_url: https://careers.glovoapp.com/jobs-at-glovo/
   list_url: https://careers.glovoapp.com/jobs-at-glovo/
   job_link: /job/[^/]+-jid-\d+
-  slug_title: /job/(?P<title>.+)-in-(?P<ort>[a-z]+(?:-[a-z]+){0,3})-jid-\d+
+  slug_title: /job/(?P<title>.+)-in-(?P<ort>[a-z]+(?:-[a-z]+){0,6})-jid-\d+
   pages:
     template: https://careers.glovoapp.com/jobs-at-glovo/?job_page={page}
     max_pages: 25
