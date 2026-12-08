@@ -370,13 +370,12 @@ select.st-absage { background-color: var(--fill); color: var(--muted); font-weig
    kein seitliches Wischen. Der Jobtitel steht als Überschrift über jeder Stelle und braucht keine eigene Spalte. */
 .table-wrap { background: var(--surface); border-radius: var(--r-card); }
 table.jobs { width: 100%; border-collapse: collapse; table-layout: fixed; }
-.jobs .w-ort { width: 22%; }
-.jobs .w-fach { width: 16%; }
-.jobs .w-start { width: 11%; }
-.jobs .w-dauer { width: 10%; }
-.jobs .w-std { width: 17%; }
-.jobs .w-datum { width: 12%; }
-.jobs .w-link { width: 12%; }
+.jobs .w-ort { width: 25%; }
+.jobs .w-fach { width: 19%; }
+.jobs .w-start { width: 13%; }
+.jobs .w-dauer { width: 12%; }
+.jobs .w-std { width: 18%; }
+.jobs .w-datum { width: 13%; }
 /* Spaltenköpfe kleben unter der Reiterleiste, damit sie auch weit unten in der Liste sichtbar bleiben */
 .jobs thead th {
   position: sticky; top: var(--bar-h); z-index: 5;
@@ -385,22 +384,24 @@ table.jobs { width: 100%; border-collapse: collapse; table-layout: fixed; }
 }
 .jobs thead th:first-child { border-top-left-radius: var(--r-card); }
 .jobs thead th:last-child { border-top-right-radius: var(--r-card); }
-/* erste Datenspalte bündig mit dem Titeltext (rechts vom Stern) */
-.jobs thead th:first-child, .jobs .r-data td:first-child { padding-left: 50px; }
-.jobs thead th:last-child, .jobs .r-data td:last-child { padding-right: 18px; }
-.jobs td { padding: 6px 10px 18px; vertical-align: top; font-size: 14px; overflow-wrap: break-word; hyphens: auto; }
+/* erste Datenspalte und Fußzeile bündig mit dem Titeltext (rechts vom Stern) */
+.jobs thead th:first-child, .jobs .r-data td:first-child, .jobs td.c-foot { padding-left: 50px; }
+.jobs thead th:last-child, .jobs .r-data td:last-child, .jobs td.c-foot { padding-right: 18px; }
+.jobs td { padding: 6px 10px 8px; vertical-align: top; font-size: 14px; overflow-wrap: break-word; hyphens: auto; }
 .jobs .r-head th { padding: 18px 18px 4px; text-align: left; font-weight: 400; vertical-align: top; }
 .jobs tbody.job { transition: background-color .15s var(--ease); }
 .jobs tbody.job + tbody.job .r-head th { box-shadow: inset 0 1px 0 var(--sep); }
 .jobs tbody.job:hover { background: var(--row-hover); }
-.jobs tbody.job:last-child .r-data td:first-child { border-bottom-left-radius: var(--r-card); }
-.jobs tbody.job:last-child .r-data td:last-child { border-bottom-right-radius: var(--r-card); }
-.jobs td.c-link { text-align: right; }
+.jobs td.c-foot { padding-top: 6px; padding-bottom: 18px; }
+.jobs tbody.job:last-child td.c-foot { border-radius: 0 0 var(--r-card) var(--r-card); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .c-row { display: flex; align-items: flex-start; gap: 8px; }
-.c-text { flex: 1; min-width: 0; }
-.sub-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 4px; }
-.sub-line .company { margin-top: 0; }
-.sub-line .st-row { margin-top: 0; }
+/* Titel, Firma und Hinweise in einer Zeile; wird es zu lang, rutscht die Firma in die nächste Zeile */
+.title-line { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+.title-line .title { min-width: 0; max-width: 100%; }
+.title-line .company { margin-top: 0; }
+.title-line .tags-inline { margin: 0; align-self: center; }
+.foot-row .st-row { margin-top: 0; }
 .fav {
   position: relative; flex: none; width: 30px; height: 30px; margin: -4px 0 0 -6px; padding: 0;
   font-size: 19px; line-height: 1; color: var(--muted); background: none; border: 0; border-radius: 50%; cursor: pointer;
@@ -542,8 +543,8 @@ dialog::backdrop { background: var(--backdrop); -webkit-backdrop-filter: blur(6p
   .jobs .r-data { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; }
   .jobs td, .jobs .r-data td:first-child, .jobs .r-data td:last-child { border: 0; border-radius: 0 !important; padding: 4px 0 10px; min-width: 0; }
   .jobs td[data-l]::before { content: attr(data-l); display: block; margin-bottom: 1px; font-size: 12px; font-weight: 600; color: var(--muted); }
-  .jobs td.c-link { grid-column: 1 / -1; padding-bottom: 10px; text-align: left; }
-  .go { width: 100%; justify-content: center; padding: 12px; font-size: 15px; }
+  .jobs td.c-foot, .jobs tbody.job:last-child td.c-foot { padding: 2px 0 10px; }
+  .jobs .r-head th { padding-bottom: 10px; }
 }
 @media (max-width: 760px) {
   .jobs .r-data { grid-template-columns: 1fr 1fr; gap: 0 14px; }
@@ -571,6 +572,10 @@ dialog::backdrop { background: var(--backdrop); -webkit-backdrop-filter: blur(6p
 }
 @media (max-width: 420px) {
   .selects, .selects-2 { grid-template-columns: 1fr; }
+}
+/* Handy: Statusauswahl schmaler, damit „Zur Stelle“ daneben Platz hat */
+@media (max-width: 560px) {
+  select.status { max-width: 168px; text-overflow: ellipsis; }
 }
 @media (max-width: 560px) {
   .to-top { width: 48px; height: 48px; padding: 0; justify-content: center; }
