@@ -340,7 +340,7 @@ select.st-absage { background-color: var(--fill); color: var(--muted); font-weig
 .tags-inline { display: inline-flex; margin: 0 0 0 4px; vertical-align: 1px; }
 .tag-new { background: var(--warm); color: var(--surface); }
 .tag-off { background: var(--fill); color: var(--muted); }
-tr.offline .title { color: var(--muted); }
+.job.offline .title { color: var(--muted); }
 
 /* ---------------------------------------------------------------- Leere Ergebnisse */
 .empty { text-align: center; color: var(--muted); padding: 40px 0; font-size: 15px; }
@@ -366,19 +366,41 @@ tr.offline .title { color: var(--muted); }
 .count { margin: 22px 4px 12px; color: var(--muted); font-size: 14px; }
 
 /* ---------------------------------------------------------------- Tabelle */
-.table-wrap { background: var(--surface); border-radius: var(--r-card); overflow-x: auto; overscroll-behavior-x: contain; }
-table.jobs { width: 100%; border-collapse: collapse; }
-.jobs th {
-  text-align: left; font-size: 12px; font-weight: 600; color: var(--muted);
-  padding: 16px 10px 12px; border-bottom: 1px solid var(--sep); white-space: nowrap;
+/* Feste Spaltenbreiten in Prozent: Die Tabelle wird nie breiter als ihre Karte, nichts wird abgeschnitten,
+   kein seitliches Wischen. Der Jobtitel steht als Überschrift über jeder Stelle und braucht keine eigene Spalte. */
+.table-wrap { background: var(--surface); border-radius: var(--r-card); }
+table.jobs { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.jobs .w-ort { width: 22%; }
+.jobs .w-fach { width: 16%; }
+.jobs .w-start { width: 11%; }
+.jobs .w-dauer { width: 10%; }
+.jobs .w-std { width: 17%; }
+.jobs .w-datum { width: 12%; }
+.jobs .w-link { width: 12%; }
+/* Spaltenköpfe kleben unter der Reiterleiste, damit sie auch weit unten in der Liste sichtbar bleiben */
+.jobs thead th {
+  position: sticky; top: var(--bar-h); z-index: 5;
+  text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); background: var(--surface);
+  padding: 16px 10px 12px; box-shadow: inset 0 -1px 0 var(--sep); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.jobs th:first-child, .jobs td:first-child { padding-left: 18px; }
-.jobs th:last-child, .jobs td:last-child { padding-right: 18px; }
-.jobs td { padding: 16px 10px; border-bottom: 1px solid var(--sep); vertical-align: top; font-size: 14px; }
-.jobs tr:last-child td { border-bottom: 0; }
-.jobs tbody tr { transition: background-color .15s var(--ease); }
-.jobs tbody tr:hover { background: var(--row-hover); }
+.jobs thead th:first-child { border-top-left-radius: var(--r-card); }
+.jobs thead th:last-child { border-top-right-radius: var(--r-card); }
+/* erste Datenspalte bündig mit dem Titeltext (rechts vom Stern) */
+.jobs thead th:first-child, .jobs .r-data td:first-child { padding-left: 50px; }
+.jobs thead th:last-child, .jobs .r-data td:last-child { padding-right: 18px; }
+.jobs td { padding: 6px 10px 18px; vertical-align: top; font-size: 14px; overflow-wrap: break-word; hyphens: auto; }
+.jobs .r-head th { padding: 18px 18px 4px; text-align: left; font-weight: 400; vertical-align: top; }
+.jobs tbody.job { transition: background-color .15s var(--ease); }
+.jobs tbody.job + tbody.job .r-head th { box-shadow: inset 0 1px 0 var(--sep); }
+.jobs tbody.job:hover { background: var(--row-hover); }
+.jobs tbody.job:last-child .r-data td:first-child { border-bottom-left-radius: var(--r-card); }
+.jobs tbody.job:last-child .r-data td:last-child { border-bottom-right-radius: var(--r-card); }
+.jobs td.c-link { text-align: right; }
 .c-row { display: flex; align-items: flex-start; gap: 8px; }
+.c-text { flex: 1; min-width: 0; }
+.sub-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 4px; }
+.sub-line .company { margin-top: 0; }
+.sub-line .st-row { margin-top: 0; }
 .fav {
   position: relative; flex: none; width: 30px; height: 30px; margin: -4px 0 0 -6px; padding: 0;
   font-size: 19px; line-height: 1; color: var(--muted); background: none; border: 0; border-radius: 50%; cursor: pointer;
@@ -387,10 +409,8 @@ table.jobs { width: 100%; border-collapse: collapse; }
 .fav:hover { color: var(--warm); background: var(--warm-soft); }
 .fav[aria-pressed="true"] { color: var(--warm); }
 .fav:active { transform: scale(.88); }
-.title { font-size: 15px; font-weight: 600; line-height: 1.32; }
-.company { color: var(--muted); font-size: 13px; margin-top: 2px; }
-.c-title { min-width: 220px; }
-.c-ort { min-width: 170px; }
+.title { font-size: 17px; font-weight: 600; line-height: 1.3; letter-spacing: -.005em; color: var(--ink); overflow-wrap: break-word; hyphens: auto; }
+.company { color: var(--muted); font-size: 14px; margin-top: 2px; }
 .ort + .ort { margin-top: 10px; }
 .ort-unbekannt { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); cursor: help; }
 .ort-unbekannt::before {
@@ -509,26 +529,25 @@ dialog::backdrop { background: var(--backdrop); -webkit-backdrop-filter: blur(6p
   .mail-row { grid-template-columns: 1fr 1fr; }
   .mail-row input { grid-column: 1 / -1; }
 }
-/* Unter 1180 px passt die Tabelle nicht mehr ganz: Karten, damit „Zur Stelle“ nie abgeschnitten wird */
-@media (max-width: 1180px) {
-  .table-wrap { background: none; border-radius: 0; overflow: visible; }
-  .jobs thead { display: none; }
-  .jobs, .jobs tbody, .jobs tr, .jobs td { display: block; width: 100%; }
-  .jobs tr {
-    background: var(--surface); border-radius: 24px; margin-bottom: 12px; padding: 18px 18px 8px;
-    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 16px;
-  }
-  .jobs tbody tr:hover { background: var(--surface); }
-  .jobs td, .jobs td:first-child, .jobs td:last-child { border: 0; padding: 4px 0 10px; min-width: 0; }
+/* Unter 1100 px wird die Tabelle zu Karten: Titel oben, Daten im Raster darunter, „Zur Stelle“ über die volle Breite */
+@media (max-width: 1100px) {
+  .table-wrap { background: none; border-radius: 0; }
+  .jobs thead, .jobs colgroup { display: none; }
+  table.jobs { table-layout: auto; }
+  .jobs, .jobs tbody, .jobs tr, .jobs td, .jobs th { display: block; width: 100%; }
+  .jobs tbody.job { background: var(--surface); border-radius: 24px; margin-bottom: 12px; padding: 18px 18px 8px; }
+  .jobs tbody.job:hover { background: var(--surface); }
+  .jobs tbody.job + tbody.job .r-head th { box-shadow: none; }
+  .jobs .r-head th { padding: 0 0 12px; }
+  .jobs .r-data { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; }
+  .jobs td, .jobs .r-data td:first-child, .jobs .r-data td:last-child { border: 0; border-radius: 0 !important; padding: 4px 0 10px; min-width: 0; }
   .jobs td[data-l]::before { content: attr(data-l); display: block; margin-bottom: 1px; font-size: 12px; font-weight: 600; color: var(--muted); }
-  .jobs td.c-title { grid-column: 1 / 3; }
-  .jobs td.c-ort { grid-column: 3 / -1; }
-  .jobs td.c-link { grid-column: 1 / -1; padding-bottom: 10px; }
+  .jobs td.c-link { grid-column: 1 / -1; padding-bottom: 10px; text-align: left; }
   .go { width: 100%; justify-content: center; padding: 12px; font-size: 15px; }
 }
 @media (max-width: 760px) {
-  .jobs tr { grid-template-columns: 1fr 1fr; gap: 0 14px; }
-  .jobs td.c-title, .jobs td.c-ort { grid-column: 1 / -1; }
+  .jobs .r-data { grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .jobs td.c-ort { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
   .wrap { padding: 0 16px; }
