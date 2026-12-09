@@ -602,6 +602,10 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeStInfo(true); });
 
     document.body.addEventListener("click", (e) => {
+      const dli = e.target.closest(".dl-i");
+      const dlp = $("dl-info");
+      if (dli) { dlp.hidden = !dlp.hidden; dli.setAttribute("aria-expanded", String(!dlp.hidden)); return; }
+      if (!e.target.closest(".dl-wrap") && dlp && !dlp.hidden) { dlp.hidden = true; document.querySelector(".dl-i").setAttribute("aria-expanded", "false"); }
       const si = e.target.closest(".st-i");
       if (si) { if (stBtn === si) closeStInfo(); else openStInfo(si); return; }
       if (stBtn && !e.target.closest("#st-info")) closeStInfo();
