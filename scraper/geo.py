@@ -41,7 +41,7 @@ FREMD = [
     "united states", "united states of america", "usa", "u.s.", "u.s.a.", "us", "america",
     "canada", "kanada", "mexico", "mexiko", "méxico", "india", "indien", "israel", "turkey", "türkiye",
     "turkei", "türkei", "united arab emirates", "uae", "saudi arabia", "qatar", "egypt", "south africa",
-    "malaysia", "thailand", "vietnam", "viet nam", "indonesia", "philippines", "ukraine", "russia",
+    "malaysia", "thailand", "vietnam", "viet nam", "philippines", "ukraine", "russia",
     "serbia", "serbien", "bosnia", "north macedonia", "albania", "moldova", "belarus", "georgia",
     "armenia", "morocco", "tunisia", "nigeria", "kenya", "pakistan", "bangladesh", "sri lanka",
     "costa rica", "panama", "ecuador", "bolivia", "paraguay", "venezuela", "guatemala",

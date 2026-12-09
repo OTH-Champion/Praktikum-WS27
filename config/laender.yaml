@@ -232,6 +232,27 @@ laender:
     links:
       - {t: "Bureau of Consular Affairs: Working Holiday für Deutsche", u: "https://www.boca.gov.tw/cp-153-390-4cbaf-2.html"}
       - {t: "Auswärtiges Amt: Reise- und Sicherheitshinweise", u: "https://www.auswaertiges-amt.de/de/reiseundsicherheit/taiwansicherheit-200896"}
+  ID:
+    name: Indonesien
+    kontinent: Asien
+    vorlage: whv
+    namen: [Indonesia, Indonesien, Republic of Indonesia, Republik Indonesia, IDN]
+    staedte:
+      Jakarta: [Jakarta, DKI Jakarta, Daerah Khusus Ibukota Jakarta, Jakarta Raya, Greater Jakarta,
+                Jakarta Selatan, South Jakarta, Jakarta Pusat, Central Jakarta, Jakarta Barat, West Jakarta,
+                Jakarta Utara, North Jakarta, Jakarta Timur, East Jakarta]
+    visum_text: >-
+      Visum nötig, ein Working-Holiday-Abkommen mit Deutschland gibt es nicht. Für ein Pflichtpraktikum
+      passt das Besuchsvisum C22A („Pemagangan Akademik“): Das Unternehmen beantragt es als Sponsor online
+      über evisa.imigrasi.go.id; nötig sind u. a. Praktikumsvertrag, Kontoauszüge der letzten 3 Monate und
+      ein Reisepass mit mind. 6 Monaten Gültigkeit. Erster Aufenthalt bis 180 Tage (reicht für 20–22 Wochen),
+      Gebühr 4 Mio. IDR (rund 240 €), Bearbeitung ca. 5 Werktage; das Visum muss innerhalb von 90 Tagen nach
+      Ausstellung genutzt werden. Wichtig: Gehalt oder Vergütung vom indonesischen Unternehmen ist mit C22A
+      verboten, bezahlte Stellen brauchen eine Arbeitserlaubnis. Das Visa on Arrival (30 Tage) erlaubt kein Praktikum.
+    links:
+      - {t: "Imigrasi: Visum C22A (Praktikum im Rahmen des Studiums)", u: "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/C22A"}
+      - {t: "Imigrasi: offizielles e-Visa-Portal", u: "https://evisa.imigrasi.go.id/"}
+      - {t: "Auswärtiges Amt: Reise- und Sicherheitshinweise", u: "https://www.auswaertiges-amt.de/de/service/laender/indonesien-node/indonesiensicherheit-212396"}
 
   # ---------------------------------------------------------------- Südamerika
   BR:
