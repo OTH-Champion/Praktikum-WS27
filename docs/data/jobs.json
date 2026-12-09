@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-08T18:47+00:00",
+ "aktualisiert": "2026-12-09T11:32+00:00",
  "firmen": [
   {
    "name": "BMW",
@@ -15,7 +15,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 143
+   "stellen": 142
   },
   {
    "name": "Siemens",
@@ -23,7 +23,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 1
+   "stellen": 4
   },
   {
    "name": "Bosch",
@@ -31,7 +31,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 233
+   "stellen": 232
   },
   {
    "name": "SAP",
@@ -39,7 +39,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 20
+   "stellen": 9
   },
   {
    "name": "Munich Re",
@@ -63,7 +63,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 62
+   "stellen": 64
   },
   {
    "name": "Volkswagen",
@@ -87,7 +87,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 105
+   "stellen": 115
   },
   {
    "name": "adidas",
@@ -95,7 +95,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 3
+   "stellen": 5
   },
   {
    "name": "Deutsche Telekom",
@@ -127,7 +127,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 29
+   "stellen": 27
   },
   {
    "name": "Lufthansa",
@@ -135,7 +135,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 4
+   "stellen": 3
   },
   {
    "name": "Bayer",
@@ -191,7 +191,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 96
+   "stellen": 98
   },
   {
    "name": "Deloitte",
@@ -199,7 +199,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 7
+   "stellen": 13
   },
   {
    "name": "Knorr-Bremse",
@@ -231,7 +231,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 21
+   "stellen": 23
   },
   {
    "name": "KraussMaffei",
@@ -295,7 +295,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 8
+   "stellen": 9
   },
   {
    "name": "thyssenkrupp",
@@ -319,7 +319,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 5
+   "stellen": 6
   },
   {
    "name": "Apple",
@@ -335,7 +335,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 8
+   "stellen": 7
   },
   {
    "name": "NVIDIA",
@@ -367,7 +367,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 4
+   "stellen": 5
   },
   {
    "name": "Tencent",
@@ -399,7 +399,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 22
+   "stellen": 21
   },
   {
    "name": "Verbund",
@@ -515,7 +515,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 2
+   "stellen": 0
   },
   {
    "name": "AXA",
@@ -523,7 +523,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 19
+   "stellen": 18
   },
   {
    "name": "BNP Paribas",
@@ -573,7 +573,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 26
+   "stellen": 27
   },
   {
    "name": "Ferrari",
@@ -613,7 +613,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 50
+   "stellen": 51
   },
   {
    "name": "Philips",
@@ -666,8 +666,8 @@
   {
    "name": "Spotify",
    "career_url": "https://www.lifeatspotify.com/jobs",
-   "ok": true,
-   "note": "",
+   "ok": false,
+   "note": "Keine Stellen gefunden (Seite oder Schnittstelle evtl. geändert)",
    "aktiv": true,
    "stellen": 0
   },
@@ -879,7 +879,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 66
+   "stellen": 71
   },
   {
    "name": "Hilton",
@@ -887,7 +887,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 2
+   "stellen": 3
   },
   {
    "name": "Accor",
@@ -1394,10 +1394,10 @@
   {
    "name": "Amadeus",
    "career_url": "https://amadeus.com/en/careers/overview",
-   "ok": false,
-   "note": "Fehler: RuntimeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
-   "stellen": 4
+   "stellen": 5
   },
   {
    "name": "Moeve (ehemals Cepsa)",
@@ -1509,7 +1509,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 7
+   "stellen": 9
   },
   {
    "name": "Airbus",
@@ -1565,11 +1565,6 @@
      "seit": "2026-12-08"
     },
     {
-     "url": "https://www.falabella.com/falabella-cl/collection/2x24990f40ao?facetSelected=true&f.product.attribute.Tipo=Poleras",
-     "text": "https://www.falabella.com/falabella-cl/collection/2x24990f40ao?facetSelected=true&f.product.attribute.Tipo=Poleras",
-     "seit": "2026-12-08"
-    },
-    {
      "url": "https://www.falabella.com/falabella-cl/collection/100x100puntos?facetSelected=true&f.product.L1_category_paths=cat16510006%7C%7CElectrohogar%2Fcat2025%7C%7CTecnolog%C3%ADa+para+la+Belleza&mabayaSession=MTc4MzY5NTk2MDg5NA%3D%3D",
      "text": "https://www.falabella.com/falabella-cl/collection/100x100puntos?facetSelected=true&f.product.L1_category_paths=cat16510006%7C%7CElectrohogar%2Fcat2025%7C%7CTecnolog%C3%ADa+para+la+Belleza&mabayaSession=MTc4MzY5NTk2MDg5NA%3D%3D",
      "seit": "2026-12-08"
@@ -1577,6 +1572,11 @@
     {
      "url": "https://www.falabella.com/falabella-cl/collection/100x100puntos?facetSelected=true&f.product.L1_category_paths=cat7660002%7C%7CBelleza%2Fcat2069%7C%7CPerfumes&mabayaSession=MTc4MzY5NTk2MDg5NA%3D%3D",
      "text": "https://www.falabella.com/falabella-cl/collection/100x100puntos?facetSelected=true&f.product.L1_category_paths=cat7660002%7C%7CBelleza%2Fcat2069%7C%7CPerfumes&mabayaSession=MTc4MzY5NTk2MDg5NA%3D%3D",
+     "seit": "2026-12-08"
+    },
+    {
+     "url": "https://www.falabella.com/falabella-cl/collection/2x24990f40ao?facetSelected=true&f.product.attribute.Tipo=Poleras",
+     "text": "https://www.falabella.com/falabella-cl/collection/2x24990f40ao?facetSelected=true&f.product.attribute.Tipo=Poleras",
      "seit": "2026-12-08"
     },
     {
@@ -1604,13 +1604,8 @@
    "beobachtet": true,
    "hinweise": [
     {
-     "url": "https://petrobras.com.br/documents/d/f3a44542-113e-11ee-be56-0242ac120002/petrobras-01-2026_classificacao-final_pniq-pdf?amp%3Bdownload=true",
-     "text": "Classificação Final",
-     "seit": "2026-12-08"
-    },
-    {
-     "url": "https://petrobras.com.br/documents/d/f3a44542-113e-11ee-be56-0242ac120002/petrobras-01-2026_classificacao-final_pessoa-com-deficiencia-pdf?amp%3Bdownload=true",
-     "text": "Pessoa com Deficiência",
+     "url": "https://petrobras.com.br/documents/d/f3a44542-113e-11ee-be56-0242ac120002/petrobras-01-2026_classificacao-final_ampla-concorrencia-pdf?amp%3Bdownload=true",
+     "text": "Ampla Concorrência",
      "seit": "2026-12-08"
     },
     {
@@ -1619,8 +1614,13 @@
      "seit": "2026-12-08"
     },
     {
-     "url": "https://petrobras.com.br/documents/d/f3a44542-113e-11ee-be56-0242ac120002/petrobras-01-2026_classificacao-final_ampla-concorrencia-pdf?amp%3Bdownload=true",
-     "text": "Ampla Concorrência",
+     "url": "https://petrobras.com.br/documents/d/f3a44542-113e-11ee-be56-0242ac120002/petrobras-01-2026_classificacao-final_pessoa-com-deficiencia-pdf?amp%3Bdownload=true",
+     "text": "Pessoa com Deficiência",
+     "seit": "2026-12-08"
+    },
+    {
+     "url": "https://petrobras.com.br/documents/d/f3a44542-113e-11ee-be56-0242ac120002/petrobras-01-2026_classificacao-final_pniq-pdf?amp%3Bdownload=true",
+     "text": "Classificação Final",
      "seit": "2026-12-08"
     },
     {
@@ -1685,7 +1685,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 0
+   "stellen": 1
   },
   {
    "name": "Qantas",
@@ -1701,7 +1701,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 10
+   "stellen": 9
   },
   {
    "name": "Sea Group (Shopee)",
@@ -1750,8 +1750,8 @@
    "firma": "UNICEF",
    "orte": [
     {
-     "stadt": "Valencia",
-     "land": "ES"
+     "land": "ES",
+     "stadt": "Valencia"
     }
    ],
    "fachbereich": "Digitalisierung, Daten & KI",
@@ -1767,7 +1767,7 @@
    "link": "https://jobs.unicef.org/jobs/internship-digital-public-goods-dpgs-oky-and-rapidpro-ai-did-valencia-spain-3-4-months-hybrid-preferred-to-be-agreed-spain-valencia"
   },
   {
-   "titel": "Praktikant*in Planning & Reporting (Pflicht-Praktikum)",
+   "titel": "Praktikant*in Digital Marketing & Performance Management (Pflicht-Praktikum)",
    "firma": "Mercedes-Benz",
    "orte": [
     {
@@ -1775,7 +1775,7 @@
      "land": "DE"
     }
    ],
-   "fachbereich": "Finanzen & Controlling",
+   "fachbereich": "Digitalisierung, Daten & KI",
    "arbeitsmodell": "k. A.",
    "start": "k. A.",
    "start_monat": null,
@@ -1783,12 +1783,33 @@
    "dauer_wochen": null,
    "stunden": "k. A.",
    "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-09",
    "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-planning-reporting-pflicht-praktikum--250348-MER0004AOC"
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-digital-marketing-performance-management-pflicht-praktikum--250545-MER0004BH6"
   },
   {
-   "titel": "Praktikant*in Standortkommunikation",
+   "titel": "Praktikant*in Legal Framework & Nachhaltigkeit im Händlernetzwerk (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
+   "orte": [
+    {
+     "stadt": "Stuttgart",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Recht & Compliance",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-legal-framework-nachhaltigkeit-im-h-ndlernetzwerk-pflicht-praktikum--250556-MER0004B5M"
+  },
+  {
+   "titel": "Praktikant*in Marketing, Kommunikation & Projektmanagement",
    "firma": "Mercedes-Benz",
    "orte": [
     {
@@ -1804,285 +1825,91 @@
    "dauer_wochen": null,
    "stunden": "k. A.",
    "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-09",
    "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-standortkommunikation-250368-MER0004AYW"
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-marketing-kommunikation-projektmanagement-250575-MER0004BA8"
   },
   {
-   "titel": "Praktikant*in in der strategischen Projektleitung (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "stadt": "Stuttgart",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Business Development & Strategie",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-in-der-strategischen-projektleitung-pflicht-praktikum--250409-MER0004BHR"
-  },
-  {
-   "titel": "Praktikant*in Arbeitspolitik & Betriebsratsbeziehungen (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "stadt": "Stuttgart",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-arbeitspolitik-betriebsratsbeziehungen-pflicht-praktikum--250415-MER0004BIQ"
-  },
-  {
-   "titel": "Praktikant*in Unternehmenskommunikation mit Schwerpunkt Einkauf & Menschenrechte (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "stadt": "Stuttgart",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-unternehmenskommunikation-mit-schwerpunkt-einkauf-menschenrechte-pflicht-praktikum--250389-MER0004BG8"
-  },
-  {
-   "titel": "Praktikant*in Global Social Media (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "stadt": "Stuttgart",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-global-social-media-pflicht-praktikum--250426-MER0004BIY"
-  },
-  {
-   "titel": "Praktikant*in Strategische Personalarbeit",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "stadt": "Bremen",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Business Development & Strategie",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-strategische-personalarbeit-250429-MER0004BIJ"
-  },
-  {
-   "titel": "Praktikant*in strategische Produktmanagement eDrive (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "stadt": "Stuttgart",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Business Development & Strategie",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-strategische-produktmanagement-edrive-pflicht-praktikum--250490-MER0004B59"
-  },
-  {
-   "titel": "Recent Graduate internship program – Digital Industry Technical Sales",
+   "titel": "Pflichtpraktikum (w/m/d) Personalwesen / Recruiting",
    "firma": "Siemens",
-   "orte": [
-    {
-     "stadt": "Recent Graduate internship program",
-     "land": "ES"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Teilzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529964"
-  },
-  {
-   "titel": "Praktikum in Data Analytics und Automation",
-   "firma": "Bosch",
-   "orte": [
-    {
-     "stadt": "Wernau",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
+   "orte": [],
+   "fachbereich": "Personal (HR)",
    "arbeitsmodell": "Hybrid",
    "start": "März 2027",
    "start_monat": "2027-03",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
    "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165975204"
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530851"
   },
   {
-   "titel": "Pflichtpraktikum Product Compliance Training",
-   "firma": "Bosch",
+   "titel": "Communications Internship (12 months)",
+   "firma": "Siemens",
    "orte": [
     {
-     "stadt": "Stuttgart",
-     "land": "DE"
+     "stadt": "Communications Internship",
+     "land": "GB"
     }
    ],
-   "fachbereich": "Recht & Compliance",
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "Präsenz",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "12 Monate",
+   "dauer_wochen": 52.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/503102"
+  },
+  {
+   "titel": "Manufacture Digitalization Intern #2",
+   "firma": "Siemens",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Digitalisierung, Daten & KI",
    "arbeitsmodell": "Hybrid",
    "start": "k. A.",
    "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "35 Std.",
-   "stunden_num": 35.0,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165956859"
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/530218"
   },
   {
-   "titel": "Internship for Mobility Solutions, Purchasing - Technology & AI (M/BDO4-PU) - (6 months)",
-   "firma": "Bosch",
+   "titel": "Intern, Fixed Income - Limited to 6 months",
+   "firma": "Allianz",
    "orte": [
     {
      "stadt": "Hongkong",
      "land": "HK"
     }
    ],
-   "fachbereich": "Vertrieb & Kundenmanagement",
+   "fachbereich": "Finanzen & Controlling",
    "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
    "dauer": "6 Monate",
    "dauer_wochen": 26.1,
-   "stunden": "k. A.",
+   "stunden": "Vollzeit",
    "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-09",
    "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165931574"
+   "link": "https://careers.allianz.com/global/en/job/111477/Intern-Fixed-Income-Limited-to-6-months"
   },
   {
-   "titel": "Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich",
-   "firma": "Bosch",
-   "orte": [
-    {
-     "stadt": "Lohr am Main",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Einkauf & Supply Chain",
-   "arbeitsmodell": "Remote",
-   "start": "Juli 2027",
-   "start_monat": "2027-07",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165992693"
-  },
-  {
-   "titel": "Praktikum Controlling mit Fokus auf Digitalisierung, Price Management & KI",
-   "firma": "Bosch",
-   "orte": [
-    {
-     "stadt": "Karlsruhe",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165977289"
-  },
-  {
-   "titel": "Praktikum in der automatisierten Erprobung von Wärmepumpen-Steuergeräten",
-   "firma": "Bosch",
-   "orte": [
-    {
-     "stadt": "Wernau",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "Präsenz",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165924799"
-  },
-  {
-   "titel": "Intern (m/f/d) in Investment Management Property/Casualty",
+   "titel": "Praktikant - Anerkennungsjahr für den Betriebswirt für EVM (m/w/d)",
    "firma": "Allianz",
    "orte": [
     {
@@ -2090,7 +1917,714 @@
      "land": "DE"
     }
    ],
+   "fachbereich": "Einkauf & Supply Chain",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "38 Std.",
+   "stunden_num": 38.0,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": false,
+   "link": "https://careers.allianz.com/global/en/job/111465/Praktikant-Anerkennungsjahr-f-r-den-Betriebswirt-f-r-EVM-m-w-d"
+  },
+  {
+   "titel": "Praktikum Kundenfunktionen im Gesamtfahrzeug (Defintion & Absicherung)",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "5–6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18098"
+  },
+  {
+   "titel": "Praktikum Projektleitung Limousinen",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Projektmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18064"
+  },
+  {
+   "titel": "Praktikum HR Business Partner - Produktion & Logistik",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "k. A.",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18021"
+  },
+  {
+   "titel": "Praktikum Motorsport Operations Logistics",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Einkauf & Supply Chain",
+   "arbeitsmodell": "k. A.",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "5–6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18085"
+  },
+  {
+   "titel": "Praktikum Aftersales Strategie, Konzepte & Programme",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Business Development & Strategie",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18113"
+  },
+  {
+   "titel": "Praktikum Werkleitung Zuffenhausen",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "k. A.",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18038"
+  },
+  {
+   "titel": "Praktikum Projektleitung Infotainment/Connect",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Projektmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "3–6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18061"
+  },
+  {
+   "titel": "Praktikum Sonderwunsch & Classic: Marketing & Kommunikation",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18122"
+  },
+  {
+   "titel": "Praktikum Motorsport (Produktmanagement, technische Kundenbetreuung & Kundenmedien)",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Produktmanagement",
+   "arbeitsmodell": "Präsenz",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18089"
+  },
+  {
+   "titel": "Praktikum Internationales Aftersales Training und Marktkommunikation",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "3–6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18107"
+  },
+  {
+   "titel": "Praktikum Digitaler Service, Connect & Laden",
+   "firma": "Porsche",
+   "orte": [],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "k. A.",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18102"
+  },
+  {
+   "titel": "Intern, Product Developement & Sourcing Footwear (Brebes)",
+   "firma": "adidas",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Einkauf & Supply Chain",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.adidas-group.com/job/Jakarta-Intern%2C-Product-Developement-&amp;-Sourcing-Footwear-%28Brebes%29-JK/1464579433/"
+  },
+  {
+   "titel": "Project Finance Legal Intern (Administrative Law Team) - Milano",
+   "firma": "EY",
+   "orte": [
+    {
+     "stadt": "Mailand",
+     "land": "IT"
+    }
+   ],
+   "fachbereich": "Projektmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://careers.ey.com/ey/job/Milano-Project-Finance-Legal-Intern-%28Administrative-Law-Team%29-Milano-20123/1446402733/"
+  },
+  {
+   "titel": "Praktikant Go-To-Market & Business Development - People Advisory Services Tax (w/m/d)",
+   "firma": "EY",
+   "orte": [
+    {
+     "stadt": "München",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Business Development & Strategie",
+   "arbeitsmodell": "Präsenz",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://careers.ey.com/ey/job/M%C3%BCnchen-Praktikant-Go-To-Market-&amp;-Business-Development-People-Advisory-Services-Tax-%28wmd%29-BY-80636/1464514033/"
+  },
+  {
+   "titel": "Prácticas Abogacía Legal - Bilbao - 2027",
+   "firma": "EY",
+   "orte": [
+    {
+     "stadt": "Bilbao",
+     "land": "ES"
+    }
+   ],
+   "fachbereich": "Recht & Compliance",
+   "arbeitsmodell": "k. A.",
+   "start": "Juni 2027",
+   "start_monat": "2027-06",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://careers.ey.com/ey/job/Bilbao-Pr%C3%A1cticas-Abogac%C3%ADa-Legal-Bilbao-2027-48009/1464573133/"
+  },
+  {
+   "titel": "Prácticas Abogacía Fiscal - Bilbao - 2027",
+   "firma": "EY",
+   "orte": [
+    {
+     "stadt": "Bilbao",
+     "land": "ES"
+    }
+   ],
    "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Juni 2027",
+   "start_monat": "2027-06",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://careers.ey.com/ey/job/Bilbao-Pr%C3%A1cticas-Abogac%C3%ADa-Fiscal-Bilbao-2027-48009/1464573433/"
+  },
+  {
+   "titel": "Praktikant / Werkstudent Risk & Compliance / Internal Audit (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Recht & Compliance",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-Risk-&amp;-Compliance-Internal-Audit-%28mwd%29/1208463401/"
+  },
+  {
+   "titel": "Praktikum für Umschüler zum Kaufmann / Kauffrau für Büromanagement (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "Nürnberg",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/N%C3%BCrnberg-Praktikum-f%C3%BCr-Umsch%C3%BCler-zum-Kaufmann-Kauffrau-f%C3%BCr-B%C3%BCromanagement-%28mwd%29/1405840433/"
+  },
+  {
+   "titel": "Praktikant / Werkstudent IT-Audit - Financial Services (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-IT-Audit-Financial-Services-%28mwd%29/1207419701/"
+  },
+  {
+   "titel": "Praktikant Finance Transformation / Consulting (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "3 Monate",
+   "dauer_wochen": 13.0,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Finance-Transformation-Consulting-%28mwd%29/1207483701/"
+  },
+  {
+   "titel": "Praktikant Valuation & Modeling (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "8 Wochen",
+   "dauer_wochen": 8.0,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Valuation-&amp;-Modeling-%28mwd%29/1207493201/"
+  },
+  {
+   "titel": "Praktikant / Werkstudent SAP Consulting (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "k. A.",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-SAP-Consulting-%28mwd%29/1207609101/"
+  },
+  {
+   "titel": "Praktikant M&A / Post-merger Integration / Carve-out / ODD (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Juli 2027",
+   "start_monat": "2027-07",
+   "dauer": "3 Monate",
+   "dauer_wochen": 13.0,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-M&amp;A-Post-merger-Integration-Carve-out-ODD-%28mwd%29/1207515701/"
+  },
+  {
+   "titel": "Praktikant Value Creation Services (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "3 Monate",
+   "dauer_wochen": 13.0,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Value-Creation-Services-%28mwd%29/1207588101/"
+  },
+  {
+   "titel": "Praktikant M&A / Debt Advisory (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Juni 2027",
+   "start_monat": "2027-06",
+   "dauer": "3 Monate",
+   "dauer_wochen": 13.0,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-M&amp;A-Debt-Advisory-%28mwd%29/1208390301/"
+  },
+  {
+   "titel": "Praktikant Resource Management (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Resource-Management-%28mwd%29/1207673101/"
+  },
+  {
+   "titel": "Praktikant / Werkstudent Cyber Security Strategy (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-Cyber-Security-Strategy-%28mwd%29/1207634201/"
+  },
+  {
+   "titel": "Co-op/Intern - Quality Assurance (Aerospace) May 2027; 16 months",
+   "firma": "Schaeffler",
+   "orte": [],
+   "fachbereich": "Recht & Compliance",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "16 Monate",
+   "dauer_wochen": 69.5,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.schaeffler.com/job/Stratford-Co-opIntern-Quality-Assurance-%28Aerospace%29-May-2027-16-months-ON-N4Z-1H3/1464459433/"
+  },
+  {
+   "titel": "Co-Op/Intern - Human Resources (Jan 2027; 12 months)",
+   "firma": "Schaeffler",
+   "orte": [],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "Präsenz",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "12 Monate",
+   "dauer_wochen": 52.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Human-Resources-%28Jan-2027-12-months%29-ON-N4Z-1H3/1464460633/"
+  },
+  {
+   "titel": "Internship - Marketing Research",
+   "firma": "Hilti",
+   "orte": [],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": false,
+   "link": "https://careers.hilti.group/de-de/jobs/23266-en/internship-marketing-research"
+  },
+  {
+   "titel": "Learn more about Business Intern, 2027 (English, Bahasa Indonesia)",
+   "firma": "Google",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "August 2027",
+   "start_monat": "2027-08",
+   "dauer": "10–14 Wochen",
+   "dauer_wochen": 14.0,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://www.google.com/about/careers/applications/jobs/results/136316541401473734-business-intern-2027-english-bahasa-indonesia?q=intern&page=2"
+  },
+  {
+   "titel": "INTERNSHIP Digital HR Transformation & Project Management (Starting from March)",
+   "firma": "Ferrero",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "LU"
+    }
+   ],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "Präsenz",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": false,
+   "link": "https://www.ferrerocareers.com/int/en/jobs/internship-digital-hr-transformation-project-management-starting-march"
+  },
+  {
+   "titel": "Reservations Intern",
+   "firma": "Hilton",
+   "orte": [
+    {
+     "stadt": "Madrid",
+     "land": "ES"
+    }
+   ],
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": false,
+   "link": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234069"
+  },
+  {
+   "titel": "Praktikant*in im Projekt “Stärkung der globalen Gesundheitspolitik”",
+   "firma": "GIZ",
+   "orte": [
+    {
+     "stadt": "Berlin",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Projektmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "Juli 2027",
+   "start_monat": "2027-07",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.giz.de/index.php?ac=jobad&id=79815"
+  },
+  {
+   "titel": "Prácticas en Unidad Planificación y Logística (Barcelona/Madrid)",
+   "firma": "Naturgy",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "ES"
+    }
+   ],
+   "fachbereich": "Einkauf & Supply Chain",
+   "arbeitsmodell": "Präsenz",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://career5.successfactors.eu/career?career%5fns=job%5flisting&company=C0000880172P&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=13501&selected_lang=es_ES&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=azfoTs3Bnxc4byJMqVjoRBfeQmId2%2fHKLtQsAWAYRlc%3d"
+  },
+  {
+   "titel": "Impulsa 2027 | Programa de Prácticas Naturgy",
+   "firma": "Naturgy",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "ES"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "Februar 2027",
+   "start_monat": "2027-02",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-09",
+   "datum_geschaetzt": true,
+   "link": "https://career5.successfactors.eu/career?career%5fns=job%5flisting&company=C0000880172P&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=13572&selected_lang=es_ES&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=azfoTs3Bnxc4byJMqVjoRBfeQmId2%2fHKLtQsAWAYRlc%3d"
+  },
+  {
+   "titel": "INTERN – Platform Product Management, Dataset Sharing, 6 months",
+   "firma": "Amadeus",
+   "orte": [
+    {
+     "stadt": "k. A.",
+     "land": "FR"
+    }
+   ],
+   "fachbereich": "Produktmanagement",
    "arbeitsmodell": "k. A.",
    "start": "Februar 2027",
    "start_monat": "2027-02",
@@ -2098,227 +2632,59 @@
    "dauer_wochen": 26.1,
    "stunden": "Vollzeit",
    "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-09",
    "datum_geschaetzt": false,
-   "link": "https://careers.allianz.com/global/en/job/111170/Intern-m-f-d-in-Investment-Management-Property-Casualty"
+   "link": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/INTERN---Platform-Product-Management--Dataset-Sharing--6-months_R38234"
   },
   {
-   "titel": "Working Student / Intern \"IT Governance\" (m/f/x)",
-   "firma": "Allianz",
+   "titel": "CSA Intern - Nestlé Waters",
+   "firma": "Nestlé",
    "orte": [
     {
-     "stadt": "München",
-     "land": "DE"
+     "stadt": "Brüssel",
+     "land": "BE"
     }
    ],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.allianz.com/global/en/job/111422/Working-Student-Intern-IT-Governance-m-f-x"
-  },
-  {
-   "titel": "Intern, India Equity - Limited to 6 months",
-   "firma": "Allianz",
-   "orte": [
-    {
-     "stadt": "Singapur",
-     "land": "SG"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.allianz.com/global/en/job/111343/Intern-India-Equity-Limited-to-6-months"
-  },
-  {
-   "titel": "Intern for Learning, Talent Development & People Insights (m/f/d)",
-   "firma": "Allianz",
-   "orte": [
-    {
-     "stadt": "München",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
+   "fachbereich": "Einkauf & Supply Chain",
    "arbeitsmodell": "Hybrid",
-   "start": "ab sofort",
-   "start_monat": "2026-12",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.allianz.com/global/en/job/111440/Intern-for-Learning-Talent-Development-People-Insights-m-f-d"
-  },
-  {
-   "titel": "Intern, Anti-Financial Crime Compliance AP - Limited to 8 months",
-   "firma": "Allianz",
-   "orte": [
-    {
-     "stadt": "Hongkong",
-     "land": "HK"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "8 Monate",
-   "dauer_wochen": 34.8,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.allianz.com/global/en/job/111416/Intern-Anti-Financial-Crime-Compliance-AP-Limited-to-8-months"
-  },
-  {
-   "titel": "Internship financial performance & steering",
-   "firma": "Allianz",
-   "orte": [
-    {
-     "stadt": "Rotterdam",
-     "land": "NL"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.allianz.com/global/en/job/111464/Internship-financial-performance-steering"
-  },
-  {
-   "titel": "INTERNSHIP - PROJECT AND BUSINESS ANALYSIS ASSISTANT (W/M)",
-   "firma": "Allianz",
-   "orte": [
-    {
-     "stadt": "Puteaux",
-     "land": "FR"
-    }
-   ],
-   "fachbereich": "Projektmanagement",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.allianz.com/global/en/job/107202/INTERNSHIP-PROJECT-AND-BUSINESS-ANALYSIS-ASSISTANT-W-M"
-  },
-  {
-   "titel": "Project Management Intern (6-Month Part-time Internship)",
-   "firma": "adidas",
-   "orte": [
-    {
-     "stadt": "Guangzhou",
-     "land": "CN"
-    }
-   ],
-   "fachbereich": "Projektmanagement",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
+   "start": "März 2027",
+   "start_monat": "2027-03",
    "dauer": "6 Monate",
    "dauer_wochen": 26.1,
-   "stunden": "Teilzeit",
+   "stunden": "k. A.",
    "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-09",
    "datum_geschaetzt": false,
-   "link": "https://jobs.adidas-group.com/job/Guangzhou-Project-Management-Intern-%286-Month-Part-time-Internship%29-GD/1464078833/"
+   "link": "https://jobdetails.nestle.com/job/Brussels-CSA-Intern-Nestl%C3%A9-Waters/1464599033/"
   },
   {
-   "titel": "Praktikum Commercial Management - Energieprodukte",
-   "firma": "Deutsche Telekom",
+   "titel": "Brand Manager Intern - NHS (Vitamins, Minerals & Supplements)",
+   "firma": "Nestlé",
    "orte": [
     {
-     "stadt": "Bonn",
-     "land": "DE"
+     "stadt": "Brüssel",
+     "land": "BE"
     }
    ],
    "fachbereich": "Marketing & Kommunikation",
    "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Teilzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://careers.telekom.com/de/jobs/commercial-management-energy-products-internship-941546"
-  },
-  {
-   "titel": "Praktikum / Flexikum Konzernbereich Group Corporate Responsibility",
-   "firma": "Deutsche Telekom",
-   "orte": [
-    {
-     "stadt": "Bonn",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6–12 Monate",
-   "dauer_wochen": 52.1,
-   "stunden": "Teilzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://careers.telekom.com/de/jobs/internship-flexicum-group-corporate-responsibility-division-563465375118984"
-  },
-  {
-   "titel": "Internship - Digital Product Management & Agile Development (f/m/div)",
-   "firma": "Infineon",
-   "orte": [
-    {
-     "stadt": "München",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Präsenz",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
    "stunden": "k. A.",
    "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
+   "veroeffentlicht": "2026-12-09",
    "datum_geschaetzt": false,
-   "link": "https://jobs.infineon.com/careers/job/563808972489543"
+   "link": "https://jobdetails.nestle.com/job/Brussels-Brand-Manager-Intern-NHS-%28Vitamins%2C-Minerals-&amp;-Supplements%29/1464604933/"
   },
   {
    "titel": "Lufthansa Group Business Services Sp. z o.o. Information Security Internship (m/f/diverse)",
    "firma": "Lufthansa",
    "orte": [
     {
-     "stadt": "Krakau",
-     "land": "PL"
+     "land": "PL",
+     "stadt": "Krakau"
     }
    ],
    "fachbereich": "Personal (HR)",
@@ -2334,33 +2700,180 @@
    "link": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=137205"
   },
   {
-   "titel": "Internship Talent Acquisition (m/f/x)",
-   "firma": "Scalable Capital",
+   "titel": "INTERNSHIP - PROJECT AND BUSINESS ANALYSIS ASSISTANT (W/M)",
+   "firma": "Allianz",
    "orte": [
     {
-     "stadt": "Berlin",
-     "land": "DE"
+     "land": "FR",
+     "stadt": "Puteaux"
+    }
+   ],
+   "fachbereich": "Projektmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.allianz.com/global/en/job/107202/INTERNSHIP-PROJECT-AND-BUSINESS-ANALYSIS-ASSISTANT-W-M"
+  },
+  {
+   "titel": "Intern (m/f/d) in Investment Management Property/Casualty",
+   "firma": "Allianz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "München"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Februar 2027",
+   "start_monat": "2027-02",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.allianz.com/global/en/job/111170/Intern-m-f-d-in-Investment-Management-Property-Casualty"
+  },
+  {
+   "titel": "Intern, India Equity - Limited to 6 months",
+   "firma": "Allianz",
+   "orte": [
+    {
+     "land": "SG",
+     "stadt": "Singapur"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.allianz.com/global/en/job/111343/Intern-India-Equity-Limited-to-6-months"
+  },
+  {
+   "titel": "Intern, Anti-Financial Crime Compliance AP - Limited to 8 months",
+   "firma": "Allianz",
+   "orte": [
+    {
+     "land": "HK",
+     "stadt": "Hongkong"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "8 Monate",
+   "dauer_wochen": 34.8,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.allianz.com/global/en/job/111416/Intern-Anti-Financial-Crime-Compliance-AP-Limited-to-8-months"
+  },
+  {
+   "titel": "Working Student / Intern \"IT Governance\" (m/f/x)",
+   "firma": "Allianz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "München"
+    }
+   ],
+   "fachbereich": "Recht & Compliance",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.allianz.com/global/en/job/111422/Working-Student-Intern-IT-Governance-m-f-x"
+  },
+  {
+   "titel": "Intern for Learning, Talent Development & People Insights (m/f/d)",
+   "firma": "Allianz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "München"
     }
    ],
    "fachbereich": "Personal (HR)",
    "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "4 Monate",
-   "dauer_wochen": 17.4,
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
    "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-08",
    "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/ScalableGmbH/744000165979754"
+   "link": "https://careers.allianz.com/global/en/job/111440/Intern-for-Learning-Talent-Development-People-Insights-m-f-d"
+  },
+  {
+   "titel": "Internship financial performance & steering",
+   "firma": "Allianz",
+   "orte": [
+    {
+     "land": "NL",
+     "stadt": "Rotterdam"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.allianz.com/global/en/job/111464/Internship-financial-performance-steering"
+  },
+  {
+   "titel": "Internship (6months) : Budget Management (Network Department)",
+   "firma": "AXA",
+   "orte": [
+    {
+     "land": "FR",
+     "stadt": "Paris"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.axa.com/careers-home/jobs/31160?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Stagiaire en Conseil et Audit IT - FSO Technology Risk - Genève",
    "firma": "EY",
    "orte": [
     {
-     "stadt": "Genf",
-     "land": "CH"
+     "land": "CH",
+     "stadt": "Genf"
     }
    ],
    "fachbereich": "Finanzen & Controlling",
@@ -2380,8 +2893,8 @@
    "firma": "EY",
    "orte": [
     {
-     "stadt": "Katowice",
-     "land": "PL"
+     "land": "PL",
+     "stadt": "Katowice"
     }
    ],
    "fachbereich": "Personal (HR)",
@@ -2397,120 +2910,109 @@
    "link": "https://careers.ey.com/ey/job/Katowice-EY-GDS-Poland-NextGen-Talent-Internship-Junior-Finance-Transformation-Consultant-%C5%9Al%C4%85s-40-202/1464249033/"
   },
   {
-   "titel": "Praktikant / Werkstudent Global Trade Advisory - Indirect Tax (m/w/d)",
-   "firma": "Deloitte",
+   "titel": "Internship Corporate Finance Mid-Market",
+   "firma": "ING",
    "orte": [
     {
-     "stadt": "k. A.",
-     "land": "DE"
+     "land": "NL",
+     "stadt": "Amsterdam"
     }
    ],
-   "fachbereich": "Beratung (Consulting)",
-   "arbeitsmodell": "k. A.",
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "Hybrid",
    "start": "ab sofort",
    "start_monat": "2026-12",
-   "dauer": "3 Monate",
-   "dauer_wochen": 13.0,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
    "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-Global-Trade-Advisory-Indirect-Tax-%28mwd%29/1237739701/"
-  },
-  {
-   "titel": "Praktikant Public Sector (m/w/d)",
-   "firma": "Deloitte",
-   "orte": [
-    {
-     "stadt": "k. A.",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Beratung (Consulting)",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "3 Monate",
-   "dauer_wochen": 13.0,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Public-Sector-%28mwd%29/1464103133/"
-  },
-  {
-   "titel": "HR Intern",
-   "firma": "Schaeffler",
-   "orte": [],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.schaeffler.com/job/Puebla-Huejotzingo-HR-Intern-74160/1464084533/"
-  },
-  {
-   "titel": "Accounts Payable Intern",
-   "firma": "Schaeffler",
-   "orte": [],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.schaeffler.com/job/Puebla-Huejotzingo-Accounts-Payable-Intern-74160/1464085033/"
-  },
-  {
-   "titel": "Praktikum Customer Account Management (all genders)",
-   "firma": "MTU Aero Engines",
-   "orte": [
-    {
-     "stadt": "Hannover-Langenhagen",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Vertrieb & Kundenmanagement",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-08",
    "datum_geschaetzt": false,
-   "link": "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-customer-account-management-all-genders"
+   "link": "https://careers.ing.com/en/job/amsterdam/internship-corporate-finance-mid-market/3121/47596283648"
   },
   {
-   "titel": "Learn more about MBA Intern, 2027",
-   "firma": "Google",
+   "titel": "Intern, Regional Finance Controls",
+   "firma": "ING",
    "orte": [
     {
-     "stadt": "Shanghai",
-     "land": "CN"
+     "land": "SG",
+     "stadt": "Singapur"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.ing.com/en/job/singapore/intern-regional-finance-controls/3121/47596283264"
+  },
+  {
+   "titel": "Praktikum Commercial Management - Energieprodukte",
+   "firma": "Deutsche Telekom",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Bonn"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Teilzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": true,
+   "link": "https://careers.telekom.com/de/jobs/commercial-management-energy-products-internship-941546"
+  },
+  {
+   "titel": "Praktikum / Flexikum Konzernbereich Group Corporate Responsibility",
+   "firma": "Deutsche Telekom",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Bonn"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6–12 Monate",
+   "dauer_wochen": 52.1,
+   "stunden": "Teilzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": true,
+   "link": "https://careers.telekom.com/de/jobs/internship-flexicum-group-corporate-responsibility-division-563465375118984"
+  },
+  {
+   "titel": "Project Management Intern (6-Month Part-time Internship)",
+   "firma": "adidas",
+   "orte": [
+    {
+     "land": "CN",
+     "stadt": "Guangzhou"
     }
    ],
    "fachbereich": "Projektmanagement",
    "arbeitsmodell": "k. A.",
-   "start": "Summer 2027",
-   "start_monat": "2027-06",
-   "dauer": "10–12 Wochen",
-   "dauer_wochen": 12.0,
-   "stunden": "Vollzeit",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Teilzeit",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://www.google.com/about/careers/applications/jobs/results/122745878459884230-mba-intern-2027?q=intern"
+   "datum_geschaetzt": false,
+   "link": "https://jobs.adidas-group.com/job/Guangzhou-Project-Management-Intern-%286-Month-Part-time-Internship%29-GD/1464078833/"
   },
   {
    "titel": "Apple Legal Intern - Shanghai",
@@ -2545,112 +3047,54 @@
    "link": "https://jobs.apple.com/de-de/details/200696900-3715/apple-legal-intern-shanghai?team=STDNT"
   },
   {
-   "titel": "Procurement Analyst Intern",
-   "firma": "TotalEnergies",
-   "orte": [],
-   "fachbereich": "Einkauf & Supply Chain",
-   "arbeitsmodell": "Hybrid",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
+   "titel": "Praktikant / Werkstudent Global Trade Advisory - Indirect Tax (m/w/d)",
+   "firma": "Deloitte",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "k. A."
+    }
+   ],
+   "fachbereich": "Beratung (Consulting)",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-12",
+   "dauer": "3 Monate",
+   "dauer_wochen": 13.0,
    "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-08",
    "datum_geschaetzt": true,
-   "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Procurement-Analyst-Intern/85769"
+   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-Global-Trade-Advisory-Indirect-Tax-%28mwd%29/1237739701/"
   },
   {
-   "titel": "Internship (6months) : Budget Management (Network Department)",
-   "firma": "AXA",
+   "titel": "Internship - Digital Product Management & Agile Development (f/m/div)",
+   "firma": "Infineon",
    "orte": [
     {
-     "stadt": "Paris",
-     "land": "FR"
+     "land": "DE",
+     "stadt": "München"
     }
    ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "Präsenz",
    "start": "k. A.",
    "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.axa.com/careers-home/jobs/31160?lang=en-us&previousLocale=en-US"
-  },
-  {
-   "titel": "Intern, Regional Finance Controls",
-   "firma": "ING",
-   "orte": [
-    {
-     "stadt": "Singapur",
-     "land": "SG"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://careers.ing.com/en/job/singapore/intern-regional-finance-controls/3121/47596283264"
-  },
-  {
-   "titel": "Internship Corporate Finance Mid-Market",
-   "firma": "ING",
-   "orte": [
-    {
-     "stadt": "Amsterdam",
-     "land": "NL"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "Hybrid",
-   "start": "ab sofort",
-   "start_monat": "2026-12",
    "dauer": "k. A.",
    "dauer_wochen": null,
    "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-08",
    "datum_geschaetzt": false,
-   "link": "https://careers.ing.com/en/job/amsterdam/internship-corporate-finance-mid-market/3121/47596283648"
-  },
-  {
-   "titel": "Business Analytics | Operations Management internship: travel demand forecasting",
-   "firma": "ASML",
-   "orte": [
-    {
-     "stadt": "Veldhoven",
-     "land": "NL"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "Februar 2027",
-   "start_monat": "2027-02",
-   "dauer": "5 Monate",
-   "dauer_wochen": 21.7,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "link": "https://www.asml.com/en/careers/find-your-job/business-analytics--operations-management-internship-travel-demand-forecasting-j00356497"
+   "link": "https://jobs.infineon.com/careers/job/563808972489543"
   },
   {
    "titel": "Praktikant im Bereich der Entwicklungsbank - Länderteams Ost- und Westafrika sowie südliches Afrika (w/m/d)",
    "firma": "KfW (inkl. KfW Entwicklungsbank)",
    "orte": [
     {
-     "stadt": "Frankfurt am Main",
-     "land": "DE"
+     "land": "DE",
+     "stadt": "Frankfurt am Main"
     }
    ],
    "fachbereich": "Projektmanagement",
@@ -2670,8 +3114,8 @@
    "firma": "KfW (inkl. KfW Entwicklungsbank)",
    "orte": [
     {
-     "stadt": "Frankfurt am Main",
-     "land": "DE"
+     "land": "DE",
+     "stadt": "Frankfurt am Main"
     }
    ],
    "fachbereich": "Marketing & Kommunikation",
@@ -2687,16 +3131,16 @@
    "link": "https://jobs.kfw.de/index.php?ac=jobad&id=13872"
   },
   {
-   "titel": "Prácticas en Unidad Planificación y Logística (Barcelona/Madrid)",
-   "firma": "Naturgy",
+   "titel": "Praktikant*in Arbeitspolitik & Betriebsratsbeziehungen (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
    "orte": [
     {
-     "stadt": "k. A.",
-     "land": "ES"
+     "land": "DE",
+     "stadt": "Stuttgart"
     }
    ],
-   "fachbereich": "Einkauf & Supply Chain",
-   "arbeitsmodell": "Präsenz",
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "k. A.",
    "start": "k. A.",
    "start_monat": null,
    "dauer": "k. A.",
@@ -2704,37 +3148,321 @@
    "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": true,
-   "link": "https://career5.successfactors.eu/career?career%5fns=job%5flisting&company=C0000880172P&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=13501&selected_lang=es_ES&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=TgvsXo7%2b3JESczbNoc837bO7x%2bC14EATPjO2kW0YYJ0%3d"
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-arbeitspolitik-betriebsratsbeziehungen-pflicht-praktikum--250415-MER0004BIQ"
   },
   {
-   "titel": "Impulsa 2027 | Programa de Prácticas Naturgy",
-   "firma": "Naturgy",
+   "titel": "Praktikant*in Global Social Media (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
    "orte": [
     {
-     "stadt": "k. A.",
-     "land": "ES"
+     "land": "DE",
+     "stadt": "Stuttgart"
     }
    ],
    "fachbereich": "Marketing & Kommunikation",
    "arbeitsmodell": "k. A.",
-   "start": "Februar 2027",
-   "start_monat": "2027-02",
+   "start": "k. A.",
+   "start_monat": null,
    "dauer": "k. A.",
    "dauer_wochen": null,
    "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-global-social-media-pflicht-praktikum--250426-MER0004BIY"
+  },
+  {
+   "titel": "Praktikant*in in der strategischen Projektleitung (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Stuttgart"
+    }
+   ],
+   "fachbereich": "Business Development & Strategie",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-in-der-strategischen-projektleitung-pflicht-praktikum--250409-MER0004BHR"
+  },
+  {
+   "titel": "Praktikant*in Planning & Reporting (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Stuttgart"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-planning-reporting-pflicht-praktikum--250348-MER0004AOC"
+  },
+  {
+   "titel": "Praktikant*in Standortkommunikation",
+   "firma": "Mercedes-Benz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Sindelfingen"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-standortkommunikation-250368-MER0004AYW"
+  },
+  {
+   "titel": "Praktikant*in Strategische Personalarbeit",
+   "firma": "Mercedes-Benz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Bremen"
+    }
+   ],
+   "fachbereich": "Business Development & Strategie",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-strategische-personalarbeit-250429-MER0004BIJ"
+  },
+  {
+   "titel": "Praktikant*in Unternehmenskommunikation mit Schwerpunkt Einkauf & Menschenrechte (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Stuttgart"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-unternehmenskommunikation-mit-schwerpunkt-einkauf-menschenrechte-pflicht-praktikum--250389-MER0004BG8"
+  },
+  {
+   "titel": "Accounts Payable Intern",
+   "firma": "Schaeffler",
+   "orte": [],
+   "fachbereich": "Recht & Compliance",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
    "datum_geschaetzt": true,
-   "link": "https://career5.successfactors.eu/career?career%5fns=job%5flisting&company=C0000880172P&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=13572&selected_lang=es_ES&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=TgvsXo7%2b3JESczbNoc837bO7x%2bC14EATPjO2kW0YYJ0%3d"
+   "link": "https://jobs.schaeffler.com/job/Puebla-Huejotzingo-Accounts-Payable-Intern-74160/1464085033/"
+  },
+  {
+   "titel": "HR Intern",
+   "firma": "Schaeffler",
+   "orte": [],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.schaeffler.com/job/Puebla-Huejotzingo-HR-Intern-74160/1464084533/"
+  },
+  {
+   "titel": "Recent Graduate internship program – Digital Industry Technical Sales",
+   "firma": "Siemens",
+   "orte": [
+    {
+     "land": "ES",
+     "stadt": "Recent Graduate internship program"
+    }
+   ],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Teilzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": true,
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/529964"
+  },
+  {
+   "titel": "Praktikum in der automatisierten Erprobung von Wärmepumpen-Steuergeräten",
+   "firma": "Bosch",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Wernau"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "Präsenz",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165924799"
+  },
+  {
+   "titel": "Internship for Mobility Solutions, Purchasing - Technology & AI (M/BDO4-PU) - (6 months)",
+   "firma": "Bosch",
+   "orte": [
+    {
+     "land": "HK",
+     "stadt": "Hongkong"
+    }
+   ],
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165931574"
+  },
+  {
+   "titel": "Pflichtpraktikum Product Compliance Training",
+   "firma": "Bosch",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Stuttgart"
+    }
+   ],
+   "fachbereich": "Recht & Compliance",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "35 Std.",
+   "stunden_num": 35.0,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165956859"
+  },
+  {
+   "titel": "Praktikum in Data Analytics und Automation",
+   "firma": "Bosch",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Wernau"
+    }
+   ],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "Hybrid",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165975204"
+  },
+  {
+   "titel": "Praktikum Controlling mit Fokus auf Digitalisierung, Price Management & KI",
+   "firma": "Bosch",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Karlsruhe"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165977289"
+  },
+  {
+   "titel": "Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich",
+   "firma": "Bosch",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Lohr am Main"
+    }
+   ],
+   "fachbereich": "Einkauf & Supply Chain",
+   "arbeitsmodell": "Remote",
+   "start": "Juli 2027",
+   "start_monat": "2027-07",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000165992693"
   },
   {
    "titel": "Intern, Driver Operations",
    "firma": "Grab",
    "orte": [
     {
-     "stadt": "Singapur",
-     "land": "SG"
+     "land": "SG",
+     "stadt": "Singapur"
     }
    ],
    "fachbereich": "Einkauf & Supply Chain",
@@ -2748,6 +3476,153 @@
    "veroeffentlicht": "2026-12-08",
    "datum_geschaetzt": false,
    "link": "https://jobs.smartrecruiters.com/Grab/744000165898800"
+  },
+  {
+   "titel": "Internship Talent Acquisition (m/f/x)",
+   "firma": "Scalable Capital",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Berlin"
+    }
+   ],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "4 Monate",
+   "dauer_wochen": 17.4,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/ScalableGmbH/744000165979754"
+  },
+  {
+   "titel": "Business Analytics | Operations Management internship: travel demand forecasting",
+   "firma": "ASML",
+   "orte": [
+    {
+     "land": "NL",
+     "stadt": "Veldhoven"
+    }
+   ],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "Hybrid",
+   "start": "Februar 2027",
+   "start_monat": "2027-02",
+   "dauer": "5 Monate",
+   "dauer_wochen": 21.7,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://www.asml.com/en/careers/find-your-job/business-analytics--operations-management-internship-travel-demand-forecasting-j00356497"
+  },
+  {
+   "titel": "Learn more about MBA Intern, 2027",
+   "firma": "Google",
+   "orte": [
+    {
+     "land": "CN",
+     "stadt": "Shanghai"
+    }
+   ],
+   "fachbereich": "Projektmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "Summer 2027",
+   "start_monat": "2027-06",
+   "dauer": "10–12 Wochen",
+   "dauer_wochen": 12.0,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": true,
+   "link": "https://www.google.com/about/careers/applications/jobs/results/122745878459884230-mba-intern-2027?q=intern"
+  },
+  {
+   "titel": "Praktikum Customer Account Management (all genders)",
+   "firma": "MTU Aero Engines",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Hannover-Langenhagen"
+    }
+   ],
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-customer-account-management-all-genders"
+  },
+  {
+   "titel": "Praktikant*in strategisches Produktmanagement eDrive (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
+   "orte": [
+    {
+     "stadt": "Stuttgart",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Business Development & Strategie",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-strategisches-produktmanagement-edrive-pflicht-praktikum--250490-MER0004B59"
+  },
+  {
+   "titel": "Internship - ING Financial Markets",
+   "firma": "ING",
+   "orte": [
+    {
+     "stadt": "Amsterdam",
+     "land": "NL"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "Juni 2027",
+   "start_monat": "2027-06",
+   "dauer": "4 Monate",
+   "dauer_wochen": 17.4,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.ing.com/en/job/amsterdam/internship-ing-financial-markets/3121/47602275200"
+  },
+  {
+   "titel": "Praktikant Online-Marketing / Customer Relationship Management - Retail Banking (w/m/d)",
+   "firma": "ING",
+   "orte": [
+    {
+     "stadt": "Frankfurt am Main",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "Hybrid",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-08",
+   "datum_geschaetzt": false,
+   "link": "https://careers.ing.com/en/job/frankfurt-am-main/praktikant-online-marketing-customer-relationship-management-retail-banking-w-m-d/3121/47602274240"
   },
   {
    "titel": "HSBC Infrastructure Finance and Sustainability - Internship",
@@ -2955,27 +3830,6 @@
    "link": "https://careers.ey.com/ey/job/Katowice-EY-GDS-Poland-NextGen-Talent-Internship-Junior-ServiceNow-Consultant-%C5%9Al%C4%85s-40-202/1463919133/"
   },
   {
-   "titel": "Consulting - Intern - Financial Services Risk Management",
-   "firma": "EY",
-   "orte": [
-    {
-     "land": "LU",
-     "stadt": "k. A."
-    }
-   ],
-   "fachbereich": "Beratung (Consulting)",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-07",
-   "datum_geschaetzt": true,
-   "link": "https://careers.ey.com/ey/job/Luxembourg-Consulting-Intern-Financial-Services-Risk-Management-L-1855/1404338833/"
-  },
-  {
    "titel": "SaT - Intern - Transaction Services (TS) - January 2027",
    "firma": "EY",
    "orte": [
@@ -3160,48 +4014,6 @@
    "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26159385"
   },
   {
-   "titel": "Praktikant M&A Analytics / Transaction Diligence (m/w/d)",
-   "firma": "Deloitte",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Frankfurt am Main"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "April 2027",
-   "start_monat": "2027-04",
-   "dauer": "4–6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-07",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.deloitte.de/job/Frankfurt-Praktikant-M&amp;A-Analytics-Transaction-Diligence-%28mwd%29/1206871701/"
-  },
-  {
-   "titel": "Praktikant - Banking & Capital Markets (m/w/d)",
-   "firma": "Deloitte",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "k. A."
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "Präsenz",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-07",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Banking-&amp;-Capital-Markets-%28mwd%29/1216060501/"
-  },
-  {
    "titel": "Praktikant Topline Optimierung - Sales & Pricing (m/w/d)",
    "firma": "Deloitte",
    "orte": [
@@ -3221,48 +4033,6 @@
    "veroeffentlicht": "2026-12-07",
    "datum_geschaetzt": true,
    "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Topline-Optimierung-Sales-&amp;-Pricing-%28mwd%29/1224107301/"
-  },
-  {
-   "titel": "Praktikant / Werkstudent / Aushilfe Public Funds Assurance (m/w/d)",
-   "firma": "Deloitte",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "k. A."
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-07",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-Aushilfe-Public-Funds-Assurance-%28mwd%29/1206485001/"
-  },
-  {
-   "titel": "Praktikant / Werkstudent FSI - Managementberatung Regionalbanken (m/w/d)",
-   "firma": "Deloitte",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "k. A."
-    }
-   ],
-   "fachbereich": "Beratung (Consulting)",
-   "arbeitsmodell": "Präsenz",
-   "start": "Oktober 2025",
-   "start_monat": "2025-10",
-   "dauer": "3 Monate",
-   "dauer_wochen": 13.0,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-07",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.deloitte.de/job/mehrere-Standorte-Praktikant-Werkstudent-FSI-Managementberatung-Regionalbanken-%28mwd%29/1206564601/"
   },
   {
    "titel": "EMEC NVH Testing Internship (Maranello)",
@@ -3504,6 +4274,27 @@
    "veroeffentlicht": "2026-12-07",
    "datum_geschaetzt": false,
    "link": "https://jobs.kpmg.de/job-invite/6823/?locale=de_DE"
+  },
+  {
+   "titel": "Product Management Intern ES",
+   "firma": "Lenovo",
+   "orte": [
+    {
+     "land": "ES",
+     "stadt": "Product Management Intern ES Sales Spain"
+    }
+   ],
+   "fachbereich": "Produktmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-07",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern-ES/84540"
   },
   {
    "titel": "Intern in Strategy & Management Support for AI Transformation Global Quality",
@@ -4199,22 +4990,6 @@
    "link": "https://jobs.smartrecruiters.com/RedBull/744000165719419"
   },
   {
-   "titel": "Trade Support Analyst Intern",
-   "firma": "TotalEnergies",
-   "orte": [],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "k. A.",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-07",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Trade-Support-Analyst-Intern/87149"
-  },
-  {
    "titel": "Praktikant Bereichsentwicklung Einkauf Indirekt, Digital und Rohstoffe (w/m/x)",
    "firma": "BMW",
    "orte": [
@@ -4257,54 +5032,12 @@
    "link": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202447.html"
   },
   {
-   "titel": "Product Management Intern ES",
-   "firma": "Lenovo",
-   "orte": [
-    {
-     "stadt": "Product Management Intern ES Sales Spain",
-     "land": "ES"
-    }
-   ],
-   "fachbereich": "Produktmanagement",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-07",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern-ES/84540"
-  },
-  {
-   "titel": "Intern Strategy, Transformation & Portfolio (all genders welcome)",
-   "firma": "thyssenkrupp",
-   "orte": [
-    {
-     "stadt": "Dortmund",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Business Development & Strategie",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-06",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.thyssenkrupp.com/de/job/Intern-Strategy-Transformation-Portfolio-all-genders-welcome-Dortmund/978912"
-  },
-  {
    "titel": "Intern AI Product Management (all genders welcome)",
    "firma": "thyssenkrupp",
    "orte": [
     {
-     "stadt": "Dortmund",
-     "land": "DE"
+     "land": "DE",
+     "stadt": "Dortmund"
     }
    ],
    "fachbereich": "Digitalisierung, Daten & KI",
@@ -4318,6 +5051,27 @@
    "veroeffentlicht": "2026-12-06",
    "datum_geschaetzt": false,
    "link": "https://jobs.thyssenkrupp.com/de/job/Intern-AI-Product-Management-all-genders-welcome-Dortmund/978910"
+  },
+  {
+   "titel": "Intern Strategy, Transformation & Portfolio (all genders welcome)",
+   "firma": "thyssenkrupp",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Dortmund"
+    }
+   ],
+   "fachbereich": "Business Development & Strategie",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-06",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.thyssenkrupp.com/de/job/Intern-Strategy-Transformation-Portfolio-all-genders-welcome-Dortmund/978912"
   },
   {
    "titel": "Relationship Management - Corporate and Institutional Banking - Internship - US, Los Angeles",
@@ -4432,25 +5186,25 @@
    "link": "https://apply.careers.hsbc.com/emergingtalent/job/San-Francisco-Relationship-Management-Corporate-and-Institutional-Banking-Internship-CA-94111/1378897957/"
   },
   {
-   "titel": "Account Management INTERN",
+   "titel": "AV Producer INTERN",
    "firma": "Microsoft",
    "orte": [
     {
-     "land": "DE",
-     "stadt": "k. A."
+     "land": "GB",
+     "stadt": "Critical Environment Ops INTERN Data Center Canada"
     }
    ],
-   "fachbereich": "Vertrieb & Kundenmanagement",
-   "arbeitsmodell": "Präsenz",
-   "start": "Februar 2027",
-   "start_monat": "2027-02",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "3 Monate",
+   "dauer_wochen": 13.0,
+   "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-04",
    "datum_geschaetzt": false,
-   "link": "https://apply.careers.microsoft.com/careers/job/1970393557025642"
+   "link": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
   },
   {
    "titel": "Swiss International Air Lines AG Intern Cargo Marketing and Communication (12 months, 100%, all genders)",
@@ -4936,22 +5690,6 @@
    "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Business-Operations-Intern/84618"
   },
   {
-   "titel": "Learning & develpment LA Intern",
-   "firma": "Lenovo",
-   "orte": [],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Teilzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-04",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/L-D-LA-Intern/84716"
-  },
-  {
    "titel": "Praktikant*in Projektleitung elektrische Antriebe",
    "firma": "Mercedes-Benz",
    "orte": [
@@ -4992,27 +5730,6 @@
    "veroeffentlicht": "2026-12-04",
    "datum_geschaetzt": false,
    "link": "https://jobs.mercedes-benz.com/praktikant-in-projektsteuerung-im-lieferantenkapazit-tsmanagement-im-einkauf-250030-MER0004BDJ"
-  },
-  {
-   "titel": "Praktikant*in Public and Renewable Charging (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Stuttgart"
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-04",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-public-and-renewable-charging-pflicht-praktikum--249961-MER0004AJB"
   },
   {
    "titel": "Praktikant*in Steuerung Anforderungsmanagement (Pflicht-Praktikum)",
@@ -5553,25 +6270,25 @@
    "link": "https://www.google.com/about/careers/applications/jobs/results/139072640168927942-mba-intern-2027?q=intern"
   },
   {
-   "titel": "AV Producer INTERN",
-   "firma": "Microsoft",
+   "titel": "Praktikant*in bei MB.CHARGE Public and Renewable Charging (Pflicht-Praktikum)",
+   "firma": "Mercedes-Benz",
    "orte": [
     {
-     "stadt": "Critical Environment Ops INTERN Data Center Canada",
-     "land": "GB"
+     "stadt": "Stuttgart",
+     "land": "DE"
     }
    ],
    "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "Hybrid",
+   "arbeitsmodell": "k. A.",
    "start": "k. A.",
    "start_monat": null,
-   "dauer": "3 Monate",
-   "dauer_wochen": 13.0,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
    "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-04",
    "datum_geschaetzt": false,
-   "link": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
+   "link": "https://jobs.mercedes-benz.com/praktikant-in-bei-mb-charge-public-and-renewable-charging-pflicht-praktikum--249961-MER0004AJB"
   },
   {
    "titel": "Intern (m/f/d) Private Markets Investment Controlling & Valuation",
@@ -7064,27 +7781,6 @@
    "link": "https://careers.ing.com/en/job/frankfurt-am-main/intern-expertise-tax-f-m-x/3121/39166807296"
   },
   {
-   "titel": "Praktikant*in im Informationssicherheitsrisikomanagement",
-   "firma": "GIZ",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Eschborn"
-    }
-   ],
-   "fachbereich": "Programm- & Projektarbeit",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.giz.de/index.php?ac=jobad&id=79758"
-  },
-  {
    "titel": "Accounting Intern (f/m/div)",
    "firma": "Infineon",
    "orte": [
@@ -7167,237 +7863,6 @@
    "veroeffentlicht": "2026-12-01",
    "datum_geschaetzt": false,
    "link": "https://jobs.mercedes-benz.com/praktikant-in-strategy-projects-emerging-markets-pflicht-praktikum--249473-MER0004A5Y"
-  },
-  {
-   "titel": "SAP China iXp Intern - Data Labeling",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "CN",
-     "stadt": "Shanghai"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Präsenz",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164497849/sap-china-ixp-intern-data-labeling"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), Norwegian-speaking, Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164512800/sap-ixp-intern-sales-development-associate-sda-norwegian-speaking-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), English-speaking (UKI), Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164514259/sap-ixp-intern-sales-development-associate-sda-english-speaking-uki-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), French-speaking, Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164514460/sap-ixp-intern-sales-development-associate-sda-french-speaking-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), Danish-speaking, Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164514649/sap-ixp-intern-sales-development-associate-sda-danish-speaking-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), Finnish-speaking, Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164514699/sap-ixp-intern-sales-development-associate-sda-finnish-speaking-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), Swedish-speaking, Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164514819/sap-ixp-intern-sales-development-associate-sda-swedish-speaking-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), Dutch/Flemish-speaking, Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164514899/sap-ixp-intern-sales-development-associate-sda-dutchflemish-speaking-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Development Associate (SDA), Italian-speaking, Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164514969/sap-ixp-intern-sales-development-associate-sda-italian-speaking-barcelona"
-  },
-  {
-   "titel": "SAP iXp Internship - Digital Demand Associate (DDA), Barcelona",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Barcelona"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "39,5 Std.",
-   "stunden_num": 39.5,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164524148/sap-ixp-internship-digital-demand-associate-dda-barcelona"
-  },
-  {
-   "titel": "SAP iXp Intern - Sales Support Analyst for Provisioning & Fulfillment",
-   "firma": "SAP",
-   "orte": [
-    {
-     "land": "AR",
-     "stadt": "Buenos Aires"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "20 Std.",
-   "stunden_num": 20.0,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.sap.com/en/jobs/744000164530519/sap-ixp-intern-sales-support-analyst-for-provisioning-fulfillment"
   },
   {
    "titel": "Praktikum - Wirtschaftsrecht (International HR, Arbeitsrecht & Corporate Governance)",
@@ -7734,6 +8199,69 @@
    "veroeffentlicht": "2026-12-01",
    "datum_geschaetzt": false,
    "link": "https://jobs.smartrecruiters.com/ScalableGmbH/744000164490030"
+  },
+  {
+   "titel": "Sales Order Management Intern",
+   "firma": "Bosch",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "arbeitsmodell": "Hybrid",
+   "start": "Juni 2027",
+   "start_monat": "2027-06",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-01",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000164480249"
+  },
+  {
+   "titel": "Intern Event Management - The St. Regis Jakarta",
+   "firma": "Marriott International",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-01",
+   "datum_geschaetzt": false,
+   "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26156954"
+  },
+  {
+   "titel": "Intern Sales & Marketing - The St. Regis Jakarta",
+   "firma": "Marriott International",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-01",
+   "datum_geschaetzt": false,
+   "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26156956"
   },
   {
    "titel": "HSBC Student Work Placement Internship - Singapore",
@@ -8602,8 +9130,8 @@
    "firma": "Ferrero",
    "orte": [
     {
-     "stadt": "Buenos Aires",
-     "land": "AR"
+     "land": "AR",
+     "stadt": "Buenos Aires"
     }
    ],
    "fachbereich": "Marketing & Kommunikation",
@@ -8659,27 +9187,6 @@
    "veroeffentlicht": "2026-11-27",
    "datum_geschaetzt": false,
    "link": "https://apply.careers.microsoft.com/careers/job/1970393557106748"
-  },
-  {
-   "titel": "Lufthansa Technik AG Internship Digital Literacy",
-   "firma": "Lufthansa",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Hamburg"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-27",
-   "datum_geschaetzt": false,
-   "link": "https://apply.lufthansagroup.careers/index.php?ac=jobad&id=136828"
   },
   {
    "titel": "Praktikant im Marketing - Kampagnen & Social Media für Junge Familien (m/w/d)",
@@ -9120,27 +9627,6 @@
    "veroeffentlicht": "2026-11-26",
    "datum_geschaetzt": true,
    "link": "https://careers.ey.com/ey/job/M%C3%A1laga-Pr%C3%A1cticas-Procesal-Concursal-M%C3%A1laga-2026-29016/1460962933/"
-  },
-  {
-   "titel": "Internship - Business Consulting - Finance",
-   "firma": "EY",
-   "orte": [
-    {
-     "land": "CH",
-     "stadt": "Zürich"
-    }
-   ],
-   "fachbereich": "Beratung (Consulting)",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "4–6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-26",
-   "datum_geschaetzt": true,
-   "link": "https://careers.ey.com/ey/job/Zurich-Internship-Business-Consulting-Finance-8005/1460332933/"
   },
   {
    "titel": "Creative Design Intern-1",
@@ -9729,22 +10215,6 @@
    "veroeffentlicht": "2026-11-26",
    "datum_geschaetzt": true,
    "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18192"
-  },
-  {
-   "titel": "Praktikum Motorsport Steuerung & Planung Werkstätten",
-   "firma": "Porsche",
-   "orte": [],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "März 2027",
-   "start_monat": "2027-03",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-26",
-   "datum_geschaetzt": true,
-   "link": "https://jobs.porsche.com/index.php?ac=jobad&id=18196"
   },
   {
    "titel": "Praktikum Aftersales Price & Finance",
@@ -10590,27 +11060,6 @@
    "link": "https://www.atlassian.com/company/careers/details/27473"
   },
   {
-   "titel": "Intern (Risk Consulting)",
-   "firma": "AXA",
-   "orte": [
-    {
-     "stadt": "London",
-     "land": "GB"
-    }
-   ],
-   "fachbereich": "Beratung (Consulting)",
-   "arbeitsmodell": "Hybrid",
-   "start": "Juli 2027",
-   "start_monat": "2027-07",
-   "dauer": "8 Wochen",
-   "dauer_wochen": 8.0,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-26",
-   "datum_geschaetzt": false,
-   "link": "https://careers.axa.com/careers-home/jobs/31312?lang=en-us&previousLocale=en-US"
-  },
-  {
    "titel": "Intern European Private Credit (f/m/d)",
    "firma": "Allianz",
    "orte": [
@@ -11373,22 +11822,6 @@
    "link": "https://careers.ing.com/en/job/amsterdam/internship-at-global-fraud-prevention/3121/47196459072"
   },
   {
-   "titel": "(Sec) Debt Capital Markets Intern – 2027 1H",
-   "firma": "ING",
-   "orte": [],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-24",
-   "datum_geschaetzt": false,
-   "link": "https://careers.ing.com/en/job/seoul/sec-debt-capital-markets-intern-2027-1h/3121/47196459136"
-  },
-  {
    "titel": "Digital marketing Email campaign intern",
    "firma": "Infineon",
    "orte": [
@@ -11967,6 +12400,22 @@
    "link": "https://jobs.kpmg.de/job-invite/425/?locale=de_DE"
   },
   {
+   "titel": "Marketing Brand Intern",
+   "firma": "Lenovo",
+   "orte": [],
+   "fachbereich": "Marketing & Kommunikation",
+   "arbeitsmodell": "Hybrid",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Teilzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-11-23",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Marketing-Brand-Intern/84097"
+  },
+  {
    "titel": "Praktikant*in Digital Platforms Team Marketing Technology (Pflicht-Praktikum)",
    "firma": "Mercedes-Benz",
    "orte": [
@@ -12230,27 +12679,6 @@
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000163302801"
   },
   {
-   "titel": "Internship Sales Consumer Products - Back Office",
-   "firma": "Red Bull",
-   "orte": [
-    {
-     "land": "AT",
-     "stadt": "Elsbethen"
-    }
-   ],
-   "fachbereich": "Vertrieb & Kundenmanagement",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-23",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/RedBull/744000163157829"
-  },
-  {
    "titel": "Learn more about Account Executive, MBA Intern, 2027",
    "firma": "Google",
    "orte": [
@@ -12307,22 +12735,6 @@
    "veroeffentlicht": "2026-11-23",
    "datum_geschaetzt": true,
    "link": "https://www.google.com/about/careers/applications/jobs/results/78620218489742022-mba-intern-2027-english-bahasa-indonesia?q=intern&page=2"
-  },
-  {
-   "titel": "Marketing Brand Intern",
-   "firma": "Lenovo",
-   "orte": [],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Teilzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-23",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Marketing-Brand-Intern/84097"
   },
   {
    "titel": "Prácticas EY GDS Spain | Auditoría, Consultoría, Riesgos y Legal",
@@ -13176,8 +13588,8 @@
    "firma": "Ferrero",
    "orte": [
     {
-     "stadt": "k. A.",
-     "land": "LU"
+     "land": "LU",
+     "stadt": "k. A."
     }
    ],
    "fachbereich": "Projektmanagement",
@@ -13842,6 +14254,27 @@
    "veroeffentlicht": "2026-11-19",
    "datum_geschaetzt": false,
    "link": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Group-IT-Communication-&amp;-Events-%28wmd%29-38436/1458846633/"
+  },
+  {
+   "titel": "Intern Finance - The St. Regis Jakarta",
+   "firma": "Marriott International",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-11-19",
+   "datum_geschaetzt": false,
+   "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26151616"
   },
   {
    "titel": "Praktikant im Bereich Digital Experience und eCommerce (m/w/d)",
@@ -14931,6 +15364,27 @@
    "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Intern--Futureforce-University-Recruiting_JR368628"
   },
   {
+   "titel": "Sales & Marketing Intern",
+   "firma": "Marriott International",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-11-17",
+   "datum_geschaetzt": false,
+   "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26148589"
+  },
+  {
    "titel": "RSA OPS Training and Quality Center of Excellence Intern F/M",
    "firma": "Allianz",
    "orte": [
@@ -15645,27 +16099,6 @@
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000161430899"
   },
   {
-   "titel": "Praktikum im Bereich IT-Projektmanagement",
-   "firma": "Bosch",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Stuttgart"
-    }
-   ],
-   "fachbereich": "Projektmanagement",
-   "arbeitsmodell": "Hybrid",
-   "start": "März 2027",
-   "start_monat": "2027-03",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "35 Std.",
-   "stunden_num": 35.0,
-   "veroeffentlicht": "2026-11-13",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000161491619"
-  },
-  {
    "titel": "Extracurricular Internship | Functional Consulting – AI Sales Solutions (f/m/div.)",
    "firma": "Bosch",
    "orte": [
@@ -15748,6 +16181,27 @@
    "veroeffentlicht": "2026-11-13",
    "datum_geschaetzt": false,
    "link": "https://www.ferrerocareers.com/int/en/jobs/internship-sustainability-communications-starting-march"
+  },
+  {
+   "titel": "Intern, Materials Operations",
+   "firma": "adidas",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-11-13",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.adidas-group.com/job/Jakarta-Intern%2C-Materials-Operations-JK/1457074233/"
   },
   {
    "titel": "Intern, Supply Chain Management 1 1",
@@ -17540,90 +17994,6 @@
    "link": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8936779002"
   },
   {
-   "titel": "Praktikant*in Digitale Baubarkeit Exterieur- & Interieur-Systeme",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Sindelfingen"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-digitale-baubarkeit-exterieur--interieur-systeme-245962-MER0004A59"
-  },
-  {
-   "titel": "Praktikant*in Enterprise Tech-Kommunikation (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Stuttgart"
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-enterprise-tech-kommunikation-pflicht-praktikum--245935-MER0004AC8"
-  },
-  {
-   "titel": "Praktikant*in Operatives und strategisches Preismanagement (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Stuttgart"
-    }
-   ],
-   "fachbereich": "Business Development & Strategie",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-operatives-und-strategisches-preismanagement-pflicht-praktikum--245897-MER0004ABT"
-  },
-  {
-   "titel": "Praktikant*in Van Contract Management (Pflicht-Praktikum)",
-   "firma": "Mercedes-Benz",
-   "orte": [
-    {
-     "land": "DE",
-     "stadt": "Stuttgart"
-    }
-   ],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.mercedes-benz.com/praktikant-in-van-contract-management-pflicht-praktikum--245886-MER00049YM"
-  },
-  {
    "titel": "Rechtsreferendar*in (Pflicht-Praktikum als Wahlstation) Arbeits- und Sozialrecht",
    "firma": "Mercedes-Benz",
    "orte": [
@@ -17769,6 +18139,22 @@
    "veroeffentlicht": "2026-11-10",
    "datum_geschaetzt": false,
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000160880278"
+  },
+  {
+   "titel": "Business Analytics Intern",
+   "firma": "Lenovo",
+   "orte": [],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "k. A.",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-11-10",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Parent-Evergreen-Business-Analytics-Intern/83924"
   },
   {
    "titel": "Relationship Management - Commercial Banking - Internship",
@@ -18636,8 +19022,8 @@
    "firma": "Ferrero",
    "orte": [
     {
-     "stadt": "k. A.",
-     "land": "LU"
+     "land": "LU",
+     "stadt": "k. A."
     }
    ],
    "fachbereich": "Finanzen & Controlling",
@@ -18657,8 +19043,8 @@
    "firma": "Ferrero",
    "orte": [
     {
-     "stadt": "k. A.",
-     "land": "LU"
+     "land": "LU",
+     "stadt": "k. A."
     }
    ],
    "fachbereich": "Finanzen & Controlling",
@@ -19157,6 +19543,27 @@
    "link": "https://www.ferrerocareers.com/int/en/jobs/internship-finance-packaging-controlling-starting-march"
   },
   {
+   "titel": "INTERNSHIP Junior Category Planning Specialist (starting from March)",
+   "firma": "Ferrero",
+   "orte": [
+    {
+     "land": "LU",
+     "stadt": "k. A."
+    }
+   ],
+   "fachbereich": "Einkauf & Supply Chain",
+   "arbeitsmodell": "Hybrid",
+   "start": "März 2027",
+   "start_monat": "2027-03",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-11-05",
+   "datum_geschaetzt": false,
+   "link": "https://www.ferrerocareers.com/int/en/jobs/internship-junior-category-planning-specialist-starting-march"
+  },
+  {
    "titel": "INTERNSHIP Junior HRBP Global Marketing (starting from March)",
    "firma": "Ferrero",
    "orte": [
@@ -19220,25 +19627,20 @@
    "link": "https://www.ferrerocareers.com/int/en/jobs/internship-treasury-risk-management-starting-march"
   },
   {
-   "titel": "INTERNSHIP Junior Category Planning Specialist (starting from March)",
-   "firma": "Ferrero",
-   "orte": [
-    {
-     "stadt": "k. A.",
-     "land": "LU"
-    }
-   ],
-   "fachbereich": "Einkauf & Supply Chain",
-   "arbeitsmodell": "Hybrid",
-   "start": "März 2027",
-   "start_monat": "2027-03",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
+   "titel": "2027 Summer Internship Program",
+   "firma": "Macquarie Group",
+   "orte": [],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "8–10 Wochen",
+   "dauer_wochen": 10.0,
    "stunden": "k. A.",
    "stunden_num": null,
    "veroeffentlicht": "2026-11-05",
    "datum_geschaetzt": false,
-   "link": "https://www.ferrerocareers.com/int/en/jobs/internship-junior-category-planning-specialist-starting-march"
+   "link": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24985"
   },
   {
    "titel": "Intern, Data Analytics, Dispersions & Resins",
@@ -21609,6 +22011,27 @@
    "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26142264"
   },
   {
+   "titel": "Digital Solutions Intern",
+   "firma": "EDP",
+   "orte": [
+    {
+     "land": "SG",
+     "stadt": "Singapur"
+    }
+   ],
+   "fachbereich": "Digitalisierung, Daten & KI",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-10-30",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.edp.com/job/Singapore-Digital-Solutions-Intern/1420626233/"
+  },
+  {
    "titel": "Internal Communications & Digital Workplace Intern",
    "firma": "Bosch",
    "orte": [
@@ -21733,27 +22156,6 @@
    "veroeffentlicht": "2026-10-30",
    "datum_geschaetzt": false,
    "link": "https://jobs.smartrecruiters.com/RedBull/744000158705732"
-  },
-  {
-   "titel": "Digital Solutions Intern",
-   "firma": "EDP",
-   "orte": [
-    {
-     "stadt": "Singapur",
-     "land": "SG"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-10-30",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.edp.com/job/Singapore-Digital-Solutions-Intern/1420626233/"
   },
   {
    "titel": "Internship - Regional Distribution Centre Logistics Management",
@@ -22155,27 +22557,6 @@
    "veroeffentlicht": "2026-10-27",
    "datum_geschaetzt": false,
    "link": "https://groupcareers.singtel.com/job/SAP-Consultant-Internship-Sing/1056498266/"
-  },
-  {
-   "titel": "Intern, SMA",
-   "firma": "Infineon",
-   "orte": [
-    {
-     "land": "CN",
-     "stadt": "Shanghai"
-    }
-   ],
-   "fachbereich": "Business Development & Strategie",
-   "arbeitsmodell": "Präsenz",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-10-27",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.infineon.com/careers/job/563808972281197"
   },
   {
    "titel": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability",
@@ -23085,27 +23466,6 @@
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000156498539"
   },
   {
-   "titel": "Internship in Human Resources",
-   "firma": "Bosch",
-   "orte": [
-    {
-     "land": "SE",
-     "stadt": "Tranås"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "Präsenz",
-   "start": "März 2027",
-   "start_monat": "2027-03",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-10-20",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000156530740"
-  },
-  {
    "titel": "Business Development Support Intern, IFA Distribution",
    "firma": "Allianz",
    "orte": [
@@ -23870,8 +24230,8 @@
    "firma": "Ferrero",
    "orte": [
     {
-     "stadt": "Frankfurt am Main",
-     "land": "DE"
+     "land": "DE",
+     "stadt": "Frankfurt am Main"
     }
    ],
    "fachbereich": "Einkauf & Supply Chain",
@@ -24017,8 +24377,8 @@
    "firma": "Ferrero",
    "orte": [
     {
-     "stadt": "Frankfurt am Main",
-     "land": "DE"
+     "land": "DE",
+     "stadt": "Frankfurt am Main"
     }
    ],
    "fachbereich": "Business Development & Strategie",
@@ -24164,8 +24524,8 @@
    "firma": "Ferrero",
    "orte": [
     {
-     "stadt": "Frankfurt am Main",
-     "land": "DE"
+     "land": "DE",
+     "stadt": "Frankfurt am Main"
     }
    ],
    "fachbereich": "Vertrieb & Kundenmanagement",
@@ -24756,22 +25116,6 @@
    "link": "https://jobs.smartrecruiters.com/AccorHotel/744000153815522"
   },
   {
-   "titel": "Logistics Intern – Materials Management",
-   "firma": "Hilti",
-   "orte": [],
-   "fachbereich": "Einkauf & Supply Chain",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-10-05",
-   "datum_geschaetzt": false,
-   "link": "https://careers.hilti.group/de-de/jobs/21249-en/logistics-intern-materials-management"
-  },
-  {
    "titel": "Pflichtpraktikum in Social Media",
    "firma": "Bosch",
    "orte": [
@@ -24791,6 +25135,22 @@
    "veroeffentlicht": "2026-10-05",
    "datum_geschaetzt": false,
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000153457339"
+  },
+  {
+   "titel": "Credit Specialist - Internship Program",
+   "firma": "Hilti",
+   "orte": [],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-10-05",
+   "datum_geschaetzt": false,
+   "link": "https://careers.hilti.group/de-de/jobs/14770-en/credit-specialist-internship-program"
   },
   {
    "titel": "Internship- Sales or Solution Engineering Paths-Copenhagen",
@@ -25098,6 +25458,27 @@
    "link": "https://jobs.smartrecruiters.com/Aumovio/744000152632319"
   },
   {
+   "titel": "Praktikant Human Resources Bereich Recruiting & Employer Branding (w/m/d)",
+   "firma": "Ferrero",
+   "orte": [
+    {
+     "land": "DE",
+     "stadt": "Frankfurt am Main"
+    }
+   ],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "Hybrid",
+   "start": "Januar 2027",
+   "start_monat": "2027-01",
+   "dauer": "6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-09-29",
+   "datum_geschaetzt": false,
+   "link": "https://www.ferrerocareers.com/int/en/jobs/praktikant-human-resources-bereich-recruiting-employer-branding-wmd"
+  },
+  {
    "titel": "Praktikum Operations Service Office (all genders)",
    "firma": "MTU Aero Engines",
    "orte": [
@@ -25117,27 +25498,6 @@
    "veroeffentlicht": "2026-09-29",
    "datum_geschaetzt": false,
    "link": "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-operations-service-office-all-genders"
-  },
-  {
-   "titel": "Praktikant Human Resources Bereich Recruiting & Employer Branding (w/m/d)",
-   "firma": "Ferrero",
-   "orte": [
-    {
-     "stadt": "Frankfurt am Main",
-     "land": "DE"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "Hybrid",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-09-29",
-   "datum_geschaetzt": false,
-   "link": "https://www.ferrerocareers.com/int/en/jobs/praktikant-human-resources-bereich-recruiting-employer-branding-wmd"
   },
   {
    "titel": "Praktikum - Strategy and Portfolio / Value Management",
@@ -25622,27 +25982,6 @@
    "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26113625"
   },
   {
-   "titel": "Intern, Content Creation (HungryGoWhere)",
-   "firma": "Grab",
-   "orte": [
-    {
-     "land": "SG",
-     "stadt": "Singapur"
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "Remote",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-09-19",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.smartrecruiters.com/Grab/744000150507729"
-  },
-  {
    "titel": "Intern, Legal",
    "firma": "Marriott International",
    "orte": [
@@ -26079,6 +26418,27 @@
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000149613311"
   },
   {
+   "titel": "Human Resources Intern (Batch January 2027 - July 2027)",
+   "firma": "Marriott International",
+   "orte": [
+    {
+     "stadt": "Jakarta",
+     "land": "ID"
+    }
+   ],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Teilzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-09-15",
+   "datum_geschaetzt": false,
+   "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26118872"
+  },
+  {
    "titel": "Internship - Global Travel and Project Management - REF4314U",
    "firma": "Aumovio",
    "orte": [
@@ -26119,6 +26479,22 @@
    "veroeffentlicht": "2026-09-11",
    "datum_geschaetzt": false,
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000148964049"
+  },
+  {
+   "titel": "Lenovo Accelerated Sales Rotational Program Intern [LASR] CA - Summer 2027",
+   "firma": "Lenovo",
+   "orte": [],
+   "fachbereich": "Vertrieb & Kundenmanagement",
+   "arbeitsmodell": "k. A.",
+   "start": "Summer 2027",
+   "start_monat": "2027-06",
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "Vollzeit",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-09-11",
+   "datum_geschaetzt": false,
+   "link": "https://jobs.lenovo.com/en_US/careers/JobDetail/Lenovo-Accelerated-Sales-Rotational-Program-Intern-LASR-CA-Summer-2027/81585"
   },
   {
    "titel": "Management Consulting Intern - Allianz Consulting (6 Months Contract)",
@@ -26831,27 +27207,6 @@
    "veroeffentlicht": "2026-08-26",
    "datum_geschaetzt": false,
    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000145724319"
-  },
-  {
-   "titel": "Data Analysis Intern",
-   "firma": "Infineon",
-   "orte": [
-    {
-     "land": "CN",
-     "stadt": "Shanghai"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "Präsenz",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-08-25",
-   "datum_geschaetzt": false,
-   "link": "https://jobs.infineon.com/careers/job/563808971892597"
   },
   {
    "titel": "【XC】 Marketing and Communication Department",
@@ -29393,8 +29748,8 @@
    "firma": "Marriott International",
    "orte": [
     {
-     "stadt": "Singapur",
-     "land": "SG"
+     "land": "SG",
+     "stadt": "Singapur"
     }
    ],
    "fachbereich": "Marketing & Kommunikation",
