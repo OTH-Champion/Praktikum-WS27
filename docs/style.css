@@ -616,3 +616,30 @@ dialog::backdrop { background: var(--backdrop); -webkit-backdrop-filter: blur(6p
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .cta:active, .ghost:active, .chip:active, .go:active, .tab:active, .fav:active, .to-top.is-visible:active { transform: none; }
 }
+
+/* ---------------------------------------------------------------- Download: KI-Bewerbungssetup */
+.dl-wrap { position: relative; display: inline-flex; align-items: center; gap: 6px; margin-left: 12px; }
+.dl-btn { min-height: 34px; padding: 6px 16px; font-size: 14px; font-weight: 600; color: var(--link); }
+.dl-i {
+  position: relative; flex: none; width: 22px; height: 22px; padding: 0; border-radius: 50%; cursor: pointer;
+  font: 700 12px/20px var(--font); text-align: center; color: var(--muted); background: transparent; border: 1.5px solid var(--line);
+  transition: color .2s var(--ease), border-color .2s var(--ease), background-color .2s var(--ease);
+}
+.dl-i:hover, .dl-i[aria-expanded="true"] { color: var(--link); border-color: var(--link); background: var(--accent-soft); }
+.dl-pop {
+  position: absolute; top: calc(100% + 8px); right: 0; z-index: 40; width: min(300px, calc(100vw - 32px));
+  padding: 14px 16px; font-size: 14px; line-height: 1.45; color: var(--ink);
+  background: var(--glass-pop); border: 1px solid var(--glass-edge); border-radius: 20px; box-shadow: var(--shadow-float);
+  -webkit-backdrop-filter: var(--glass-filter); backdrop-filter: var(--glass-filter);
+  animation: pop .22s var(--ease-spring);
+}
+.dl-pop[hidden] { display: none; }
+.dl-pop p { margin: 0 0 6px; }
+.dl-pop ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.dl-pop li + li { margin-top: 2px; }
+@media (max-width: 560px) {
+  .tabs { flex-wrap: wrap; }
+  .dl-wrap { display: flex; width: 100%; margin: 8px 0 0; }
+  .dl-btn { flex: 1; }
+}
+@media (prefers-reduced-transparency: reduce) { .dl-pop { background: var(--surface); -webkit-backdrop-filter: none; backdrop-filter: none; } }
