@@ -255,8 +255,28 @@
     if (!j.orte.length) return `<div class="ort ort-unbekannt" title="Die Anzeige nennt keinen Ort, den die Seite zuordnen kann. Bitte in der Originalanzeige prüfen.">${ORT_UNBEKANNT}</div>`;
     const show = j.orte.slice(0, 3);
     const more = j.orte.length - show.length;
-    return show.map((o) => `<div class="ort"><button type="button" class="land-link" data-land="${esc(o.land)}" title="Visa- und Förderinfos zu ${esc(land(o.land).name)}">${esc(ortText(o))}</button><span class="tags">${badges(o.land)}</span></div>`).join("")
+    return show.map((o) => `<div class="ort"><button type="button" class="land-link" data-land="${esc(o.land)}" title="Visa- und Förderinfos zu ${esc(land(o.land).name)}">${esc(ortText(o))}</button></div>`).join("")
       + (more > 0 ? `<div class="ka">+ ${more} weitere Orte</div>` : "");
+  }
+
+  // Visum- und Erasmus-Hinweise in der Fußzeile. Haben die Länder einer Stelle unterschiedliche Regeln,
+  // steht vor jeder Gruppe das Land, damit klar ist, wofür der Hinweis gilt.
+  function footTags(j) {
+    if (j.offline || !j.orte.length) return "";
+    const groups = new Map();
+    [...new Set(j.orte.map((o) => o.land))].forEach((c) => {
+      const b = badges(c);
+      if (!groups.has(b)) groups.set(b, []);
+      groups.get(b).push(c);
+    });
+    const multi = groups.size > 1;
+    const inner = [...groups].map(([b, cs]) => {
+      if (!multi) return b;
+      const names = cs.map((c) => land(c).name);
+      const label = names.length > 2 ? `${names[0]} +${names.length - 1}` : names.join(", ");
+      return `<span class="tag-group" title="${esc(names.join(", "))}"><span class="tag-land">${esc(label)}</span>${b}</span>`;
+    }).join("");
+    return `<span class="tags foot-tags">${inner}</span>`;
   }
 
   function stundenCell(j) {
@@ -271,9 +291,9 @@
   function statusCell(j) {
     const cur = status[j.link] || {};
     const opts = STATUS.map(([k, l]) => `<option value="${k}"${(cur.s || "") === k ? " selected" : ""}>${esc(l)}</option>`).join("");
+    // Das „i“ sitzt in der Statuskapsel (links), liegt aber als eigener Button über dem Auswahlfeld
     return `<div class="st-row"><label class="sr" for="st-${esc(j.link)}">Bewerbungsstatus</label>
-      <select class="status${cur.s ? " st-" + cur.s : ""}" id="st-${esc(j.link)}" data-link="${esc(j.link)}">${opts}</select>
-      <button type="button" class="st-i" aria-label="Wo wird der Status gespeichert?" aria-controls="st-info" aria-expanded="false">i</button>
+      <span class="st-pill"><button type="button" class="st-i" aria-label="Wo wird der Status gespeichert?" aria-controls="st-info" aria-expanded="false">i</button><select class="status${cur.s ? " st-" + cur.s : ""}" id="st-${esc(j.link)}" data-link="${esc(j.link)}">${opts}</select></span>
       ${cur.s && cur.d ? `<span class="hint">seit ${fmtDate(cur.d)}</span>` : ""}</div>`;
   }
 
@@ -283,7 +303,7 @@
     const tags = (neuSet.has(j.link) ? '<span class="tag tag-new">Neu</span>' : "")
       + (j.offline ? '<span class="tag tag-off" title="Die Anzeige ist auf der Karriereseite nicht mehr zu finden">nicht mehr online</span>' : "");
     // Pro Stelle eine eigene Gruppe: oben Titel, Firma und Hinweise in einer Zeile, darunter die Daten,
-    // ganz unten links Bewerbungsstatus und „Zur Stelle“.
+    // ganz unten links Bewerbungsstatus, Visum/Erasmus und „Zur Stelle“.
     return `
       <tbody class="job${j.offline ? " offline" : ""}">
       <tr class="r-head">
@@ -301,7 +321,7 @@
         <td class="c-date" data-l="Veröffentlicht" title="${j.datum_geschaetzt ? "Zuerst erfasst am" : "Veröffentlicht am"}">${j.datum_geschaetzt ? "≈ " : ""}${fmtDate(j.veroeffentlicht)}</td>
       </tr>
       <tr class="r-foot">
-        <td colspan="6" class="c-foot"><div class="foot-row">${statusCell(j)}<a class="go" href="${esc(j.link)}" target="_blank" rel="noopener noreferrer">Zur Stelle ↗</a></div></td>
+        <td colspan="6" class="c-foot"><div class="foot-row">${statusCell(j)}${footTags(j)}<a class="go" href="${esc(j.link)}" target="_blank" rel="noopener noreferrer">Zur Stelle ↗</a></div></td>
       </tr>
       </tbody>`;
   }
@@ -311,7 +331,7 @@
     $("fav-n").textContent = entries.length;
     $("filters").hidden = state.tab !== "alle";
     $("watch-banner").hidden = state.tab !== "alle" || !$("watch-banner").innerHTML;
-    $("mailbox").hidden = state.tab !== "fav" || !entries.length;
+    $("favbox").hidden = state.tab !== "fav" || !entries.length;
     $("info").hidden = state.tab !== "info";
     $("sources").hidden = state.tab === "info";
     const chipKey = { "c-ohnevisum": "ohneVisum", "c-erasmus": "erasmus", "c-ohnestart": "ohneStart", "c-ausland": "ausland", "c-neu": "neu", "c-nurort": "nurOrt" };
@@ -425,10 +445,10 @@
     if (typeof d.showModal === "function") d.showModal(); else { state.tab = "info"; render(); }
   }
 
-  // ---------------------------------------------------------------- Mail (mailto, nichts wird gespeichert)
+  // ---------------------------------------------------------------- Liste kopieren (nichts wird übertragen)
   function favList() { return favEntries(); }
   function siteUrl() { return location.origin + location.pathname; }
-  const NL = "\r\n"; // mailto verlangt CRLF, sonst ziehen manche Mailprogramme alles zu Fließtext zusammen
+  const NL = "\r\n"; // CRLF: bleibt beim Einfügen in Mailprogramme (auch unter Windows) als Zeilenumbruch erhalten
   const known = (v) => v && v !== "k. A.";
   function entryInfo(j) {
     const info = [`${j.firma} · ${orteText(j)}`];
@@ -440,7 +460,7 @@
     if (j.offline) info.push("Anzeige nicht mehr online");
     return info;
   }
-  // Klartext (Mail): Titel in Großbuchstaben als Überschrift, Link direkt darunter, dann Infos, 2 Leerzeilen Abstand
+  // Klartext: Titel in Großbuchstaben als Überschrift, Link direkt darunter, dann Infos, 2 Leerzeilen Abstand
   function entryText(j) {
     return [`▶ ${j.titel.toLocaleUpperCase("de-DE")}`, j.link, ...entryInfo(j)].join(NL);
   }
@@ -457,25 +477,6 @@
       entryInfo(j).map((t) => `<p style="margin:2px 0 0;color:#555">${esc(t)}</p>`).join("")).join("<br><br>");
     return `<h2>Meine Praktikums-Favoriten</h2>${items}<br><br><p>Alle Praktika: <a href="${esc(siteUrl())}">${esc(siteUrl())}</a></p>`;
   }
-  function mailParts() {
-    const list = favList(), parts = [];
-    let cur = [];
-    const size = (arr) => encodeURIComponent(listBody(arr, "Meine Praktikums-Favoriten (Teil 10/10)")).length;
-    list.forEach((j) => {
-      const e = entryText(j);
-      if (cur.length && size([...cur, e]) > 1900) { parts.push(cur); cur = []; }
-      cur.push(e);
-    });
-    if (cur.length) parts.push(cur);
-    return parts.map((p, i) => {
-      const suffix = parts.length > 1 ? ` (Teil ${i + 1}/${parts.length})` : "";
-      return { subject: `Praktikum WS27: meine Favoriten${suffix}`, body: listBody(p, `Meine Praktikums-Favoriten${suffix}`) };
-    });
-  }
-  function mailto(addr, m) {
-    return `mailto:${encodeURIComponent(addr).replace(/%40/g, "@")}?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.body)}`;
-  }
-  const validMail = (a) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a);
 
   // ---------------------------------------------------------------- Quellen
   // Firmen ohne Stellenliste: Karriereseite wird beobachtet, neue Stellenlinks erscheinen als Hinweis
@@ -725,26 +726,12 @@
     toggle("c-ausland", "ausland", true); toggle("c-neu", "neu"); toggle("c-nurort", "nurOrt");
     $("reset").addEventListener("click", resetFilters);
 
-    $("mailform").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const addr = $("mail").value.trim();
-      if (!validMail(addr)) {
-        $("mail-msg").textContent = "Bitte eine gültige E-Mail-Adresse eingeben.";
-        $("mail").focus();
-        return;
-      }
-      const parts = mailParts();
-      if (parts.length === 1) {
-        $("mail-parts").innerHTML = "";
-        $("mail-msg").textContent = "Dein Mailprogramm öffnet sich mit der fertigen Mail. Nur noch auf „Senden“ klicken.";
-        location.href = mailto(addr, parts[0]);
-      } else {
-        $("mail-msg").textContent = `Viele Favoriten: Die Liste wird auf ${parts.length} Mails aufgeteilt, damit kein Mailprogramm sie abschneidet. Bitte nacheinander öffnen.`;
-        $("mail-parts").innerHTML = parts.map((p, i) => `<a class="cta" href="${esc(mailto(addr, p))}">Mail ${i + 1} von ${parts.length} öffnen</a>`).join("");
-      }
-    });
-    $("copy").addEventListener("click", async () => {
+    const copyBtn = $("copy"), copyLabel = $("copy-label"), copyMsg = $("copy-msg"), fallback = $("copy-fallback");
+    let copyTimer;
+    copyBtn.addEventListener("click", async () => {
+      fallback.hidden = true;
       try {
+        if (!navigator.clipboard) throw new Error("keine Zwischenablage");
         if (window.ClipboardItem && navigator.clipboard.write) {
           await navigator.clipboard.write([new ClipboardItem({
             "text/html": new Blob([htmlList()], { type: "text/html" }),
@@ -753,10 +740,34 @@
         } else {
           await navigator.clipboard.writeText(plainList());
         }
-        $("mail-msg").textContent = "Liste kopiert. Du kannst sie in jede Mail oder Notiz einfügen.";
+        const n = favList().length;
+        copyBtn.classList.add("is-done");
+        copyLabel.textContent = "Kopiert";
+        copyMsg.textContent = `${plural(n, "Favorit", "Favoriten")} in der Zwischenablage. Jetzt in eine Mail, Notiz oder ein Dokument einfügen.`;
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => { copyBtn.classList.remove("is-done"); copyLabel.textContent = "Liste kopieren"; }, 2500);
       } catch {
-        $("mail-msg").textContent = "Kopieren hat nicht geklappt. Bitte „Mail erstellen“ nutzen.";
+        // Zwischenablage gesperrt (z. B. alter Browser): Liste zum Markieren anzeigen
+        fallback.value = plainList();
+        fallback.hidden = false;
+        fallback.focus();
+        fallback.select();
+        copyMsg.textContent = "Automatisches Kopieren hat nicht geklappt. Die Liste ist unten markiert: mit Strg+C bzw. ⌘+C kopieren.";
       }
+    });
+    $("clear-favs").addEventListener("click", () => {
+      const n = favList().length;
+      if (!n) return;
+      const nSt = Object.values(status).filter((v) => v && v.s).length;
+      const msg = (n === 1 ? "Den Favoriten entfernen?" : `Alle ${n} Favoriten entfernen?`)
+        + (nSt ? ` Dabei wird auch der Bewerbungsstatus von ${plural(nSt, "Stelle", "Stellen")} gelöscht.` : "")
+        + " Das lässt sich nicht rückgängig machen.";
+      if (!confirm(msg)) return;
+      favs.clear(); status = {}; snaps = {}; state.sf = "";
+      saveFavs(); saveStatus(); saveSnaps();
+      copyMsg.textContent = ""; fallback.hidden = true;
+      render();
+      $("tab-fav").focus({ preventScroll: true });
     });
     render();
   }
