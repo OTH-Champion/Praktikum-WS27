@@ -1,0 +1,4 @@
+{
+ "decisions": [],
+ "error": "Traceback (most recent call last):\n  File \"/home/runner/work/Praktikum-WS27/Praktikum-WS27/scraper/run.py\", line 260, in main\n    orte, status = geo.resolve(c.get(\"locations\") or [], c.get(\"country_hints\"))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Praktikum-WS27/Praktikum-WS27/scraper/geo.py\", line 259, in resolve\n    r = self.resolve_one(p, hint if hint != \"XX\" else None)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Praktikum-WS27/Praktikum-WS27/scraper/geo.py\", line 231, in resolve_one\n    country_names = {fold(n) for n in (self.laender[code].get(\"namen\") or [])} | {fold(self.name(code)), fold(code)}\n                                       ~~~~~~~~~~~~^^^^^^\nKeyError: 'NO'\n"
+}
