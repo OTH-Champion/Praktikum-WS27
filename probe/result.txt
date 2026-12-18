@@ -1,157 +1,37 @@
-## McKinsey [h1]  https://www.mckinsey.com/careers/search-jobs?query=intern
-   final: None  status: None  title: None  error: Page.goto: Timeout 90000ms exceeded.
+## McKinsey API  https://www.mckinsey.com/services/ContentAPI/SearchAPI.svc/jobs/search?pageSize=20&start=1&query=intern
+   final: None  status: None  title: None  error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mckinsey.com/services/ContentAPI/SearchAPI.svc/jobs/search?pageSize=20&start=1&query=intern
 Call log:
-  - navigating to "https://www.mckinsey.com/careers/search-jobs?query=intern", waiting until "domcontentloaded"
-
+  - navigating to "https://www.mckinsey.co
    ohne Browser: {'status': None, 'error': "ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=25)"}
    text: 
-## McKinsey [h1]  https://www.mckinsey.com/careers/search-jobs
-   final: None  status: None  title: None  error: Page.goto: Timeout 90000ms exceeded.
-Call log:
-  - navigating to "https://www.mckinsey.com/careers/search-jobs", waiting until "domcontentloaded"
-
-   ohne Browser: {'status': None, 'error': "ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=25)"}
-   text: 
-## Oliver Wyman  https://www.oliverwyman.com/careers.html
-   final: https://www.oliverwyman.com/en/careers/  status: 200  title: Careers  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.oliverwyman.com/en/careers/', 'server': 'Apache', 'len': 135778, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Diese Website verwendet Technologien wie Cookies, um wesentliche Funktionen der Website zu ermöglichen sowie für analytische cookies, funktionelle cookies und werbe-cookies. Wir und unsere Partner verarbeiten Ihre Daten möglicherweise durch die Verwendung von Cookies (und anderen Tracking-Technologien). Manche Cookies sind zum einwandfreien Funktionieren unserer Website erforderlich und können dah
-   pattern: 6x www.oliverwyman.com/en/industries/[^/]+/  e.g. https://www.oliverwyman.com/en/industries/aerospace-defense-security/
-   pattern: 5x www.oliverwyman.com/en/careers/  e.g. https://www.oliverwyman.com/en/careers/#
-   pattern: 4x www.oliverwyman.com/en/capabilities/[^/]+/  e.g. https://www.oliverwyman.com/en/capabilities/ai-consulting-quotient/
-   link: https://www.oliverwyman.com/en/careers/#content-tabs-3061d399-tab-1
-   link: https://www.oliverwyman.com/en/careers/#content-tabs-3061d399-tab-2
-   link: https://www.oliverwyman.com/en/careers/#content-tabs-3061d399-tab-3
-## Oliver Wyman  https://www.oliverwyman.com/careers/job-search.html
-   final: https://www.oliverwyman.com/careers/job-search/  status: 404  title: 404 Resource at '/content/oliver-wyman/careers/job-search.html' not found: No resource found  error: None
-   ohne Browser: {'status': 404, 'final': 'https://www.oliverwyman.com/careers/job-search/', 'server': 'Apache', 'len': 719, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Resource at '/content/oliver-wyman/careers/job-search.html' not found: No resource found Cannot serve request to /content/oliver-wyman/careers/job-search.html on this server Apache Sling
-   antwort: 404 https://www.oliverwyman.com/careers/job-search/
-## Arthur D. Little  https://www.adlittle.com/en/careers/vacancies
-   final: https://www.adlittle.com/en/careers/vacancies  status: 404  title: Whoops - The page you're looking for, isn't available | Arthur D. Little  error: None
-   ohne Browser: {'status': 404, 'final': 'https://www.adlittle.com/en/careers/vacancies', 'server': 'nginx/1.30.8', 'len': 282038, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: This site uses cookies to store information on your computer. We use cookies to enhance your browsing experience, serve personalized content, and analyze traffic. By clicking “Accept All” you consent to our use of cookies. For more information link to our Cookie Policy Accept Recommended Settings I Do Not Accept Necessary Cookies Necessary cookies enable the core functionality of the site. The web
-   folgt: https://www.adlittle.com/en/careers
-   folgt: http://www.adlittle.com/en/careers
-   antwort: 404 https://www.adlittle.com/en/careers/vacancies
-   pattern: 30x www.adlittle.com/en/careers/vacancies  e.g. https://www.adlittle.com/en/careers/vacancies#mm-3
-   pattern: 23x www.adlittle.com/en/insights  e.g. https://www.adlittle.com/en/insights
-   pattern: 22x www.adlittle.com/en/insights/viewpoints/[^/]+  e.g. https://www.adlittle.com/en/insights/viewpoints/ai-killing-competitive-advantage
-   pattern: 20x www.adlittle.com/en/industries/[^/]+  e.g. https://www.adlittle.com/en/industries/consumer-goods-retail
-   pattern: 12x www.adlittle.com/en/capabilities/[^/]+  e.g. https://www.adlittle.com/en/capabilities/ai-and-digital
-   link: https://www.adlittle.com/en/careers/vacancies#mm-3
-   link: https://www.adlittle.com/en/careers/vacancies#mm-4
-   link: https://www.adlittle.com/en/careers/vacancies#mm-5
-   link: https://www.adlittle.com/en/careers/vacancies#mm-6
-   link: https://www.adlittle.com/en/careers/vacancies#mm-7
-   link: https://www.adlittle.com/en/careers/vacancies#mm-8
-   link: https://www.adlittle.com/en/careers/vacancies#mm-2
-   link: https://www.adlittle.com/en/careers/vacancies#mm-9
-   link: https://www.adlittle.com/en/careers/vacancies#mm-10
-   link: https://www.adlittle.com/en/careers/vacancies#main-content
-   link: https://www.adlittle.com/en/careers/vacancies#mm-continents
-   link: https://www.adlittle.com/en/careers/vacancies#
-   link: https://www.adlittle.com/en/careers/vacancies#mm-0
-## Arthur D. Little (verlinkt)  https://www.adlittle.com/en/careers
-   final: https://www.adlittle.com/en/careers  status: 200  title: Careers | Arthur D. Little  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.adlittle.com/en/careers', 'server': 'nginx/1.30.8', 'len': 259167, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: This site uses cookies to store information on your computer. We use cookies to enhance your browsing experience, serve personalized content, and analyze traffic. By clicking “Accept All” you consent to our use of cookies. For more information link to our Cookie Policy Accept Recommended Settings I Do Not Accept Necessary Cookies Necessary cookies enable the core functionality of the site. The web
-   folgt: http://www.adlittle.com/en/careers
-   pattern: 40x www.adlittle.com/en/careers  e.g. https://www.adlittle.com/en/careers#mm-3
-   pattern: 22x www.adlittle.com/en/insights  e.g. https://www.adlittle.com/en/insights
-   pattern: 20x www.adlittle.com/en/industries/[^/]+  e.g. https://www.adlittle.com/en/industries/consumer-goods-retail
-   pattern: 12x www.adlittle.com/en/capabilities/[^/]+  e.g. https://www.adlittle.com/en/capabilities/ai-and-digital
-   pattern: 11x www.adlittle.com/en/careers/working-us/our-culture  e.g. https://www.adlittle.com/en/careers/working-us/our-culture
-## Arthur D. Little (verlinkt)  http://www.adlittle.com/en/careers
-   final: https://www.adlittle.com/en/careers  status: 200  title: Careers | Arthur D. Little  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.adlittle.com:443/en/careers', 'server': 'nginx/1.30.8', 'len': 259167, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: This site uses cookies to store information on your computer. We use cookies to enhance your browsing experience, serve personalized content, and analyze traffic. By clicking “Accept All” you consent to our use of cookies. For more information link to our Cookie Policy Accept Recommended Settings I Do Not Accept Necessary Cookies Necessary cookies enable the core functionality of the site. The web
-   folgt: https://www.adlittle.com/en/careers
-   folgt: https://www.adlittle.com/en/careers#mm-2
-   pattern: 40x www.adlittle.com/en/careers  e.g. https://www.adlittle.com/en/careers#mm-3
-   pattern: 22x www.adlittle.com/en/insights  e.g. https://www.adlittle.com/en/insights
-   pattern: 20x www.adlittle.com/en/industries/[^/]+  e.g. https://www.adlittle.com/en/industries/consumer-goods-retail
-   pattern: 12x www.adlittle.com/en/capabilities/[^/]+  e.g. https://www.adlittle.com/en/capabilities/ai-and-digital
-   pattern: 11x www.adlittle.com/en/careers/working-us/our-culture  e.g. https://www.adlittle.com/en/careers/working-us/our-culture
-## Arthur D. Little  https://www.adlittle.com/en/join-us
-   final: https://www.adlittle.com/en/join-us  status: 404  title: Whoops - The page you're looking for, isn't available | Arthur D. Little  error: None
-   ohne Browser: {'status': 404, 'final': 'https://www.adlittle.com/en/join-us', 'server': 'nginx/1.30.8', 'len': 284584, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: This site uses cookies to store information on your computer. We use cookies to enhance your browsing experience, serve personalized content, and analyze traffic. By clicking “Accept All” you consent to our use of cookies. For more information link to our Cookie Policy Accept Recommended Settings I Do Not Accept Necessary Cookies Necessary cookies enable the core functionality of the site. The web
-   folgt: https://www.adlittle.com/en/careers
-   folgt: http://www.adlittle.com/en/careers
-   antwort: 404 https://www.adlittle.com/en/join-us
-   pattern: 30x www.adlittle.com/en/join-us  e.g. https://www.adlittle.com/en/join-us#mm-3
-   pattern: 23x www.adlittle.com/en/insights  e.g. https://www.adlittle.com/en/insights
-   pattern: 22x www.adlittle.com/en/insights/viewpoints/[^/]+  e.g. https://www.adlittle.com/en/insights/viewpoints/ai-killing-competitive-advantage
-   pattern: 20x www.adlittle.com/en/industries/[^/]+  e.g. https://www.adlittle.com/en/industries/consumer-goods-retail
-   pattern: 12x www.adlittle.com/en/capabilities/[^/]+  e.g. https://www.adlittle.com/en/capabilities/ai-and-digital
-## LEK Board  https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/
-   final: https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/  status: 200  title: Current Openings - Americas - L.E.K. Consulting  error: None
-   ohne Browser: {'status': 200, 'final': 'https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/', 'server': 'cloudflare', 'len': 50908, 'block': 'challenge-platform', 'jobhrefs': 3, 'beispiele': ['https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/', 'https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/', 'https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed']}
-   SPERRE: challenge-platform
-   text: Skip to content Home Current Openings - Americas Events - Americas Support Login | Register Filter Options Filter Options Selecting filters in this area will automatically update the results below. Clear Function Core Services (11 Results ) Consulting (8 Results ) Location Boston (16 Results ) Chicago (13 Results ) New York (12 Results ) Los Angeles (9 Results ) San Francisco (9 Results ) Houston 
-   folgt: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/
-   folgt: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/
-   folgt: https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/?clear=1
-   folgt: https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed
-   antwort: 406 https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/api/v1/cms/adv?location=opportunity&jb_id=3&jb_type=vacancy
-   pattern: 3x lek.tal.net/vx/[^/]+/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/  e.g. https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/#main-content
-   pattern: 3x www.lek.com/[^/]+  e.g. https://www.lek.com/lek-consulting-privacy-policy
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/#main-content
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/#collapsible-filters
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/?clear=1
-   link: https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed
-## LEK Board (verlinkt)  https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/
-   final: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/  status: 200  title: Current Openings - Americas - L.E.K. Consulting  error: None
-   ohne Browser: {'status': 200, 'final': 'https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/', 'server': 'cloudflare', 'len': 50922, 'block': 'challenge-platform', 'jobhrefs': 3, 'beispiele': ['https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/', 'https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/', 'https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed']}
-   SPERRE: challenge-platform
-   text: Skip to content Home Current Openings - Americas Events - Americas Support Login | Register Filter Options Filter Options Selecting filters in this area will automatically update the results below. Clear Function Core Services (11 Results ) Consulting (8 Results ) Location Boston (16 Results ) Chicago (13 Results ) New York (12 Results ) Los Angeles (9 Results ) San Francisco (9 Results ) Houston 
-   folgt: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/
-   folgt: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/?clear=1
-   folgt: https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed
-   folgt: https://www.lek.com/join-lek
-   antwort: 406 https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/api/v1/cms/adv?location=opportunity&jb_id=3&jb_type=vacancy
-   pattern: 4x lek.tal.net/vx/[^/]+/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/  e.g. https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/#main-content
-   pattern: 3x www.lek.com/[^/]+  e.g. https://www.lek.com/lek-consulting-privacy-policy
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/#main-content
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/#collapsible-filters
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/?clear=1
-   link: https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed
-## LEK Board (verlinkt)  https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/
-   final: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/  status: 200  title: Events - Americas - L.E.K. Consulting  error: None
-   ohne Browser: {'status': 200, 'final': 'https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/', 'server': 'cloudflare', 'len': 24488, 'block': 'challenge-platform', 'jobhrefs': 3, 'beispiele': ['https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/', 'https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/', 'https://lek.tal.net/vx/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/feed']}
-   SPERRE: challenge-platform
-   text: Skip to content Home Current Openings - Americas Events - Americas Support Login | Register Filter Options Filter Options Selecting filters in this area will automatically update the results below. Clear Country School Events - Americas Use the filter options on the left to refine your search. Sorry, there are currently no events or your search returned no matches. View cookie policy Insights Indu
-   folgt: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/
-   folgt: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/?clear=1
-   folgt: https://lek.tal.net/vx/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/feed
-   folgt: https://www.lek.com/join-lek
-   antwort: 406 https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/api/v1/cms/adv?location=opportunity&jb_id=4&jb_type=vacancy
-   pattern: 4x lek.tal.net/vx/[^/]+/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/  e.g. https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/#main-content
-   pattern: 3x www.lek.com/[^/]+  e.g. https://www.lek.com/lek-consulting-privacy-policy
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/#main-content
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/adv/
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/#collapsible-filters
-   link: https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/adv/?clear=1
-   link: https://lek.tal.net/vx/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/feed
-## MHP  https://www.mhp.com/de/karriere/jobs-und-einstieg
-   final: https://www.mhp.com/de/karriere/jobs-und-einstieg  status: 404  title: 404 | MHP Management- und IT-Beratung  error: None
-   ohne Browser: {'status': 404, 'final': 'https://www.mhp.com/de/karriere/jobs-und-einstieg', 'server': 'nginx', 'len': 81468, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
+   antwort: FEHLER net::ERR_HTTP2_PROTOCOL_ERROR https://www.mckinsey.com/services/ContentAPI/SearchAPI.svc/jobs/search?pageSize=20&start=1&query=intern
+## ADL  https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1
+   final: https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1  status: 405  title: Let's confirm you are human  error: None
+   ohne Browser: {'status': 405, 'final': 'https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1', 'server': 'CloudFront', 'len': 2115, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
+   SPERRE: captcha
+   text: Let's confirm you are human Complete the security check before continuing. This step verifies that you are not a bot, which helps to protect your account and prevent spam. Begin Select language العربية Čeština Dansk Deutsch English Español Français Bahasa Indonesia Italiano 日本語 한국어 Nederlands Polski Português Svenska ไทย Türkçe 中文 Apply
+   antwort: 405 https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1
+   icims: ['careers-adlittle.icims.com']
+## LEK Feed  https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed
+   final: https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed  status: 200  title:   error: None
+   ohne Browser: {'status': 200, 'final': 'https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed', 'server': 'cloudflare', 'len': 18023, 'block': '', 'jobhrefs': 2, 'beispiele': ['https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3', 'https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed']}
+   text: <?xml version="1.0" encoding="UTF-8"?> <feed xmlns="http://www.w3.org/2005/Atom"> <id>https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed</id> <link rel="self" href="https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed" type="application/atom+xml"/> <title>Current Openings - Americas</title> <author> <name>L.E.K. Consulting</name> 
+## MHP  https://www.mhp.com/de/karriere/ueberblick/mhp-job-locator
+   final: https://www.mhp.com/de/karriere/ueberblick/mhp-job-locator  status: 200  title: MHP Job Locator | MHP Management- und IT-Beratung  error: None
+   ohne Browser: {'status': 200, 'final': 'https://www.mhp.com/de/karriere/ueberblick/mhp-job-locator', 'server': 'nginx', 'len': 81863, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
    SPERRE: captcha
    text: Jump to content Insights Alle Insights The New Industrial – Fast. Resilient. Sovereign. Publikationen Future Product Creation Success Stories NETZSCH stellt mit Cloud-Architektur die Weichen für KI und Robotics Events & Websessions 11.02.2027 Catena-X Praxisforum: Das Datenökosystem als Wettbewerbsvorteil für… Newsroom 18.12.2026 Die neue Digitalpräsenz der MHP Arena Stuttgart 17.12.2026 MHP förde
    folgt: https://www.mhp.com/de/karriere
-   antwort: 404 https://www.mhp.com/de/karriere/jobs-und-einstieg
    pattern: 8x www.mhp.com/de/services/[^/]+  e.g. https://www.mhp.com/de/services/business-process-outsourcing
    pattern: 4x www.mhp.com/de/products/[^/]+  e.g. https://www.mhp.com/de/products/mhp-industrial-cloud-solutions
+   pattern: 3x www.mhp.com/de/karriere/ueberblick/[^/]+  e.g. https://www.mhp.com/de/karriere/ueberblick/mhp-job-locator#content
    pattern: 3x www.mhp.com/de/karriere  e.g. https://www.mhp.com/de/karriere
    pattern: 3x www.mhp.com/de/ueber-mhp/unternehmen/[^/]+  e.g. https://www.mhp.com/de/ueber-mhp/unternehmen/wer-wir-sind
-   link: https://www.mhp.com/de/karriere/jobs-und-einstieg#content
+   link: https://www.mhp.com/de/karriere/ueberblick/mhp-job-locator#content
    link: https://www.mhp.com/de/karriere/ueberblick/mhp-job-locator
+   link: https://www.mhp.com/en/career/overview/mhp-job-locator
+   link: https://www.mhp.com/us/career/overview/mhp-job-locator
+   link: https://jobs.mhp.com/
 ## MHP (verlinkt)  https://www.mhp.com/de/karriere
    final: https://www.mhp.com/de/karriere  status: 200  title: Karriere bei MHP | MHP Management- und IT-Beratung  error: None
    ohne Browser: {'status': 200, 'final': 'https://www.mhp.com/de/karriere', 'server': 'nginx', 'len': 104645, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
@@ -164,521 +44,81 @@ Call log:
    pattern: 4x www.mhp.com/de/karriere/professionals  e.g. https://www.mhp.com/de/karriere/professionals
    link: https://www.mhp.com/de/karriere/ueberblick/mhp-job-locator
    link: https://jobs.mhp.com/
-## MHP  https://www.mhp.com/en/careers
-   final: https://www.mhp.com/en/careers  status: 404  title: 404 | MHP Management- und IT-Beratung  error: None
-   ohne Browser: {'status': 404, 'final': 'https://www.mhp.com/en/careers', 'server': 'nginx', 'len': 80995, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
+## BearingPoint  https://www.bearingpoint.com/en/careers/open-roles/
+   final: https://www.bearingpoint.com/en/careers/open-roles/  status: 200  title: Career Opportunities | BearingPoint  error: None
+   ohne Browser: {'status': 200, 'final': 'https://www.bearingpoint.com/en/careers/open-roles/', 'server': 'Apache', 'len': 131978, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
    SPERRE: captcha
-   text: Jump to content Insights All Insights The New Industrial – Fast. Resilient. Sovereign. Publications Future Product Creation Success Stories NETZSCH Sets the Course for AI and Robotics with a Cloud Architecture Events 11.02.2027 Catena-X Practice Forum: The Data Ecosystem as a Competitive Advantage for… Newsroom 18.12.2026 The New Digital Presence of the MHP Arena Stuttgart 17.12.2026 MHP Supports 
-   folgt: https://www.mhp.com/en/career
-   antwort: 404 https://www.mhp.com/en/careers
-   pattern: 8x www.mhp.com/en/services/[^/]+  e.g. https://www.mhp.com/en/services/business-process-outsourcing
-   pattern: 4x www.mhp.com/en/products/[^/]+  e.g. https://www.mhp.com/en/products/mhp-industrial-cloud-solutions
-   pattern: 4x www.mhp.com/en/about-mhp/company/[^/]+  e.g. https://www.mhp.com/en/about-mhp/company/who-we-are
-   pattern: 3x www.mhp.com/en/career  e.g. https://www.mhp.com/en/career
-   link: https://www.mhp.com/en/career/overview/mhp-job-locator
-## zeb  https://zeb-career.com/de/jobs?search=praktikum
-   final: https://zeb-career.com/de/jobs?search=praktikum  status: 200  title: (1) Consulting Jobs | Consulting career | zeb Karriere  error: None
-   ohne Browser: {'status': 200, 'final': 'https://zeb-career.com/de/jobs?search=praktikum', 'server': 'cloudflare', 'len': 250690, 'block': 'captcha', 'jobhrefs': 21, 'beispiele': ['https://career2.successfactors.eu/career?company=zebrolfess&clien-tId=jobs2web&lang=de_DE&navBarLevel=MY_PROFILE', 'https://zeb-career.com/de/jobs/absolvierende/consultant-banking-finance-3904', 'https://zeb-career.com/de/jobs/absolvierende/consultant-digitale-transformation-und-it-strategie-5028']}
+   text: About Us Industries Services Store Insights & Events Careers Alumni Contact Toggle location Toggle search Close dropdown Search Open Roles Join our team Recruiting is locally managed, so please select the country where you want to apply: Africa - Middle East Austria Belgium China Czech Republic Denmark Finland France Germany India Ireland Italy Luxembourg Morocco Netherlands Norway Poland Portugal
+   folgt: https://www.bearingpoint.com/en/careers/
+   folgt: https://www.bearingpoint.com/de-at/karriere/stellenangebote/
+   folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/
+   folgt: https://www.bearingpoint.com/de-ch/karriere/stellenangebote/
+   pattern: 39x www.bearingpoint.com/en/careers/open-roles/  e.g. https://www.bearingpoint.com/en/careers/open-roles/
+   pattern: 30x www.bearingpoint.com/en/industries/[^/]+/[^/]+/  e.g. https://www.bearingpoint.com/en/industries/banking-and-capital-markets/modern-banking-platforms/
+   pattern: 20x www.bearingpoint.com/en/industries/[^/]+/  e.g. https://www.bearingpoint.com/en/industries/banking-and-capital-markets/
+   pattern: 18x www.bearingpoint.com/en/services/[^/]+/[^/]+/  e.g. https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
+   pattern: 16x www.bearingpoint.com/en/services/spotlight/[^/]+/  e.g. https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/
+   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/
+   link: https://www.bearingpoint.com/de-ch/karriere/stellenangebote/
+## BearingPoint (verlinkt)  https://www.bearingpoint.com/en/careers/
+   final: https://www.bearingpoint.com/en/careers/  status: 200  title: Careers | BearingPoint  error: None
+   ohne Browser: {'status': 200, 'final': 'https://www.bearingpoint.com/en/careers/', 'server': 'Apache', 'len': 130460, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
    SPERRE: captcha
-   text: Direkt zum Inhalt Mega menu Jobs 61 Jobs <i jcounter></i> Bewerbung & Einstieg Bewerbung & Einstieg Du bist... Schüler:in Student:in Absolvent:in Professional Themen Karrierewege Bewerbung ARTIKEL Unser Bewerbungsprozess Tauche ein ins IT Consulting ARTIKEL Tipps für deine Bewerbung Deine Karriere in der Softwareentwicklung Karrierewege in den Corporate Functions Karrierewege im Consulting Arbeitg
-   antwort: FEHLER net::ERR_BLOCKED_BY_ORB https://app.smartapply.io/api/v1/web/company_scripts/6f103a8a-2ee1-4362-a009-4131ea8b956f/smart_apply
-   antwort: 403 https://zeb-career.com/de/cookies/consent/callback.json
-   successfactors: ['career2.successfactors.eu/career?company=zebrolfess&amp;clien-tId=jobs2web&amp;lang=de_DE&amp;navBarLevel=MY_PROFILE', 'career2.successfactors.eu/career?company=zebrolfess&clien-tId=jobs2web&lang=de_DE&navBarLevel=MY_PROFILE']
-   pattern: 38x zeb-career.com/de/[^/]+  e.g. https://zeb-career.com/de/wir-sind-zeb
-   pattern: 25x zeb-career.com/de/jobs  e.g. https://zeb-career.com/de/jobs?search=praktikum#main-content
-   pattern: 6x zeb-career.com/de/blog/[^/]+  e.g. https://zeb-career.com/de/blog/dein-online-assessment-bei-zeb-was-dich-erwartet
-   pattern: 5x zeb-career.com/de/search  e.g. https://zeb-career.com/de/search?search=versicherung
-   pattern: 3x zeb-career.com/de/blog/bewerbungstipps  e.g. https://zeb-career.com/de/blog/bewerbungstipps
-   link: https://zeb-career.com/de/jobs?search=praktikum#main-content
-   link: https://zeb-career.com/de/jobs
-   link: https://zeb-career.com/de/jobs?search=praktikum#
-   link: https://zeb-career.com/de/karrierewege/it-consulting-jobs-bei-zeb
-   link: https://zeb-career.com/de/jobs-bei-zeb-finden-karriere-in-financial-services/diversitaet
-   link: https://zeb-career.com/de/jobs-bei-zeb-finden-karriere-in-financial-services/deine-karriere-dein-wachstum-deine-community-willkommen-bei-zeb
-   link: https://zeb-career.com/de/jobs?page=0%2C1&initial_limit=3
-   link: https://zeb-career.com/de/jobs-bei-zeb-finden-karriere-in-financial-services/haeufig-gestellte-fragen
-   link: https://career2.successfactors.eu/career?company=zebrolfess&clien-tId=jobs2web&lang=de_DE&navBarLevel=MY_PROFILE
-   link: https://zeb-career.com/en/jobs
-   link: https://zeb-career.com/de/jobs/absolvierende/senior-consultant-gesamtbanksteuerung-sparkassen-und-genossenschaftsbanken-4909
-   link: https://zeb-career.com/de/jobs/absolvierende/senior-consultant-organisation-prozesse-sparkassen-und-genossenschaftsbanken-3663
-   link: https://zeb-career.com/de/jobs/absolvierende/consultant-quantitative-methoden-strategy-885
-   link: https://zeb-career.com/de/jobs/absolvierende/strategy-consultant-banking-insurance-222
-   link: https://zeb-career.com/de/jobs/absolvierende/softwareentwickler-java-python-oder-ruby-2582
-   link: https://zeb-career.com/de/jobs/absolvierende/research-consultant-insurance-wmd-5040
-   link: https://zeb-career.com/de/jobs/absolvierende/consultant-digitale-transformation-und-it-strategie-5028
-   link: https://zeb-career.com/de/jobs/professional/doktorand-graph-machine-learning-financial-crime-analytics-wmd-findic-5032
-   link: https://zeb-career.com/de/jobs/professional/consultant-business-analyst-senior-sparkassen-findic-4989
-   link: https://zeb-career.com/de/jobs/professional/java-fullstack-entwickler-sparkassen-findic-4987
-   link: https://zeb-career.com/de/jobs/professional/senior-consultant-manager-risk-management-liquiditaets-oder-marktpreisrisiko-4895
-   link: https://zeb-career.com/de/jobs/absolvierende/consultant-banking-finance-3904
-   link: https://zeb-career.com/de/jobs/absolvierende/consultant-finance-risk-202
-   link: https://zeb-career.com/de/jobs/schuler_innen/duales-studium-zum-bachelor-of-science-wirtschaftsinformatik-start-2027-4941
-   link: https://zeb-career.com/de/jobs/studierende/praktikum-consulting-fuer-transformation-und-innovation-bei-tabularaza-by-zeb-182
-   link: https://zeb-career.com/de/jobs/professional/manager-insurance-versicherungsvertrieb-4921
-   link: https://zeb-career.com/de/jobs/professional/senior-manager-requirements-engineering-findic-4911
-   link: https://zeb-career.com/de/jobs/professional/senior-hr-strategy-consultant-financial-services-4904
-   link: https://zeb-career.com/de/jobs/professional/manager-strategie-transformation-financial-services-4871
-   link: https://zeb-career.com/de/jobs/absolvierende/research-consultant-banking-3241
-## Wavestone  https://www.wavestone.com/de/karriere/
-   final: https://www.wavestone.com/de/karriere/  status: 200  title: Consulting Jobs: für eine positive Karriere-Richtung | Wavestone  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.wavestone.com/de/karriere/', 'server': 'nginx', 'len': 341431, 'block': '', 'jobhrefs': 10, 'beispiele': ['https://www.wavestone.com/en/careers/our-offers/?city=brussels&#038;sort=desc', 'https://www.wavestone.com/en/careers/our-offers/?city=casablanca&#038;sort=desc', 'https://www.wavestone.com/en/careers/our-offers/?city=hong-kong&#038;sort=desc']}
-   text: Skip to main content Wer wir sind Was wir tun Was wir denken Karriere Investoren Standorte DE Kontakt Home | Karriere Consulting Jobs – Karriere bei Wavestone Werde Teil von Wavestone Standorte & Jobs Karriere bei Wavestone Warum Wavestone? Diversität und Inklusion Standorte & Jobs Let’s power your future together Werde Teil einer internationalen Unternehmensberatung, die ihre Kunden auf dem Weg d
-   pattern: 24x www.wavestone.com/en/careers/our-offers/  e.g. https://www.wavestone.com/en/careers/our-offers/?city=paris%2Cnantes%2Cmarseille%2Clyon&sort=desc
-   pattern: 14x www.wavestone.com/de/karriere/  e.g. https://www.wavestone.com/de/karriere/#content
-   pattern: 13x www.wavestone.com/de/[^/]+/[^/]+/  e.g. https://www.wavestone.com/de/was-wir-tun/cyber-security-consulting/
-   pattern: 9x www.wavestone.com/de/[^/]+/  e.g. https://www.wavestone.com/de/wer-wir-sind/
-   pattern: 4x www.wavestone.com/de/people/[^/]+/  e.g. https://www.wavestone.com/de/people/tom-lawrie-2/
-   link: https://www.wavestone.com/en/careers/our-offers/?city=paris%2Cnantes%2Cmarseille%2Clyon&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=luxembourg&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=geneva&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=london&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=new-york%2Cpittsburgh&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=hong-kong&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=singapore&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=casablanca&sort=desc
-   link: https://www.wavestone.com/de/news/wavestone-1-000-neue-mitarbeitende-einzustellen/
-   link: https://www.wavestone.com/de/karriere/#standorte-jobs
-   link: https://www.wavestone.com/en/careers/our-offers/?city=brussels&sort=desc
-## Wavestone  https://www.wavestone.com/en/careers/our-offers/
-   final: https://www.wavestone.com/en/careers/our-offers/  status: 200  title: Our offers | Wavestone  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.wavestone.com/en/careers/our-offers/', 'server': 'nginx', 'len': 327764, 'block': '', 'jobhrefs': 17, 'beispiele': ['#jobs-in-ai_1', 'https://jobs.smartrecruiters.com/Wavestone1/744000167639818-stage-de-fin-detudes-strategie-gouvernance-et-securite-de-lia-en-entreprise-h-f', 'https://jobs.smartrecruiters.com/Wavestone1/744000167686065-gestionnaire-de-paie-paris-cdd-9-mois']}
-   text: Skip to main content Who we are What we do What we think Careers Investors Locations EN Get in touch Home | Careers | Our offers Our offers Jobs in AI Jobs in AI_1 Job search Follow our News Join Wavestone Looking for a workplace where ambition meets support to help everyone reach their full potential? Explore our opportunities and join the Wavestone adventure. My candidate journey My career path 
-   folgt: https://www.wavestone.com/en/careers/
-   folgt: https://www.wavestone.com/en/news/wavestone-recruit-1000-talents-2026/
-   smartrecruiters: ['Wavestone1', 'oneclick-ui']
-   pattern: 23x www.wavestone.com/en/careers/our-offers/  e.g. https://www.wavestone.com/en/careers/our-offers/#content
-   pattern: 13x www.wavestone.com/en/[^/]+/[^/]+/  e.g. https://www.wavestone.com/en/what-we-do/it-strategy-consulting-cto-advisory/
-   pattern: 10x www.wavestone.com/en/[^/]+/  e.g. https://www.wavestone.com/en/who-we-are/
-   pattern: 4x www.wavestone.com/en/careers/  e.g. https://www.wavestone.com/en/careers/
-   pattern: 4x www.wavestone.com/en/investors/[^/]+/  e.g. https://www.wavestone.com/en/investors/becoming-a-shareholder/
-   link: https://www.wavestone.com/en/careers/our-offers/#content
-   link: https://www.wavestone.com/en/careers/our-offers/#
-   link: https://www.wavestone.com/en/careers/our-offers/?city=new-york%2Cpittsburgh&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=paris%2Cnantes%2Cmarseille%2Clyon&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=luxembourg&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=geneva&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=london&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=hong-kong&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=singapore&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/?city=casablanca&sort=desc
-   link: https://www.wavestone.com/en/careers/our-offers/#jobs-in-ai
-   link: https://www.wavestone.com/en/careers/our-offers/#jobs-in-ai_1
-   link: https://www.wavestone.com/en/careers/our-offers/#job-search
-   link: https://www.wavestone.com/en/careers/our-offers/#follow-our-news
-   link: https://www.wavestone.com/en/careers/our-offers/?expertise=ai-digital-foundations&sort=desc#job-search
-   link: https://www.wavestone.com/en/careers/our-offers/?expertise=ai-business-transformation&sort=desc#job-search
-   link: https://www.wavestone.com/en/careers/our-offers/?search=artifi&job-category=business&contract-type=internship&city=paris&sort=desc#job-search
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167902025-consultant%c2%b7e-strategie-gouvernance-et-securite-de-lia-en-entreprise-h-f-cdi-ou-stage
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167896284-consultant%c2%b7e-ai-strategy-solutions-h-f-cdi-ou-stage
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167897791-stage-de-fin-detudes-consultant%c2%b7e-sustainability-transformation-durable
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167898619-stage-de-fin-detudes-consultant%c2%b7e-change-management
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167898579-stage-de-fin-detudes-consultant%c2%b7e-transformation-rh-et-competences
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167827170-consultant-e-confirme-e-data-science-ia-h-f
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167826912-consultant-e-confirme-e-data-platform-engineer-h-f
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167825350-consultant-e-confirme-e-ai-transformation-data-gouvernance-h-f
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167686065-gestionnaire-de-paie-paris-cdd-9-mois
-   link: https://jobs.smartrecruiters.com/Wavestone1/744000167639818-stage-de-fin-detudes-strategie-gouvernance-et-securite-de-lia-en-entreprise-h-f
-   link: https://jobs.smartrecruiters.com/oneclick-ui/company/122373911/job/1515062554/publication/0?lang=en&sid=
-   link: https://www.wavestone.com/en/careers/#locations-jobs
-   link: https://www.jobteaser.com/fr/companies/wavestone
-## d-fine  https://jobs.d-fine.com/
-   final: https://jobs.d-fine.com/de/jobs  status: 200  title: Stellenangebote  error: None
-   ohne Browser: {'status': 200, 'final': 'https://jobs.d-fine.com/de/jobs', 'server': '', 'len': 40445, 'block': '', 'jobhrefs': 2, 'beispiele': ['https://jobs.d-fine.com/appo/public/images/layout/5f071ada-492f-4bf3-a143-a3af04bdf3d7/FAVICON/i4Hgr3Tp9lW0MZ8zMDQ2jLdv6zWRWOgYBTJM1cF3Fsl.ico', 'https://jobs.d-fine.com/de/jobs/20/intro']}
-   text: Switch to English Herzlich Willkommen im Stellenportal von d-fine Neugierig? Bewerben Sie sich jetzt und werden Teil des d-fine Teams! Unternehmensbereich Bitte wählen Standort Bitte wählen Einstiegslevel Bitte wählen 14 Stellenangebote gefunden Consultant (m/w/d) aus den Fachrichtungen Physik, Mathematik, Informatik, Natur-, Ingenieur- oder Wirtschaftswissenschaften Kategorien: Consulting & Solut
-   antwort: FEHLER csp https://code.jquery.com/jquery-3.2.1.min.js
-   dvinci: ['static.dvinci-easy.com', 'www.dvinci.de']
-   json: 136 Treffer in https://jobs.d-fine.com/jobPublication/list.json?fields=small&language=de&widget-version=v2&stellenliste=true&stellenlisteGlobalId=07b0b547-5eab-4d60- | keys=['categories', 'company', 'contractPeriod', 'costUnit', 'createdDate', 'department', 'earliestEntryDate', 'id', 'location', 'locations', 'name', 'orgUnit', 'reference', 'salary'] | z.B. PSC - (Junior) IT Expert (m/w/d)
-   pattern: 6x jobs.d-fine.com/de/jobs/\d+/[^/]+  e.g. https://jobs.d-fine.com/de/jobs/30515/solution-engineer-mwd-fur-betrieb-kritischer-infrastruktur-aus-den-fachrichtungen-physik-mathematik-ingenieurwesen-oder-informatik
-   pattern: 3x jobs.d-fine.com/en/jobs/\d+/[^/]+  e.g. https://jobs.d-fine.com/en/jobs/30527/consulente-per-la-sede-di-milano
-   link: https://www.d-fine.com/karriere/stellenportal/
-   link: https://jobs.d-fine.com/en/jobs
-   link: https://jobs.d-fine.com/de/jobs/15/consultant-mwd-aus-den-fachrichtungen-physik-mathematik-informatik-natur-ingenieur-oder-wirtschaftswissenschaften
-   link: https://jobs.d-fine.com/de/jobs/30515/solution-engineer-mwd-fur-betrieb-kritischer-infrastruktur-aus-den-fachrichtungen-physik-mathematik-ingenieurwesen-oder-informatik
-   link: https://jobs.d-fine.com/de/jobs/20286/solution-engineer-mwd-im-energiesektor-aus-den-fachrichtungen-physik-mathematik-ingenieurwesen-oder-informatik
-   link: https://jobs.d-fine.com/en/jobs/20270/consulente-per-la-sede-di-milano-offerta-di-lavoro-aperta-alle-persone-appartenenti-alle-categorie-protette-si-sensi-della-legge-l-6899
-   link: https://jobs.d-fine.com/en/jobs/30527/consulente-per-la-sede-di-milano
-   link: https://jobs.d-fine.com/en/jobs/76/consultant-from-the-fields-of-physics-mathematics-computer-science-natural-sciences-engineering-or-economics
-   link: https://jobs.d-fine.com/de/jobs/69/consultant-mwd-aus-den-fachrichtungen-physik-mathematik-informatik-natur-ingenieur-oder-wirtschaftswissenschaften
-   link: https://jobs.d-fine.com/de/jobs/78/consultant-mwd-aus-den-fachrichtungen-physik-mathematik-informatik-natur-ingenieur-oder-wirtschaftswissenschaften
-   link: https://jobs.d-fine.com/en/jobs/20291/consultant-for-our-office-in-stockholm-from-the-fields-of-physics-mathematics-computer-science-or-natural-sciences
-   link: https://jobs.d-fine.com/en/jobs/30398/consultant-for-our-office-in-utrecht-from-the-fields-of-physics-mathematics-computer-science-natural-sciences-engineering-or-economics
-   link: https://jobs.d-fine.com/de/jobs/30535/praktikum-hr-mwd-fur-den-bereich-recruiting
-   link: https://jobs.d-fine.com/de/jobs/30534/werkstudent-mwd-marketing
-   link: https://jobs.d-fine.com/de/jobs/30538/junior-it-expert-mwd
-   link: https://jobs.d-fine.com/de/jobs/30531/junior-office-manager-executive-assistant-mwd-fur-den-standort-munchen
-   link: https://jobs.d-fine.com/de/jobs/20/intro
-## Camelot  https://camelot-mc.com/karriere/
-   final: https://www.accenture.com/de  status: 200  title: Reinvented with Accenture | Deutsch  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.accenture.com/de', 'server': '', 'len': 221480, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Skip to main content Skip to footer Unsere Kompetenzen Was wir denken Über Accenture Karriere Search GEMEINSAM NEU ERFINDEN Pause video Die Lieferkette, die wir brauchen, die Spezialeffekte, die beeindrucken, die Stadien, die wir füllen, die Lebensmittel, die wir essen, die Kleidung, die wir tragen, die Autos, die wir fahren, die Häuser, in denen wir leben, die Urlaube, die wir machen, die Bäume, 
-   folgt: https://www.accenture.com/de-de/careers/jobsearch
-   folgt: https://www.accenture.com/de-de/careers
-   antwort: FEHLER net::ERR_ABORTED https://dynamicmedia.accenture.com/is/content/accenture/system-files/acom/custom-code/change-more/media/custom-rad-hero-bg-video.mp4
-   antwort: FEHLER net::ERR_ABORTED https://dynamicmedia.accenture.com/is/content/accenture/system-files/acom/custom-code/change-more/media/custom-rad-hero-bg-video.mp4
-   antwort: 400 https://somni.accenture.com/ee/or2/v1/interact?configId=e1031b55-1dab-4294-8913-431165158736&requestId=06a8c44d-177d-42c5-a747-7f2703aee7b1
-   antwort: FEHLER net::ERR_ABORTED https://c.clicktale.net/v2/events?uu=9bd7fa6b-3e64-a3f1-92b3-f820360c8547&sn=1&hd=1797635664&v=15.292.0&pid=2493&pn=1&sr=100&mdh=6698&str=28
-   antwort: FEHLER net::ERR_ABORTED https://browser-intake-datadoghq.com/api/v2/rum?ddsource=browser&dd-api-key=pub3d7d6627feed8cd40ac36fdc41b8c30b&dd-evp-origin-version=6.33.0
-   pattern: 4x www.accenture.com/de-de/careers  e.g. https://www.accenture.com/de-de/careers
-   pattern: 4x www.accenture.com/de/insights/consulting/[^/]+  e.g. https://www.accenture.com/de/insights/consulting/talent-reinventors-delivering-value-people-age-ai
-   pattern: 3x www.accenture.com/de/about/location  e.g. https://www.accenture.com/de/about/location
-   pattern: 3x www.accenture.com/de/insights/strategy/[^/]+  e.g. https://www.accenture.com/de/insights/strategy/reinvented-with-accenture
-   pattern: 3x www.accenture.com/de/support/[^/]+  e.g. https://www.accenture.com/de/support/terms-of-use
-   link: https://www.accenture.com/de-de/careers/jobsearch
-   link: https://www.accenture.com/de-de/careers/explore-careers/area-of-interest/ai-usage-job-search
-## Camelot (verlinkt)  https://www.accenture.com/de-de/careers/jobsearch
-   final: https://www.accenture.com/de-de/careers/jobsearch  status: 200  title: Suche nach Jobs | Accenture in Deutschland  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.accenture.com/de-de/careers/jobsearch', 'server': '', 'len': 155397, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Skip to main content Skip to footer Unsere Kompetenzen Was wir denken Über Accenture Karriere Search Germany Karriere Nach Jobs suchen Gespeicherte Jobs Deine Bewerbung öffnen Search jobs at Accenture 284 Ergebnisse des Standortfilters durchsuchen. B i s t d u b e r e i t , m e h r z u e Gefilterte Ergebnisse Alles löschen Standorte Standorte suchen Fachgebiete Artificial Intelligence (AI) & Data 
-   folgt: https://www.accenture.com/us-en/careers
-   folgt: https://www.accenture.com/de-de/careers
-   antwort: 400 https://somni.accenture.com/ee/or2/v1/interact?configId=e1031b55-1dab-4294-8913-431165158736&requestId=29627ec0-93e8-422f-9caf-e2d22d29a821
-   antwort: FEHLER net::ERR_NAME_NOT_RESOLVED https://trackingcareers.accenture.com/visitor/v200/svrGP?pps=3&siteid=1122776361&ref2=elqNone&tzo=0&ms=629&optin=disabled&firstPartyCookieDo
-   antwort: FEHLER net::ERR_NAME_NOT_RESOLVED https://trackingcareers.accenture.com/visitor/v200/svrGP?pps=3&siteid=1234457786&ref2=elqNone&tzo=0&ms=629&optin=disabled&firstPartyCookieDo
-   antwort: FEHLER net::ERR_NAME_NOT_RESOLVED https://trackingcareers.accenture.com/visitor/v200/svrGP?pps=3&siteid=1234457786&ref2=https%3A%2F%2Fwww.accenture.com%2Fde-de%2Fcareers%2Fjo
-   antwort: FEHLER net::ERR_NAME_NOT_RESOLVED https://trackingcareers.accenture.com/visitor/v200/svrGP?pps=3&siteid=1122776361&ref2=https%3A%2F%2Fwww.accenture.com%2Fde-de%2Fcareers%2Fjo
-   workday: ['accenture/wd103/AccentureCareers']
-   json: 12 Treffer in https://www.accenture.com/api/accenture/elastic/findjobs | keys=['additionalInformation', 'aoiSegment', 'areaOfInterest', 'azureopenaiSummary', 'businessArea', 'careerLevel', 'careerLevelCd', 'country', 'education', 'employeeType', 'feedCity', 'function', 'goodToHaveSkills', 'guid'] | z.B. Consultant Procurement & Sourcing Infrastructure (all gender
-   json: 12 Treffer in https://www.accenture.com/api/accenture/elastic/findjobs | keys=['additionalInformation', 'aoiSegment', 'areaOfInterest', 'azureopenaiSummary', 'businessArea', 'careerLevel', 'careerLevelCd', 'country', 'education', 'employeeType', 'feedCity', 'function', 'goodToHaveSkills', 'guid'] | z.B. Consultant Procurement & Sourcing Infrastructure (all gender
-   pattern: 12x www.accenture.com/de-de/careers/jobdetails  e.g. https://www.accenture.com/de-de/careers/jobdetails?id=R00382943_de&title=Consultant+Procurement+%26+Sourcing+Infrastructure+%28all+genders%29
-   pattern: 5x www.accenture.com/de-de/careers/jobsearch  e.g. https://www.accenture.com/de-de/careers/jobsearch#main
-   pattern: 4x www.accenture.com/de-de/careers  e.g. https://www.accenture.com/de-de/careers
-   link: https://www.accenture.com/de-de/careers/jobsearch#main
-   link: https://www.accenture.com/de-de/careers/jobsearch#footer
-   link: https://www.accenture.com/de-de/careers/jobsearch
-   link: https://www.accenture.com/de-de/careers/explore-careers/area-of-interest/ai-usage-job-search
-   link: https://www.accenture.com/de-de/careers/saved-jobs
-   link: https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00382943_de&title=Consultant+Procurement+%26+Sourcing+Infrastructure+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00382909_de&title=Projektingenieur+Energieerzeugung+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00338562_de&title=Contract-+und+Claimmanager+Gro%C3%9Fprojekte+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00381938_de&title=Elektronik+Hardware+Entwickler+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00369608_de&title=Technical+Product+Owner+Digital+Solutions+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00364130_de&title=Werkstudent+%E2%80%93+I%26CP+Consulting+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00378784_de&title=Consultant+Spatial+Digital+Twin+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00380492_de&title=Senior+Consultant+Grid+Connection+%26+Electrical+Engineering+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00277731_de&title=Engineer+Digital+Grid+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00317215_de&title=Consultant+Infrastructure+%26+Capital+Projects+Rail+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00362789_de&title=Commercial+Consultant+Infrastructure+%28all+genders%29
-   link: https://www.accenture.com/de-de/careers/jobdetails?id=R00368167_de&title=LearnVantage+Account+Executive+Manager%C2%A0%28all+genders%29
-## Camelot (verlinkt)  https://www.accenture.com/de-de/careers
-   final: https://www.accenture.com/de-de/careers  status: 200  title: Karrieremöglichkeiten bei Accenture  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.accenture.com/de-de/careers', 'server': '', 'len': 185664, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Skip to main content Skip to footer Unsere Kompetenzen Was wir denken Über Accenture Karriere Search Germany Karriere Nach Jobs suchen Gespeicherte Jobs Deine Bewerbung öffnen Dazugehören. Wachsen. Erfolgreich sein. Reinvent with Accenture In unserem Team gestaltest du gemeinsam mit unseren Kunden sinnvolle und nachhaltige Veränderungen für Gesellschaft und Zukunft. Nach offenen Stellen suchen Wir
-   folgt: https://www.accenture.com/de-de/careers/jobsearch
-   folgt: https://www.accenture.com/us-en/careers
-   antwort: 400 https://somni.accenture.com/ee/or2/v1/interact?configId=e1031b55-1dab-4294-8913-431165158736&requestId=a985f9a2-1100-4048-ab12-4162305b2328
-   antwort: FEHLER net::ERR_NAME_NOT_RESOLVED https://trackingcareers.accenture.com/visitor/v200/svrGP?pps=3&siteid=1234457786&ref2=elqNone&tzo=0&ms=574&optin=disabled&firstPartyCookieDo
-   antwort: FEHLER net::ERR_NAME_NOT_RESOLVED https://trackingcareers.accenture.com/visitor/v200/svrGP?pps=3&siteid=1122776361&ref2=elqNone&tzo=0&ms=574&optin=disabled&firstPartyCookieDo
-   antwort: FEHLER net::ERR_ABORTED https://c.clicktale.net/v2/events?uu=ee1beddf-3e64-a409-aa55-6596c5442caf&sn=1&hd=1797635747&v=15.292.0&pid=2493&pn=1&str=4&di=126&dc=946&fl
-   workday: ['accenture/wd103/AccentureCareers']
-   pattern: 7x www.accenture.com/de-de/careers/local/benefits  e.g. https://www.accenture.com/de-de/careers/local/benefits
-   pattern: 6x www.accenture.com/de-de/careers  e.g. https://www.accenture.com/de-de/careers#main
-   pattern: 5x www.accenture.com/de-de/careers/jobsearch  e.g. https://www.accenture.com/de-de/careers/jobsearch
-   pattern: 5x www.accenture.com/de-de/careers/explore-careers/[^/]+/[^/]+  e.g. https://www.accenture.com/de-de/careers/explore-careers/area-of-interest/ai-usage-job-search
-   pattern: 4x www.accenture.com/de-de/about/company-index  e.g. https://www.accenture.com/de-de/about/company-index
-   link: https://www.accenture.com/de-de/careers/jobsearch
-   link: https://www.accenture.com/de-de/careers/explore-careers/area-of-interest/ai-usage-job-search
-   link: https://www.accenture.com/de-de/careers/saved-jobs
-   link: https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome
-## Camelot  https://www.camelot-group.com/
-   final: https://www.accenture.com/de  status: 200  title: Reinvented with Accenture | Deutsch  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.accenture.com/de', 'server': '', 'len': 221480, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Skip to main content Skip to footer Unsere Kompetenzen Was wir denken Über Accenture Karriere Search GEMEINSAM NEU ERFINDEN Pause video Die Lieferkette, die wir brauchen, die Spezialeffekte, die beeindrucken, die Stadien, die wir füllen, die Lebensmittel, die wir essen, die Kleidung, die wir tragen, die Autos, die wir fahren, die Häuser, in denen wir leben, die Urlaube, die wir machen, die Bäume, 
-   folgt: https://www.accenture.com/de-de/careers/jobsearch
-   folgt: https://www.accenture.com/de-de/careers
-   antwort: FEHLER net::ERR_ABORTED https://dynamicmedia.accenture.com/is/content/accenture/system-files/acom/custom-code/change-more/media/custom-rad-hero-bg-video.mp4
-   antwort: FEHLER csp https://ade.googlesyndication.com/ddm/activity/src=10351289;type=brd;cat=wal;rcb=9;ord=6398947007457;npa=1;u1=https%3A%2F%2Fwww.accenture.co
-   pattern: 4x www.accenture.com/de-de/careers  e.g. https://www.accenture.com/de-de/careers
-   pattern: 4x www.accenture.com/de/insights/consulting/[^/]+  e.g. https://www.accenture.com/de/insights/consulting/talent-reinventors-delivering-value-people-age-ai
-   pattern: 3x www.accenture.com/de/about/location  e.g. https://www.accenture.com/de/about/location
-   pattern: 3x www.accenture.com/de/insights/strategy/[^/]+  e.g. https://www.accenture.com/de/insights/strategy/reinvented-with-accenture
-   pattern: 3x www.accenture.com/de/support/[^/]+  e.g. https://www.accenture.com/de/support/terms-of-use
-   link: https://www.accenture.com/de-de/careers/jobsearch
-   link: https://www.accenture.com/de-de/careers/explore-careers/area-of-interest/ai-usage-job-search
-## Staufen [h1]  https://www.staufen.ag/karriere/
-   final: https://www.staufen.ag/karriere/  status: 403  title: 403 Forbidden  error: None
-   ohne Browser: {'status': 403, 'final': 'https://www.staufen.ag/karriere/', 'server': 'cloudflare', 'len': 548, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: 403 Forbidden nginx
-   antwort: 403 https://www.staufen.ag/karriere/
-## 4flow  https://www.4flow.com/careers
-   final: https://careers.4flow.com/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop  status: 200  title: Jobs and career at 4flow  error: None
-   ohne Browser: {'status': 200, 'final': 'https://careers.4flow.com/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop', 'server': 'nginx', 'len': 309001, 'block': '', 'jobhrefs': 11, 'beispiele': ['https://api.my-job-shop.com/new-cf/_nuxt/2gSqyIqQ.js', 'https://api.my-job-shop.com/new-cf/_nuxt/B8RqUSvB.js', 'https://api.my-job-shop.com/new-cf/_nuxt/BOXi9-fy.js']}
-   text: Skip to main content German All Jobs Jobs and career at 4flow You connect the dots. Discover our jobs Let’s connect your vision with ours and create the future of supply chain. At 4flow, we live and breathe supply chain management. We optimize the world of supply chain and make it sustainably better. In addition to our technical expertise, our team really makes us shine. Because at 4flow, it's all
-   folgt: https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   pattern: 3x careers.4flow.com/search  e.g. https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   pattern: 3x careers.4flow.com/[^/]+  e.g. https://careers.4flow.com/supply-chain-consulting?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop#cr-main-content
-   link: https://careers.4flow.com/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://karriere.4flow.de/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/supply-chain-consulting?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/software-consulting?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/transport-supply-chain-management?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/software-products-development?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/logistics-research?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/corporate-services?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.com/about-4flow/4flowers-in-the-spotlight/abhijit?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.com/about-4flow/4flowers-in-the-spotlight/laia?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.com/about-4flow/4flowers-in-the-spotlight/hanka?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.com/about-4flow/4flowers-in-the-spotlight/emi?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.com/about-4flow/4flowers-in-the-spotlight/jonathan?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.com/about-4flow/4flowers-in-the-spotlight/laura?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.com/about-4flow/responsibilities/women-at-4flow?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.instagram.com/4flow_life/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.linkedin.com/company/4flow/posts/?feedView=all&utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.xing.com/pages/4flow?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.youtube.com/c/4flow_global?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.facebook.com/4flowglobalcareers/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.4flow.de/impressum.html?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://www.talentsconnect-ag.de/docs/datenschutzerklaerung?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-## 4flow (verlinkt)  https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   final: https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop  status: 200  title: Search  error: None
-   ohne Browser: {'status': 200, 'final': 'https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop', 'server': 'nginx', 'len': 219494, 'block': '', 'jobhrefs': 75, 'beispiele': ['https://api.my-job-shop.com/new-cf/_nuxt/B8RqUSvB.js', 'https://api.my-job-shop.com/new-cf/_nuxt/BOXi9-fy.js', 'https://api.my-job-shop.com/new-cf/_nuxt/BlXR3aZ0.js']}
-   text: Skip to main content German All Jobs Search Location Department 65 / 65 Jobs Clear all filters Account Executive, software Royal Oak, Atlanta Software Products & Development 4flow SE AI Application Engineer (m/f/d) Pilsen Transport & Supply Chain Management 4flow SE AI Transformation Lead (d/f/m) Hamburg, Stuttgart, Düsseldorf + 10 more Supply Chain Consulting 4flow SE Associate Consultant - Logis
-   json: 10 Treffer in https://api.my-job-shop.com/api/typesense/multi_search?x-typesense-api-key=R1JMdkJsRmx3a0tSWmV1NTZ1aUtFYVBVOUZCOEJvSkpUQUJsZjV5dFI3OD1MaVJpeyJmaWx0ZXJ | keys=['about_headline', 'additional_headline', 'application_destination', 'application_form_assignment_method', 'application_form_id', 'application_type', 'application_url', 'assignment_method', 'ats_application_customer_name', 'backoffice_vanity', 'career_level', 'cluster', 'company', 'company_logo'] | z.B. Account Executive, software
-   json: 10 Treffer in https://api.my-job-shop.com/api/typesense/multi_search?x-typesense-api-key=R1JMdkJsRmx3a0tSWmV1NTZ1aUtFYVBVOUZCOEJvSkpUQUJsZjV5dFI3OD1MaVJpeyJmaWx0ZXJ | keys=['about_headline', 'additional_headline', 'application_destination', 'application_form_assignment_method', 'application_form_id', 'application_type', 'application_url', 'assignment_method', 'ats_application_customer_name', 'backoffice_vanity', 'career_level', 'cluster', 'company', 'company_logo'] | z.B. Account Executive, software
-   json: 10 Treffer in https://api.my-job-shop.com/api/typesense/multi_search?x-typesense-api-key=R1JMdkJsRmx3a0tSWmV1NTZ1aUtFYVBVOUZCOEJvSkpUQUJsZjV5dFI3OD1MaVJpeyJmaWx0ZXJ | keys=['about_headline', 'additional_headline', 'application_destination', 'application_form_assignment_method', 'application_form_id', 'application_type', 'application_url', 'assignment_method', 'ats_application_customer_name', 'backoffice_vanity', 'career_level', 'cluster', 'company', 'company_logo'] | z.B. Director - Supply Chain Transformation Strategy & Operations
-   json: 10 Treffer in https://api.my-job-shop.com/api/typesense/multi_search?x-typesense-api-key=R1JMdkJsRmx3a0tSWmV1NTZ1aUtFYVBVOUZCOEJvSkpUQUJsZjV5dFI3OD1MaVJpeyJmaWx0ZXJ | keys=['about_headline', 'additional_headline', 'application_destination', 'application_form_assignment_method', 'application_form_id', 'application_type', 'application_url', 'assignment_method', 'ats_application_customer_name', 'backoffice_vanity', 'career_level', 'cluster', 'company', 'company_logo'] | z.B. Logistics Analyst (Spanish Speaker)
-   pattern: 4x careers.4flow.com/search  e.g. https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop#cr-main-content
-   link: https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop#cr-main-content
-   link: https://careers.4flow.com/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://karriere.4flow.de/?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/search?utm_source=homepage&utm_medium=banner&utm_campaign=jobshop
-   link: https://careers.4flow.com/jobs/director-supply-chain-transformation-strategy-operations/26c3b3f8-158d-42fa-9ed5-ec5c1f825606
-   link: https://careers.4flow.com/jobs/data-engineer-business-insights-d-f-m/92365604-686a-4399-b28e-36426c5bc9a9
-   link: https://careers.4flow.com/jobs/master-thesis-student-supply-chain-science-d-f-m/6e1744c3-056c-4760-814e-53004e545ba9
-   link: https://careers.4flow.com/jobs/supply-chain-planning-transformation-manager-kinaxis-s-op-ibp/a4d32463-72e6-4084-b100-1dffca193529
-   link: https://careers.4flow.com/jobs/specialiste-transport/445243f3-1841-4ed5-95ff-a383b108df7c
-   link: https://careers.4flow.com/jobs/associate-talent-acquisition/30a57c50-6415-42ff-85fa-0e4d8a9678ea
-   link: https://careers.4flow.com/jobs/freight-execution-manager/94b7ffff-7995-405e-8e6f-661fc7d06a94
-   link: https://careers.4flow.com/jobs/estagiario-de-logistica/4e5bf9d4-1ae6-44f7-be6a-2e129c610886
-   link: https://careers.4flow.com/jobs/ai-transformation-lead-d-f-m/c524b3a8-bc95-4844-975b-daf208d5a888
-   link: https://careers.4flow.com/jobs/ai-application-engineer-m-f-d/b42bd2b6-2018-4d5d-a6ef-310dd1d7cc01
-   link: https://careers.4flow.com/jobs/senior-functional-consultant-sap-e2e-scm-ewm-stock-room-management-im/14fceda8-10d4-4f6a-ade4-f3d03e57b5f7
-   link: https://careers.4flow.com/jobs/senior-functional-consultant-sap-tm/7fb988f3-cf0c-483f-a409-55dabb4d573b
-   link: https://careers.4flow.com/jobs/senior-functional-consultant-sap-ewm-mfs/fa8b1887-7662-4300-ba5f-c3a80d359b3f
-   link: https://careers.4flow.com/jobs/gyakornok-logisztikai-management-terueleten/1db57c9a-2144-44c6-9f0e-fb48ecc4514f
-   link: https://careers.4flow.com/jobs/supply-chain-analyst-spanish-speaker/c4605c56-5f62-4157-bc5f-97c6fb15dde8
-   link: https://careers.4flow.com/jobs/manager-consulting-sap-ewm-tm-d-w-m/8d7c548f-34ef-4edd-bb59-6afc7402badd
-   link: https://careers.4flow.com/jobs/kinaxis-solutions-architect/f1e43a30-0699-4769-8ae1-0dd7223b43d7
-   link: https://careers.4flow.com/jobs/kinaxis-senior-solutions-consultant/436bc42d-63d9-4107-8bd2-1e6e8dc8880c
-   link: https://careers.4flow.com/jobs/executive-assistant-d-w-m-voll-oder-teilzeit/c39f0fe9-1b7e-4597-bee0-44410ef8c134
-   link: https://careers.4flow.com/jobs/senior-consultant-logistique-et-supply-chain/208fbbee-34d5-4703-9d39-2ac63324c134
-   link: https://careers.4flow.com/jobs/supply-chain-network-consultant/67ec6552-fff6-4221-8016-a2b513a2b79d
-   link: https://careers.4flow.com/jobs/machine-learning-engineer/5c983e11-12fd-43e3-b279-3402dc9e55e5
-   link: https://careers.4flow.com/jobs/senior-data-scientist/8a82d13e-4db8-4e80-a2ce-05d0070e0fbe
-   link: https://careers.4flow.com/jobs/lead-software-engineer-frontend/81b4a876-593f-4c48-b04a-0d87937e223d
-   link: https://careers.4flow.com/jobs/manager-operations-management/242c7b27-465f-4266-b029-49260528e57a
-   link: https://careers.4flow.com/jobs/senior-devops-engineer/8c26bdf6-6621-4e10-887b-9bd80776018e
-## 4flow  https://www.4flow.com/de/karriere
-   final: https://www.4flow.com/de/karriere  status: 404  title: Page Not Found  error: None
-   ohne Browser: {'status': 404, 'final': 'https://www.4flow.com/de/karriere', 'server': 'Apache', 'len': 4463, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: 404 Page Not Found The page did not exist or was inaccessible. Reason: The requested page does not exist TYPO3 is an open source content management system. To maintain the quality of the system and to improve it, please help us by donating. Copyright © 1998-2026 Kasper Skårhøj. Extensions are copyright of their respective owners. Go to typo3.org for details.
-   antwort: 404 https://www.4flow.com/de/karriere
-## Barkawi  https://www.barkawi.com/en/careers
-   final: https://barkawi.com/en/careers  status: 404  title: Page not found  error: None
-   ohne Browser: {'status': 404, 'final': 'https://barkawi.com/en/careers', 'server': 'Netlify', 'len': 3437, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Page not found Looks like you’ve followed a broken link or entered a URL that doesn’t exist on this site. If this is your site, and you weren’t expecting a 404 for this path, please visit Netlify’s “page not found” support guide for troubleshooting tips.
-   antwort: 404 https://barkawi.com/en/careers
-## Barkawi  https://barkawi.com/
-   final: https://barkawi.com/  status: 200  title: Barkawi | We shape the future of supply chains  error: None
-   ohne Browser: {'status': 200, 'final': 'https://barkawi.com/', 'server': 'Netlify', 'len': 20990513, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: What we do About Companies Team Get in touch We shape the future of supply chains. For more than three decades, we have been advising, building and operating technology-driven businesses that improve the way global supply chains work. Imagine Build Operate Entrepreneurship is our DNA. Supply chain is our domain. OUR DOMAIN Bringing innovation to real-world supply chains. We combine deep supply cha
-   antwort: 404 https://barkawi.com/%7B%7B%20c.logo%20%7D%7D
-   antwort: 404 https://barkawi.com/%7B%7B%20m.logo%20%7D%7D
-   antwort: 404 https://barkawi.com/%7B%7B%20m.src%20%7D%7D
-   antwort: 404 https://barkawi.com/assets/domain-ai-planning-plate.jpg
-   antwort: 404 https://barkawi.com/assets/domain-physical-ai-plate3.jpg
-   antwort: 404 https://barkawi.com/assets/domain-logistics-v4-plate.jpg
-   antwort: 404 https://barkawi.com/assets/companies/ketteq.jpg
-   antwort: 404 https://barkawi.com/assets/domain-aftermarket-plate.jpg
-   antwort: 404 https://barkawi.com/assets/companies/b2x.jpg
-   antwort: 404 https://barkawi.com/assets/companies/clearops.jpg
-   antwort: 404 https://barkawi.com/assets/companies/autango.jpg
-   antwort: 404 https://barkawi.com/assets/companies/scaia.jpg
-   antwort: 404 https://barkawi.com/assets/companies/trusted-carrier.jpg
-   antwort: 404 https://barkawi.com/assets/companies/philion.jpg
-   antwort: 404 https://barkawi.com/assets/companies/urban-ray-v2.jpg
-## Alvarez Marsal [h1]  https://www.alvarezandmarsal.com/careers
-   final: https://www.alvarezandmarsal.com/careers  status: 403  title: Access Denied  error: None
-   ohne Browser: {'status': 403, 'final': 'https://www.alvarezandmarsal.com/careers', 'server': 'AkamaiGHost', 'len': 385, 'block': 'Access Denied', 'jobhrefs': 0, 'beispiele': []}
-   SPERRE: Access Denied
-   text: Access Denied You don't have permission to access "http://www.alvarezandmarsal.com/careers" on this server. Reference #18.605ed617.1797635677.1b1d3e7e https://errors.edgesuite.net/18.605ed617.1797635677.1b1d3e7e
-   antwort: 403 https://www.alvarezandmarsal.com/careers
-## Ebner Stolz  https://www.ebnerstolz.de/de/karriere/stellenangebote/?q=praktikum
-   final: https://www.ebnerstolz.de/de/karriere/stellenangebote/?q=praktikum  status: 200  title: Jobs  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.ebnerstolz.de/de/karriere/stellenangebote/?q=praktikum', 'server': 'nginx', 'len': 437473, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: digi·access - Zugänglichkeit verbessern Optimieren Sie die Webseite für bessere Lesbarkeit und Nutzerfreundlichkeit. F2 zum öffnen Kontrast Mediathek News Newsletter Presse Veranstaltungen Land auswählen Africa Asia Pacific Europe Latin America MENA North America Deutschland Afghanistan Algeria Andorra Angola Argentina Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Belgium Bolivia Bosnia 
-   folgt: https://www.ebnerstolz.de/de/karriere/
-   folgt: https://www.ebnerstolz.de/de/karriere/stellenangebote/
-   antwort: 404 https://api.digiaccess.org/scan/image?site=ebnerstolz.de
-   pattern: 16x www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/financial-services-legal/
-   pattern: 10x www.ebnerstolz.de/de/unser-angebot/branchen/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/branchen/agrar-und-ernaehrungsindustrie/
-   pattern: 8x www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/global-compliance-and-reporting-services/
-   pattern: 6x www.ebnerstolz.de/de/[^/]+/mediathek/  e.g. https://www.ebnerstolz.de/de/ueber-rsm-ebner-stolz/mediathek/
-   pattern: 6x www.ebnerstolz.de/de/themen/news/  e.g. https://www.ebnerstolz.de/de/themen/news/
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/
-## Ebner Stolz (verlinkt)  https://www.ebnerstolz.de/de/karriere/
-   final: https://www.ebnerstolz.de/de/karriere/  status: 200  title: Karriere  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.ebnerstolz.de/de/karriere/', 'server': 'nginx', 'len': 520606, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: digi·access - Zugänglichkeit verbessern Optimieren Sie die Webseite für bessere Lesbarkeit und Nutzerfreundlichkeit. F2 zum öffnen Kontrast Mediathek News Newsletter Presse Veranstaltungen Land auswählen Africa Asia Pacific Europe Latin America MENA North America Deutschland Afghanistan Algeria Andorra Angola Argentina Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Belgium Bolivia Bosnia 
-   folgt: https://www.ebnerstolz.de/de/karriere/stellenangebote/
-   antwort: 404 https://api.digiaccess.org/scan/image?site=ebnerstolz.de
-   pattern: 16x www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/financial-services-legal/
-   pattern: 10x www.ebnerstolz.de/de/unser-angebot/branchen/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/branchen/agrar-und-ernaehrungsindustrie/
-   pattern: 8x www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/global-compliance-and-reporting-services/
-   pattern: 6x www.ebnerstolz.de/de/[^/]+/mediathek/  e.g. https://www.ebnerstolz.de/de/ueber-rsm-ebner-stolz/mediathek/
-   pattern: 6x www.ebnerstolz.de/de/themen/news/  e.g. https://www.ebnerstolz.de/de/themen/news/
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/
-   link: https://www.ebnerstolz.de/de/karriere/veranstaltungen/binea-2027-115019.html
-   link: https://www.ebnerstolz.de/de/karriere/veranstaltungen/one-day-berlin-113181.html
-## Ebner Stolz (verlinkt)  https://www.ebnerstolz.de/de/karriere/stellenangebote/
-   final: https://www.ebnerstolz.de/de/karriere/stellenangebote/  status: 200  title: Jobs  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.ebnerstolz.de/de/karriere/stellenangebote/', 'server': 'nginx', 'len': 489615, 'block': '', 'jobhrefs': 22, 'beispiele': ['/de/karriere/stellenangebote/consultant-it-audit-it-pruefung-mit-schwerpunkt-financial-services-banken-finanzdienstleister-m-w-d-v21700.html', '/de/karriere/stellenangebote/consultant-risk-consulting-sox-m-w-d-v35280.html', '/de/karriere/stellenangebote/consultant-senior-consultant-it-pruefung-und-beratung-nachhaltigkeitsmanagement-m-w-d-v33523.html']}
-   text: digi·access - Zugänglichkeit verbessern Optimieren Sie die Webseite für bessere Lesbarkeit und Nutzerfreundlichkeit. F2 zum öffnen Kontrast Mediathek News Newsletter Presse Veranstaltungen Land auswählen Africa Asia Pacific Europe Latin America MENA North America Deutschland Afghanistan Algeria Andorra Angola Argentina Australia Austria Azerbaijan Bahamas Bahrain Bangladesh Belgium Bolivia Bosnia 
-   folgt: https://www.ebnerstolz.de/de/karriere/
-   folgt: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-consultant-manager-kryptografie-public-key-infrastruktur-pki-m-w-d-v37089.html
-   folgt: https://www.ebnerstolz.de/de/karriere/stellenangebote/sap-consultant-m-w-d-alle-module-alle-erfahrungsstufen-v37058.html
-   folgt: https://www.ebnerstolz.de/de/karriere/stellenangebote/oracle-netsuite-developer-technical-consultant-m-f-d-v37008.html
-   antwort: 404 https://api.digiaccess.org/scan/image?site=ebnerstolz.de
-   pattern: 16x www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/leistungen/rechtsberatung/financial-services-legal/
-   pattern: 10x www.ebnerstolz.de/de/unser-angebot/branchen/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/branchen/agrar-und-ernaehrungsindustrie/
-   pattern: 8x www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/[^/]+/  e.g. https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/global-compliance-and-reporting-services/
-   pattern: 6x www.ebnerstolz.de/de/[^/]+/mediathek/  e.g. https://www.ebnerstolz.de/de/ueber-rsm-ebner-stolz/mediathek/
-   pattern: 6x www.ebnerstolz.de/de/themen/news/  e.g. https://www.ebnerstolz.de/de/themen/news/
-   link: https://jobs.ebnerstolz.de/de/jobs/336
-   link: https://jobs.ebnerstolz.de/de/jobs/338
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-consultant-manager-kryptografie-public-key-infrastruktur-pki-m-w-d-v37089.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/sap-consultant-m-w-d-alle-module-alle-erfahrungsstufen-v37058.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/oracle-netsuite-developer-technical-consultant-m-f-d-v37008.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-full-stack-python-developer-fokus-transaction-advisory-tech-m-w-d-v36779.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-manager-sap-consulting-schwerpunkt-fi-co-mit-r-3-und-s-4hana-m-w-d-v36613.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/team-lead-internal-tax-technology-m-w-d-v36341.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-consultant-tax-technology-fokus-ertragsteuern-tax-reporting-m-w-d-v34553.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-consultant-tax-technology-m-w-d-v539.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-manager-director-transaction-advisory-services-financial-due-diligence-m-w-d-v36909.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/manager-transaction-advisory-services-und-wirtschaftspruefung-audit-m-w-d-v36908.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/teamassistenz-bei-der-rsm-certification-gmbh-m-w-d-v36777.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/praktikant-risk-consulting-sox-m-w-d-v35284.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/consultant-risk-consulting-sox-m-w-d-v35280.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/lead-auditor-iso-iec-27001-8a-kritis-m-w-d-v34706.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/consultant-senior-consultant-it-pruefung-und-beratung-nachhaltigkeitsmanagement-m-w-d-v33523.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/wirtschaftspruefer-als-senior-manager-in-der-wirtschaftspruefung-m-w-d-v33024.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/senior-consultant-wirtschaftspruefung-audit-vollzeit-oder-teilzeit-m-w-d-v32659.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/manager-in-der-wirtschaftspruefung-audit-m-w-d-v32654.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/consultant-wirtschaftspruefung-audit-m-w-d-v34967.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/consultant-it-audit-it-pruefung-mit-schwerpunkt-financial-services-banken-finanzdienstleister-m-w-d-v21700.html
-   link: https://www.ebnerstolz.de/de/karriere/stellenangebote/
-## Bain  https://www.bain.com/careers/find-a-role/?searchValue=intern
-   final: https://www.bain.com/careers/find-a-role/?searchValue=intern  status: 200  title: Find a Role | Bain & Company  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.bain.com/careers/find-a-role/?searchValue=intern', 'server': 'cloudflare', 'len': 151703, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: ⚠ Job Scam Alert. Bain has become aware of scams involving false offers of Bain & Company employment. Read More Skip to Content Careers Work with Us Life at Bain Our People Impact Stories Hiring Process FIND JOBS Find a Role Filter by: Work Areas Teams Employment Type Locations Showing: 1 - 9 of 9 roles Associate Consultant Internship Management Consulting Temporary Full-Time Abu Dhabi Amsterdam A
-   folgt: https://www.bain.com/careers/
-   folgt: https://www.bain.com/careers/work-with-us/
-   folgt: https://www.bain.com/careers/find-a-role/
-   json: 9 Treffer in https://www.bain.com/en/api/jobsearch/keyword/get?start=0&results=10&filters=&searchValue=intern | keys=['Categories', 'EmployeeType', 'JobDescription', 'JobId', 'JobTitle', 'Link', 'Location'] | z.B. Associate Consultant Internship
-   pattern: 13x www.bain.com/careers/[^/]+/  e.g. https://www.bain.com/careers/find-a-role/?searchValue=intern#
-   pattern: 8x www.bain.com/careers/[^/]+/position/  e.g. https://www.bain.com/careers/find-a-role/position/?jobid=113329
-   pattern: 5x www.bain.com/careers/[^/]+/[^/]+/  e.g. https://www.bain.com/careers/work-with-us/find-your-place/
-   pattern: 4x www.bain.com/about/[^/]+/  e.g. https://www.bain.com/about/curated-for-you-landing/?
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=113329
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=110200
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=112969
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=112832
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=112968
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=112971
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=111951
-   link: https://www.bain.com/careers/find-a-role/position/?jobid=111744
-## Bain (verlinkt)  https://www.bain.com/careers/
-   final: https://www.bain.com/careers/  status: 200  title: Careers at Bain | Bain & Company  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.bain.com/careers/', 'server': 'cloudflare', 'len': 162708, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: ⚠ Job Scam Alert. Bain has become aware of scams involving false offers of Bain & Company employment. Read More Skip to Content Careers Work with Us Life at Bain Our People Impact Stories Hiring Process FIND JOBS BE MORE YOU AT BAIN Careers at Bain What are you striving towards? Whether you're shaping business strategy, building AI-powered solutions, driving sustainability, or something else entir
-   folgt: https://www.bain.com/careers/work-with-us/
-   folgt: https://www.bain.com/careers/find-a-role/
-   pattern: 12x www.bain.com/careers/  e.g. https://www.bain.com/careers/#
-   pattern: 6x www.bain.com/careers/[^/]+/[^/]+/[^/]+/  e.g. https://www.bain.com/careers/work-with-us/our-work-areas/analytics-data-research/
-   pattern: 5x www.bain.com/careers/[^/]+/[^/]+/  e.g. https://www.bain.com/careers/work-with-us/find-your-place/
-   pattern: 4x www.bain.com/about/[^/]+/  e.g. https://www.bain.com/about/curated-for-you-landing/?
-   pattern: 3x www.bain.com/careers/[^/]+/  e.g. https://www.bain.com/careers/work-with-us/
-## Bain (verlinkt)  https://www.bain.com/careers/work-with-us/
-   final: https://www.bain.com/careers/work-with-us/  status: 200  title: Work with Us | Bain & Company  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.bain.com/careers/work-with-us/', 'server': 'cloudflare', 'len': 167825, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: ⚠ Job Scam Alert. Bain has become aware of scams involving false offers of Bain & Company employment. Read More Skip to Content Careers Work with Us Life at Bain Our People Impact Stories Hiring Process FIND JOBS Work with Us A career here can take you anywhere. Bain is home to diverse teams with capabilities that range from consulting to recruiting to data science. Wherever you’re coming from, wh
-   folgt: https://www.bain.com/careers/
-   folgt: https://www.bain.com/careers/find-a-role/
-   json: 3 Treffer in https://www.bain.com/en/api/eventfeed/1870649/events?start=0&results=3&filters=&searchValue= | keys=['AvatureOffices', 'Name', 'StartDateTime', 'StartDateTimeString', 'audiences', 'avatureStartDate', 'description', 'endtime', 'eventNotAvailable', 'eventsubtype', 'id', 'location', 'offices', 'position'] | z.B. Amsterdam | The Bain Experience | March 2027
-   pattern: 14x www.bain.com/careers/[^/]+/  e.g. https://www.bain.com/careers/work-with-us/#
-   pattern: 6x www.bain.com/careers/[^/]+/[^/]+/  e.g. https://www.bain.com/careers/work-with-us/find-your-place/
-   pattern: 6x www.bain.com/careers/[^/]+/recruiting-events/[^/]+/  e.g. https://www.bain.com/careers/work-with-us/recruiting-events/view-event-description/?eventid=113270
-   pattern: 4x www.bain.com/about/[^/]+/  e.g. https://www.bain.com/about/curated-for-you-landing/?
-   link: https://www.bain.com/careers/work-with-us/recruiting-events/view-event-description/?eventid=113270
-   link: https://www.bain.com/careers/work-with-us/recruiting-events/view-event-description/?eventid=102770
-   link: https://www.bain.com/careers/work-with-us/recruiting-events/view-event-description/?eventid=106404
-## BearingPoint  https://www.bearingpoint.com/de-de/karriere/stellenangebote/
+   text: About Us Industries Services Store Insights & Events Careers Alumni Contact Toggle location Toggle search Close dropdown Search Careers Best Jobs. Best People. Careers Join us and you’ll be able to build a more varied and rewarding career - whether you are a new graduate or an experienced professional - in a supportive environment founded on our values of commitment, teamwork and excellence. No ot
+   folgt: https://www.bearingpoint.com/en/careers/open-roles/
+   antwort: FEHLER net::ERR_ABORTED https://www.bearingpoint.com/project/frontend/build/BPC-FR_Careers-Stage-Visuals.0cd700de.mp4
+   pattern: 42x www.bearingpoint.com/en/careers/  e.g. https://www.bearingpoint.com/en/careers/
+   pattern: 30x www.bearingpoint.com/en/industries/[^/]+/[^/]+/  e.g. https://www.bearingpoint.com/en/industries/banking-and-capital-markets/modern-banking-platforms/
+   pattern: 20x www.bearingpoint.com/en/industries/[^/]+/  e.g. https://www.bearingpoint.com/en/industries/banking-and-capital-markets/
+   pattern: 18x www.bearingpoint.com/en/services/[^/]+/[^/]+/  e.g. https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
+   pattern: 16x www.bearingpoint.com/en/services/spotlight/[^/]+/  e.g. https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
+## BearingPoint (verlinkt)  https://www.bearingpoint.com/de-at/karriere/stellenangebote/
+   final: https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT  status: 200  title: Stellenangebote | BearingPoint Österreich  error: None
+   ohne Browser: {'status': 200, 'final': 'https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT', 'server': 'Apache', 'len': 167675, 'block': 'captcha', 'jobhrefs': 24, 'beispiele': ['/de-at/karriere/stellenangebote/angebot/?id=T2421301', '/de-at/karriere/stellenangebote/angebot/?id=T2421324', '/de-at/karriere/stellenangebote/angebot/?id=T2421517']}
+   SPERRE: captcha
+   text: Über uns Dienstleistungen Branchen Store Insights & Events Karriere Alumni Kontakt Toggle location Suche Close dropdown Suche Stellenangebote Werde Teil unseres Teams Suche Filter zurücksetzen Belgien China Dänemark Deutschland Finnland Frankreich Indien Irland Italien Luxemburg Marokko Niederlande Norwegen Österreich Polen Portugal Rumänien Schweden Schweiz Singapur Tschechische Republik Türkei V
+   folgt: https://www.bearingpoint.com/de-at/karriere/
+   folgt: https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
+   folgt: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8900976
+   folgt: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7579404
+   pattern: 40x www.bearingpoint.com/de-at/karriere/stellenangebote/  e.g. https://www.bearingpoint.com/de-at/karriere/stellenangebote/
+   pattern: 24x www.bearingpoint.com/de-at/dienstleistungen/spotlight/[^/]+/  e.g. https://www.bearingpoint.com/de-at/dienstleistungen/spotlight/the-journey-towards-greater-business-agility-and-long-term-success/
+   pattern: 24x www.bearingpoint.com/de-at/branchen/[^/]+/[^/]+/  e.g. https://www.bearingpoint.com/de-at/branchen/banking-and-capital-markets/modern-banking-platforms/
+   pattern: 24x www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/  e.g. https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8900976
+   pattern: 20x www.bearingpoint.com/de-at/dienstleistungen/technology/[^/]+/  e.g. https://www.bearingpoint.com/de-at/dienstleistungen/technology/agile-transformation-at/
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8900976
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7579404
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T5289076
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8872585
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8800135
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8752808
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8690367
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8690225
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8672832
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8672622
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8667590
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8548843
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8544356
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T5101038
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T4430871
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3783818
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3374412
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3371225
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T2421517
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T2421301
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8511593
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7455297
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T4787981
+   link: https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T2421324
+## BearingPoint  https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=
    final: https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE  status: 200  title: Stellenangebote | BearingPoint Deutschland  error: None
    ohne Browser: {'status': 200, 'final': 'https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE', 'server': 'Apache', 'len': 218410, 'block': 'captcha', 'jobhrefs': 77, 'beispiele': ['/de-de/karriere/stellenangebote/angebot/?id=T4769357', '/de-de/karriere/stellenangebote/angebot/?id=T4769878', '/de-de/karriere/stellenangebote/angebot/?id=T4769939']}
    SPERRE: captcha
    text: Über uns Branchen Beratungsangebote Store Publikationen und Events Karriere Alumni Kontakt Toggle location Suche Close dropdown Suche Stellenangebote Werde Teil unseres Teams Suche BearingPoint sucht talentierte und ambitionierte Mitarbeitende mit Unternehmergeist und dem Willen, etwas zu bewegen. Dabei gilt: Ein Job. Viele Möglichkeiten. Innerhalb unserer Beratungsfelder bieten sich dir facettenr
    folgt: https://www.bearingpoint.com/de-de/karriere/
-   folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE#
-   folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6865165
-   folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6671705
-   pattern: 77x www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/  e.g. https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6865165
-   pattern: 39x www.bearingpoint.com/de-de/karriere/stellenangebote/  e.g. https://www.bearingpoint.com/de-de/karriere/stellenangebote/
-   pattern: 24x www.bearingpoint.com/de-de/branchen/[^/]+/[^/]+/  e.g. https://www.bearingpoint.com/de-de/branchen/banking-and-capital-markets/modern-banking-platforms/
-   pattern: 22x www.bearingpoint.com/de-de/beratungsangebote/hot-topics/[^/]+/  e.g. https://www.bearingpoint.com/de-de/beratungsangebote/hot-topics/der-weg-zu-mehr-agilitaet-und-langfristigem-erfolg/
-   pattern: 16x www.bearingpoint.com/de-de/branchen/[^/]+/  e.g. https://www.bearingpoint.com/de-de/branchen/banking-and-capital-markets/
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE#
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6865165
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6671705
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6664546
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6634757
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6441287
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6199294
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6127209
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6115196
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T5783065
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T5737510
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T5736722
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T5599017
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T5128857
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T5020872
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4985479
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4954235
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773781
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773765
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773707
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773665
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773642
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773581
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773553
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773465
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773430
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773404
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773397
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773386
-## BearingPoint (verlinkt)  https://www.bearingpoint.com/de-de/karriere/
-   final: https://www.bearingpoint.com/de-de/karriere/  status: 200  title: Karriere | BearingPoint Deutschland  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.bearingpoint.com/de-de/karriere/', 'server': 'Apache', 'len': 154914, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
-   SPERRE: captcha
-   text: Über uns Branchen Beratungsangebote Store Publikationen und Events Karriere Alumni Kontakt Toggle location Suche Close dropdown Suche Karriere Dare more. Thrive together. Beweg was im Team BearingPoint ist eine unabhängige Management‑ und Technologieberatung mit europäischen Wurzeln und globaler Reichweite. Wir begleiten Unternehmen bei ihrer Transformation, indem wir Expertise in Strategie, Gesch
-   folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/
-   antwort: FEHLER net::ERR_ABORTED https://scontent-lax3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNxXQnYhYchQcpq92JB9lkT_o3dVgDZJx0Z7YB6RCfhbFZ3oPkWlmCLbM5BMf8QS9IUzHzZwTSBaR1TrE0I
-   antwort: FEHLER net::ERR_ABORTED https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMKt5HdCcT9Or5KELnBRAfzoSvKHylo4zzSGn9yZluSwYBNdhkgZ0bn6tAZtF4X_2DtgQfXLEZ4OvRg9Ez
-   antwort: FEHLER net::ERR_ABORTED https://scontent-dfw5-1.cdninstagram.com/o1/v/t16/f2/m84/AQMKt5HdCcT9Or5KELnBRAfzoSvKHylo4zzSGn9yZluSwYBNdhkgZ0bn6tAZtF4X_2DtgQfXLEZ4OvRg9Ez
-   pattern: 42x www.bearingpoint.com/de-de/karriere/  e.g. https://www.bearingpoint.com/de-de/karriere/
-   pattern: 24x www.bearingpoint.com/de-de/branchen/[^/]+/[^/]+/  e.g. https://www.bearingpoint.com/de-de/branchen/banking-and-capital-markets/modern-banking-platforms/
-   pattern: 22x www.bearingpoint.com/de-de/beratungsangebote/hot-topics/[^/]+/  e.g. https://www.bearingpoint.com/de-de/beratungsangebote/hot-topics/der-weg-zu-mehr-agilitaet-und-langfristigem-erfolg/
-   pattern: 16x www.bearingpoint.com/de-de/branchen/[^/]+/  e.g. https://www.bearingpoint.com/de-de/branchen/banking-and-capital-markets/
-   pattern: 16x www.bearingpoint.com/de-de/branchen/insurance/[^/]+/  e.g. https://www.bearingpoint.com/de-de/branchen/insurance/die-macht-des-omnichannels/
-   link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/
-## BearingPoint (verlinkt)  https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE#
-   final: https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE#  status: 200  title: Stellenangebote | BearingPoint Deutschland  error: None
-   ohne Browser: {'status': 200, 'final': 'https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE', 'server': 'Apache', 'len': 218410, 'block': 'captcha', 'jobhrefs': 77, 'beispiele': ['/de-de/karriere/stellenangebote/angebot/?id=T4769357', '/de-de/karriere/stellenangebote/angebot/?id=T4769878', '/de-de/karriere/stellenangebote/angebot/?id=T4769939']}
-   SPERRE: captcha
-   text: Über uns Branchen Beratungsangebote Store Publikationen und Events Karriere Alumni Kontakt Toggle location Suche Close dropdown Suche Stellenangebote Werde Teil unseres Teams Suche BearingPoint sucht talentierte und ambitionierte Mitarbeitende mit Unternehmergeist und dem Willen, etwas zu bewegen. Dabei gilt: Ein Job. Viele Möglichkeiten. Innerhalb unserer Beratungsfelder bieten sich dir facettenr
-   folgt: https://www.bearingpoint.com/de-de/karriere/
    folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/
    folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE#
    folgt: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T6865165
@@ -717,41 +157,103 @@ Call log:
    link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773404
    link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773397
    link: https://www.bearingpoint.com/de-de/karriere/stellenangebote/angebot/?id=T4773386
-## Simon-Kucher  https://simon-kucher.csod.com/ux/ats/careersite/6/home?c=simon-kucher
-   final: https://simon-kucher.csod.com/ux/ats/careersite/6/home?c=simon-kucher  status: 200  title: Current Openings - simon-kucher  error: None
-   ohne Browser: {'status': 200, 'final': 'https://simon-kucher.csod.com/ux/ats/careersite/6/home?c=simon-kucher', 'server': '', 'len': 5534, 'block': '', 'jobhrefs': 0, 'beispiele': []}
-   text: Skip to Main Content Sign In Create Profile Search Filters Reset Country Germany (130) United States (63) Poland (19) Spain (8) Netherlands (8) Austria (5) Japan (4) Belgium (3) Canada (3) Switzerland (3) France (3) United Kingdom (3) Chile (1) Denmark (1) Italy (1) Türkiye (1) South Africa (1) State / Province MA (15) NY (14) IL (12) CA (9) GA (9) TX (4) Ontario (3) Johannesburg (1) City Cologne 
-   csod: ['api.csod.com', 'simon-kucher.csod.com']
-   json: 30 Treffer in https://simon-kucher.csod.com/services/x/core-customfields-service/v1/CustomFields?fieldIds=3&respectAvailablity=false&cultureId=1 | keys=['dataType', 'displayType', 'emailTag', 'entityTypeId', 'id', 'isUiReadOnly', 'itemTypeId', 'items', 'name', 'validationCriteria'] | z.B. Function
-   pattern: 25x simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/\d+  e.g. https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4579?c=simon-kucher
-   pattern: 6x void(0);  e.g. javascript:void(0);
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4579?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4578?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4577?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4574?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4573?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4569?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4572?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4571?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4570?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4568?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4530?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4565?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4564?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4563?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4562?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4561?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4517?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4567?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4566?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4560?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4559?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4548?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4558?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4556?c=simon-kucher
-   link: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/4555?c=simon-kucher
+## Kienbaum  https://www.kienbaum.com/de/karriere/
+   final: https://www.kienbaum.com/karriere/  status: 404  title: Seite nicht gefunden  error: None
+   ohne Browser: {'status': 404, 'final': 'https://www.kienbaum.com/karriere/', 'server': 'Apache/2.4.66 (Ubuntu)', 'len': 153126, 'block': 'captcha', 'jobhrefs': 0, 'beispiele': []}
+   SPERRE: captcha
+   text:  Branchen & Funktionen Leistungen 3 Tools Insights Über uns Stellenangebote Shop Fehler 404 Seite nicht auffindbar Die angeforderte Seite konnte nicht gefunden werden, wahrscheinlich wurde sie entfernt, da sie keine aktuellen Inhalte mehr enthielt. Vielleicht hilft Ihnen eine aktuelle Information aus unserem Kosmos weiter? Dann schauen Sie sich über die Navigation oder die Empfehlungen weiter unte
+   folgt: https://career.kienbaum.com/
+   antwort: 404 https://www.kienbaum.com/karriere/
+   antwort: FEHLER net::ERR_ABORTED https://media.kienbaum.com/wp-content/uploads/sites/13/2026/02/Equal-Pay-Webinare-Menu.jpg
+   pattern: 16x www.kienbaum.com/branchen/[^/]+/  e.g. https://www.kienbaum.com/branchen/digital-technology-ai/
+   pattern: 15x www.kienbaum.com/karriere/  e.g. https://www.kienbaum.com/karriere/#
+   pattern: 14x www.kienbaum.com/tools-plattformen/[^/]+/  e.g. https://www.kienbaum.com/tools-plattformen/digital-readiness-check/
+   pattern: 10x www.kienbaum.com/expertisen/[^/]+/  e.g. https://www.kienbaum.com/expertisen/executive-career-services/
+   pattern: 6x www.kienbaum.com/expertise/[^/]+/  e.g. https://www.kienbaum.com/expertise/oeffentliche-verwaltung-sozialversicherungen/
+   link: https://www.kienbaum.com/leistungen/compensation-performance-management/kriem-kienbaum-job-grading/
+   link: https://www.kienbaum.com/expertisen/stellenbewertung/?exp=oeffentliche-verwaltung-sozialversicherungen
+   link: https://www.kienbaum.com/branchen/board-positions/
+## Kienbaum (verlinkt)  https://career.kienbaum.com/
+   final: https://career.kienbaum.com/  status: 200  title: Jetzt Karriere machen - Mit Kienbaum den richtigen Job finden  error: None
+   ohne Browser: {'status': 200, 'final': 'https://career.kienbaum.com/', 'server': 'Apache/2.4.66 (Ubuntu)', 'len': 593442, 'block': '', 'jobhrefs': 0, 'beispiele': []}
+   text: Zur Navigation überspringen Zum Inhalt überspringen Zum Fußbereich überspringen Barrierefreiheits-Sidebar öffnen Vakanzen unserer Kunden FAQ Kienbaum Jobs English Mehr zu Kienbaum Jobs bei unseren Kund:innen Finden Sie spannende Karrierechancen bei unseren renommierten Kund:innen. Wir vermitteln Sie direkt in erstklassige Positionen, die zu Ihrem Profil passen. Jetzt externe Jobs entdecken Karrier
+   folgt: https://jobs.kienbaum.com/de_DE/jobportal
+   antwort: FEHLER net::ERR_ABORTED https://www.kienbaum.com/wp-content/uploads/sites/13/2026/06/kienbaum.work-cta-images.jpg
+   antwort: FEHLER net::ERR_ABORTED https://www.kienbaum.com/wp-content/uploads/sites/13/2026/06/kienbaum.work-cta-images-1.jpg
+   antwort: FEHLER net::ERR_ABORTED https://www.kienbaum.com/wp-content/uploads/sites/13/2026/06/kienbaum.work-cta-images-2.jpg
+   antwort: FEHLER net::ERR_ABORTED https://www.kienbaum.com/wp-content/uploads/sites/13/2026/05/Apprenticeship-Dual-Studies.png
+   antwort: FEHLER net::ERR_ABORTED https://media.kienbaum.com/wp-content/uploads/sites/13/2025/05/brandeins.png
+   pattern: 10x career.kienbaum.com/wissen/[^/]+/  e.g. https://career.kienbaum.com/wissen/selbstreflexion-methoden-fuer-fuehrungskraefte/
+   pattern: 6x jobs.kienbaum.com/de_DE/jobportal  e.g. https://jobs.kienbaum.com/de_DE/jobportal
+   pattern: 3x career.kienbaum.com/[^/]+/  e.g. https://career.kienbaum.com/vakanzen-unserer-kunden/
+   pattern: 3x career.kienbaum.com/en/assistance/  e.g. https://career.kienbaum.com/en/assistance/
+   pattern: 3x career.kienbaum.com/en/privacy-policy/  e.g. https://career.kienbaum.com/en/privacy-policy/
+   link: https://jobs.kienbaum.com/de_DE/jobportal
+   link: https://jobs.kienbaum.com/de_DE/jobportal/Login
+   link: https://jobs.kienbaum.com/de_DE/jobportal/RegistrationMethods
+   link: https://career.kienbaum.com/wissen/jobwechsel-als-karrierehebel/
+## Capgemini  https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=100
+   final: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=11&page=1  status: 200  title: Job search - Capgemini  error: None
+   ohne Browser: {'status': 200, 'final': 'https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=100', 'server': 'nginx', 'len': 204115, 'block': '', 'jobhrefs': 4, 'beispiele': ['/careers/join-capgemini/job-search/?search_term=intern&#038;size=100', 'https://www.capgemini.com/careers/join-capgemini/job-search/#size=15', 'https://www.capgemini.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.capgemini.com%2Fcareers%2Fjoin-capgemini%2Fjob-search%2F']}
+   text: Skip to content Contact us Investors Global | EN Insights Industries Services Careers News About us Search Dark and light mode toggle, currently light mode Currently in light mode Home Careers Why join Capgemini Life at Capgemini Meet our people Career paths Join us Join Capgemini Job search Recruitment process Interview tips Job search Job search Search jobs by location, profession or keywords Se
+   folgt: https://www.capgemini.com/careers/
+   folgt: https://www.capgemini.com/careers/join-capgemini
+   folgt: https://www.capgemini.com/careers/join-capgemini/job-search/#size=15
+   folgt: https://www.capgemini.com/careers/join-us/
+   json: 11 Treffer in https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=11 | keys=['_id', 'apply_job_url', 'aws_id', 'brand', 'contract_type', 'country_code', 'country_name', 'custom_criteria_value', 'deleted_at', 'department', 'description', 'description_stripped', 'education_level', 'experience_level'] | z.B. Ingeniero de Pruebas ATM
+   pattern: 12x www.capgemini.com/careers/join-capgemini/job-search/  e.g. https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=11&page=1#main-content
+   pattern: 11x www.capgemini.com/jobs/\d+-en_GB+sap_btp  e.g. https://www.capgemini.com/jobs/606151-en_GB+sap_btp
+   pattern: 9x www.capgemini.com/careers/[^/]+/  e.g. https://www.capgemini.com/careers/why-join-capgemini/
+   pattern: 8x www.capgemini.com/industries/[^/]+/  e.g. https://www.capgemini.com/industries/aerospace-and-defense/
+   pattern: 8x www.capgemini.com/careers/  e.g. https://www.capgemini.com/careers/
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=11&page=1#main-content
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/#size=15
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=11&page=1#
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=100
+   link: https://www.capgemini.com/jobs/606151-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/606152-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/609614-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/595272-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/594223-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/554947-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/567966-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/582955-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/579977-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/579978-en_GB+sap_btp
+   link: https://www.capgemini.com/jobs/579975-en_GB+sap_btp
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/?size=15
+## Capgemini (verlinkt)  https://www.capgemini.com/careers/
+   final: https://www.capgemini.com/careers/?page=1&size=11  status: 200  title: Capgemini Career Paths | Career Growth & Progression | Capgemini  error: None
+   ohne Browser: {'status': 200, 'final': 'https://www.capgemini.com/careers/', 'server': 'nginx', 'len': 248207, 'block': '', 'jobhrefs': 1, 'beispiele': ['https://www.capgemini.com/careers/join-capgemini/job-search/#size=15']}
+   text: Skip to content Contact us Investors Global | EN Insights Industries Services Careers News About us Search Dark and light mode toggle, currently light mode Currently in light mode Home Careers Why join Capgemini Life at Capgemini Meet our people Career paths Join us Join us Your next role. Make it real Explore all jobs Search Linkedin Facebook What’s next? Helping our clients grow while building a
+   folgt: https://www.capgemini.com/careers/join-capgemini
+   folgt: https://www.capgemini.com/careers/join-capgemini/job-search/#size=15
+   folgt: https://www.capgemini.com/careers/join-us/
+   folgt: https://www.capgemini.com/careers/join-us
+   json: 11 Treffer in https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=11 | keys=['_id', 'apply_job_url', 'aws_id', 'brand', 'contract_type', 'country_code', 'country_name', 'custom_criteria_value', 'deleted_at', 'department', 'description', 'description_stripped', 'education_level', 'experience_level'] | z.B. Ingeniero de Pruebas ATM
+   pattern: 17x www.capgemini.com/careers/  e.g. https://www.capgemini.com/careers/?page=1&size=11#main-content
+   pattern: 14x www.capgemini.com/careers/[^/]+/  e.g. https://www.capgemini.com/careers/why-join-capgemini/
+   pattern: 10x www.capgemini.com/careers/career-paths/[^/]+/  e.g. https://www.capgemini.com/careers/career-paths/students-and-graduates/
+   pattern: 8x www.capgemini.com/industries/[^/]+/  e.g. https://www.capgemini.com/industries/aerospace-and-defense/
+   pattern: 8x www.capgemini.com/about-us/[^/]+/  e.g. https://www.capgemini.com/about-us/who-we-are/
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/#size=15
+## Capgemini (verlinkt)  https://www.capgemini.com/careers/join-capgemini
+   final: https://www.capgemini.com/careers/join-capgemini/  status: 200  title: Join Capgemini - Capgemini  error: None
+   ohne Browser: {'status': 200, 'final': 'https://www.capgemini.com/careers/join-capgemini/', 'server': 'nginx', 'len': 231069, 'block': '', 'jobhrefs': 1, 'beispiele': ['https://www.capgemini.com/careers/join-capgemini/job-search/#size=15']}
+   text: Skip to content Contact us Investors Global | EN Insights Industries Services Careers News About us Search Dark and light mode toggle, currently light mode Currently in light mode Home Careers Why join Capgemini Life at Capgemini Meet our people Career paths Join us Join Capgemini Job search Recruitment process Interview tips Join us Join us Linkedin Facebook Looking for an exciting role and plent
+   folgt: https://www.capgemini.com/careers/
+   folgt: https://www.capgemini.com/careers/join-capgemini/job-search/#size=15
+   folgt: https://www.capgemini.com/careers/join-us/
+   folgt: https://www.capgemini.com/careers/join-capgemini/job-search/
+   pattern: 9x www.capgemini.com/careers/join-capgemini/  e.g. https://www.capgemini.com/careers/join-capgemini/#main-content
+   pattern: 9x www.capgemini.com/careers/[^/]+/  e.g. https://www.capgemini.com/careers/why-join-capgemini/
+   pattern: 8x www.capgemini.com/industries/[^/]+/  e.g. https://www.capgemini.com/industries/aerospace-and-defense/
+   pattern: 8x www.capgemini.com/careers/  e.g. https://www.capgemini.com/careers/
+   pattern: 8x www.capgemini.com/careers/career-paths/[^/]+/  e.g. https://www.capgemini.com/careers/career-paths/students-and-graduates/
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/#size=15
+   link: https://www.capgemini.com/careers/join-capgemini/job-search/
 ## _API  
    final: None  status: None  title: None  error: None
    ohne Browser: None
    text: 
-   api: ['workday mmc/wd1/MMC: 200 total=1156', 'workday kearney/wd504/External: 200 total=87', 'workday horvath/wd3/Horvath_Careers: 429 total=', 'slugs McKinsey [h1]: []', "slugs Oliver Wyman: ['lever:oliverwyman (1 Stellen)', 'greenhouse:oliver (43 Stellen)']", "slugs Arthur D. Little: ['ashby:arthur (1 Stellen)']", 'slugs LEK Board: []', "slugs MHP: ['greenhouse:mhp (4 Stellen)']", 'slugs zeb: []', 'slugs Wavestone: []', 'slugs d-fine: []', 'slugs Camelot: []', 'slugs Staufen [h1]: []', 'slugs 4flow: []', 'slugs Barkawi: []', 'slugs Alvarez Marsal [h1]: []', 'slugs Ebner Stolz: []', 'slugs Bain: []', "slugs BearingPoint: ['greenhouse:bearingpoint (14 Stellen)']", 'slugs Simon-Kucher: []', 'slugs mckinsey: []', 'slugs wavestone: []', 'slugs camelot: []', 'slugs 4flow: []', 'slugs barkawi: []', 'slugs staufen: []', 'slugs alvarezmarsal: []']
+   api: ['workday mmc/wd1/MMC: 200 total=1156', '   facet jobFamilyGroup: Consulting = 840296504fcf0181b2674312de4a0685 (264)', '   facet jobFamily: Strategy Consulting = 840296504fcf011aef506d0ade4a6e83 (74)', '   facet jobFamily: Technical Product Consulting = 840296504fcf01ebbd42810ade4a7c83 (45)', '   facet jobFamily: Risk Consulting = 840296504fcf018f9c555f0ade4a6483 (34)', '   facet jobFamily: Compensation Consulting = 840296504fcf016ba5cb320bde4af883 (22)', '   facet jobFamily: H&B Consulting = 840296504fcf016508e6800bde4a3284 (19)', '   facet jobFamily: Talent Strategy Consulting = 840296504fcf012b0ad37b0ade4a7883 (12)', '   facet jobFamily: Retirement Consulting (Non-Actuarial) = 840296504fcf01b71703ba0bde4a5e84 (11)', '   facet jobFamily: Investment Consulting = 840296504fcf0192d8c2b10bde4a5884 (9)', '   facet jobFamily: International Consulting = 840296504fcf01b5c9681f0bde4aec83 (8)', '   facet jobFamily: Executive Compensation Consulting = 840296504fcf0191c0a11c0bde4aea83 (7)', '   facet jobFamily: IT Implementation Consulting = 840296504fcf01afe492950bde4a4284 (7)', '   facet jobFamily: Consulting Client Services = 840296504fcf0130aaaa380bde4afc83 (7)', '   facet jobFamily: Economic Consulting = 840296504fcf01f96b224e0bde4a0c84 (6)', '   facet jobFamily: Retirement Consulting Actuaries = 840296504fcf0115038c5c0ade4a6283 (5)', 'workday horvath/wd3/Horvath_Careers: 429 total=', 'sr Wavestone1: 144 [\'Consultant·e AI Strategy & Solutions (H/F) | CDI ou Stage @ Puteaux / Wavestone\', "Stage de fin d\'études - Consultant·e Sustainability & transformation durable @ Paris / Wavestone", "Stage de fin d\'études - Consultant·e  Change Management  @ Paris / Wavestone"]', 'slugs McKinsey API: []', 'slugs ADL: []', 'slugs LEK Feed: []', "slugs MHP: ['greenhouse:mhp (4 Stellen)']", "slugs BearingPoint: ['greenhouse:bearingpoint (14 Stellen)']", 'slugs Kienbaum: []', 'slugs Capgemini: []', 'slugs kienbaum: []']
