@@ -1,9 +1,35 @@
 {
  "api": [],
- "http": [],
- "browser": {},
- "recheck": [
-  "unicef",
-  "wwf-deutschland"
- ]
+ "http": [
+  "https://api.lever.co/v0/postings/spotify?mode=json",
+  "https://workfor.international.greenpeace.org/api/offers/",
+  "https://talent.bayer.com/api/apply/v2/jobs?domain=bayer.com&start=0&num=10&query=intern",
+  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+ ],
+ "browser": {
+  "WD NVIDIA": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=intern",
+  "WD Shell": "https://shell.wd3.myworkdayjobs.com/ShellCareers?q=intern",
+  "Bayer talent": "https://talent.bayer.com/careers?query=intern",
+  "Spotify": "https://www.lifeatspotify.com/jobs",
+  "Coles": "https://colescareers.com.au/au/en/search-results?keywords=intern",
+  "Greenpeace Intl": "https://www.greenpeace.org/international/jobs/",
+  "IFAW": "https://recruiting.ultipro.com/INT1059IFFA/JobBoard/17b588a3-808b-4bc9-aea8-c3385a35ec51/",
+  "Vestas": "https://careers.vestas.com/search/?q=intern",
+  "Maersk": "https://www.maersk.com/careers/vacancies",
+  "LVMH": "https://www.lvmh.com/en/join-us/our-job-offers",
+  "BNP": "https://group.bnpparibas/en/careers/all-job-offers",
+  "Foodstuffs": "https://www.foodstuffs.co.nz/careers",
+  "ASB": "https://www.asb.co.nz/about-us/careers.html",
+  "IHG": "https://careers.ihg.com/en/jobs",
+  "FC Bayern": "https://fcbayern.com/de/club/jobs",
+  "WWF Intl": "https://wwf.panda.org/get_involved/jobs/",
+  "KAS": "https://www.kas.de/de/web/karriere/stellenangebote",
+  "Iberdrola": "https://www.iberdrola.com/talento/ofertas-empleo",
+  "Inditex": "https://www.inditexcareers.com/portal/en/jobs",
+  "Schneider": "https://www.se.com/ww/en/about-us/careers/job-search/",
+  "Cencosud": "https://www.cencosud.com/trabaja-con-nosotros",
+  "Natura": "https://www.naturaeco.com/careers/",
+  "Globant": "https://career.globant.com/"
+ },
+ "recheck": []
 }
