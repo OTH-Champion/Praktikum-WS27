@@ -239,6 +239,7 @@ def main() -> int:
             continue
         try:
             ats = comp.get("ats") or detect_ats(comp.get("url", "")) or "browser"
+            comp["_browser"] = browser  # Workday u. a.: Rückfall auf den Browser, wenn der Server-Abruf gesperrt ist
             if ats == "browser":
                 from .detail import fetch_detail
                 from .harvest import harvest
@@ -330,7 +331,7 @@ def main() -> int:
                 st["note"] = "Keine Stellen gefunden (Seite oder Schnittstelle evtl. geändert)"
         except Exception as e:  # noqa: BLE001
             st["ok"] = False
-            st["note"] = f"Fehler: {e.__class__.__name__}"
+            st["note"] = str(e) if e.__class__.__name__ == "WorkdayBlocked" else f"Fehler: {e.__class__.__name__}"
             print(f"  ! Fehler bei {name}: {e}")
             if args.debug:
                 dbg["error"] = traceback.format_exc()

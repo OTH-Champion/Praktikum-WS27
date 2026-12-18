@@ -110,13 +110,15 @@ class Http:
             time.sleep(self.pause - dt)
         self._last = time.time()
 
-    def request(self, method: str, url: str, tries: int = 3, **kw):
+    def request(self, method: str, url: str, tries: int = 3, fail_fast_429: bool = False, **kw):
         kw.setdefault("timeout", 40)
         err = None
         for i in range(tries):
             self._wait()
             try:
                 r = self.s.request(method, url, **kw)
+                if r.status_code == 429 and fail_fast_429:
+                    raise RuntimeError("HTTP 429")
                 if r.status_code in (429, 500, 502, 503, 504):
                     err = RuntimeError(f"HTTP {r.status_code}")
                     if r.status_code == 429:  # Drosselung: länger warten (Retry-After beachten, max. 60 s)
@@ -130,6 +132,8 @@ class Http:
                 r.raise_for_status()
                 return r
             except Exception as e:  # noqa: BLE001
+                if fail_fast_429 and str(e) == "HTTP 429":
+                    raise
                 err = e
                 resp = getattr(e, "response", None)
                 if resp is not None and 400 <= resp.status_code < 500:

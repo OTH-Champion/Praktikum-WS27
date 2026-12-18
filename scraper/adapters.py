@@ -35,8 +35,21 @@ def _search_terms(comp: dict, settings: dict) -> list[str]:
 
 
 # --------------------------------------------------------------------------- Workday
+class WorkdayBlocked(RuntimeError):
+    """Workday zeigt eine Sicherheitsprüfung (Bot-Schutz) statt der Stellenbörse."""
+
+
 class Workday:
-    """https://<tenant>.wd<N>.myworkdayjobs.com/<site>  (auch mit /de-DE/ o. Ä. davor)"""
+    """https://<tenant>.wd<N>.myworkdayjobs.com/<site>  (auch mit /de-DE/ o. Ä. davor)
+
+    Seit November 2026 lehnt Workday viele Abrufe vom GitHub-Server mit HTTP 429 ab. Dann wird die
+    Stellenbörse in einem echten Browser geöffnet und die Schnittstelle von dort aus abgefragt
+    (comp["_browser"] kommt aus run.py). Zeigt Workday eine Sicherheitsprüfung, wird nicht weiter
+    versucht; für diese Firmen braucht es eine andere Quelle (z. B. die eigene Karriereseite).
+    """
+
+    def __init__(self):
+        self._pages = {}  # base/site -> Browser-Seite (für die Detailabrufe derselben Firma)
 
     def _parts(self, comp):
         u = urlparse(comp["url"])
@@ -46,36 +59,99 @@ class Workday:
         base = f"{u.scheme}://{u.netloc}"
         return base, tenant, site
 
+    # ---- Abruf: zuerst direkt, bei Sperre über den Browser
+    def _browser_page(self, comp):
+        base, tenant, site = self._parts(comp)
+        key = f"{base}/{site}"
+        if key in self._pages:
+            return self._pages[key]
+        br = comp.get("_browser")
+        if br is None:
+            raise RuntimeError("HTTP 429 (kein Browser verfügbar)")
+        page = br.page()
+        page.goto(f"{base}/{site}", wait_until="domcontentloaded", timeout=60_000)
+        try:
+            page.wait_for_load_state("networkidle", timeout=15_000)
+        except Exception:  # noqa: BLE001
+            pass
+        page.wait_for_timeout(2000)
+        title = page.title() or ""
+        body = page.evaluate("document.body ? document.body.innerText.slice(0, 400) : ''") or ""
+        if re.search(r"Security Check|einen Moment|Just a moment|Attention Required", title + " " + body, re.I):
+            page.close()
+            raise WorkdayBlocked("Workday-Sicherheitsprüfung (Bot-Schutz), Stellenbörse nicht abrufbar")
+        self._pages[key] = page
+        return page
+
+    def _call(self, http, comp, url, body=None):
+        base, tenant, site = self._parts(comp)
+        key = f"{base}/{site}"
+        if key not in self._pages and not comp.get("_wd_browser"):
+            try:
+                if body is None:
+                    return http.json(url, tries=2, fail_fast_429=True)
+                return http.json(url, method="POST", json=body, tries=2, fail_fast_429=True,
+                                 headers={"Content-Type": "application/json", "Accept": "application/json"})
+            except Exception as e:  # noqa: BLE001
+                if not re.search(r"429|403", str(e)):
+                    raise
+                print(f"    [workday] Server-Abruf abgelehnt ({e}), weiter über den Browser")
+        page = self._browser_page(comp)
+        for attempt in range(3):
+            st, txt = page.evaluate("""async ([u, b]) => {
+                const o = {method: b ? 'POST' : 'GET', credentials: 'include',
+                           headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}};
+                if (b) o.body = JSON.stringify(b);
+                const r = await fetch(u, o); return [r.status, await r.text()];
+            }""", [url, body])
+            if st == 200:
+                return json.loads(txt)
+            if st == 429 and attempt < 2:
+                page.wait_for_timeout(8000 * (attempt + 1))
+                continue
+            if st in (429, 403):
+                raise WorkdayBlocked(f"Workday-Bot-Schutz (HTTP {st} auch im Browser)")
+            raise RuntimeError(f"HTTP {st}")
+        raise RuntimeError("HTTP 429")
+
     def list(self, http, comp, settings):
+        from .common import title_is_internship
         base, tenant, site = self._parts(comp)
         api = f"{base}/wday/cxs/{tenant}/{site}/jobs"
         out = []
         for term in _search_terms(comp, settings):
-            offset = 0
-            while offset < 2000:
+            offset, dry = 0, 0
+            while offset < comp.get("max_rows", 1000):
                 body = {"appliedFacets": comp.get("facets", {}), "limit": 20, "offset": offset, "searchText": term}
                 time.sleep(comp.get("pause", 1.0))  # Workday drosselt schnelle Abfolgen (HTTP 429)
-                data = http.json(api, method="POST", json=body, headers={"Content-Type": "application/json",
-                                                                         "Accept": "application/json"})
+                data = self._call(http, comp, api, body)
                 posts = data.get("jobPostings") or []
+                hits = 0
                 for p in posts:
                     if not p.get("externalPath"):
                         continue
+                    t = clean(p.get("title"))
+                    hits += bool(title_is_internship(t, settings))
                     out.append({
                         "url": f"{base}/{site}{p['externalPath']}",
-                        "title": clean(p.get("title")),
+                        "title": t,
                         "locations": [p.get("locationsText") or ""],
                         "posted": parse_date(p.get("postedOn")),
                         "ref": p["externalPath"],
                     })
                 if len(posts) < 20:
                     break
+                # Treffer sind nach Relevanz sortiert: nach 3 Seiten ohne Praktikum ist Schluss
+                dry = 0 if hits else dry + 1
+                if dry >= 3:
+                    break
                 offset += 20
         return _uniq(out)
 
     def detail(self, http, comp, job):
         base, tenant, site = self._parts(comp)
-        d = http.json(f"{base}/wday/cxs/{tenant}/{site}{job['ref']}").get("jobPostingInfo", {})
+        time.sleep(comp.get("pause", 0.5))
+        d = self._call(http, comp, f"{base}/wday/cxs/{tenant}/{site}{job['ref']}").get("jobPostingInfo", {})
         locs = [d.get("location") or ""] + list(d.get("additionalLocations") or [])
         country = (d.get("country") or {}).get("descriptor")
         return {
@@ -617,37 +693,72 @@ class Phenom:
         locale = (re.search(r'"locale"\s*:\s*"([a-z]{2}_[a-z]{2,})"', raw) or [None, f"{lang}_{country}"])[1]
         return base, country, lang, ref, locale, raw
 
+    @staticmethod
+    def _job(base, country, lang, j):
+        slug = re.sub(r"[^A-Za-z0-9]+", "-", j.get("title") or "job").strip("-")
+        locs = j.get("multi_location") or [j.get("location") or ", ".join(
+            x for x in (j.get("city"), j.get("state"), j.get("country")) if x)]
+        return {
+            "url": f"{base}/{country}/{lang}/job/{j.get('jobId') or j.get('jobSeqNo')}/{slug}",
+            "title": clean(j.get("title")),
+            "locations": [l for l in locs if l],
+            "posted": parse_date(j.get("postedDate") or j.get("dateCreated")),
+            "department": j.get("category") or "",
+        }
+
+    @staticmethod
+    def ddo(raw: str) -> dict:
+        """Phenom bettet die erste Trefferseite als phApp.ddo = {...} ins HTML ein."""
+        i = raw.find("phApp.ddo")
+        if i < 0:
+            return {}
+        j = raw.find("{", i)
+        try:
+            return json.JSONDecoder().raw_decode(raw[j:])[0]
+        except Exception:  # noqa: BLE001
+            return {}
+
+    def _list_html(self, http, comp, settings, base, country, lang):
+        """Rückfall: Suchergebnisseiten als HTML laden und die eingebetteten Daten lesen."""
+        out = []
+        for term in _search_terms(comp, settings):
+            for start in range(0, comp.get("max_rows", 600), 10):
+                q = urlencode({"keywords": term, "from": start, "s": 1})
+                raw = http.get(f"{comp['url'].split('?')[0]}?{q}", headers={"Accept": "text/html"}).text
+                d = self.ddo(raw)
+                rs = d.get("eagerLoadRefineSearch") or d.get("refineSearch") or {}
+                jobs = (rs.get("data") or {}).get("jobs") or []
+                out += [self._job(base, country, lang, j) for j in jobs]
+                if start == 0 and term == _search_terms(comp, settings)[0]:
+                    print(f"    [phenom] HTML-Daten: {len(jobs)} Stellen auf Seite 1 (von {rs.get('totalHits')})")
+                if len(jobs) < 10 or start + 10 >= (rs.get("totalHits") or 0):
+                    break
+        return _uniq(out)
+
     def list(self, http, comp, settings):
         base, country, lang, ref, locale, raw = self._cfg(http, comp)
         if not ref:
             print(f"    [phenom] keine refNum gefunden, Seite {len(raw)} Zeichen")
-            return []
+            return self._list_html(http, comp, settings, base, country, lang)
+        page_id = comp.get("page_id") or (re.search(r'"pageId"\s*:\s*"(page\d+[^"]*)"', raw) or [None, "page20"])[1]
         out = []
         for term in _search_terms(comp, settings):
             for start in range(0, comp.get("max_rows", 600), 50):
                 body = {"lang": locale, "deviceType": "desktop", "country": country, "pageName": "search-results",
                         "ddoKey": "refineSearch", "sortBy": "Most recent", "subsearch": "", "from": start, "jobs": True,
                         "counts": False, "all_fields": [], "size": 50, "clearAll": False, "jdsource": "facets",
-                        "isSliderEnable": False, "pageId": "page20", "siteType": "external", "keywords": term,
+                        "isSliderEnable": False, "pageId": page_id, "siteType": "external", "keywords": term,
                         "global": True, "selected_fields": {}, "locationData": {}, "refNum": ref}
                 data = http.json(f"{base}/widgets", method="POST", json=body,
                                  headers={"Content-Type": "application/json", "Referer": comp["url"]})
                 jobs = ((data.get("refineSearch") or {}).get("data") or {}).get("jobs") or []
-                for j in jobs:
-                    slug = re.sub(r"[^A-Za-z0-9]+", "-", j.get("title") or "job").strip("-")
-                    locs = j.get("multi_location") or [j.get("location") or ", ".join(
-                        x for x in (j.get("city"), j.get("country")) if x)]
-                    out.append({
-                        "url": f"{base}/{country}/{lang}/job/{j.get('jobId')}/{slug}",
-                        "title": clean(j.get("title")),
-                        "locations": [l for l in locs if l],
-                        "posted": parse_date(j.get("postedDate") or j.get("dateCreated")),
-                        "department": j.get("category") or "",
-                    })
+                out += [self._job(base, country, lang, j) for j in jobs]
                 if start == 0 and term == _search_terms(comp, settings)[0]:
-                    print(f"    [phenom] refNum {ref}, Seite 1: {len(jobs)} Stellen")
+                    print(f"    [phenom] refNum {ref}, {page_id}, Seite 1: {len(jobs)} Stellen")
                 if len(jobs) < 50:
                     break
+        if not out:  # Schnittstelle liefert nichts (z. B. Coles): eingebettete Daten der Suchseiten lesen
+            out = self._list_html(http, comp, settings, base, country, lang)
         return _uniq(out)
 
     def detail(self, http, comp, job):
@@ -786,6 +897,74 @@ class Radancy:
         return fetch_html_detail(http, job["url"])
 
 
+# --------------------------------------------------------------------------- UKG / UltiPro
+class UltiPro:
+    """Stellenbörsen von UKG Pro Recruiting (recruiting.ultipro.com/<KONTO>/JobBoard/<id>/).
+    Die Seite lädt die Stellen per POST …/JobBoardView/LoadSearchResults."""
+
+    @staticmethod
+    def _board(comp):
+        return comp["url"].split("?")[0].rstrip("/")
+
+    def list(self, http, comp, settings):
+        board = self._board(comp)
+        page = http.get(board + "/", headers={"Accept": "text/html"}).text  # Sitzungs-Cookies
+        tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', page)
+        hdr = {"Content-Type": "application/json; charset=utf-8", "X-Requested-With": "XMLHttpRequest",
+               "Referer": board + "/"}
+        if tok:
+            hdr["X-RequestVerificationToken"] = tok.group(1)
+        out, skip = [], 0
+        while skip < comp.get("max_rows", 500):
+            body = {"opportunitySearch": {"Top": 50, "Skip": skip, "QueryString": "",
+                                          "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}],
+                                          "Filters": [{"t": "TermsSearchFilterDto", "fieldName": n, "extra": None, "values": []}
+                                                      for n in (4, 5, 6)]},
+                    "matchCriteria": {"PreferredJobs": [], "Educations": [], "LicenseAndCertifications": [], "Skills": [],
+                                      "hasNoLicenses": False, "SkippedSkills": []}}
+            d = http.json(f"{board}/JobBoardView/LoadSearchResults", method="POST", json=body, headers=hdr)
+            opps = d.get("opportunities") or d.get("Opportunities") or []
+            for o in opps:
+                locs, hints = [], []
+                for l in o.get("Locations") or []:
+                    a = l.get("Address") or {}
+                    c = a.get("Country") or {}
+                    st = a.get("State") or {}
+                    txt = ", ".join(x for x in (a.get("City"), st.get("Name") if isinstance(st, dict) else st,
+                                                c.get("Name") if isinstance(c, dict) else c) if x)
+                    locs.append(txt or l.get("LocalizedDescription") or l.get("LocalizedName") or "")
+                    code = c.get("Code") if isinstance(c, dict) else None
+                    if code and len(code) == 2:
+                        hints.append(code.upper())
+                out.append({
+                    "url": f"{board}/OpportunityDetail?opportunityId={o.get('Id')}",
+                    "title": clean(o.get("Title")),
+                    "locations": [x for x in locs if x],
+                    "country_hints": sorted(set(hints)),
+                    "posted": parse_date(o.get("PostedDate") or ""),
+                    "department": o.get("JobCategoryName") or "",
+                    "modell": "Remote" if o.get("FullyRemote") else None,
+                    "ref": o.get("Id"),
+                })
+            if len(opps) < 50:
+                break
+            skip += 50
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        raw = http.get(job["url"], headers={"Accept": "text/html"}).text
+        m = re.search(r"CandidateOpportunityDetail\((\{.*?\})\)\s*[;,]", raw, re.S)
+        if m:
+            try:
+                d = json.loads(m.group(1))
+                text = "\n".join(html_to_text(d.get(k)) for k in ("Description", "BriefDescription") if d.get(k))
+                if len(text) > 200:
+                    return {"text": text[:12000]}
+            except ValueError:
+                pass
+        return fetch_html_detail(http, job["url"])
+
+
 # --------------------------------------------------------------------------- Detailseite per HTML (ohne Browser)
 def _jsonld(raw: str) -> dict:
     for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', raw, re.S | re.I):
@@ -842,7 +1021,7 @@ ADAPTERS = {
     "radancy": Radancy(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
-    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(),
+    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "ultipro": UltiPro(),
 }
 
 

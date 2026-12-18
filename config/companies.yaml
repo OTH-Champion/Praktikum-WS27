@@ -167,11 +167,11 @@
   next_click: 20
 
 - name: Bayer
-  # career.bayer.com blockiert Server-Abrufe als Bot; die Eightfold-Schnittstelle dahinter ist offen
-  ats: eightfold
-  url: https://talent.bayer.com/careers
-  domain: bayer.com
-  career_url: https://talent.bayer.com/careers
+  # talent.bayer.com (Eightfold) ist abgeschaltet und leitet auf jobs.bayer.com weiter; die Stellen kommen
+  # aus Workday (Rückfall über den Browser, falls der Server-Abruf gesperrt ist)
+  ats: workday
+  url: https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site
+  career_url: https://jobs.bayer.com/
 
 - name: BASF
   ats: successfactors
@@ -431,7 +431,8 @@
   career_url: https://careers.novonordisk.com/
 
 - name: Maersk
-  enabled: false   # läuft im Hintergrund über Workday (Stellen-IDs R…), Workday-Adresse noch nicht ermittelt
+  ats: workday   # maersk.com/careers/vacancies zeigt die Workday-Stellenbörse
+  url: https://maersk.wd3.myworkdayjobs.com/Maersk_Careers
   career_url: https://www.maersk.com/careers/vacancies
 
 - name: LEGO
@@ -583,6 +584,7 @@
 - name: Spotify
   ats: lever
   url: https://jobs.lever.co/spotify
+  may_be_empty: true   # Dez. 2026: lifeatspotify.com zeigt 0 offene Stellen, Lever-Schnittstelle ebenfalls leer
   career_url: https://www.lifeatspotify.com/jobs
 
 - name: Roche
@@ -820,6 +822,7 @@
   ngo: true   # gelockerter BWL-Filter
   ats: recruitee
   url: https://workfor.international.greenpeace.org
+  may_be_empty: true   # Dez. 2026: keine offenen Stellen auf der Karriereseite
   career_url: https://www.greenpeace.org/international/jobs/
 
 - name: Greenpeace UK  # Personio-Konto "greenpeace" listet Stellen in London, nicht Hamburg
@@ -882,10 +885,9 @@
 
 - name: IFAW
   ngo: true   # gelockerter BWL-Filter
-  ats: browser
+  ats: ultipro   # UKG-Stellenbörse, Stellen kommen per Schnittstelle (Links entstehen erst per Skript)
+  url: https://recruiting.ultipro.com/INT1059IFFA/JobBoard/17b588a3-808b-4bc9-aea8-c3385a35ec51/
   career_url: https://www.ifaw.org/careers
-  list_url: https://recruiting.ultipro.com/INT1059IFFA/JobBoard/17b588a3-808b-4bc9-aea8-c3385a35ec51/
-  job_link: OpportunityDetail\?opportunityId=[0-9a-f-]+
 
 - name: Welthungerhilfe
   ngo: true   # gelockerter BWL-Filter
@@ -1135,13 +1137,13 @@
   job_link: orsted\.com/en/careers/vacancies-list/\d{4}/\d{2}/\d+-[^/?#]+
 
 - name: Vestas
-  ats: browser   # Suchergebnisse werden erst im Browser aufgebaut
-  list_url: https://careers.vestas.com/search/?q=intern
-  job_link: /job/[^/]+/\d+/
-  extra_urls:
-    - https://careers.vestas.com/search/?q=student
-    - https://careers.vestas.com/search/?q=praktikant
-    - https://careers.vestas.com/search/?q=internship
+  # SuccessFactors (neues Layout): Stellen über die Such-Schnittstelle; der Suchbegriff filtert kaum,
+  # daher nur ein Begriff und alle Seiten
+  ats: successfactors
+  url: https://careers.vestas.com
+  locale: en_GB
+  suchbegriffe: [intern]
+  max_rows: 1200
   career_url: https://careers.vestas.com/
 
 - name: Equinor
