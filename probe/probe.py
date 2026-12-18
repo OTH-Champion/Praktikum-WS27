@@ -278,6 +278,16 @@ def extra_api():
         try:
             r = s.post(url, json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}, timeout=20)
             out.append(f"workday {line}: {r.status_code} total={r.json().get('total') if r.ok else ''}")
+            def _fac(fs, par=""):
+                for f in fs or []:
+                    fp = f.get("facetParameter") or par
+                    for v in f.get("values") or []:
+                        if v.get("values"):
+                            _fac([v], fp)
+                        elif re.search(r"oliver|wyman|consult", str(v.get("descriptor")), re.I):
+                            out.append(f"   facet {fp}: {v.get('descriptor')} = {v.get('id')} ({v.get('count')})")
+            if r.ok:
+                _fac(r.json().get("facets"))
         except Exception as e:
             out.append(f"workday {line}: ERR {e}")
     names = [l.split("|", 1)[0].strip() for l in (HERE / "firms.txt").read_text().splitlines() if "|" in l]
