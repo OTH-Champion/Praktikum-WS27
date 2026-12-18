@@ -24,6 +24,15 @@ DESC_FR = ("Nous recherchons un stagiaire pour notre équipe à Paris. Vous ête
 
 def fake_http():
     def json_(url, method="GET", **kw):
+        if "cg-jobstream-api" in url:
+            if "page=1&" not in url:
+                return {"count": 2, "data": []}
+            return {"count": 2, "data": [
+                {"_id": "1-en_GB_SAPBTP", "ref": "1-en_GB", "source": "SAP_BTP", "country_code": "de-de", "location": "Munich",
+                 "title": "Internship Strategy (Capgemini Invent)", "experience_level": "Students", "description": DESC_EN,
+                 "updated_at": "2026-12-01T10:00:00.000Z"},
+                {"_id": "2-en_GB_SAPBTP", "ref": "2-en_GB", "source": "SAP_BTP", "country_code": "es-mx", "location": "Aguascalientes",
+                 "title": "Ingeniero de Pruebas", "experience_level": "Experienced Professionals", "description": "x"}]}
         if "myworkdayjobs" in url and url.endswith("/jobs"):
             if kw["json"]["offset"] > 0 or kw["json"]["searchText"] != "intern":
                 return {"jobPostings": []}
@@ -133,6 +142,10 @@ def main() -> int:
     assert geo.resolve(fd[0]["locations"], None)[0], fd[0]["locations"]
     assert "internship" in adapters.ADAPTERS["feed"].detail(http, {}, fd[0])["text"]
     print("Feed-Test bestanden.")
+    cg = adapters.ADAPTERS["capgemini"].list(http, {"name": "CG"}, settings)
+    assert [j["url"] for j in cg] == ["https://www.capgemini.com/jobs/1-en_GB+sap_btp", "https://www.capgemini.com/jobs/2-en_GB+sap_btp"], cg
+    assert cg[0]["intern"] and cg[0]["country_hints"] == ["DE"] and geo.resolve(cg[0]["locations"], ["DE"])[0], cg[0]
+    print("Capgemini-Test bestanden.")
     # Telekom: Liste über die Schnittstelle (2 Seiten), Beschreibung aus den Next.js-Daten
     tk = adapters.ADAPTERS["telekom"].list(http, {"name": "DT", "url": "https://careers.telekom.com/de/jobs"}, settings)
     assert [j["url"] for j in tk] == [

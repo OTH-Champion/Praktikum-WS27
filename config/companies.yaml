@@ -1328,6 +1328,7 @@
   career_url: https://careers.bcg.com/
 
 - name: Bain & Company
+  enabled: false   # bain.com zeigt dem Abruf-Browser eine Cloudflare-Prüfung ("Performing security verification")
   ats: browser
   career_url: https://www.bain.com/careers/find-a-role/
   list_url: https://www.bain.com/careers/find-a-role/?searchValue=intern
@@ -1391,16 +1392,10 @@
   career_url: https://www.accenture.com/de-de/careers/jobsearch
 
 - name: Capgemini (inkl. Capgemini Invent)
-  ats: browser
+  ats: capgemini   # JSON-Schnittstelle der globalen Stellenbörse (Suchbegriffe in der Adresse wirken nicht)
   career_url: https://www.capgemini.com/careers/join-capgemini/job-search/
-  list_url: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern
-  job_link: capgemini\.com/jobs/[^/?#]+
-  pages:
-    template: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=11&page={page}
-    max_pages: 25
-  extra_urls:
-    - https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=praktikum
-    - https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=internship
+  unterfirmen:
+    Capgemini Invent: Capgemini Invent
 
 - name: MHP
   ats: browser   # gleiches Bewerbersystem wie jobs.porsche.com
@@ -1483,7 +1478,9 @@
 - name: Struktur Management Partner
   ats: browser
   career_url: https://www.struktur-management-partner.com/karriere/stellenangebote
-  list_url: https://www.struktur-management-partner.com/karriere/stellenangebote
+  list_url: https://www.struktur-management-partner.com/karriere/stellenangebote/studierende
+  extra_urls:
+    - https://www.struktur-management-partner.com/karriere/stellenangebote/absolventen
   job_link: struktur-management-partner\.com/karriere/stellenangebote/(?!berufserfahrene|absolventen|studierende|studenten)[^/?#]+$
 
 - name: Mücke, Roth & Company

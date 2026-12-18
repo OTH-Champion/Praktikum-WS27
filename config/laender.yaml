@@ -78,7 +78,7 @@ laender:
   IS: {name: Island, kontinent: Europa, vorlage: eu, namen: [Iceland, Island, Ísland, Islandia, ISL]}
   LI: {name: Liechtenstein, kontinent: Europa, vorlage: eu, namen: [Liechtenstein, LIE],
        visum_text: "Kein Visum nötig (EWR). Für Aufenthalte über drei Monate ist eine Kurzaufenthaltsbewilligung beim Ausländer- und Passamt nötig; Kontingente sind knapp, der Arbeitgeber hilft meist."}
-  NO: {name: Norwegen, kontinent: Europa, vorlage: eu, namen: [Norway, Norwegen, Norge, Noruega, NOR],
+  "NO": {name: Norwegen, kontinent: Europa, vorlage: eu, namen: [Norway, Norwegen, Norge, Noruega, NOR],
        visum_text: "Kein Visum nötig (EWR). Bei mehr als drei Monaten Registrierung bei der Polizei bzw. UDI. Krankenversicherung über die EHIC."}
   CH:
     name: Schweiz

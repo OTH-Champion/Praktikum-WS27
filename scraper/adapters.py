@@ -284,6 +284,52 @@ class Ashby:
         return out
 
 
+# --------------------------------------------------------------------------- Capgemini
+class Capgemini:
+    """Stellenbörse von Capgemini (inkl. Capgemini Invent): JSON-Schnittstelle hinter capgemini.com/careers.
+    Die Suchseite ignoriert Suchbegriffe in der Adresse, daher werden alle Stellen seitenweise gelesen
+    und erst danach über den Titel gefiltert. Optional: params (zusätzliche Abfrageparameter), max_pages.
+    """
+    API = "https://cg-jobstream-api.azurewebsites.net/api/job-search"
+
+    def list(self, http, comp, settings):
+        out, seen = [], set()
+        size = comp.get("page_size", 100)
+        for page in range(1, comp.get("max_pages", 80) + 1):
+            q = urlencode({"page": page, "size": size, **(comp.get("params") or {})})
+            data = http.json(f"{self.API}?{q}")
+            rows = data.get("data") or []
+            new = 0
+            for j in rows:
+                jid = j.get("_id") or j.get("id")
+                if not jid or jid in seen:
+                    continue
+                seen.add(jid)
+                new += 1
+                cc = (j.get("country_code") or "").split("-")[-1].upper()
+                ref, src = j.get("ref") or "", (j.get("source") or "").lower()
+                url = f"https://www.capgemini.com/jobs/{ref}+{src}" if ref and src else j.get("apply_job_url")
+                if not url:
+                    continue
+                lvl = f"{j.get('experience_level') or ''} {j.get('contract_type') or ''}".lower()
+                out.append({
+                    "url": url,
+                    "title": clean(j.get("title")),
+                    "locations": [", ".join(x for x in (j.get("location"), cc) if x)],
+                    "country_hints": [cc] if len(cc) == 2 else [],
+                    "posted": parse_date(j.get("updated_at") or j.get("indexed_at")),
+                    "department": clean(j.get("professional_communities") or j.get("sbu") or ""),
+                    "text": html_to_text(j.get("description")) or j.get("description_stripped") or "",
+                    "intern": "intern" in lvl or "student" in lvl,
+                    "brand": j.get("brand") or "",
+                })
+            if page == 1:
+                print(f"    [capgemini] {data.get('count')} Stellen insgesamt, Seite 1: {len(rows)}")
+            if not rows or not new:
+                break
+        return out
+
+
 # --------------------------------------------------------------------------- RSS-/Atom-Feed
 class Feed:
     """Stellen-Feed im RSS- oder Atom-Format (z. B. Oleeo/tal.net: …/jobboard/vacancy/3/feed).
@@ -1021,7 +1067,7 @@ ADAPTERS = {
     "radancy": Radancy(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
-    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "ultipro": UltiPro(),
+    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(),
 }
 
 
