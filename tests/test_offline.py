@@ -79,6 +79,14 @@ def fake_http():
         raise AssertionError(url)
 
     def get(url, **kw):
+        if url.endswith("/feed"):
+            xml = ('<?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom">'
+                   '<entry><title>Summer Intern - Munich</title><link href="https://lek.example/vacancy/1/"/>'
+                   '<updated>2026-12-01T10:00:00Z</updated><summary>Strategy internship in our Munich office</summary></entry>'
+                   '</feed>')
+            return SimpleNamespace(text=xml)
+        if "lek.example/vacancy/" in url:
+            raise ConnectionError("gesperrt")
         if "personio" in url:
             xml = (f"<workzag-jobs><position><id>9</id><office>Barcelona</office><name>Intern Sales (m/f/d)</name>"
                    f"<employmentType>intern</employmentType><createdAt>2026-10-05T10:00:00+00:00</createdAt>"
@@ -119,6 +127,12 @@ def main() -> int:
         {"name": "SF", "ats": "successfactors", "url": "https://jobs.acme.com"},
         {"name": "EF", "ats": "eightfold", "url": "https://jobs.e.com/careers", "domain": "e.com"},
     ]
+    # Feed (RSS/Atom): Liste aus dem Feed, Detailseite gesperrt -> Kurzbeschreibung
+    fd = adapters.ADAPTERS["feed"].list(http, {"name": "FD", "url": "https://lek.example/vacancy/3/feed"}, settings)
+    assert [(j["title"], j["url"]) for j in fd] == [("Summer Intern - Munich", "https://lek.example/vacancy/1/")], fd
+    assert geo.resolve(fd[0]["locations"], None)[0], fd[0]["locations"]
+    assert "internship" in adapters.ADAPTERS["feed"].detail(http, {}, fd[0])["text"]
+    print("Feed-Test bestanden.")
     # Telekom: Liste über die Schnittstelle (2 Seiten), Beschreibung aus den Next.js-Daten
     tk = adapters.ADAPTERS["telekom"].list(http, {"name": "DT", "url": "https://careers.telekom.com/de/jobs"}, settings)
     assert [j["url"] for j in tk] == [

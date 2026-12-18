@@ -208,6 +208,55 @@ class Ashby:
         return out
 
 
+# --------------------------------------------------------------------------- RSS-/Atom-Feed
+class Feed:
+    """Stellen-Feed im RSS- oder Atom-Format (z. B. Oleeo/tal.net: …/jobboard/vacancy/3/feed).
+    Konfiguration: url = Feed-Adresse (oder urls: mehrere Feeds). Der Ort wird aus Titel und
+    Kurzbeschreibung gelesen; die Detailseite liefert den Volltext, sonst die Kurzbeschreibung.
+    """
+
+    @staticmethod
+    def _tag(el, *names):
+        for child in el:
+            if child.tag.rsplit("}", 1)[-1] in names:
+                return child
+        return None
+
+    def list(self, http, comp, settings):
+        raw = http.get(comp["url"], headers={"Accept": "application/atom+xml, application/rss+xml, text/xml"}).text
+        root = ET.fromstring(raw.encode() if isinstance(raw, str) else raw)
+        out = []
+        for el in root.iter():
+            if el.tag.rsplit("}", 1)[-1] not in ("entry", "item"):
+                continue
+            t = self._tag(el, "title")
+            ln = self._tag(el, "link")
+            url = (ln.get("href") or (ln.text or "")).strip() if ln is not None else ""
+            if not url:
+                continue
+            summ = self._tag(el, "summary", "content", "description")
+            summary = html_to_text(summ.text or "") if summ is not None else ""
+            dt = self._tag(el, "published", "updated", "pubDate")
+            title = clean(t.text if t is not None else "")
+            out.append({
+                "url": urljoin(comp["url"], url),
+                "title": title,
+                "locations": [x for x in (title, summary[:300]) if x],
+                "posted": parse_date(dt.text) if dt is not None and dt.text else None,
+                "summary": summary,
+            })
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        try:
+            d = fetch_html_detail(http, job["url"])
+        except Exception:  # noqa: BLE001  (Detailseite gesperrt: Kurzbeschreibung reicht)
+            d = {}
+        if len(d.get("text") or "") < max(200, len(job.get("summary") or "")):
+            d["text"] = job.get("summary") or d.get("text", "")
+        return d
+
+
 # --------------------------------------------------------------------------- Personio
 class Personio:
     """<firma>.jobs.personio.de (oder .com)"""
@@ -793,7 +842,7 @@ ADAPTERS = {
     "radancy": Radancy(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
-    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(),
+    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(),
 }
 
 

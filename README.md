@@ -5,7 +5,7 @@ Praktika für BWLer weltweit, mit Visa- und Förder-Infos. Die Seite sammelt Pra
 ## So funktioniert es
 
 1. Der GitHub-Workflow (`.github/workflows/update.yml`) startet zweimal pro Woche und zusätzlich, sobald sich etwas in `config/` oder `scraper/` ändert.
-2. Für jede Firma aus `config/companies.yaml` wird die Stellenliste abgerufen. Bei bekannten Bewerbermanagement-Systemen (Workday, SuccessFactors, SmartRecruiters, Greenhouse, Lever, Ashby, Personio, Recruitee, Eightfold) läuft das über deren Schnittstelle: schnell und mit sauberen Orts- und Datumsangaben. Alle anderen Seiten öffnet ein echter Browser (`ats: browser`).
+2. Für jede Firma aus `config/companies.yaml` wird die Stellenliste abgerufen. Bei bekannten Bewerbermanagement-Systemen (Workday, SuccessFactors, SmartRecruiters, Greenhouse, Lever, Ashby, Personio, Recruitee, Eightfold, Phenom, RSS-/Atom-Feeds) läuft das über deren Schnittstelle: schnell und mit sauberen Orts- und Datumsangaben. Alle anderen Seiten öffnet ein echter Browser (`ats: browser`).
 3. Es bleiben nur Praktika übrig (Werkstudent, Trainee, Einstiegsstellen und Abschlussarbeiten fliegen raus).
 4. Ortsfilter: Länder und Städte aus `config/laender.yaml`. In Asien und Südamerika zählen nur die dort eingetragenen Städte.
 5. Sprachfilter: nur Anzeigen auf Deutsch, Englisch oder Spanisch (`config/settings.yaml`).

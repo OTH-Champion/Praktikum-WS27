@@ -23,6 +23,7 @@
 #   radancy         https://careers.firma.com/en/search-jobs
 #   pinpoint        https://careers.firma.com
 #   telekom         https://careers.telekom.com/de/jobs  (optional stufen: [studentisches Praktikum])
+#   feed            https://…/feed   RSS- oder Atom-Stellenfeed (z. B. Oleeo/tal.net), mehrere Feeds über urls
 #   browser         Karriereseite ohne passende Schnittstelle: echter Browser wie bei StudiJobs RGB,
 #                   braucht list_url und job_link (Regex für Links zu einzelnen Stellen)
 #                   optional slug_title: Regex mit (?P<title>…) und (?P<ort>…), liest Titel/Ort aus der Stellenadresse
@@ -52,6 +53,8 @@
 - name: Siemens
   ats: browser
   career_url: https://jobs.siemens.com/
+  unterfirmen:
+    Siemens Advanta: Siemens Advanta
   list_url: https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/?search=praktikum&jobRecordsPerPage=50
   job_link: /externaljobs/JobDetail/\d+
   pages:
@@ -110,6 +113,10 @@
   job_link: ac=jobad&id=\d+
   extra_urls:
     - https://jobs.porsche.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=internship
+  unterfirmen:   # Beratungstochter, Stellen stehen auf derselben Stellenbörse
+    Porsche Consulting: Porsche Consulting
+  unterfirmen_urls:
+    Porsche Consulting: https://www.porsche-consulting.com/de/de/karriere/students
 
 - name: adidas
   ats: successfactors
@@ -122,6 +129,8 @@
   ats: telekom
   url: https://careers.telekom.com/de/jobs
   career_url: https://careers.telekom.com/de/jobs
+  unterfirmen:
+    Detecon: Detecon
 
 - name: E.ON
   ats: browser   # Stellenbörse des E.ON-Konzerns, Bayernwerk-Stellen werden getrennt geführt
@@ -197,11 +206,15 @@
   ats: successfactors
   url: https://careers.ey.com/ey
   career_url: https://careers.ey.com/
+  unterfirmen:   # Strategieberatung von EY
+    EY-Parthenon: EY[- ]Parthenon
 
 - name: Deloitte
   ats: successfactors   # Stellen Deutschland; job.deloitte.com ist nur die JavaScript-Oberfläche davor
   url: https://jobs.deloitte.de
   career_url: https://job.deloitte.com/
+  unterfirmen:   # Strategieberatung von Deloitte
+    Monitor Deloitte: Monitor Deloitte
 
 - name: Knorr-Bremse
   ats: successfactors
@@ -1291,3 +1304,206 @@
   ats: workday
   url: https://rakuten.wd1.myworkdayjobs.com/RakutenMobile
   career_url: https://global.rakuten.com/corp/careers/
+
+# ============================================================ Ergänzt Dezember 2026: Unternehmensberatungen (Tier 1–4)
+# Einteilung nach der in der DACH-Beratungsszene üblichen Tier-Logik (Prestige/Strategieanteil), keine
+# offizielle Rangliste. Big Four stehen oben unter "Deutschland" (PwC, KPMG, EY inkl. EY-Parthenon,
+# Deloitte inkl. Monitor Deloitte); Porsche Consulting läuft über die Porsche-Stellenbörse, Siemens Advanta
+# über Siemens, Detecon über die Telekom (jeweils als Unterfirma).
+# enabled: false = Karriereseite sperrt automatische Abrufe; der Link steht trotzdem in der Firmenliste.
+
+# ---------- Tier 1 (MBB)
+- name: McKinsey
+  enabled: false   # mckinsey.com bricht Abrufe aus dem GitHub-Rechenzentrum ab (Timeout/HTTP2-Fehler)
+  ats: browser
+  career_url: https://www.mckinsey.com/careers/search-jobs?query=intern
+  list_url: https://www.mckinsey.com/careers/search-jobs?query=intern
+  job_link: /careers/search-jobs/jobs/[^/?#]+
+
+- name: Boston Consulting Group
+  ats: phenom
+  url: https://careers.bcg.com/global/en/search-results
+  career_url: https://careers.bcg.com/
+
+- name: Bain & Company
+  ats: browser
+  career_url: https://www.bain.com/careers/find-a-role/
+  list_url: https://www.bain.com/careers/find-a-role/?searchValue=intern
+  job_link: bain\.com/careers/find-a-role/position/\?jobid=\d+
+  extra_urls:
+    - https://www.bain.com/careers/find-a-role/?searchValue=internship
+    - https://www.bain.com/careers/find-a-role/?searchValue=praktikum
+
+# ---------- Tier 2
+- name: Roland Berger
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/RolandBerger
+  career_url: https://www.rolandberger.com/en/Join/All-Jobs/
+
+- name: Oliver Wyman
+  # Stellenbörse von Marsh McLennan; Filter Job-Familie "Strategy Consulting" = Oliver Wyman
+  ats: workday
+  url: https://mmc.wd1.myworkdayjobs.com/MMC
+  facets:
+    jobFamily: [840296504fcf011aef506d0ade4a6e83]
+  career_url: https://www.oliverwyman.com/en/careers/
+
+- name: Kearney
+  ats: workday
+  url: https://kearney.wd504.myworkdayjobs.com/External
+  career_url: https://www.kearney.com/careers
+
+- name: Strategy&
+  ats: phenom   # Strategy& Deutschland/Österreich/Schweiz
+  url: https://jobs.strategyand.pwc.de/de/en/search-results
+  career_url: https://jobs.strategyand.pwc.de/
+
+- name: Arthur D. Little
+  enabled: false   # iCIMS-Portal verlangt eine Sicherheitsprüfung ("confirm you are human")
+  ats: browser
+  career_url: https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern
+  list_url: https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1
+  job_link: careers-adlittle\.icims\.com/jobs/\d+/
+
+- name: L.E.K. Consulting
+  ats: feed   # Oleeo/tal.net: die Stellenbörse hat einen Atom-Feed je Bereich
+  urls:
+    - https://lek.tal.net/vx/mobile-0/appcentre-2/brand-2/candidate/jobboard/vacancy/3/feed
+    - https://lek.tal.net/vx/mobile-0/appcentre-2/brand-3/candidate/jobboard/vacancy/4/feed
+  career_url: https://www.lek.com/careers
+
+- name: Simon-Kucher
+  # Cornerstone (csod) wie Linde: Stellen kommen als JSON, Links baut job_url
+  ats: browser
+  career_url: https://simon-kucher.csod.com/ux/ats/careersite/6/home?c=simon-kucher
+  list_url: https://simon-kucher.csod.com/ux/ats/careersite/6/home?c=simon-kucher
+  job_link: simon-kucher\.csod\.com/ux/ats/careersite/6/home/requisition/\d+
+  job_url: https://simon-kucher.csod.com/ux/ats/careersite/6/home/requisition/{requisitionId}?c=simon-kucher
+  auto_next: 40
+
+# ---------- Tier 3
+- name: Accenture
+  ats: workday
+  url: https://accenture.wd103.myworkdayjobs.com/AccentureCareers
+  suchbegriffe: [internship, intern, praktikum, prácticas]   # sehr große Stellenbörse: weniger Suchläufe
+  career_url: https://www.accenture.com/de-de/careers/jobsearch
+
+- name: Capgemini (inkl. Capgemini Invent)
+  ats: browser
+  career_url: https://www.capgemini.com/careers/join-capgemini/job-search/
+  list_url: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern
+  job_link: capgemini\.com/jobs/[^/?#]+
+  pages:
+    template: https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=intern&size=11&page={page}
+    max_pages: 25
+  extra_urls:
+    - https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=praktikum
+    - https://www.capgemini.com/careers/join-capgemini/job-search/?search_term=internship
+
+- name: MHP
+  ats: browser   # gleiches Bewerbersystem wie jobs.porsche.com
+  career_url: https://www.mhp.com/de/karriere
+  list_url: https://jobs.mhp.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=praktikum
+  job_link: ac=jobad&id=\d+
+  extra_urls:
+    - https://jobs.mhp.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=internship
+    - https://jobs.mhp.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=intern
+
+- name: Horváth
+  ats: workday
+  url: https://horvath.wd3.myworkdayjobs.com/Horvath_Careers
+  career_url: https://www.horvath-partners.com/de/karriere/jobs/jobsuche
+
+- name: AlixPartners
+  ats: greenhouse
+  url: https://boards.greenhouse.io/alixpartners
+  career_url: https://www.alixpartners.com/careers/job-search/
+
+- name: Alvarez & Marsal
+  enabled: false   # Karriereseite sperrt automatische Abrufe (Access Denied)
+  ats: browser
+  career_url: https://www.alvarezandmarsal.com/careers
+  list_url: https://www.alvarezandmarsal.com/careers
+  job_link: /careers/[^/?#]+/\d+
+
+- name: BearingPoint
+  ats: browser   # Stellen je Land; nur Länder mit Anzeigen auf Deutsch/Englisch sinnvoll
+  career_url: https://www.bearingpoint.com/de-de/karriere/stellenangebote/
+  list_url: https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DE
+  job_link: bearingpoint\.com/[a-z]{2}-[a-z]{2}/[^?#]*angebot/\?id=T\d+
+  extra_urls:
+    - https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=CH
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=NL
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=BE
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=GB
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=IE
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=SE
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=NO
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=DK
+    - https://www.bearingpoint.com/de-de/karriere/stellenangebote/?country=FI
+
+- name: zeb
+  ats: browser
+  career_url: https://zeb-career.com/de/jobs
+  list_url: https://zeb-career.com/de/jobs?search=praktikum
+  job_link: zeb-career\.com/(de|en)/jobs/[^/?#]+/[^/?#]+
+  extra_urls:
+    - https://zeb-career.com/de/jobs?search=intern
+    - https://zeb-career.com/en/jobs?search=internship
+
+- name: Wavestone (ehem. Q_PERIOR)
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Wavestone1
+  career_url: https://www.wavestone.com/en/careers/our-offers/
+
+- name: d-fine
+  ats: browser   # d.vinci
+  career_url: https://www.d-fine.com/karriere/stellenportal/
+  list_url: https://jobs.d-fine.com/de/jobs
+  job_link: jobs\.d-fine\.com/(de|en)/jobs/\d+/
+  extra_urls:
+    - https://jobs.d-fine.com/en/jobs
+
+# ---------- Tier 4 (Boutiquen und Mittelstandsberatungen)
+- name: INVERTO
+  ats: browser   # BCG-Tochter (Einkauf/Supply Chain), d.vinci
+  career_url: https://inverto.com/en/careers/search-jobs/
+  list_url: https://inverto.com/en/careers/search-jobs/
+  job_link: inverto\.dvinci-hr\.com/(en|de)/p/homepage_(en|de)/jobs/\d+
+
+- name: Dr. Wieselhuber & Partner
+  ats: browser
+  career_url: https://www.wieselhuber.de/karriere/
+  list_url: https://www.wieselhuber.de/karriere/
+  job_link: wieselhuber\.de/karriere/stellenangebot/-/\d+/
+
+- name: Struktur Management Partner
+  ats: browser
+  career_url: https://www.struktur-management-partner.com/karriere/stellenangebote
+  list_url: https://www.struktur-management-partner.com/karriere/stellenangebote
+  job_link: struktur-management-partner\.com/karriere/stellenangebote/(?!berufserfahrene|absolventen|studierende|studenten)[^/?#]+$
+
+- name: Mücke, Roth & Company
+  ats: personio   # ehemals Mücke, Sturm & Company
+  url: https://muecke-roth-company.jobs.personio.de
+  career_url: https://www.muecke-roth.de/de/karriere
+
+- name: 4flow
+  ats: browser   # Supply-Chain-Beratung
+  career_url: https://careers.4flow.com/
+  list_url: https://careers.4flow.com/search
+  job_link: careers\.4flow\.com/jobs/[^/?#]+/[0-9a-f-]{36}
+
+- name: Ebner Stolz
+  ats: browser   # RSM Ebner Stolz: Wirtschaftsprüfung, Steuer- und Managementberatung
+  career_url: https://www.ebnerstolz.de/de/karriere/stellenangebote/
+  list_url: https://www.ebnerstolz.de/de/karriere/stellenangebote/
+  job_link: ebnerstolz\.de/de/karriere/stellenangebote/[^/?#]+-v\d+\.html
+
+- name: Staufen
+  enabled: false   # Karriereseite sperrt automatische Abrufe (HTTP 403)
+  ats: browser
+  career_url: https://www.staufen.ag/karriere/
+  list_url: https://www.staufen.ag/karriere/
+  job_link: staufen\.ag/karriere/[^?#]+/\d+
