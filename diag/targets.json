@@ -1,18 +1,10 @@
 {
  "api": [],
- "http": [
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/Bain_Careers/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/BainCareers/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/Careers/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/External_Careers/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/bain/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/Bain/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/Bain_External/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/natura/Natura_Careers/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/naturaco/External/approot"
- ],
- "browser": {},
- "recheck": [
-  "globant"
- ]
+ "http": [],
+ "browser": {
+  "Globant": "https://career.globant.com/",
+  "UBS": "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012#keyWordSearch=intern&locationSearch=",
+  "Kia hirehive": "https://kia-europe.hirehive.com/"
+ },
+ "recheck": []
 }
