@@ -84,6 +84,7 @@
 - name: Munich Re
   ats: radancy   # Stellenbörse der Munich-Re-Gruppe inkl. ERGO
   url: https://careers.munichre.com/de/jobsuche
+  html_search: true   # die Such-Schnittstelle ignoriert Suchbegriffe (liefert nur die 15 neuesten Stellen)
   career_url: https://careers.munichre.com/de/jobsuche
   unterfirmen:
     ERGO: \bERGO\b

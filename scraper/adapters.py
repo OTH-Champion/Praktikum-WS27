@@ -952,6 +952,31 @@ class Radancy:
                 continue
             if r.status_code == 200 and self.LINK.search(r.text.replace('\\"', '"').replace("\\/", "/")):
                 break
+        if comp.get("html_search"):  # Schnittstelle ignoriert Suchbegriffe: Suchseiten (?k=…&p=…) als HTML lesen
+            path = u.path.rstrip("/")
+            print(f"    [radancy] HTML-Suche {path}?k=…")
+            seen = set()
+            for term in _search_terms(comp, settings):
+                for page in range(1, comp.get("max_pages", 30) + 1):
+                    raw = http.get(f"{base}{path}?{urlencode({'k': term, 'p': page})}", headers={"Accept": "text/html"}).text
+                    new = 0
+                    for li in re.split(r"<li[\s>]", raw)[1:]:
+                        m = self.LINK.search(li)
+                        if not m or urljoin(base, m.group(1)) in seen:
+                            continue
+                        seen.add(urljoin(base, m.group(1)))
+                        new += 1
+                        title = re.search(r"<h[23][^>]*>(.*?)</h[23]>", m.group(2), re.S)
+                        loc, dt = self.LOC.search(li), self.DATE.search(li)
+                        out.append({
+                            "url": urljoin(base, m.group(1)),
+                            "title": clean(html_to_text(title.group(1) if title else m.group(2))),
+                            "locations": [clean(html_to_text(loc.group(1)))] if loc else [],
+                            "posted": parse_date(html_to_text(dt.group(1))) if dt else None,
+                        })
+                    if not new:
+                        break
+            return _uniq(out)
         print(f"    [radancy] Suchpfad {path}")
         seen = set()
         for ti, term in enumerate(_search_terms(comp, settings)):
