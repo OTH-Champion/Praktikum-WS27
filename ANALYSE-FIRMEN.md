@@ -1,5 +1,11 @@
 # Analyse: Firmen ohne Stellen (Stand 19.12.2026)
 
+**Ergebnis nach dem Volllauf am 19.12. früh:** 1.716 Praktika online (vorher 1.338). Alle aktiven Firmen
+werden technisch abgerufen; Fehler gab es nur noch bei 5 Firmen mit vorübergehenden Netzwerkproblemen
+(AXA, Booking.com, Reckitt, Panasonic, Horváth ohne offene Stellen). Für solche Fälle gibt es jetzt einen
+zweiten Versuch am Ende des Laufs. Die übrigen Firmen mit 0 Stellen liefern Stellen, aber derzeit kein
+passendes BWL-Praktikum im Suchgebiet (Abschnitt 5).
+
 Ausgangslage: Von 205 Firmen auf der Seite zeigten 127 keine einzige Stelle. Jede Firma wurde einzeln
 geprüft (Diagnose-Workflow im echten Browser vom GitHub-Server aus). Die Ursachen lassen sich in wenige
 Gruppen einteilen; je Gruppe gibt es eine Lösung im Scraper oder in `config/companies.yaml`.
@@ -18,7 +24,7 @@ Commonwealth Bank, Sony, UNHCR, WFP, Repsol, Santander, BBVA, Acciona, Equinor, 
 Rakuten, Sky, Bayer (neu über Workday), Maersk (neu), Iberdrola (neu, vorher deaktiviert), Accenture,
 Kearney, Oliver Wyman, Horváth. Roche und Philips laufen jetzt über ihre Phenom-Karriereseiten.
 
-Offen: Amadeus (wd502) – myworkdaysite liefert dort Serverfehler; Abruf klappt nur zeitweise direkt.
+Amadeus (wd502): myworkdaysite liefert dort Serverfehler, der direkte Abruf klappte im Volllauf (16 Praktika).
 
 ## 2. Adapter oder Adresse veraltet
 
@@ -63,6 +69,9 @@ Fußballclubs, viele NGOs, Adyen, Bolt, Canva, Xero, Nubank). Das ist kein Abruf
 - Neu erkannt: Zeiträume („von März bis August“, „01.03.–31.08.“), Start „03/2027“, Quartale,
   „flexibel“, weitere Arbeitsmodell-Formulierungen, Ort aus „Standort: …“ im Anzeigentext,
   Arbeitsmodell aus Workday (`remoteType`), Vollzeit/Teilzeit aus SmartRecruiters.
-- Mercedes-Benz: Beschreibungstext der Schnittstelle wird jetzt auch in anderer Form gelesen.
+- Mercedes-Benz: Die Such-Schnittstelle liefert keinen Beschreibungstext; Start und Vollzeit kommen jetzt
+  aus Zusatzfeldern bzw. der Detailseite. Eine Dauer steht in den Anzeigen meist nicht.
+- Anteil „k. A.“ (vorher → nachher): Ort 16 % → 12 %, Start 57 % → 50 %, Stunden 61 % → 45 %,
+  Arbeitsmodell 62 % → 57 %, Dauer 42 % → 41 %. Viele Anzeigen nennen diese Angaben schlicht nicht.
 - Korrekturen: Wochenangaben unter 4 Wochen sind keine Praktikumsdauer („1 Wochen“ bei SAP),
   Veröffentlichungsdatum in der Zukunft wird nicht angezeigt.
