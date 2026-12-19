@@ -848,8 +848,8 @@ class MercedesBenz:
 
     FIELDS = ["ID", "PositionID", "PositionTitle", "PositionURI", "PositionLocation.CityName",
               "PositionLocation.CountryCode", "PositionLocation.DisplayName", "ParentOrganizationName",
-              "PositionStartDate", "PositionFormattedDescription.Content", "JobCategory.Name", "CareerLevel.Name",
-              "PositionSchedule.Name", "PublicationStartDate"]
+              "PositionStartDate", "PositionFormattedDescription", "PositionFormattedDescription.Content",
+              "JobCategory.Name", "CareerLevel.Name", "PositionSchedule.Name", "PublicationStartDate", "UserArea"]
 
     def list(self, http, comp, settings):
         out, first, total = [], 1, None

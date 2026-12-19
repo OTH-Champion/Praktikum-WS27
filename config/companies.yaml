@@ -1437,6 +1437,7 @@
   ats: workday
   url: https://horvath.wd3.myworkdayjobs.com/Horvath_Careers
   career_url: https://www.horvath-partners.com/de/karriere/jobs/jobsuche
+  may_be_empty: true   # Dez. 2026: Workday-Stellenbörse zeigt 0 offene Stellen
 
 - name: AlixPartners
   ats: greenhouse

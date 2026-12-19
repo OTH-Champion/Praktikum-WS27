@@ -24,7 +24,7 @@ MAX_DETAILS_PER_COMPANY = 800
 STATE_VERSION = 1
 # Bei verbesserten Lese-Regeln erhöhen: gespeicherte Stellen mit vielen fehlenden Angaben werden dann
 # einmal neu gelesen (Detailseite + Bewertung). Eine Stelle wird dabei nie entfernt.
-EXTRACT_VERSION = 2
+EXTRACT_VERSION = 3
 LOC_LABEL = re.compile(r"(?:^|\n)\s*(?:standort|standorte|arbeitsort|einsatzort|dienstort|ort|location|locations|work location|"
                        r"job location|city|ubicaci[oó]n|localizaci[oó]n|lugar de trabajo|sede)\s*[:|]\s*([^\n]{2,80})", re.I)
 
