@@ -88,19 +88,36 @@ class Workday:
         self._pages[key] = page
         return page
 
+    @staticmethod
+    def _api_bases(base):
+        """Schnittstellen-Server in Reihenfolge: <tenant>.wdN.myworkdayjobs.com lehnt GitHub-Server meist ab
+        (HTTP 429 bzw. Sicherheitsprüfung), dieselbe Schnittstelle unter wdN.myworkdaysite.com antwortet normal."""
+        m = re.match(r"(https?://)[a-z0-9-]+\.(wd\d+)\.myworkdayjobs\.com$", base)
+        return ([f"{m.group(1)}{m.group(2)}.myworkdaysite.com"] if m else []) + [base]
+
     def _call(self, http, comp, url, body=None):
         base, tenant, site, prefix = self._parts(comp)
         key = f"{base}/{site}"
+        path = url[len(base):] if url.startswith(base) else urlparse(url).path
         if key not in self._pages and not comp.get("_wd_browser"):
-            try:
-                if body is None:
-                    return http.json(url, tries=2, fail_fast_429=True)
-                return http.json(url, method="POST", json=body, tries=2, fail_fast_429=True,
-                                 headers={"Content-Type": "application/json", "Accept": "application/json"})
-            except Exception as e:  # noqa: BLE001
-                if not re.search(r"429|403", str(e)):
-                    raise
-                print(f"    [workday] Server-Abruf abgelehnt ({e}), weiter über den Browser")
+            bases = [comp["_wd_api"]] if comp.get("_wd_api") else self._api_bases(base)
+            err = None
+            for b in bases:
+                try:
+                    if body is None:
+                        data = http.json(b + path, tries=2, fail_fast_429=True)
+                    else:
+                        data = http.json(b + path, method="POST", json=body, tries=2, fail_fast_429=True,
+                                         headers={"Content-Type": "application/json", "Accept": "application/json"})
+                    comp["_wd_api"] = b  # funktionierenden Server für die weiteren Abrufe merken
+                    return data
+                except Exception as e:  # noqa: BLE001
+                    err = e
+                    if comp.get("_wd_api"):
+                        break
+            if not re.search(r"429|403|50\d", str(err)):
+                raise err  # type: ignore[misc]
+            print(f"    [workday] Server-Abruf abgelehnt ({err}), weiter über den Browser")
         page = self._browser_page(comp)
         for attempt in range(3):
             st, txt = page.evaluate("""async ([u, b]) => {
@@ -108,7 +125,7 @@ class Workday:
                            headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}};
                 if (b) o.body = JSON.stringify(b);
                 const r = await fetch(u, o); return [r.status, await r.text()];
-            }""", [url, body])
+            }""", [base + path, body])
             if st == 200:
                 return json.loads(txt)
             if st == 429 and attempt < 2:

@@ -9,7 +9,8 @@
 # reicht die Adresse, alles Weitere passiert automatisch (genaue Daten, kein Browser nötig):
 #
 #   ats             url (Beispiel)
-#   workday         https://firma.wd3.myworkdayjobs.com/External
+#   workday         https://firma.wd3.myworkdayjobs.com/External   (Abruf automatisch über wd3.myworkdaysite.com,
+#                   weil myworkdayjobs.com GitHub-Server sperrt; auch .../recruiting/firma/External möglich)
 #   successfactors  https://jobs.firma.com            (Seiten mit /search/?q=... und /job/...)
 #   smartrecruiters https://jobs.smartrecruiters.com/FirmaId
 #   greenhouse      https://boards.greenhouse.io/firma
@@ -606,21 +607,20 @@
   career_url: https://www.shell.com/careers.html
 
 - name: Unilever
-  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
-  ats: radancy
-  url: https://careers.unilever.com/en/search-jobs
+  ats: workday
+  urls:
+    - https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals
+    - https://unilever.wd3.myworkdayjobs.com/Unilever_Early_Careers
   career_url: https://careers.unilever.com/
 
 - name: AstraZeneca
-  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
-  ats: radancy
-  url: https://careers.astrazeneca.com/search-jobs
+  ats: workday
+  url: https://astrazeneca.wd3.myworkdayjobs.com/Careers
   career_url: https://careers.astrazeneca.com/
 
 - name: Barclays
-  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
-  ats: radancy
-  url: https://search.jobs.barclays/search-jobs
+  ats: workday
+  url: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays
   career_url: https://search.jobs.barclays/
 
 - name: Sky
