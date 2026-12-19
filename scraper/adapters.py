@@ -52,16 +52,21 @@ class Workday:
         self._pages = {}  # base/site -> Browser-Seite (für die Detailabrufe derselben Firma)
 
     def _parts(self, comp):
+        """-> (base, tenant, site, prefix). prefix = Pfad der Stellenbörse für Links zu den Stellen.
+        Zwei Adressformen: <tenant>.wdN.myworkdayjobs.com/<site> und wdN.myworkdaysite.com/recruiting/<tenant>/<site>."""
         u = urlparse(comp["url"])
-        tenant = comp.get("tenant") or u.netloc.split(".")[0]
-        segs = [s for s in u.path.split("/") if s and not re.fullmatch(r"[a-z]{2}-[A-Z]{2}", s)]
-        site = comp.get("site") or segs[0]
+        segs = [s for s in u.path.split("/") if s and not re.fullmatch(r"[a-z]{2}(?:-[A-Z]{2})?", s)]
         base = f"{u.scheme}://{u.netloc}"
-        return base, tenant, site
+        if "myworkdaysite.com" in u.netloc and segs[:1] == ["recruiting"]:
+            tenant, site = comp.get("tenant") or segs[1], comp.get("site") or segs[2]
+            return base, tenant, site, f"/recruiting/{tenant}/{site}"
+        tenant = comp.get("tenant") or u.netloc.split(".")[0]
+        site = comp.get("site") or segs[0]
+        return base, tenant, site, f"/{site}"
 
     # ---- Abruf: zuerst direkt, bei Sperre über den Browser
     def _browser_page(self, comp):
-        base, tenant, site = self._parts(comp)
+        base, tenant, site, prefix = self._parts(comp)
         key = f"{base}/{site}"
         if key in self._pages:
             return self._pages[key]
@@ -69,7 +74,7 @@ class Workday:
         if br is None:
             raise RuntimeError("HTTP 429 (kein Browser verfügbar)")
         page = br.page()
-        page.goto(f"{base}/{site}", wait_until="domcontentloaded", timeout=60_000)
+        page.goto(f"{base}{prefix}", wait_until="domcontentloaded", timeout=60_000)
         try:
             page.wait_for_load_state("networkidle", timeout=15_000)
         except Exception:  # noqa: BLE001
@@ -84,7 +89,7 @@ class Workday:
         return page
 
     def _call(self, http, comp, url, body=None):
-        base, tenant, site = self._parts(comp)
+        base, tenant, site, prefix = self._parts(comp)
         key = f"{base}/{site}"
         if key not in self._pages and not comp.get("_wd_browser"):
             try:
@@ -116,7 +121,7 @@ class Workday:
 
     def list(self, http, comp, settings):
         from .common import title_is_internship
-        base, tenant, site = self._parts(comp)
+        base, tenant, site, prefix = self._parts(comp)
         api = f"{base}/wday/cxs/{tenant}/{site}/jobs"
         out = []
         for term in _search_terms(comp, settings):
@@ -133,7 +138,7 @@ class Workday:
                     t = clean(p.get("title"))
                     hits += bool(title_is_internship(t, settings))
                     out.append({
-                        "url": f"{base}/{site}{p['externalPath']}",
+                        "url": f"{base}{prefix}{p['externalPath']}",
                         "title": t,
                         "locations": [p.get("locationsText") or ""],
                         "posted": parse_date(p.get("postedOn")),
@@ -149,7 +154,7 @@ class Workday:
         return _uniq(out)
 
     def detail(self, http, comp, job):
-        base, tenant, site = self._parts(comp)
+        base, tenant, site, prefix = self._parts(comp)
         time.sleep(comp.get("pause", 0.5))
         d = self._call(http, comp, f"{base}/wday/cxs/{tenant}/{site}{job['ref']}").get("jobPostingInfo", {})
         locs = [d.get("location") or ""] + list(d.get("additionalLocations") or [])
@@ -835,18 +840,35 @@ class MercedesBenz:
                 j = it.get("MatchedObjectDescriptor") or {}
                 locs = [", ".join(x for x in (l.get("CityName"), l.get("CountryCode")) if x) for l in j.get("PositionLocation") or []]
                 desc = j.get("PositionFormattedDescription") or []
-                text = " ".join(html_to_text(d.get("Content")) for d in desc if isinstance(d, dict) and d.get("Content"))
+                if isinstance(desc, (dict, str)):
+                    desc = [desc]
+                text = "\n".join(html_to_text(d.get("Content") if isinstance(d, dict) else d) for d in desc
+                                  if (d.get("Content") if isinstance(d, dict) else d))
+                ua = j.get("UserArea") or {}
+                if isinstance(ua, dict):  # weitere Textblöcke (Aufgaben, Profil) je nach Ausgabe der Schnittstelle
+                    text += "\n" + "\n".join(html_to_text(v) for v in ua.values() if isinstance(v, str) and len(v) > 40)
+                sched = ", ".join(x.get("Name", "") for x in (j.get("PositionSchedule") or []) if isinstance(x, dict))
+                start = j.get("PositionStartDate") or ""
+                if start:
+                    text += f"\nStart: {start}"
                 out.append({
                     "url": j.get("PositionURI"), "title": clean(j.get("PositionTitle")),
                     "locations": [l for l in locs if l], "posted": parse_date(j.get("PublicationStartDate") or ""),
                     "department": ", ".join(c.get("Name", "") for c in j.get("JobCategory") or []),
-                    "text": text,
+                    "text": text.strip() if len(text.strip()) > 200 else "",
+                    "extra": sched,
                 })
             if not items:
                 break
             first += len(items)
-        print(f"    [mercedes] {total} Stellen insgesamt")
+        print(f"    [mercedes] {total} Stellen insgesamt, {sum(1 for o in out if o['text'])} mit Beschreibung")
         return _uniq(out)
+
+    def detail(self, http, comp, job):
+        d = fetch_html_detail(http, job["url"])
+        if job.get("extra"):
+            d["extra"] = job["extra"]
+        return d
 
 
 # --------------------------------------------------------------------------- Pinpoint

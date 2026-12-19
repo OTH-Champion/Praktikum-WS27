@@ -546,8 +546,9 @@
   career_url: https://careers.ing.com/
 
 - name: Philips
-  ats: workday
-  url: https://philips.wd3.myworkdayjobs.com/jobs-and-careers
+  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
+  ats: phenom
+  url: https://www.careers.philips.com/global/en/search-results
   career_url: https://www.careers.philips.com/
 
 - name: Heineken
@@ -588,8 +589,9 @@
   career_url: https://www.lifeatspotify.com/jobs
 
 - name: Roche
-  ats: workday
-  url: https://roche.wd3.myworkdayjobs.com/roche-ext
+  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
+  ats: phenom
+  url: https://careers.roche.com/global/en/search-results
   career_url: https://careers.roche.com/
 
 - name: UBS
@@ -604,20 +606,21 @@
   career_url: https://www.shell.com/careers.html
 
 - name: Unilever
-  ats: workday
-  urls:
-    - https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals
-    - https://unilever.wd3.myworkdayjobs.com/Unilever_Early_Careers
+  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
+  ats: radancy
+  url: https://careers.unilever.com/en/search-jobs
   career_url: https://careers.unilever.com/
 
 - name: AstraZeneca
-  ats: workday
-  url: https://astrazeneca.wd3.myworkdayjobs.com/Careers
+  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
+  ats: radancy
+  url: https://careers.astrazeneca.com/search-jobs
   career_url: https://careers.astrazeneca.com/
 
 - name: Barclays
-  ats: workday
-  url: https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays
+  # Workday-Stellenbörse zeigt GitHub-Servern eine Sicherheitsprüfung; die eigene Karriereseite liefert dieselben Stellen
+  ats: radancy
+  url: https://search.jobs.barclays/search-jobs
   career_url: https://search.jobs.barclays/
 
 - name: Sky
@@ -868,8 +871,8 @@
 
 - name: WFP (Welternährungsprogramm)
   ngo: true   # gelockerter BWL-Filter
-  ats: workday
-  url: https://wfp.wd3.myworkdayjobs.com/job_openings
+  ats: workday   # wfp.org verlinkt die Stellenbörse unter myworkdaysite.com (ohne Sicherheitsprüfung)
+  url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
   career_url: https://www.wfp.org/careers/job-openings
 
 - name: WWF Deutschland

@@ -22,6 +22,11 @@ from .geo import Geo
 
 MAX_DETAILS_PER_COMPANY = 800
 STATE_VERSION = 1
+# Bei verbesserten Lese-Regeln erhöhen: gespeicherte Stellen mit vielen fehlenden Angaben werden dann
+# einmal neu gelesen (Detailseite + Bewertung). Eine Stelle wird dabei nie entfernt.
+EXTRACT_VERSION = 2
+LOC_LABEL = re.compile(r"(?:^|\n)\s*(?:standort|standorte|arbeitsort|einsatzort|dienstort|ort|location|locations|work location|"
+                       r"job location|city|ubicaci[oó]n|localizaci[oó]n|lugar de trabajo|sede)\s*[:|]\s*([^\n]{2,80})", re.I)
 
 
 # --------------------------------------------------------------------------- Länderdaten
@@ -96,10 +101,17 @@ def evaluate(job: dict, comp: dict, geo: Geo, settings: dict) -> tuple[dict | No
     orte, status = geo.resolve(locs, hints)
     if not orte and status != "fremd" and comp.get("ort_aus_titel"):  # z. B. UNICEF: Ort steht nur im Titel
         orte, status = geo.resolve([job["title"]], None)
+    text = job.get("text") or ""
+    if not orte and status == "unbekannt" and text and not comp.get("nur_land"):
+        # Ort steht oft nur als Feld in der Anzeige ("Standort: Stuttgart", "Location: Madrid")
+        labels = [m.group(1) for m in LOC_LABEL.finditer(text[:6000])][:3]
+        if labels:
+            o2, s2 = geo.resolve(labels, hints)
+            if o2 or s2 == "fremd":
+                orte, status = o2, s2
     if not orte and status != "unbekannt":  # nur eindeutig fremde Orte schließen aus
         return None, f"Ort {status}: {'; '.join(job.get('locations') or [])[:80]}"
     # Ort nicht erkennbar: Stelle bleibt drin (orte = []), die Website zeigt "Ort unbekannt"
-    text = job.get("text") or ""
     ok, lang = textinfo.language_ok(f"{job['title']}\n{text}", settings["sprachen"])
     if not ok:
         return None, f"Sprache {lang}"
@@ -110,6 +122,8 @@ def evaluate(job: dict, comp: dict, geo: Geo, settings: dict) -> tuple[dict | No
     dauer, wochen = textinfo.extract_duration(full)
     stunden, h = textinfo.extract_hours(full)
     posted = job.get("posted")
+    if posted and posted > date.today().isoformat():  # Datum in der Zukunft ist meist die Bewerbungsfrist
+        posted = None
     start, start_monat = textinfo.extract_start(text, posted or date.today().isoformat())
     modell = job.get("modell") or textinfo.guess_modell(text)
     return {
@@ -162,6 +176,14 @@ def search_warnings(comp: dict, ats: str, zahlen: dict, hstats: dict | None) -> 
     if ats == "browser" and found in PAGE_SIZES and not paging:
         out.append(f"genau {found} Stellen und kein Praktikum, vermutlich nur die erste Seite gelesen")
     return out
+
+
+def needs_reread(j: dict) -> bool:
+    """Gespeicherte Stelle mit vielen fehlenden Angaben, die mit den aktuellen Regeln noch nicht gelesen wurde."""
+    if j.get("rv", 1) >= EXTRACT_VERSION:
+        return False
+    missing = sum(1 for k in ("arbeitsmodell", "start", "dauer", "stunden") if j.get(k) in (None, "", KA))
+    return missing >= 3 or not j.get("orte")
 
 
 def names_of(comp: dict) -> list[str]:
@@ -279,7 +301,7 @@ def main() -> int:
             n_detail, added = 0, 0
             for c in pre:
                 url = c["url"]
-                if url in state["jobs"] and not args.reclassify:
+                if url in state["jobs"] and not args.reclassify and not needs_reread(state["jobs"][url]):
                     state["jobs"][url]["last_seen"] = today
                     if ats == "browser":  # gespeicherte Titel nachträglich von Kartentext befreien
                         state["jobs"][url]["title"] = better_title(state["jobs"][url]["title"], c.get("title", ""), url)
@@ -289,8 +311,12 @@ def main() -> int:
                     state["rejected"][url] = today
                     continue
                 if n_detail >= MAX_DETAILS_PER_COMPANY:
-                    st["note"] = "Limit für Detailseiten erreicht"
-                    break
+                    if url in state["jobs"]:  # gespeicherte Stelle behalten, nur nicht neu lesen
+                        state["jobs"][url]["last_seen"] = today
+                        active_urls.add(url)
+                    else:
+                        st["note"] = "Limit für Detailseiten erreicht"
+                    continue
                 if not c.get("text"):
                     n_detail += 1
                     try:
@@ -303,6 +329,9 @@ def main() -> int:
                             d = {}
                     except Exception as e:  # noqa: BLE001
                         print(f"  ! Detailseite fehlgeschlagen: {url} ({e.__class__.__name__})")
+                        if url in state["jobs"]:  # gespeicherte Stelle bleibt
+                            state["jobs"][url].update(last_seen=today, rv=EXTRACT_VERSION)
+                            active_urls.add(url)
                         continue
                     c["text"] = d.get("text", "")
                     if d.get("locations"):  # Detailseite ist genauer als die Liste
@@ -311,6 +340,17 @@ def main() -> int:
                     c["posted"] = c.get("posted") or d.get("posted")
                     c["extra"] = d.get("extra", "")
                 entry, why = evaluate(c, comp, geo, settings)
+                old = state["jobs"].get(url)
+                if old and not args.reclassify:  # Neu-Lesen einer gespeicherten Stelle: nie entfernen, nur ergänzen
+                    old["rv"] = EXTRACT_VERSION
+                    old["last_seen"] = today
+                    active_urls.add(url)
+                    if entry:
+                        for k in ("orte", "arbeitsmodell", "start", "start_monat", "dauer", "dauer_wochen",
+                                  "stunden", "stunden_num", "posted"):
+                            if entry.get(k) not in (None, "", [], KA) and old.get(k) in (None, "", [], KA):
+                                old[k] = entry[k]
+                    continue
                 if args.debug:
                     dbg["decisions"].append({"url": url, "title": c["title"], "locations": c.get("locations"),
                                              "ergebnis": why, "text_start": (c.get("text") or "")[:600]})
@@ -321,6 +361,7 @@ def main() -> int:
                 old = state["jobs"].get(url, {})
                 entry["first_seen"] = old.get("first_seen", today)
                 entry["last_seen"] = today
+                entry["rv"] = EXTRACT_VERSION
                 state["jobs"][url] = entry
                 active_urls.add(url)
                 added += 1
@@ -330,6 +371,12 @@ def main() -> int:
                 st["ok"] = False
                 st["note"] = "Keine Stellen gefunden (Seite oder Schnittstelle evtl. geändert)"
         except Exception as e:  # noqa: BLE001
+            if e.__class__.__name__ == "WorkdayBlocked" and not comp.get("_retry"):
+                # Die Sicherheitsprüfung kommt nicht bei jedem Abruf: am Ende des Laufs noch einmal versuchen
+                comp["_retry"] = True
+                companies.append(comp)
+                print(f"  ! {e} – neuer Versuch am Ende des Laufs")
+                continue
             st["ok"] = False
             st["note"] = str(e) if e.__class__.__name__ == "WorkdayBlocked" else f"Fehler: {e.__class__.__name__}"
             print(f"  ! Fehler bei {name}: {e}")

@@ -107,7 +107,7 @@ def extract_duration(text: str) -> tuple[str, float | None]:
             if not a or (b is not None and not b):
                 continue
             unit_weeks = kind.startswith("w")
-            if unit_weeks and (a > 52 or (b and b > 52)):
+            if unit_weeks and (a > 52 or (b and b > 52) or (b or a) < 4):
                 continue
             if not unit_weeks and (a > 24 or (b and b > 24)):
                 continue
@@ -215,7 +215,13 @@ def extract_start(text: str, posted: str | None = None) -> tuple[str, str | None
     if m:
         mo = SEASON[m.group(1).lower()]
         return f"{m.group(1).capitalize()} {m.group(2)}", f"{m.group(2)}-{mo:02d}"
-    # 5) ab sofort
+    # 5) flexibler Beginn
+    if re.search(START_KW + r"\s*(?:date|datum|termin)?\s*[:\-]?\s*(?:is\s+)?(?:flexibel|flexible|nach absprache|nach vereinbarung|"
+                 r"negotiable|by arrangement|a convenir|a acordar|flexible start)", t, re.I) or \
+            re.search(r"(?:flexible[rn]? (?:start|einstieg|beginn|eintrittstermin|startdatum)|"
+                      r"start(?:termin|datum)? (?:ist )?flexibel|fecha de incorporaci[oó]n flexible)", t, re.I):
+        return "flexibel", None
+    # 6) ab sofort
     if re.search(r"ab sofort|asap|as soon as possible|immediately|immediate start|lo antes posible|"
                  r"incorporación inmediata|nächstmöglich|zum nächstmöglichen", t, re.I):
         return "ab sofort", f"{ref.year:04d}-{ref.month:02d}"
@@ -227,8 +233,12 @@ def guess_modell(text: str) -> str:
     t = (text or "").lower()
     if re.search(r"100\s?% remote|fully remote|vollständig remote|remote-first|100\s?% teletrabajo", t):
         return "Remote"
-    if re.search(r"\bhybrid|mobiles arbeiten|mobile work|teilweise remote|home ?office|work from home|teletrabajo", t):
+    if re.search(r"\bhybrid|mobile[sn]? arbeit|mobile work|teilweise remote|home ?office|work from home|teletrabajo|"
+                 r"remote[- ]work(?:ing)? (?:option|possible|days?)|remote-anteil|flexible[sn]? arbeiten|"
+                 r"flexible (?:working|work arrangements?)|work remotely (?:up to|for)|days? (?:per|a) week (?:from home|remote)|"
+                 r"remoto parcial|semipresencial|trabajo flexible", t):
         return "Hybrid"
-    if re.search(r"\bon-?site|vor ort|presencial|in-office", t):
+    if re.search(r"\bon-?site|vor ort|presencial|in-office|office-based|in (?:the|our) office (?:5|five) days|"
+                 r"100\s?% (?:on-?site|präsenz|presencial)|präsenzpflicht", t):
         return "Präsenz"
     return KA
