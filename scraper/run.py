@@ -379,7 +379,8 @@ def main() -> int:
                 continue
             st["ok"] = False
             st["note"] = str(e) if e.__class__.__name__ == "WorkdayBlocked" else f"Fehler: {e.__class__.__name__}"
-            print(f"  ! Fehler bei {name}: {e}")
+            tb = traceback.extract_tb(e.__traceback__)[-1]
+            print(f"  ! Fehler bei {name}: {e!r} ({tb.filename.rsplit('/', 1)[-1]}:{tb.lineno} {tb.line})")
             if args.debug:
                 dbg["error"] = traceback.format_exc()
         st["seconds"] = round(time.time() - t0)

@@ -120,12 +120,15 @@ class Workday:
             print(f"    [workday] Server-Abruf abgelehnt ({err}), weiter über den Browser")
         page = self._browser_page(comp)
         for attempt in range(3):
-            st, txt = page.evaluate("""async ([u, b]) => {
-                const o = {method: b ? 'POST' : 'GET', credentials: 'include',
-                           headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}};
-                if (b) o.body = JSON.stringify(b);
-                const r = await fetch(u, o); return [r.status, await r.text()];
-            }""", [base + path, body])
+            try:
+                st, txt = page.evaluate("""async ([u, b]) => {
+                    const o = {method: b ? 'POST' : 'GET', credentials: 'include',
+                               headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}};
+                    if (b) o.body = JSON.stringify(b);
+                    const r = await fetch(u, o); return [r.status, await r.text()];
+                }""", [base + path, body])
+            except Exception as e:  # noqa: BLE001  (z. B. "Failed to fetch": Seite wurde umgeleitet)
+                raise WorkdayBlocked(f"Workday-Abruf im Browser fehlgeschlagen ({str(e)[:80]})") from e
             if st == 200:
                 return json.loads(txt)
             if st == 429 and attempt < 2:

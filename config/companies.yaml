@@ -624,12 +624,10 @@
   career_url: https://search.jobs.barclays/
 
 - name: Sky
-  # careers.sky.com ignoriert Suchbegriffe und blättert nur per Skript (?page= wirkt nicht).
-  # Die Workday-Schnittstelle dahinter (sky.wd3.myworkdayjobs.com/sky_careers) antwortet Servern mit HTTP 429.
-  ats: browser
+  # careers.sky.com ignoriert Suchbegriffe; die Workday-Schnittstelle dahinter ist über myworkdaysite.com erreichbar
+  ats: workday
+  url: https://sky.wd3.myworkdayjobs.com/sky_careers
   career_url: https://careers.sky.com/
-  list_url: https://careers.sky.com/jobs
-  job_link: careers\.sky\.com/jobs/t-R\d+
 
 - name: DAZN
   ats: pinpoint

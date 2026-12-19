@@ -1,19 +1,25 @@
 {
  "api": [],
- "http": [],
+ "http": [
+  "https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Experienced_Careers/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Graduate_Careers/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ubs/External/approot",
+  "https://wd1.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/schneiderelectric/SE_Careers/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/iberdrola/Iberdrola/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/bnpparibas/BNPP/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/kia/Kia_Europe/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/inditex/Inditex/approot"
+ ],
  "browser": {
-  "Greenpeace UK": "https://www.greenpeace.org.uk/jobs/"
+  "Struktur MP": "https://www.struktur-management-partner.com/karriere/stellenangebote/studierende",
+  "Kia": "https://www.kia.com/eu/about-kia/career/job-opportunities/"
  },
  "recheck": [
-  "unilever",
-  "barclays",
-  "shell",
-  "samsung",
-  "lego",
-  "sony",
+  "boston-consulting-group",
   "amadeus",
-  "bayer",
-  "commonwealth-bank",
-  "bbva"
+  "sky"
  ]
 }
