@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T09:30+00:00",
+ "aktualisiert": "2026-12-19T20:32+00:00",
  "firmen": [
   {
    "name": "BMW",
@@ -23,7 +23,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 0
+   "stellen": 3
   },
   {
    "name": "Siemens Advanta",
@@ -335,7 +335,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 14
+   "stellen": 15
   },
   {
    "name": "thyssenkrupp",
@@ -380,8 +380,8 @@
   {
    "name": "NVIDIA",
    "career_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 3
   },
@@ -396,8 +396,8 @@
   {
    "name": "Samsung",
    "career_url": "https://www.samsung.com/de/about-us/careers/",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
@@ -504,8 +504,8 @@
   {
    "name": "Maersk",
    "career_url": "https://www.maersk.com/careers/vacancies",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
@@ -555,7 +555,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 8
+   "stellen": 3
   },
   {
    "name": "AXA",
@@ -563,7 +563,7 @@
    "ok": false,
    "note": "Fehler: TimeoutError",
    "aktiv": true,
-   "stellen": 15
+   "stellen": 0
   },
   {
    "name": "BNP Paribas",
@@ -576,8 +576,8 @@
   {
    "name": "Renault",
    "career_url": "https://www.renaultgroup.com/en/careers/",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 11
   },
@@ -730,40 +730,40 @@
   {
    "name": "Shell",
    "career_url": "https://www.shell.com/careers.html",
-   "ok": false,
-   "note": "Fehler: JSONDecodeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 2
   },
   {
    "name": "Unilever",
    "career_url": "https://careers.unilever.com/",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 3
   },
   {
    "name": "AstraZeneca",
    "career_url": "https://careers.astrazeneca.com/",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 1
   },
   {
    "name": "Barclays",
    "career_url": "https://search.jobs.barclays/",
-   "ok": false,
-   "note": "Fehler: JSONDecodeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 7
   },
   {
    "name": "Sky",
    "career_url": "https://careers.sky.com/",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
@@ -804,8 +804,8 @@
   {
    "name": "Commonwealth Bank",
    "career_url": "https://www.commbank.com.au/about-us/careers.html",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
@@ -919,7 +919,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 61
+   "stellen": 60
   },
   {
    "name": "Hilton",
@@ -1117,8 +1117,8 @@
   {
    "name": "WFP (Welternährungsprogramm)",
    "career_url": "https://www.wfp.org/careers/job-openings",
-   "ok": false,
-   "note": "Fehler: JSONDecodeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 3
   },
@@ -1224,7 +1224,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 2
+   "stellen": 3
   },
   {
    "name": "Brot für die Welt",
@@ -1325,8 +1325,8 @@
   {
    "name": "Iberdrola",
    "career_url": "https://www.iberdrola.com/trabaja-con-nosotros/empleo",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 1
   },
@@ -1341,8 +1341,8 @@
   {
    "name": "Repsol",
    "career_url": "https://www.repsol.com/en/careers/index.cshtml",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 2
   },
@@ -1373,16 +1373,16 @@
   {
    "name": "Santander",
    "career_url": "https://www.santander.com/en/careers",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
   {
    "name": "BBVA",
    "career_url": "https://careers.bbva.com/",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 1
   },
@@ -1413,8 +1413,8 @@
   {
    "name": "Acciona",
    "career_url": "https://www.acciona.com/our-purpose/work-with-us/job-offers",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 20
   },
@@ -1456,7 +1456,7 @@
    "ok": true,
    "note": "",
    "aktiv": true,
-   "stellen": 5
+   "stellen": 4
   },
   {
    "name": "Galp",
@@ -1485,8 +1485,8 @@
   {
    "name": "Equinor",
    "career_url": "https://www.equinor.com/careers/jobs",
-   "ok": false,
-   "note": "Fehler: JSONDecodeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
@@ -1549,8 +1549,8 @@
   {
    "name": "Airbus",
    "career_url": "https://www.airbus.com/en/careers",
-   "ok": false,
-   "note": "Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 47
   },
@@ -1709,8 +1709,8 @@
   {
    "name": "Telstra",
    "career_url": "https://www.telstra.com.au/careers",
-   "ok": false,
-   "note": "Fehler: JSONDecodeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
@@ -1749,8 +1749,8 @@
   {
    "name": "DBS",
    "career_url": "https://www.dbs.com/careers/default.page",
-   "ok": false,
-   "note": "Fehler: JSONDecodeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 2
   },
@@ -1893,8 +1893,8 @@
   {
    "name": "Horváth",
    "career_url": "https://www.horvath-partners.com/de/karriere/jobs/jobsuche",
-   "ok": false,
-   "note": "Fehler: JSONDecodeError",
+   "ok": true,
+   "note": "",
    "aktiv": true,
    "stellen": 0
   },
@@ -2533,23 +2533,6 @@
    "link": "https://jobs.schaeffler.com/job/Wroclaw-Accounts-Receivable-Intern-%28All-Genders%29-50-086/1467265933/"
   },
   {
-   "titel": "Communication & Engagement Internship",
-   "firma": "TotalEnergies",
-   "orte": [],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-19",
-   "datum_geschaetzt": true,
-   "erfasst": null,
-   "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Communication-Engagement-Internship/86618"
-  },
-  {
    "titel": "Digital, Data & Procurement Analyst Intern",
    "firma": "TotalEnergies",
    "orte": [],
@@ -2582,23 +2565,6 @@
    "datum_geschaetzt": true,
    "erfasst": null,
    "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Regulatory-Reporting-Analyst-Intern/88039"
-  },
-  {
-   "titel": "Trade Support Analyst Intern",
-   "firma": "TotalEnergies",
-   "orte": [],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "k. A.",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-19",
-   "datum_geschaetzt": true,
-   "erfasst": null,
-   "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Trade-Support-Analyst-Intern/87149"
   },
   {
    "titel": "Internship '27: - Customer Development - Category & Account Management",
@@ -2689,55 +2655,60 @@
    "link": "https://www.capgemini.com/jobs/617423-en_GB+sap_btp"
   },
   {
-   "titel": "TILT Engagement Coordinator Intern",
-   "firma": "TotalEnergies",
-   "orte": [],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "k. A.",
-   "start": "Q1 2027",
-   "start_monat": "2027-01",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-19",
-   "datum_geschaetzt": true,
-   "erfasst": "2026-12-19T08:53+00:00",
-   "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/TILT-Engagement-Coordinator-Intern/86010"
-  },
-  {
-   "titel": "Internship - Internal Control & Finance Audits",
-   "firma": "TotalEnergies",
-   "orte": [],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
+   "titel": "HR Internship - 12 Months",
+   "firma": "Siemens",
+   "orte": [
+    {
+     "stadt": "HR Internship",
+     "land": "GB"
+    }
+   ],
+   "fachbereich": "Personal (HR)",
+   "arbeitsmodell": "Hybrid",
    "start": "k. A.",
    "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
+   "dauer": "12 Monate",
+   "dauer_wochen": 52.1,
+   "stunden": "Vollzeit",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-19",
    "datum_geschaetzt": true,
-   "erfasst": "2026-12-19T08:53+00:00",
-   "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Internship-Internal-Control-Finance-Audits/85197"
+   "erfasst": "2026-12-19T19:27+00:00",
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/504448"
   },
   {
-   "titel": "Legal Intern",
-   "firma": "TotalEnergies",
+   "titel": "Fire Alarm Systems Technician Internship",
+   "firma": "Siemens",
    "orte": [],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "k. A.",
+   "fachbereich": "Einkauf & Supply Chain",
+   "arbeitsmodell": "Präsenz",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "10 Wochen",
+   "dauer_wochen": 10.0,
+   "stunden": "40 Std.",
+   "stunden_num": 40.0,
+   "veroeffentlicht": "2026-12-19",
+   "datum_geschaetzt": true,
+   "erfasst": "2026-12-19T19:28+00:00",
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/521894"
+  },
+  {
+   "titel": "Internship - Smart Factory Web Developer - Strategic Student Program",
+   "firma": "Siemens",
+   "orte": [],
+   "fachbereich": "Business Development & Strategie",
+   "arbeitsmodell": "Hybrid",
    "start": "k. A.",
    "start_monat": null,
    "dauer": "6 Monate",
    "dauer_wochen": 26.1,
-   "stunden": "k. A.",
+   "stunden": "Vollzeit",
    "stunden_num": null,
    "veroeffentlicht": "2026-12-19",
    "datum_geschaetzt": true,
-   "erfasst": "2026-12-19T08:53+00:00",
-   "link": "https://jobs.totalenergies.com/en_US/careers/JobDetail/Legal-Intern/85382"
+   "erfasst": "2026-12-19T19:28+00:00",
+   "link": "https://jobs.siemens.com/de_DE/externaljobs/JobDetail/528993"
   },
   {
    "titel": "Impulsa 2027 | Programa de Prácticas Naturgy",
@@ -2758,8 +2729,8 @@
    "stunden_num": null,
    "veroeffentlicht": "2026-12-19",
    "datum_geschaetzt": true,
-   "erfasst": "2026-12-19T09:13+00:00",
-   "link": "https://career5.successfactors.eu/career?career%5fns=job%5flisting&company=C0000880172P&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=13572&selected_lang=es_ES&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=pivtzRC8s4CJVBAbkRaYnYQ0ABXV0M9CT%2fKlw7NI914%3d"
+   "erfasst": "2026-12-19T20:10+00:00",
+   "link": "https://career5.successfactors.eu/career?career%5fns=job%5flisting&company=C0000880172P&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=13572&selected_lang=es_ES&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=BWqtaCoDx%2b%2fNUda2jotogDA5JA%2fhEwy6AJEb8uZ%2fyT0%3d"
   },
   {
    "titel": "Intern (d/f/m) - Aftermarket Procurement for Aerostructure",
@@ -6302,28 +6273,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://careers.allianz.com/global/en/job/112012/Recruiting-Intern-m-f-d"
-  },
-  {
-   "titel": "Internship Insurance - Multinational Client Service Specialist",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "IT",
-     "stadt": "Mailand"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-16",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/32352?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Internship Program Finance - AI & Accounts Receivable",
@@ -10416,8 +10365,8 @@
    "stunden_num": 39.0,
    "veroeffentlicht": "2026-12-11",
    "datum_geschaetzt": false,
-   "erfasst": "2026-12-19T09:10+00:00",
-   "link": "https://career012.successfactors.eu/career?career%5fns=job%5flisting&company=WelthungerP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=de%5fDE&career_job_req_id=14764&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=3LcNZhg6ToG2RQ8ySUuWV%2bjCHBKRK%2fJK3%2fbOVywKmXc%3d"
+   "erfasst": "2026-12-19T20:08+00:00",
+   "link": "https://career012.successfactors.eu/career?career%5fns=job%5flisting&company=WelthungerP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=de%5fDE&career_job_req_id=14764&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=D3CBxLwtzc%2f5UhxmzCbeycisbU%2b%2fLDDv7RjySFN7UKU%3d"
   },
   {
    "titel": "Products Working Internship",
@@ -11469,8 +11418,8 @@
    "stunden_num": 20.0,
    "veroeffentlicht": "2026-12-10",
    "datum_geschaetzt": false,
-   "erfasst": "2026-12-19T09:10+00:00",
-   "link": "https://career012.successfactors.eu/career?career%5fns=job%5flisting&company=WelthungerP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=de%5fDE&career_job_req_id=14843&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=3LcNZhg6ToG2RQ8ySUuWV%2bjCHBKRK%2fJK3%2fbOVywKmXc%3d"
+   "erfasst": "2026-12-19T20:08+00:00",
+   "link": "https://career012.successfactors.eu/career?career%5fns=job%5flisting&company=WelthungerP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=de%5fDE&career_job_req_id=14843&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=UTC&_s.crb=D3CBxLwtzc%2f5UhxmzCbeycisbU%2b%2fLDDv7RjySFN7UKU%3d"
   },
   {
    "titel": "INTERN – Platform Product Management, Dataset Sharing, 6 months",
@@ -12489,28 +12438,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://careers.allianz.com/global/en/job/111464/Internship-financial-performance-steering"
-  },
-  {
-   "titel": "Internship (6months) : Budget Management (Network Department)",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-08",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/31160?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "BCG X EMESA Recruiting Intern",
@@ -15688,28 +15615,6 @@
    "link": "https://careers.allianz.com/global/en/job/111199/Allianz-Summer-Intern-2027"
   },
   {
-   "titel": "Beca Técnica DT Norte",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "BILBAO"
-    }
-   ],
-   "fachbereich": "Vertrieb & Kundenmanagement",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Teilzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-03",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/31696?lang=es-es&previousLocale=en-US"
-  },
-  {
    "titel": "BCG Summer Internship 2027, Uzbekistan",
    "firma": "Boston Consulting Group",
    "orte": [],
@@ -16787,6 +16692,23 @@
    "link": "https://www.capgemini.com/jobs/609674-en_US+sap_btp"
   },
   {
+   "titel": "Internship - Finance Controlling",
+   "firma": "Hilti",
+   "orte": [],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "k. A.",
+   "start_monat": null,
+   "dauer": "k. A.",
+   "dauer_wochen": null,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-12-02",
+   "datum_geschaetzt": false,
+   "erfasst": "2026-12-19T19:38+00:00",
+   "link": "https://careers.hilti.group/de-de/jobs/12873-en/internship-finance-controlling"
+  },
+  {
    "titel": "#Discover I 2027-2028 Data Analytics for SA Internship",
    "firma": "Airbus",
    "orte": [
@@ -16939,28 +16861,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://careers.allianz.com/global/en/job/80803/Intern-m-f-d-in-Strategic-Project-Management-and-Business-Development"
-  },
-  {
-   "titel": "Internship - Life Risk Analyst",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-12-01",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/31588?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Consulting Internship, Europe Campus, Greater China",
@@ -19955,28 +19855,6 @@
    "link": "https://careers.allianz.com/global/en/job/110749/Intern-European-Private-Credit-f-m-d"
   },
   {
-   "titel": "Internship - Environmental and Social Impact - March 2027",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "Hybrid",
-   "start": "März 2027",
-   "start_monat": "2027-03",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-25",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/31171?lang=en-us&previousLocale=en-US"
-  },
-  {
    "titel": "Intern, Compliance",
    "firma": "ING",
    "orte": [
@@ -21815,28 +21693,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://careers.allianz.com/global/en/job/110508/INTERNSHIP-BUSINESS-ANALYST-INTERN-W-M"
-  },
-  {
-   "titel": "Internship - Internal Auditor - Feb 2027",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "Hybrid",
-   "start": "Februar 2027",
-   "start_monat": "2027-02",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-20",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/31035?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Consulting Intern, Italy",
@@ -23767,28 +23623,6 @@
    "link": "https://careers.ing.com/en/job/luxembourg/internship-hr-operations/3121/38478345920"
   },
   {
-   "titel": "Intern Finance - The St. Regis Jakarta",
-   "firma": "Marriott International",
-   "orte": [
-    {
-     "land": "ID",
-     "stadt": "Jakarta"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-19",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26151616"
-  },
-  {
    "titel": "🎓🔋⚡Programa Prácticas Alumni 2027",
    "firma": "Iberdrola",
    "orte": [
@@ -24468,28 +24302,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://www.careers.philips.com/global/en/job/595422/Internship-Consumer-Marketing-Shaving-category"
-  },
-  {
-   "titel": "HR & Communication Internship",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Madrid"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-18",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/30886?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Category Management Intern",
@@ -26822,6 +26634,28 @@
    "link": "https://jobs.volkswagen-group.com/Volkswagen/job/Wolfsburg-Praktikum-Sportkommunikation-%28wmd%29-38436/1456412733/"
   },
   {
+   "titel": "Praktikant (w/m/d) im Bereich Risikocontrolling",
+   "firma": "KfW (inkl. KfW Entwicklungsbank)",
+   "orte": [
+    {
+     "stadt": "Frankfurt am Main",
+     "land": "DE"
+    }
+   ],
+   "fachbereich": "Finanzen & Controlling",
+   "arbeitsmodell": "k. A.",
+   "start": "ab sofort",
+   "start_monat": "2026-11",
+   "dauer": "3–6 Monate",
+   "dauer_wochen": 26.1,
+   "stunden": "k. A.",
+   "stunden_num": null,
+   "veroeffentlicht": "2026-11-11",
+   "datum_geschaetzt": false,
+   "erfasst": "2026-12-19T20:09+00:00",
+   "link": "https://jobs.kfw.de/index.php?ac=jobad&id=8516"
+  },
+  {
    "titel": "Operations Data Analyst Intern (AI & Automation)",
    "firma": "Allianz",
    "orte": [
@@ -26842,50 +26676,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://careers.allianz.com/global/en/job/107845/Operations-Data-Analyst-Intern-AI-Automation"
-  },
-  {
-   "titel": "Client & Distribution Intern (Jan – Mar 2027)",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "SG",
-     "stadt": "Singapur"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "k. A.",
-   "start": "März 2027",
-   "start_monat": "2027-03",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/24695?lang=en-us&previousLocale=en-US"
-  },
-  {
-   "titel": "Internship - Sustainability Reporting & Projects - January 2027",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "Hybrid",
-   "start": "Januar 2027",
-   "start_monat": "2027-01",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-10",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/30487?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Intern",
@@ -27492,28 +27282,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://www.ferrerocareers.com/int/en/jobs/internship-finance-kinder-controlling-starting-march"
-  },
-  {
-   "titel": "Internship - Flood Nat Cat Analyst - March 2027",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Personal (HR)",
-   "arbeitsmodell": "Hybrid",
-   "start": "März 2027",
-   "start_monat": "2027-03",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-11-05",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/30274?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "INTERNSHIP - Legal",
@@ -29870,28 +29638,6 @@
    "link": "https://groupcareers.singtel.com/job/People-Operations-Intern-%28Jan-2027-intake%29-GeneralInternship-Sing/1365396266/"
   },
   {
-   "titel": "Internship - Health equity analyst and communication officer",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Marketing & Kommunikation",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-10-30",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/29969?lang=en-us&previousLocale=en-US"
-  },
-  {
    "titel": "Intern - FMI Digital Customer Success",
    "firma": "Roche",
    "orte": [
@@ -29934,28 +29680,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26142264"
-  },
-  {
-   "titel": "Digital Solutions Intern",
-   "firma": "EDP",
-   "orte": [
-    {
-     "land": "SG",
-     "stadt": "Singapur"
-    }
-   ],
-   "fachbereich": "Digitalisierung, Daten & KI",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "k. A.",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-10-30",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://jobs.edp.com/job/Singapore-Digital-Solutions-Intern/1420626233/"
   },
   {
    "titel": "Internal Communications & Digital Workplace Intern",
@@ -31957,28 +31681,6 @@
    "link": "https://www.ferrerocareers.com/int/en/jobs/praktikant-einkauf-wmd"
   },
   {
-   "titel": "Financial Controlling & Performance Management Internship",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Madrid"
-    }
-   ],
-   "fachbereich": "Finanzen & Controlling",
-   "arbeitsmodell": "Hybrid",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-10-14",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/24618?lang=en-us&previousLocale=en-US"
-  },
-  {
    "titel": "Real Estate Intern",
    "firma": "DHL",
    "orte": [
@@ -33202,28 +32904,6 @@
    "link": "https://www.careers.philips.com/global/en/job/592559/Services-Intern-with-Italian-all-genders"
   },
   {
-   "titel": "Internship - Corporate Law - July 2027",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "FR",
-     "stadt": "Paris"
-    }
-   ],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "Hybrid",
-   "start": "Juli 2027",
-   "start_monat": "2027-07",
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-09-25",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/27857?lang=en-us&previousLocale=en-US"
-  },
-  {
    "titel": "Intern, Talent Acquisition (Jan-June 2027)",
    "firma": "Marriott International",
    "orte": [
@@ -34213,28 +33893,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://www.capgemini.com/jobs/549838-en_US+sap_btp"
-  },
-  {
-   "titel": "Legal Internship",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "ES",
-     "stadt": "Madrid"
-    }
-   ],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "Hybrid",
-   "start": "ab sofort",
-   "start_monat": "2026-09",
-   "dauer": "6 Monate",
-   "dauer_wochen": 26.1,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-09-07",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/26996?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Internship - ERP Transformation Project",
@@ -36259,28 +35917,6 @@
    "datum_geschaetzt": false,
    "erfasst": null,
    "link": "https://jobs.smartrecruiters.com/Aumovio/744000136216179"
-  },
-  {
-   "titel": "Actuarial Intern",
-   "firma": "AXA",
-   "orte": [
-    {
-     "land": "HK",
-     "stadt": "Hongkong"
-    }
-   ],
-   "fachbereich": "Recht & Compliance",
-   "arbeitsmodell": "k. A.",
-   "start": "k. A.",
-   "start_monat": null,
-   "dauer": "k. A.",
-   "dauer_wochen": null,
-   "stunden": "Vollzeit",
-   "stunden_num": null,
-   "veroeffentlicht": "2026-07-06",
-   "datum_geschaetzt": false,
-   "erfasst": null,
-   "link": "https://careers.axa.com/careers-home/jobs/14862?lang=en-us&previousLocale=en-US"
   },
   {
    "titel": "Wirtschaftsprüfung, Health Care Praktikum Advisory Services Health Care / Wirtschaftsprüfung / Audit (m/w/d)",
