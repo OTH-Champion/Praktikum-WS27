@@ -1,8 +1,10 @@
 {
  "api": [],
  "http": [],
- "browser": {},
- "recheck": [
-  "munich-re"
- ]
+ "browser": {
+  "EON": "https://jobs.eon.com/de?search=praktikum",
+  "Enel": "https://jobs.enel.com/en_US/careers/SearchJobs/?search=intern",
+  "Enel2": "https://jobs.enel.com/es_ES/careers/SearchJobs/becario"
+ },
+ "recheck": []
 }
