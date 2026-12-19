@@ -5,14 +5,14 @@ Praktika für BWLer weltweit, mit Visa- und Förder-Infos. Die Seite sammelt Pra
 ## So funktioniert es
 
 1. Der GitHub-Workflow (`.github/workflows/update.yml`) startet zweimal pro Woche und zusätzlich, sobald sich etwas in `config/` oder `scraper/` ändert.
-2. Für jede Firma aus `config/companies.yaml` wird die Stellenliste abgerufen. Bei bekannten Bewerbermanagement-Systemen (Workday, SuccessFactors, SmartRecruiters, Greenhouse, Lever, Ashby, Personio, Recruitee, Eightfold, Phenom, RSS-/Atom-Feeds) läuft das über deren Schnittstelle: schnell und mit sauberen Orts- und Datumsangaben. Alle anderen Seiten öffnet ein echter Browser (`ats: browser`).
+2. Für jede Firma aus `config/companies.yaml` wird die Stellenliste abgerufen. Bei bekannten Bewerbermanagement-Systemen (Workday, SuccessFactors, SmartRecruiters, Greenhouse, Lever, Ashby, Personio, Recruitee, Eightfold, Phenom, RSS-/Atom-Feeds) läuft das über deren Schnittstelle: schnell und mit sauberen Orts- und Datumsangaben. Alle anderen Seiten öffnet ein echter Browser (`ats: browser`). Workday-Stellenbörsen werden über `wdN.myworkdaysite.com` abgefragt, weil `myworkdayjobs.com` Abrufe vom GitHub-Server seit November 2026 sperrt (HTTP 429 bzw. Sicherheitsprüfung).
 3. Es bleiben nur Praktika übrig (Werkstudent, Trainee, Einstiegsstellen und Abschlussarbeiten fliegen raus).
 4. Ortsfilter: Länder und Städte aus `config/laender.yaml`. In Asien und Südamerika zählen nur die dort eingetragenen Städte.
 5. Sprachfilter: nur Anzeigen auf Deutsch, Englisch oder Spanisch (`config/settings.yaml`).
 6. Stichwort-Regeln entscheiden über den BWL-Bezug und lesen Gesamtdauer, Wochenstunden, Start und Arbeitsmodell aus der Anzeige.
 7. Das Ergebnis landet in `docs/data/jobs.json`, die Länderinfos in `docs/data/laender.json`. Die Website in `docs/` zeigt beides an (GitHub Pages).
 
-Bereits bewertete Stellen werden nicht erneut bewertet. Stellen, die auf der Karriereseite verschwinden, verschwinden auch hier.
+Bereits bewertete Stellen werden nicht erneut bewertet. Ausnahme: Werden die Lese-Regeln verbessert (`EXTRACT_VERSION` in `scraper/run.py`), liest der nächste Lauf gespeicherte Stellen mit vielen fehlenden Angaben einmal neu und ergänzt nur die Lücken. Stellen, die auf der Karriereseite verschwinden, verschwinden auch hier.
 
 ## Einmalig einrichten
 
