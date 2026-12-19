@@ -1,12 +1,13 @@
 Firmen (1): Amadeus
 
 == Amadeus ==
-    [workday] Server-Abruf abgelehnt (HTTP 429), weiter über den Browser
-  ! Fehler bei Amadeus: Page.evaluate: TypeError: Failed to fetch
-    at https://cdnssl.clicktale.net/www06/ptc/7aa96ef5-fc05-46ca-96bc-8652493c7458.js:16:2357
-    at eval (eval at evaluate (:377:30), <anonymous>:5:33)
-    at UtilityScript.evaluate (<anonymous>:384:18)
-    at UtilityScript.<anonymous> (<anonymous>:1:47)
+    [workday] Server-Abruf abgelehnt (HTTP 500), weiter über den Browser
+  ! Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch
+    at eval (eval at evaluate (:377:30) – neuer Versuch am Ende des Laufs
 
-Fertig: 1440 Praktika online.
-  ERR Amadeus: {} 17s Fehler: Error
+== Amadeus ==
+  ! Fehler bei Amadeus: WorkdayBlocked('Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch\n    at eval (eval at evaluate (:377:30)') (adapters.py:131 raise WorkdayBlocked(f"Workday-Abruf im Browser fehlgeschlagen ({str(e)[:80]})") from e)
+
+Fertig: 1464 Praktika online.
+  ERR Amadeus: {} 1s Workday-Abruf im Browser fehlgeschlagen (Page.evaluate: TypeError: Failed to fetch
+    at eval (eval at evaluate (:377:30)

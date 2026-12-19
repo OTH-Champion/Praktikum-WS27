@@ -1,27 +1,114 @@
 
-######## Browser: Greenpeace UK  https://www.greenpeace.org.uk/jobs/
-  Ende-URL: https://www.greenpeace.org.uk/work-for-greenpeace/ | Titel: Jobs at Greenpeace - Greenpeace UK
-  Signaturen im HTML: ['Recruitee', 'recruitee']
-  Formular: {'action': 'https://www.greenpeace.org.uk/', 'method': 'get', 'inputs': ['s=']}
-  Links gesamt 134, jobähnlich 3:
-    https://www.greenpeace.org.uk/work-for-greenpeace/#vacancies | See current vacancies
-    https://www.greenpeace.org.uk/news/working-here-is-not-just-a-job-but-a-job-that-leads-to-shifts-in-consciousness-which-promotes-change/ | Paul
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Experienced_Careers/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Experienced_Careers/approot
+  {"errorCode":"HTTP_422","errorCaseId":"094CCBMXTO19NU","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
 
-‘Working here is not just a job, but a job that leads to shifts 
-    https://www.greenpeace.org.uk/work-for-greenpeace/#vacancies | See current vacancies
-  Seitentext: About Explore issues Take action Latest updates Support us Search Jobs at Greenpeace From campaigners to data analysts, scientists to finance officers, HR professionals to investigative journalists, there’s a job to suit everyone in the fight for environmental justice. See our current job vacancies and find out what it’s like to work for Greenpeace. See current vacancies Greenpeace is a movement of people who are passionate about defending the natural world from destruction. It is not only our committed volunteers and activists who help us achieve this vision, but also our team of dedicated staff. We promote equality, diversity and inclusion in our workplace and welcome job applications from all sections of society. If you are passionate about defending our natural world and creating positive change, then we want to hear from you. Current vacancies ORGANISATIONAL Executive Office Manager London Senior Direct Marketing Executive London What’s it like to work at Greenpeace? What we look for Passion and dedication Passion and dedication are crucial when fighting for our planet, so we look for people who will be passionate about our campaigns. Commitment to diversity and inclusion Greenpeace is an equal opportunities employer and we believe that a diverse and inclusive culture brings richness to an organisation. We look for people who support this value. Collaborative mindset People who think and work collaboratively. Greenpeace produces the best work when a diverse team of thinkers, planners and doers come together to expose abuses of power. Support for peaceful protest Using peaceful protest to demand change is central to Greenpeace’s campaign work. All our staff are trained in these principles, but joining a Greenpeace protest is always a personal choice. Learn more Employee benefits and wellbeing Diversity and inclusion Internships Face-to-face fundraising jobs Employee stories See what Greenpeace staff say about what it's like to work here Gurvinder ‘Being with like-minded people from all different backgrounds has been so inspiring.’ Leelou ‘I’ve learnt so much from working with people who are all incredibly kind, knowledgeable and willing to help’ Tom ‘Working for Greenpeace, you get to be a part of some really exciting experiences’ Neilza ‘Greenpeace is really needed and I’m proud my work is an integral part’ Sam ‘I am able to be myself at Greenpeace more so than any other place I’ve worked’ Paul ‘Working here is not jus
-  XHR/JSON-Antworten (14):
-    GET 200 https://dev.visualwebsiteoptimizer.com/j.php?a=1010659&u=https%3A%2F%2Fwww.greenpeace.org.uk%2Fwork-for-greenpeace%2F&vn=2.2&ph=1&st=1159.8999999999942&x=true [application/javascript; charse]
-    GET 200 https://career.recruitee.com/api/c/5910/widget/?widget=true [application/json; charset=utf-]
-      {"terms":[],"offers":[{"city":"London","sharing_image":null,"position":428,"min_hours_per_week":null,"close_at":null,"cover_image":null,"options_phone":"required","experience_code":"executive","max_hours_per_week":null,"max_hours":null,"sharing_description":"Executive Office Manager Salary: £56,988 
-    GET 200 https://cdn-cookieyes.com/client_data/94aefac85203fb536ab5310747bfcbc4/NArcHi_e.json [application/json]
-      [{"targetBanner":3792984,"condition":"all"}]
-    GET 200 https://cdn-cookieyes.com/client_data/94aefac85203fb536ab5310747bfcbc4/config/8UVAArvb.json [application/json]
-      {"reloadOnAccept":false,"dataShortCodes":[{"key":"cky_show_desc","content":{"button":"<button class=\"cky-show-desc-btn\" data-cky-tag=\"show-desc-button\" aria-expanded=\"false\" aria-label=\"[cky_showmore_text]\">[cky_showmore_text]</button>"},"uiTag":"show-desc-button","type":"data","customTag":"
-    GET 200 https://cdn-cookieyes.com/client_data/94aefac85203fb536ab5310747bfcbc4/translations/3ZFV2sI0.json [application/json]
-      {"cky_notice_title":"Permission to use cookies","cky_notice_description":"<p>We use cookies to learn how we can improve our website and provide you with a better experience. This includes <strong>making it easier to sign petitions </strong>and presenting you with <strong>more relevant donation oppor
-    GET 200 https://cdn-cookieyes.com/client_data/94aefac85203fb536ab5310747bfcbc4/audit-table/_JTPnyfY.json [application/json]
-      {"cookies":{"m":{"cookie_id":"m","duration":"1 year 1 month 4 days","description":"<p>Stripe sets this cookie for fraud prevention purposes. It identifies the device used to access the website, allowing the website to be formatted accordingly.</p>"},"__stripe_mid":{"cookie_id":"__stripe_mid","durati
-    POST 200 https://www.youtube-nocookie.com/youtubei/v1/log_event?alt=json [application/json; charset=UTF-] POST='{"context":{"client":{"hl":"de","gl":"US","clientName":56,"clientVersion":"2.20261218.00.00","configInfo":{"appInstallData":"CLeWl9kGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRCrkdQcEM_-0xwQjuTRHBCYjbgiELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBC44IATEMzfrgUQ39DTHBDevM4cELvb0xwQgc3OHBCZjbEFELXA0xwQvtfTHBDn3tMcEOXe0xw'
-      { "responseContext": {} } 
-    GET 200 https://directory.cookieyes.com/api/v1/ip [text/plain; charset=utf-8]
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Graduate_Careers/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Graduate_Careers/approot
+  {"errorCode":"HTTP_422","errorCaseId":"722613MXTO19T9","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/ubs/External/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/ubs/External/approot
+  {"errorCode":"HTTP_422","errorCaseId":"5C8220MXTO19YG","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd1.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd1.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot
+  {"errorCode":"HTTP_422","errorCaseId":"57DF47MXTO1A3F","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot
+  {"errorCode":"HTTP_422","errorCaseId":"14E178MXTO1A72","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd5.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd5.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot
+  {"errorCode":"HTTP_422","errorCaseId":"F91F0AMXTO1ADF","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/schneiderelectric/SE_Careers/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/schneiderelectric/SE_Careers/approot
+  {"errorCode":"HTTP_422","errorCaseId":"4EB106MXTO1AHE","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/iberdrola/Iberdrola/approot
+  200 application/json 7863 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/iberdrola/Iberdrola/approot
+  {"applyWithProfile":{"linkedIn":{"serviceAPIKey":"784574e48ci0dm","gadgetServerBaseURL":"https://applywithlinkedin.myworkdaygadgets.com","integrationContextId":"urn:li:organization:8597","requireCookieAcceptance":false}},"analytics":{},"brandingData":{"formFields":{"color":"#00A443","textColor":"#00A443"},"progressBar":{"color":"#00A443"},"button":{"primary":{"color":"#00A443","borderColor":"#00A443","textColor":"#FFFFFF","hover":{"color":"#00A443","borderColor":"#00A443","textColor":"#FFFFFF"}},"secondary":{"color":"#FFFFFF","borderColor":"#000000","textColor":"#000000","hover":{"color":"#00A443","borderColor":"#00A443","textColor":"#FFFFFF"}},"shape":"PILL"},"header":{"imageBanner":{"maintainAspectRatio":true,"image":{"id":"8df252f00d8a1000c0818cf6b9190006","altText":null}},"banner":{"color":"#FFFFFF","borderColor":"#00A443","textColor":"#00A443","image":{"id":"652963e949e51000c04952dcce090000","altText":null}}},"embedded":false},"chatbotConfiguration":{"paradoxWidgetToken":null},"configuredText":{"applyConfirmationMessage":"<p><b>Thank you for submitting your application!</b></p>","countryPhoneCodeCustomLabel":"Country Phone Code","countryCustomLabel":"Country"},"consentConfiguration":{"consentConfigurationVendor":{"id":"9de36ec94084100013e8560e84170000","descriptor":"Workday"},"oneTrustUrl":null},"facets":["ZCF_HCM_EEB_Subholding_Job_Posting_Anchor_Extended","jobFamilyGroup","locationCountry","locationRegionStateProvince","locations"],"featureFlags":{"skillsCloud":true,"i
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/bnpparibas/BNPP/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/bnpparibas/BNPP/approot
+  {"errorCode":"HTTP_422","errorCaseId":"A29278MXTO1AWT","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/kia/Kia_Europe/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/kia/Kia_Europe/approot
+  {"errorCode":"HTTP_422","errorCaseId":"4C32A4MXTO1B28","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/inditex/Inditex/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/inditex/Inditex/approot
+  {"errorCode":"HTTP_422","errorCaseId":"FF66C7MXTO1B7B","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## Browser: Struktur MP  https://www.struktur-management-partner.com/karriere/stellenangebote/studierende
+  Ende-URL: https://www.struktur-management-partner.com/karriere/stellenangebote/studierende | Titel: Unsere Stellenangebote - Studierende
+  Signaturen im HTML: []
+  Links gesamt 93, jobähnlich 19:
+    https://www.struktur-management-partner.com/karriere/wir-und-du | Karriere
+    https://www.struktur-management-partner.com/karriere/wir-und-du | 
+    https://www.struktur-management-partner.com/karriere/warum-wir-fuer-dich-die-richtigen-sind | 
+    https://www.struktur-management-partner.com/karriere/warum-genau-du-richtig-fuer-uns-bist | 
+    https://www.struktur-management-partner.com/karriere/wie-du-mit-uns-aufsteigst | 
+    https://www.struktur-management-partner.com/karriere/wie-du-bei-uns-einsteigst | 
+    https://www.struktur-management-partner.com/karriere/so-steigst-du-aus | 
+    https://www.struktur-management-partner.com/karriere/veranstaltungen | 
+    https://www.struktur-management-partner.com/karriere/stellenangebote | 
+    https://www.struktur-management-partner.com/karriere/stellenangebote/studierende | DE
+    https://www.struktur-management-partner.com/karriere/stellenangebote/praktikant-strategy-digital | Zur Stelle
+    https://www.struktur-management-partner.com/karriere/stellenangebote/praktikant | Zur Stelle
+    https://www.struktur-management-partner.com/karriere/stellenangebote/werkstudent-restrukturierung-transformation-business-analytics | Zur Stelle
+    https://www.struktur-management-partner.com/karriere/stellenangebote/werkstudent-strategy-digital | Zur Stelle
+    https://www.struktur-management-partner.com/karriere/stellenangebote/werkstudent-strategy-research | Zur Stelle
+    https://www.struktur-management-partner.com/karriere/wir-und-du | Karriere
+    https://www.linkedin.com/shareArticle?mini=true&text=Unsere%20Stellenangebote%20-%20Studierende%20%7C%20&url=https://www.struktur-management | 
+    https://www.facebook.com/sharer/sharer.php?u=https://www.struktur-management-partner.com/karriere/stellenangebote/studierende | 
+    https://twitter.com/intent/tweet?text=Unsere%20Stellenangebote%20-%20Studierende%20%7C%20&url=https://www.struktur-management-partner.com/ka | 
+  Seitentext: Navigation überspringen Insights Branchen Veranstaltungen Über uns Karriere SMP LeaderTalks Turnaround Transformation Strategie Digital Performance Umsetzung DEEN Stellen­angebote für Studierende Studierende bei SMP Studierende erleben bei uns echten Impact, hinterlassen Spuren und gewinnen dabei tiefe Einblicke in unser Unternehmen. Du bist ab Tag 1 vollwertiges Teammitglied und erkennst, ob dir der Job des Transformationsberaters wirklich Spaß macht. Neugierig? Dann finde hier deine Stelle. nach Fachgebiet filtern Finance General Strategy, Digital & AI Praktikant (m/w/d) Strategy & Digital Vertrag 3 Monate Beginn Individuell Zur Stelle Praktikant (m/w/d) Vertrag 3 Monate Beginn Ab Juni 2027 Zur Stelle Werkstudent (m/w/d) Restrukturierung, Transformation & Business Analytics Vertrag Befristet Beginn Individuell Zur Stelle Werkstudent (m/w/d) Strategy & Digital Vertrag Befristet Beginn Individuell Zur Stelle Werkstudent (m/w/d) Strategy & Research Vertrag Befristet Beginn Individuell Zur Stelle Mediacenter Alumni Lounge Karriere Kontakt Impressum Datenschutz Rechtliche Hinweise
+  XHR/JSON-Antworten (6):
+
+######## Browser: Kia  https://www.kia.com/eu/about-kia/career/job-opportunities/
+  Ende-URL: https://www.kia.com/eu/about-kia/career/job-opportunities/#/ | Titel: Job Opportunities
+  Signaturen im HTML: ['Workday', 'greenhouse']
+  Formular: {'action': 'https://www.kia.com/eu/search/results/', 'method': 'get', 'inputs': ['keyword=']}
+  Links gesamt 203, jobähnlich 29:
+    https://www.kia.com/eu/about-kia/career/job-opportunities/#contents | Go to content
+    https://www.kia.com/eu/about-kia/career/job-opportunities | en
+    https://www.kia.com/eu/about-kia/career/job-opportunities/# | Electric Mobility
+    https://www.kia.com/eu/about-kia/career/job-opportunities/# | Kia Fleet International
+    https://www.kia.com/eu/about-kia/career/job-opportunities/# | PBV
+    https://www.kia.com/eu/about-kia/career/job-opportunities/# | Careers
+    https://www.kia.com/eu/about-kia/career/ | Overview
+    https://www.kia.com/eu/about-kia/career/about-us/ | About Us
+    https://www.kia.com/eu/about-kia/career/culture/ | Culture
+    https://www.kia.com/eu/about-kia/career/benefits/ | Benefits
+    https://www.kia.com/eu/about-kia/career/job-opportunities/ | Job Opportunities
+    https://www.kia.com/eu/about-kia/career/job-opportunities/# | About Kia
+    https://www.kia.com/eu/about-kia/career/job-opportunities/# | 
+    https://www.kia.com/eu/about-kia/career/job-opportunities/#hire_hive_cmp | Discover Our Jobs
+    https://www.kia.com/eu/about-kia/career/home/ | Home
+    https://www.kia.com/eu/about-kia/career/about-us/ | About Us
+    https://www.kia.com/eu/about-kia/career/culture/ | Our Culture
+    https://www.kia.com/eu/about-kia/career/benefits/ | Our Benefits
+    https://www.kia.com/eu/about-kia/career/job-opportunities/#hire_hive_cmp | Discover Our Jobs
+    https://www.kia.com/eu/about-kia/career/home/ | Careers
+    https://www.kia.com/eu/about-kia/career/job-opportunities/ | Job Opportunities
+    https://www.kia.com/eu/about-kia/career/ | Overview
+    https://www.kia.com/eu/about-kia/career/about-us/ | About Us
+    https://www.kia.com/eu/about-kia/career/culture/ | Culture
+    https://www.kia.com/eu/about-kia/career/benefits/ | Benefits
+    https://www.kia.com/eu/about-kia/career/job-opportunities/ | Job Opportunities
+    https://career.kia.com/eng/main/main.kc?utm_source=kia-dealership-site-ktl&utm_medium=link&utm_campaign=ktl-pr | Kia Talent Lounge
+    https://www.kia.com/eu/about-kia/career/home/ | Careers
+    https://www.kia.com/eu/about-kia/career/job-opportunities/ | Job Opportunities
+  Seitentext: open menu Home About Us Our Culture Our Benefits Discover Our Jobs Home About Kia Careers Job Opportunities Search job title, keywords or locations Locations All Locations Teams All Teams Locations Teams Employment type Experience level 42 Jobs Across Europe Sort by Created Date 3 weeks ago Senior Specialist / Assistant Manager Tax | Steuern und Hauptbuch (m/w/d) Finance in - Fachperson Vollzeit Eschborn, Germany View job 3 weeks ago Manager Connected Car Data Business (all genders welcome) Connectivity & Data Business Mid Level Full Time Frankfurt am Main, Germany View job 3 weeks ago (Senior) Specialist PBV Marketing (m/w/d) Marketing nicht zutreffend Vollzeit Eschborn, Germany View job 4 weeks ago Intern Finance & Accounting (all genders welcome) Finance Intern Full Time Frankfurt am Main, Germany View job 4 weeks ago Sales Planning Intern (All Genders Welcome) Sales Praticante Tirocinante Milan, Italy View job 4 weeks ago Senior Specialist Finance Accounting & Treasury (all genders welcome) Finance Mid Level Full Time Frankfurt am Main, Germany View job 4 weeks ago Regional Business Manager - Region N3 Sales Mid Level Full Time Knaresborough/York through to Leeds/Bradford/Castleford/Hull/Sheffield/Doncaster/ Rotherham (Region N3), United Kingdom View job 4 weeks ago Intern Digital Customer Experience (all genders welcome) Digital Services & Operations Intern Full Time Frankfurt am Main, Germany View job 4 weeks ago Manager Regional IT Services Operations (All genders welcome) IT NA Full Time Frankfurt am Main, Germany View job 1 month ago Technical Specialist (Southern) After Sales Mid Level Full Time Walton-on-Thames, Surrey, United Kingdom View job 1 month ago Freelance Support: Brand Experience Project Manager (All genders welcome) Marketing Praticante Con contratto Milan, Italy View job 1 month ago Product Intern (All Genders Welcome) Sales Tirocinante Tirocinante Milan, Italy View job Load more Showing 12 of 42 jobs Vehicles Electric Mobility Kia EV Ecosystem Drive Charge Connect Kia Fleet International Overview Drive Charge Connect Work Contact us PBV Vehicles Conversions Solutions business About Kia PBV Careers Overview About Us Culture Benefits Job Opportunities Press About Kia Kia company #inspiredbykia The Kia Brand Sustainability Kia Concept Cars Safety Privacy Notice Datenschutzhinweise Cookies Legal Information Legal Disclaimers Vulnerability Disclosure Accessibility Kia Talent Lounge Applicant Privacy Notice The fuel consumption and em
+  XHR/JSON-Antworten (15):
+    GET 200 https://www.kia.com/libs/granite/csrf/token.json [application/json;charset=iso-8]
+      {}
+    GET 200 https://www.kia.com/libs/cq/i18n/dict.en-en.json [application/json;charset=utf-8]
+      {"uvo-contact-error-first-name":"Enter a valid first name (max. 15 characters)","uvo-contact-error-first-name'":"Enter a valid first name (max. 15 characters)","uvo-contact-placeholder-first-name":"Name","uvo-contact-interest-in-pbv-label":"Interested in Fleet Management System","uvo-contact-error-l
+    POST 204 https://www.kia.com/cdn-cgi/rum? [text/plain] POST='{"startTime":1797639330017,"pageloadId":"cace2780-bf4d-4995-bc2b-54b7548b7d70","eventType":1,"nt":"navigate","location":"https://www.kia.com/eu/about-kia/career/job-opportunities/","versions":{"fl":"2024.11.0","js":"2026.10.1","timings":2},"bi":{"be":"Blink","bev":"131","bv":"131","ov":"10"},"memory'
+    POST 200 https://md-eecad2978f7a43f5b7838c919258e6de.ecs.us-east-2.on.aws/events?cee=no [application/json] POST='{"event_name":"ViewContent","custom_data":{"page_type":"mep","vehicle_nameplate":"","user_country":"eu","user_language":"en","site_type":"corporate","event_source_url":"https://www.kia.com/eu/about-kia/career/job-opportunities/"},"event_id":"ob3_plugin-set_4087ce0b4b701480a2dd28504bde396bad57801ad4f'
+    POST 200 https://md-eecad2978f7a43f5b7838c919258e6de.ecs.us-east-2.on.aws/events?cee=no [application/json] POST='{"event_name":"PageView","custom_data":{"page_type":"mep","vehicle_nameplate":"","user_country":"eu","user_language":"en","site_type":"corporate","event_source_url":"https://www.kia.com/eu/about-kia/career/job-opportunities/","fbp":"undefined","fbc":"undefined"},"event_id":"ob3_plugin-set_8616835381'
