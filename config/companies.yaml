@@ -1246,7 +1246,8 @@
   career_url: https://www.naturaeco.com/
 
 - name: Globant
-  enabled: false   # Stellen nur über eine interne Schnittstelle ohne direkte Links
+  ats: successfactors   # career.globant.com basiert auf SAP SuccessFactors (Career Site Builder)
+  url: https://career.globant.com
   career_url: https://career.globant.com/
 
 # ============================================================ Ergänzt November 2026: Australien, Neuseeland, Asien

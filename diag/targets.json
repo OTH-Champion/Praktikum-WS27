@@ -1,25 +1,18 @@
 {
  "api": [],
  "http": [
-  "https://fcbayern.jobs.personio.de/xml",
-  "https://fcbayern.softgarden.io/de/vacancies",
-  "https://aktiongegendenhunger.jobs.personio.de/xml",
-  "https://transfair.jobs.personio.de/xml",
-  "https://fairtrade-deutschland.jobs.personio.de/xml",
-  "https://api.lever.co/v0/postings/globant?mode=json",
-  "https://boards-api.greenhouse.io/v1/boards/generali/jobs",
-  "https://boards-api.greenhouse.io/v1/boards/bain/jobs",
-  "https://api.smartrecruiters.com/v1/companies/LVMH/postings?limit=1",
-  "https://api.smartrecruiters.com/v1/companies/Natura/postings?limit=1",
-  "https://api.smartrecruiters.com/v1/companies/Generali/postings?limit=1",
-  "https://api.smartrecruiters.com/v1/companies/Cencosud/postings?limit=1",
-  "https://wd1.myworkdaysite.com/wday/cxs/bain/External/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/bain/External/approot",
-  "https://wd1.myworkdaysite.com/wday/cxs/bain/Bain/approot",
-  "https://api.smartrecruiters.com/v1/companies/Foodstuffs/postings?limit=1"
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/Bain_Careers/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/BainCareers/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/Careers/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/External_Careers/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/bain/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/Bain/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/Bain_External/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/natura/Natura_Careers/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/naturaco/External/approot"
  ],
  "browser": {},
  "recheck": [
-  "struktur-management-partner"
+  "globant"
  ]
 }
