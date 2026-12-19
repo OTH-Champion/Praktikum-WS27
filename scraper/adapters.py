@@ -953,8 +953,10 @@ class Radancy:
             if r.status_code == 200 and self.LINK.search(r.text.replace('\\"', '"').replace("\\/", "/")):
                 break
         print(f"    [radancy] Suchpfad {path}")
-        for term in _search_terms(comp, settings):
-            for page in range(1, comp.get("max_pages", 15) + 1):
+        seen = set()
+        for ti, term in enumerate(_search_terms(comp, settings)):
+            term_new = 0
+            for page in range(1, comp.get("max_pages", 60) + 1):
                 q = urlencode({"ActiveFacetID": 0, "CurrentPage": page, "RecordsPerPage": 100, "Distance": 50,
                                "RadiusUnitType": 0, "Keywords": term, "Location": "", "ShowRadius": "False",
                                "IsPagination": "False", "SearchResultsModuleName": "Search Results",
@@ -966,12 +968,15 @@ class Radancy:
                     raw = r.json().get("results") or ""
                 except Exception:  # noqa: BLE001
                     raw = r.text
-                found = 0
+                found = new = 0
                 for li in re.split(r"<li[\s>]", raw)[1:]:
                     m = self.LINK.search(li)
                     if not m:
                         continue
                     found += 1
+                    if urljoin(base, m.group(1)) not in seen:
+                        seen.add(urljoin(base, m.group(1)))
+                        new += 1
                     title = re.search(r"<h[23][^>]*>(.*?)</h[23]>", m.group(2), re.S)
                     loc = self.LOC.search(li)
                     dt = self.DATE.search(li)
@@ -981,10 +986,14 @@ class Radancy:
                         "locations": [clean(html_to_text(loc.group(1)))] if loc else [],
                         "posted": parse_date(html_to_text(dt.group(1))) if dt else None,
                     })
-                if page == 1 and term == _search_terms(comp, settings)[0]:
+                if page == 1 and ti == 0:
                     print(f"    [radancy] Seite 1: {found} Stellen")
-                if found < 100:
+                term_new += new
+                # manche Seiten ignorieren RecordsPerPage (z. B. 15 je Seite): weiterblättern, bis nichts Neues kommt
+                if not found or not new:
                     break
+            if ti > 0 and not term_new:  # Suchbegriff wird ignoriert: weitere Begriffe bringen nichts
+                break
         return _uniq(out)
 
     def detail(self, http, comp, job):
