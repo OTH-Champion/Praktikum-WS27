@@ -1,11 +1,16 @@
 {
  "api": [],
- "http": [],
- "browser": {},
- "recheck": [
-  "munich-re",
-  "ing",
-  "globant",
-  "capgemini-inkl-capgemini-invent"
- ]
+ "http": [
+  "https://wd3.myworkdaysite.com/wday/cxs/munichre/MunichRe/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/munichre/External/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/munichre/munichre/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ergo/ERGO/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ergo/External/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ergo/ergo/approot"
+ ],
+ "browser": {
+  "MunichRe": "https://careers.munichre.com/de/jobsuche?keywords=praktikum",
+  "ERGO": "https://www.ergo.com/de/karriere/stellenangebote"
+ },
+ "recheck": []
 }
