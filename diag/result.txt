@@ -1,1 +1,74 @@
 
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/munichre/MunichRe/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/munichre/MunichRe/approot
+  {"errorCode":"HTTP_422","errorCaseId":"483FD1MXTOIUJ5","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/munichre/External/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/munichre/External/approot
+  {"errorCode":"HTTP_422","errorCaseId":"011845MXTOIUPE","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/munichre/munichre/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/munichre/munichre/approot
+  {"errorCode":"HTTP_422","errorCaseId":"4F6085MXTOIUW8","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/ergo/ERGO/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/ergo/ERGO/approot
+  {"errorCode":"HTTP_422","errorCaseId":"8E0CE4MXTOIV2F","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/ergo/External/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/ergo/External/approot
+  {"errorCode":"HTTP_422","errorCaseId":"7C4BEDMXTOIV9I","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## HTTP: https://wd3.myworkdaysite.com/wday/cxs/ergo/ergo/approot
+  422 application/json;charset=ISO-8859-1 149 Zeichen, Ende-URL https://wd3.myworkdaysite.com/wday/cxs/ergo/ergo/approot
+  {"errorCode":"HTTP_422","errorCaseId":"730822MXTOIVGJ","httpStatus":422,"locale":"en-US,en;q\u003d0.9,de;q\u003d0.8","message":"","messageParams":{}}
+
+######## Browser: MunichRe  https://careers.munichre.com/de/jobsuche?keywords=praktikum
+  Ende-URL: https://careers.munichre.com/de/jobsuche?keywords=praktikum | Titel: Nach einer Stellenanzeige bei ERGO | Munich Re | MEAG suchen
+  Signaturen im HTML: ['radancy']
+  Formular: {'action': 'https://careers.munichre.com/de/jobsuche', 'method': 'get', 'inputs': ['k=', 'l=', '=Meinen Ort verwenden', 'orgIds=3167']}
+  Formular: {'action': 'https://careers.munichre.com/de/jobsuche', 'method': 'get', 'inputs': ['k=', 'l=', '=Meinen Ort verwenden', 'orgIds=3167']}
+  Formular: {'action': 'https://careers.munichre.com/de/form/submit', 'method': 'get', 'inputs': ['EmailAddress=', 'Category=', 'Location=', 'Facet_0=', 'Facet_1=', 'EmailConfirm=', 'FormType=JobAlert', 'ModuleName=Section 5 - Job Alert Form', 'JobId=', 'JobOrganizationId=3167', 'RedirectUrl=', 'PageUrl=careers.munichre.com:80/jobsuc', 'PageName=Search Results', 'PageType=Search']}
+  Links gesamt 31, jobähnlich 26:
+    https://careers.munichre.com/de/jobsuche?keywords=praktikum#content | Skip to main content
+    https://careers.munichre.com/de/ | 
+    https://careers.munichre.com/de/jobsuche?keywords=praktikum# | Sprache
+    https://careers.munichre.com/en/search_jobs?keywords=praktikum | 
+    https://careers.munichre.com/de/jobsuche?keywords=praktikum | 
+    https://careers.munichre.com/de/jobsuche?keywords=praktikum#job-alert-section | Erhalten Sie Job-Benachrichtigungen
+    https://careers.munichre.com/de/saved-jobs | Gespeicherte Jobs
+    https://careers.munichre.com/de/munichre-suchergebnis | Zu allen Jobs
+    https://careers.munichre.com/de/stellenbeschreibung/hartford/business-operations-intern/3342/47886381504 | Business Operations Intern
+    https://careers.munichre.com/de/stellenbeschreibung/toronto/data-scientist/3342/47879474560 | Data Scientist
+    https://careers.munichre.com/de/stellenbeschreibung/toronto/business-intelligence-analyst/3342/47879474368 | Business Intelligence Analyst
+    https://careers.munichre.com/de/stellenbeschreibung/miami-gardens/mrsgm-na-associate-account-manager-surety-bonds/3342/47879473792 | MRSGM NA Associate Account Manager, Surety Bonds
+    https://careers.munichre.com/de/stellenbeschreibung/london/graduate-risk-mangement-surveyor/3342/47879473408 | Graduate Risk Mangement Surveyor
+    https://careers.munichre.com/de/stellenbeschreibung/munchen/werkstudent-fur-das-investment-management-im-bereich-illiquid-assets-natural-cap | Werkstudent für das Investment Management im Bereich Illiquid Assets N
+    https://careers.munichre.com/de/stellenbeschreibung/koln/werkstudent-marktmanagement-gesundheit-m-w-d/3382/47869366656 | Werkstudent Marktmanagement Gesundheit (m/w/d)
+    https://careers.munichre.com/de/stellenbeschreibung/hamburg/software-engineer-ibm-planning-analytics-m-w-d/3382/47869366592 | Software Engineer IBM Planning Analytics (m/w/d)
+    https://careers.munichre.com/de/stellenbeschreibung/malta/compliance-analyst/3342/47867937856 | Compliance Analyst
+    https://careers.munichre.com/de/stellenbeschreibung/dusseldorf/international-compliance-counsel-syndikusrechtsanwalt-m-w-d/3382/47866895808 | International Compliance Counsel (Syndikusrechtsanwalt) (m/w/d)
+    https://careers.munichre.com/de/stellenbeschreibung/london/senior-basis-development-actuary/3342/47865476160 | Senior Basis Development Actuary
+    https://careers.munichre.com/de/stellenbeschreibung/diepholz/kundenberater-im-vertrieb/3193/46366688576 | Kundenberater im Vertrieb
+    https://careers.munichre.com/de/stellenbeschreibung/houston/advisor-upstream-lng/3342/47855430336 | Advisor Upstream LNG
+    https://careers.munichre.com/de/stellenbeschreibung/toronto/senior-technical-architect-digital-and-ai/3342/47855430272 | Senior Technical Architect - Digital & AI
+    https://careers.munichre.com/de/stellenbeschreibung/medford/inspector-medford-wisconsin/3342/47799652416 | Inspector - Medford, Wisconsin
+    https://careers.munichre.com/jobsuche&p=2 | Weiter
+    https://careers.munichre.com/de/cookie-management | Cookie Management
+    https://careers.munichre.com/de/sitemap | Sitemap
+  Seitentext: Wir verwenden Cookies und ähnliche Technologien, z.B. Local StorageTechnologien, (zusammen im Folgenden „Cookies“ genannt). Wir nutzen die Cookies und verarbeiten die durch die Cookies erhobenen Daten, um unser Web-Angebot zu verbessern und Ihnen einen bestmöglichen Web-Service zu bieten. Der Einsatz von Cookies hilft uns, Ihr Nutzungsverhalten kennenzulernen und statistisch auszuwerten, damit wir auf Basis dieser Auswertungen interessante Inhalte zielgruppengerecht anbieten können. Wenn Sie auf „Alle Cookies akzeptieren“ klicken, stimmen Sie dem Einsatz aller Cookies, die in den Cookie Einstellungen aufgelistet sind, zu. Wenn Sie auf „Unwesentliche Cookies ablehnen" klicken, setzen wir nur technisch erforderliche Cookies ein. Wenn Sie auf „Cookie Einstellungen“ klicken, können Sie die Cookies individuell auswählen und mehr über diese erfahren. Sie können Ihre Cookie Präferenzen jederzeit im „Cookie Einstellungen“ verwalten sowie Ihre Zustimmung in den Cookie Einstellungen jederzeit für die Zukunft ändern oder widerrufen. Sie finden die Cookie Einstellungen als Link unten auf jeder unserer Seiten. Alle Cookies akzeptieren Unwesentliche Cookies ablehnen Cookie-Einstellungen Skip to main content DE Erhalten Sie Job-Benachrichtigungen Gespeicherte Jobs Zu allen Jobs Search Suche mit Suchbegriffen Ort, Region oder PLZ Suchen Sortieren Neueste Relevanz Job Titel Standort Header Header Header 1711 Ergebnisse gefunden Business Operations Intern Hartford, USA Betriebs und Produktmanagement Praktikanten & Werkstudenten Für einen späteren Zeitpunkt speichern Data Scientist Toronto, Kanada Daten, BI und Analytik Berufserfahrene Für einen späteren Zeitpunkt speichern Business Intelligence Analyst Toronto, Kanada Daten, BI und Analytik Berufserfahrene Für einen späteren Zeitpunkt speichern MRSGM NA Associate Account Manager, Surety Bonds Miami Gardens, USA; Miami, USA Kundenmanagement Berufserfahrene Für einen späteren Zeitpunkt speichern Graduate Risk Mangement Surveyor London, Vereinigtes Königreich; Birkenhead, Vereinigtes Königreich Technik und Inspektion Berufseinsteiger Für einen späteren Zeitpunkt speichern Werkstudent für das Investment Management im Bereich Illiquid Assets Natural Capital (m|w|d) München, Deutschland Asset & Investment Management Praktikanten & Werkstudenten Für einen späteren Zeitpunkt speichern Werkstudent Marktmanagement Gesundheit (m/w/d) Köln, Deutschland Services & Support Functions Berufseinsteiger Für einen
+  XHR/JSON-Antworten (4):
+    POST 200 https://careers.munichre.com/de/tracking/getlocationcookiebehavior [application/json; charset=utf-]
+      "US|Implied"
+    GET 200 https://sidebar.bugherd.com/sidebar/resources?apikey=6ytt8h1mmgmttwnjtzvqea [application/json; charset=utf-]
+      {"project":{"is_loginless":false,"authenticated":false,"has_access":false,"id":470913,"custom_logo_dark_background":null,"toggle_vertical_position":100,"is_active":true,"active_task_id":null,"is_public":null,"urls":["http://munichrestage.runmytests.eu/","http://www.munichrestage.runmytests.eu/","htt
+    POST 200 https://careers.munichre.com/de/tracking/gettracking [application/json; charset=utf-] POST='{"url":"https://careers.munichre.com/de/jobsuche?keywords=praktikum","urlReferrer":"","jobId":null,"applyUrl":"","mobileApplyUrl":"","jobFeedId":"","searchAnalyticsCurrentJobId":"","jobOrganizationId":null,"candidateCardPageId":null,"categoryIds":"","locationIds":""}'
+      {"success":true,"applyUrl":"","urlType":0,"redirectToApply":false,"wwmReferralUrl":"","tag":"","submittedCandidate":false}
+
+######## Browser: ERGO  https://www.ergo.com/de/karriere/stellenangebote
+  Ende-URL: https://www.ergo.com/de/karriere/stellenangebote | Titel: Wartungsarbeiten | ERGO
+  Signaturen im HTML: []
+  Links gesamt 8, jobähnlich 1:
+    https://www.ergo.com/de/karriere/stellenangebote#main | Zum Inhalt springen
+  Seitentext: Zum Inhalt springen Wartungsarbeiten Auch während der Wartungsarbeiten ist ERGO für Sie erreichbar. Aktuelle Informationen Aufgrund von Wartungsarbeiten stehen Ihnen die Online-Services derzeit nur eingeschränkt zur Verfügung. Der telefonische Kundenservice ist weiterhin für Sie erreichbar und unterstützt Sie gerne bei Ihren Anliegen. Vielen Dank für Ihr Verständnis. Ihr direkter Kontakt zu ERGO Sie möchten einen Schaden melden oder haben Fragen zu Ihrer Versicherung? Telefon 0800 3746-000 Montag bis Samstag, 7 bis 20 Uhr Aus dem Ausland erreichen Sie uns unter: +49 211 477-7100 E-Mail: service@ergo.de Current information Due to maintenance work, our online services are currently only available to a limited extent. Our customer service team is still available by phone and will be happy to assist you. Thank you for your understanding. Contact ERGO directly Would you like to report a claim or do you have questions about your insurance? Phone 0800 3746-000 Monday to Saturday, 7 a.m. to 8 p.m. From outside Germany, please call: +49 211 477-7100 Email: service@ergo.de © 2026 ERGO Group AG Impressum
+  XHR/JSON-Antworten (0):
