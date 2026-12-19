@@ -2,6 +2,7 @@
 # --------------------------------
 # Neue Firma: Block kopieren, Name und Adresse der Karriereseite eintragen, "Commit changes".
 # enabled: false  -> Firma wird (vorübergehend) nicht abgefragt, erscheint aber in der Firmenliste.
+#                    hinweis: kurzer Grund, der in der Firmenliste angezeigt wird
 # ats: beobachten -> Firma ohne Stellenliste: watch_url wird bei jedem Lauf auf neue Stellenlinks geprüft
 #                    (optional watch_link: eigener Regex). Neue Links erscheinen 30 Tage als Hinweis auf der Seite.
 #
@@ -414,6 +415,7 @@
 
 - name: INA
   enabled: false   # keine Online-Stellenbörse gefunden
+  hinweis: keine Online-Stellenbörse, Bewerbung über die Website
   career_url: https://www.ina.hr/
 
 - name: HEP
@@ -449,6 +451,7 @@
 
 - name: LVMH
   enabled: false   # Karriereseite blockiert automatische Abrufe
+  hinweis: Karriereseite sperrt automatische Abrufe (Server-Firewall)
   career_url: https://www.lvmh.com/en/join-us
 
 - name: Reckitt (Durex)
@@ -485,6 +488,7 @@
 
 - name: BNP Paribas
   enabled: false   # Karriereseite blockiert automatische Abrufe
+  hinweis: Karriereseite sperrt automatische Abrufe (Akamai-Firewall)
   career_url: https://group.bnpparibas/en/careers/all-job-offers
 
 - name: Renault
@@ -675,6 +679,7 @@
 
 - name: Foodstuffs
   enabled: false   # Stellenbörse beim Test nicht erreichbar
+  hinweis: Stellenbörse ohne lesbare Stellenliste
   career_url: https://www.foodstuffs.co.nz/
 
 - name: ANZ
@@ -684,6 +689,7 @@
 
 - name: ASB Bank
   enabled: false   # Stellenbörse beim Test nicht erreichbar
+  hinweis: Karriereseite sperrt automatische Abrufe
   career_url: https://www.asb.co.nz/about-us/careers.html
 
 - name: Contact Energy
@@ -749,6 +755,7 @@
 
 - name: IHG Hotels & Resorts
   enabled: false   # careers.ihg.com sperrt automatische Abrufe ("Access Denied")
+  hinweis: Karriereseite sperrt automatische Abrufe (Akamai-Firewall)
   career_url: https://careers.ihg.com/
 
 - name: Hyatt
@@ -783,6 +790,7 @@
 # ---------------------------------------------------------------- Fußball
 - name: FC Bayern München
   enabled: false   # Jobseite lädt die Stellen nur per JavaScript, beim Test keine Stellenliste gefunden
+  hinweis: Jobseite sperrt automatische Abrufe
   career_url: https://fcbayern.com/de/club/jobs
 
 - name: FC Barcelona
@@ -885,6 +893,7 @@
 
 - name: WWF International
   enabled: false   # Stellenseite (panda.org) sperrt automatische Abrufe
+  hinweis: Stellenseite sperrt automatische Abrufe (HTTP 403)
   career_url: https://wwf.panda.org/get_involved/jobs/
 
 - name: IFAW
@@ -999,6 +1008,7 @@
 
 - name: Aktion gegen den Hunger
   enabled: false   # keine Stellenliste auf der Seite, das verlinkte internationale Portal existiert nicht mehr
+  hinweis: keine Stellenliste online
   career_url: https://www.aktiongegendenhunger.de/stellenangebote
 
 - name: Friedrich-Ebert-Stiftung
@@ -1011,6 +1021,7 @@
 
 - name: Konrad-Adenauer-Stiftung
   enabled: false   # Firewall sperrt automatische Abrufe
+  hinweis: Website-Firewall sperrt automatische Abrufe
   career_url: https://www.kas.de/de/web/karriere/stellenangebote
 
 - name: Ashoka
@@ -1089,6 +1100,7 @@
 
 - name: Inditex
   enabled: false   # Firewall sperrt automatische Abrufe (Access Denied)
+  hinweis: Karriereseite sperrt automatische Abrufe (Akamai-Firewall)
   career_url: https://www.inditexcareers.com/
 
 - name: Acciona
@@ -1175,6 +1187,7 @@
 
 - name: Schneider Electric
   enabled: false   # Firewall sperrt automatische Abrufe (Access Denied)
+  hinweis: Karriereseite sperrt automatische Abrufe (Akamai-Firewall)
   career_url: https://www.se.com/ww/en/about-us/careers/job-search/
 
 - name: Adyen
@@ -1233,6 +1246,7 @@
 
 - name: Cencosud
   enabled: false   # keine öffentliche Stellenliste gefunden
+  hinweis: keine öffentliche Stellenliste gefunden
   career_url: https://www.cencosud.com/trabaja-con-nosotros
 
 - name: Petrobras
@@ -1243,6 +1257,7 @@
 
 - name: Natura &Co
   enabled: false   # Stellenbörse beim Test nicht erreichbar
+  hinweis: keine öffentliche Stellenliste gefunden
   career_url: https://www.naturaeco.com/
 
 - name: Globant
@@ -1325,6 +1340,7 @@
 # ---------- Tier 1 (MBB)
 - name: McKinsey
   enabled: false   # mckinsey.com bricht Abrufe aus dem GitHub-Rechenzentrum ab (Timeout/HTTP2-Fehler)
+  hinweis: mckinsey.com bricht automatische Abrufe ab
   ats: browser
   career_url: https://www.mckinsey.com/careers/search-jobs?query=intern
   list_url: https://www.mckinsey.com/careers/search-jobs?query=intern
@@ -1337,6 +1353,7 @@
 
 - name: Bain & Company
   enabled: false   # bain.com zeigt dem Abruf-Browser eine Cloudflare-Prüfung ("Performing security verification")
+  hinweis: Karriereseite zeigt automatischen Abrufen eine Cloudflare-Prüfung
   ats: browser
   career_url: https://www.bain.com/careers/find-a-role/
   list_url: https://www.bain.com/careers/find-a-role/?searchValue=intern
@@ -1371,6 +1388,7 @@
 
 - name: Arthur D. Little
   enabled: false   # iCIMS-Portal verlangt eine Sicherheitsprüfung ("confirm you are human")
+  hinweis: Stellenbörse verlangt eine Sicherheitsprüfung
   ats: browser
   career_url: https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern
   list_url: https://careers-adlittle.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1
@@ -1426,6 +1444,7 @@
 
 - name: Alvarez & Marsal
   enabled: false   # Karriereseite sperrt automatische Abrufe (Access Denied)
+  hinweis: Karriereseite sperrt automatische Abrufe
   ats: browser
   career_url: https://www.alvarezandmarsal.com/careers
   list_url: https://www.alvarezandmarsal.com/careers
@@ -1510,6 +1529,7 @@
 
 - name: Staufen
   enabled: false   # Karriereseite sperrt automatische Abrufe (HTTP 403)
+  hinweis: Karriereseite sperrt automatische Abrufe (HTTP 403)
   ats: browser
   career_url: https://www.staufen.ag/karriere/
   list_url: https://www.staufen.ag/karriere/

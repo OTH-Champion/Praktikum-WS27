@@ -83,7 +83,7 @@ def all_companies(company_status: list[dict], jobs_out: list[dict], prev: dict) 
             e = dict(prev_f[name])
         else:
             e = {"name": name, "career_url": career, "ok": True, "aktiv": bool(c.get("enabled", True)),
-                 "note": "" if c.get("enabled", True) else "derzeit nicht automatisch abrufbar"}
+                 "note": "" if c.get("enabled", True) else (c.get("hinweis") or "derzeit nicht automatisch abrufbar")}
         e["stellen"] = sum(1 for j in jobs_out if j["firma"] == name)
         out.append(e)
         for sub in (c.get("unterfirmen") or {}):
