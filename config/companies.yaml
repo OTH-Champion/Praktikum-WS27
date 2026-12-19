@@ -1261,8 +1261,8 @@
   career_url: https://www.naturaeco.com/
 
 - name: Globant
-  enabled: false   # Stellen nur über eine interne Schnittstelle ohne direkte Links
-  hinweis: Stellen nur über eine interne Schnittstelle abrufbar
+  ats: globant   # eigene Schnittstelle; Stellen haben keine eigene Adresse, Link = Suche nach dem Titel
+  suchbegriffe: [intern, internship, pasantía, pasante, trainee]
   career_url: https://career.globant.com/
 
 # ============================================================ Ergänzt November 2026: Australien, Neuseeland, Asien

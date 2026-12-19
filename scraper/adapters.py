@@ -991,6 +991,35 @@ class Radancy:
         return fetch_html_detail(http, job["url"])
 
 
+# --------------------------------------------------------------------------- Globant
+class Globant:
+    """career.globant.com: Stellen kommen per POST /api/sap/job-requisition-v1 (inkl. Beschreibung).
+    Einzelne Stellen haben keine eigene Adresse; der Link führt zur Suche nach dem Stellentitel."""
+
+    def list(self, http, comp, settings):
+        from urllib.parse import quote
+        base = "https://career.globant.com"
+        out = []
+        for term in _search_terms(comp, settings):
+            for page in range(1, comp.get("max_pages", 20) + 1):
+                d = http.json(f"{base}/api/sap/job-requisition-v1", method="POST",
+                              json={"page": page, "q": term, "country": "", "deparment": ""},
+                              headers={"Content-Type": "application/json", "Referer": base + "/"})
+                rows = d.get("jobRequisition") or []
+                for r in rows:
+                    title = clean(r.get("jobTitle"))
+                    out.append({
+                        "url": f"{base}/?q={quote(title)}#{r.get('jobReqId')}",
+                        "title": title,
+                        "locations": [x for x in (r.get("location"), r.get("country")) if x][:1],
+                        "posted": parse_date(r.get("createdDateTime") or ""),
+                        "text": html_to_text(r.get("jobDescription") or "")[:12000],
+                    })
+                if len(rows) < 10:
+                    break
+        return _uniq(out)
+
+
 # --------------------------------------------------------------------------- UKG / UltiPro
 class UltiPro:
     """Stellenbörsen von UKG Pro Recruiting (recruiting.ultipro.com/<KONTO>/JobBoard/<id>/).
@@ -1115,7 +1144,7 @@ ADAPTERS = {
     "radancy": Radancy(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
-    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(),
+    "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),
 }
 
 
