@@ -1,8 +1,8 @@
 (() => {
   const $ = (id) => document.getElementById(id);
-  const KEYS = ["kont", "stadt", "firma", "von", "bis", "dauer", "datum", "q", "sf"];
+  const KEYS = ["kont", "stadt", "firma", "von", "bis", "datum", "q", "sf"];
   const LISTS = ["land", "fach"];
-  const FLAGS = ["ohneVisum", "erasmus", "ausland", "neu", "nurOrt"];
+  const FLAGS = ["ohneVisum", "erasmus", "ausland", "neu"];
   const state = { tab: "alle", ohneStart: true };
   KEYS.forEach((k) => (state[k] = ""));
   LISTS.forEach((k) => (state[k] = []));
@@ -63,6 +63,20 @@
   };
   const today = () => new Date().toISOString().slice(0, 10);
   const daysAgo = (iso) => (Date.now() - new Date(iso + "T00:00:00").getTime()) / 864e5;
+  const berlinDate = (d) => d.toLocaleDateString("sv-SE", { timeZone: "Europe/Berlin" });   // YYYY-MM-DD
+  // „Letzte 24/48 Stunden“: Karriereseiten nennen nur den Tag. Deshalb zählt eine Stelle, wenn
+  // sie im Zeitraum erstmals hier erfasst wurde und ihr Veröffentlichungstag nicht vor dem Stichtag liegt.
+  // Stellen ohne Datum in der Anzeige werden allein nach dem Erfassungszeitpunkt bewertet.
+  function inStunden(j, h) {
+    const cutoff = new Date(Date.now() - h * 36e5);
+    const t = j.erfasst ? new Date(j.erfasst) : null;
+    if (t && !isNaN(t)) {
+      if (t < cutoff) return false;
+      if (j.datum_geschaetzt) return true;
+    }
+    return j.veroeffentlicht >= berlinDate(cutoff);
+  }
+  const DATUM_LABEL = { "24h": "letzte 24 Stunden", "48h": "letzte 48 Stunden" };
   const ka = '<span class="ka">k. A.</span>';
   const val = (v) => (!v || v === "k. A." ? ka : esc(v));
   const land = (c) => L.laender[c] || { name: c, kontinent: "", visum: true, erasmus: false };
@@ -75,7 +89,8 @@
   const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
   // ---------------------------------------------------------------- Mehrfachauswahl
-  function multiSelect(el, { allLabel, searchLabel, onChange }) {
+  // special: optionaler Eintrag ganz oben (z. B. „Nur Ausland“), unabhängig von der Länderauswahl
+  function multiSelect(el, { allLabel, searchLabel, onChange, special }) {
     const labelId = el.dataset.label;
     el.innerHTML = `
       <button type="button" class="ms-btn" aria-haspopup="true" aria-expanded="false" aria-labelledby="${labelId} ${el.id}-val">
@@ -84,21 +99,30 @@
       </button>
       <div class="ms-pop" hidden>
         ${searchLabel ? `<input type="search" class="ms-q" placeholder="${esc(searchLabel)}" aria-label="${esc(searchLabel)}" autocomplete="off">` : ""}
+        ${special ? '<div class="ms-special"></div>' : ""}
         <div class="ms-list" role="group" aria-labelledby="${labelId}"></div>
         <div class="ms-foot"><button type="button" class="ghost ms-clear">Auswahl löschen</button><button type="button" class="cta ms-done">Fertig</button></div>
       </div>`;
     const btn = el.querySelector(".ms-btn"), pop = el.querySelector(".ms-pop"), list = el.querySelector(".ms-list"), q = el.querySelector(".ms-q");
+    const sp = el.querySelector(".ms-special");
     let items = [], selected = [];
     const labelOf = (v) => (items.find((i) => i.v === v) || { label: v }).label;
     function paintValue() {
       const v = el.querySelector(".ms-val");
-      if (!selected.length) { v.textContent = allLabel; el.classList.remove("on"); return; }
+      const spOn = !!(special && special.isOn());
+      if (!selected.length && !spOn) { v.textContent = allLabel; el.classList.remove("on"); btn.title = ""; return; }
       el.classList.add("on");
-      v.textContent = selected.length <= 2 ? selected.map(labelOf).join(", ") : `${labelOf(selected[0])} +${selected.length - 1}`;
-      btn.title = selected.map(labelOf).join(", ");
+      const sel = selected.length <= 2 ? selected.map(labelOf).join(", ") : `${labelOf(selected[0])} +${selected.length - 1}`;
+      v.textContent = spOn ? (sel ? `${special.short}: ${sel}` : special.short) : sel;
+      btn.title = [spOn ? special.label : "", ...selected.map(labelOf)].filter(Boolean).join(", ");
     }
     function paintList() {
       const term = q ? q.value.trim().toLowerCase() : "";
+      if (sp) {
+        const show = !term || special.label.toLowerCase().includes(term);
+        sp.hidden = !show;
+        sp.innerHTML = show ? `<label class="ms-opt" title="${esc(special.title || "")}"><input type="checkbox" class="ms-sp"${special.isOn() ? " checked" : ""}><span>${esc(special.label)}</span><span class="ms-n"></span></label>` : "";
+      }
       let group = null, html = "";
       items.filter((i) => !term || i.label.toLowerCase().includes(term)).forEach((i) => {
         if (i.group && i.group !== group) { group = i.group; html += `<div class="ms-group">${esc(group)}</div>`; }
@@ -115,13 +139,19 @@
       paintValue();
       onChange([...selected]);
     });
+    sp && sp.addEventListener("change", (e) => special.onToggle(e.target.checked));
     q && q.addEventListener("input", paintList);
-    el.querySelector(".ms-clear").addEventListener("click", () => { selected = []; paintValue(); paintList(); onChange([]); });
+    el.querySelector(".ms-clear").addEventListener("click", () => {
+      selected = [];
+      if (special && special.isOn()) special.onToggle(false, true);
+      paintValue(); paintList(); onChange([]);
+    });
     el.querySelector(".ms-done").addEventListener("click", () => close(true));
     document.addEventListener("click", (e) => { if (!el.contains(e.target)) close(); });
     el.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.stopPropagation(); close(true); } });
     return {
       set(newItems, sel) { items = newItems; selected = sel.filter((v) => items.some((i) => i.v === v)); paintValue(); if (!pop.hidden) paintList(); return selected; },
+      repaint() { paintValue(); if (!pop.hidden) paintList(); },
     };
   }
   let msLand, msFach;
@@ -130,7 +160,7 @@
   // Ortsfilter aktiv? Dann lassen sich Stellen ohne erkannten Ort nicht zuordnen und fallen heraus.
   const geoFilter = (st) => !!(st.kont || st.land.length || st.stadt || st.ausland || st.ohneVisum || st.erasmus);
   function ortePassend(j, st = state) {
-    if (!j.orte.length) return st.nurOrt || geoFilter(st) ? [] : [{ unbekannt: true }];
+    if (!j.orte.length) return geoFilter(st) ? [] : [{ unbekannt: true }];
     return j.orte.filter((o) =>
       (!st.kont || land(o.land).kontinent === st.kont) &&
       (!st.land.length || st.land.includes(o.land)) &&
@@ -149,9 +179,10 @@
       if (!j.start_monat) { if (!st.ohneStart) return false; }
       else if ((st.von && j.start_monat < st.von) || (st.bis && j.start_monat > st.bis)) return false;
     }
-    if (st.dauer === "min" && j.dauer_wochen != null && j.dauer_wochen < 20) return false;
-    if (st.dauer === "streng" && (j.dauer_wochen == null || j.dauer_wochen < 20)) return false;
-    if (st.datum && daysAgo(j.veroeffentlicht) > Number(st.datum)) return false;
+    if (st.datum) {
+      const h = parseInt(st.datum, 10);
+      if (st.datum.endsWith("h") ? !inStunden(j, h) : daysAgo(j.veroeffentlicht) > h) return false;
+    }
     if (st.q) {
       const hay = `${j.titel} ${j.firma} ${j.fachbereich} ${orteText(j)}`.toLowerCase();
       if (!st.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
@@ -330,18 +361,14 @@
     ["alle", "fav", "info"].forEach((t) => $("tab-" + t).setAttribute("aria-selected", String(state.tab === t)));
     $("fav-n").textContent = entries.length;
     $("filters").hidden = state.tab !== "alle";
-    $("watch-banner").hidden = state.tab !== "alle" || !$("watch-banner").innerHTML;
     $("favbox").hidden = state.tab !== "fav" || !entries.length;
     $("info").hidden = state.tab !== "info";
     $("sources").hidden = state.tab === "info";
-    const chipKey = { "c-ohnevisum": "ohneVisum", "c-erasmus": "erasmus", "c-ohnestart": "ohneStart", "c-ausland": "ausland", "c-neu": "neu", "c-nurort": "nurOrt" };
+    const chipKey = { "c-ohnevisum": "ohneVisum", "c-erasmus": "erasmus", "c-ohnestart": "ohneStart", "c-neu": "neu" };
     Object.entries(chipKey).forEach(([id, k]) => $(id).setAttribute("aria-pressed", String(state[k])));
     $("c-ohnestart").hidden = !(state.von || state.bis);
     $("c-neu").hidden = !neuSet.size;
     $("neu-n").textContent = neuSet.size;
-    const nUnbekannt = jobs.filter((j) => !j.orte.length).length;
-    $("c-nurort").hidden = !nUnbekannt && !state.nurOrt;
-    $("unbekannt-n").textContent = nUnbekannt;
   }
 
   // ---------------------------------------------------------------- Leere Ergebnisse erklären
@@ -356,10 +383,8 @@
     if (state.firma) add(`Firma: ${state.firma}`, (s) => (s.firma = ""));
     if (state.fach.length) add(`Fachbereich: ${state.fach.join(", ")}`, (s) => (s.fach = []));
     if (state.von || state.bis) add(`Start ${state.von ? "ab " + monthLabel(state.von) : ""}${state.von && state.bis ? " " : ""}${state.bis ? "bis " + monthLabel(state.bis) : ""}`, (s) => (s.von = s.bis = ""));
-    if (state.dauer) add(state.dauer === "streng" ? "Gesamtdauer mind. 20 Wochen" : "Gesamtdauer mind. 20 Wochen (inkl. k. A.)", (s) => (s.dauer = ""));
-    if (state.datum) add(`Veröffentlicht: letzte ${state.datum} Tage`, (s) => (s.datum = ""));
+    if (state.datum) add(`Veröffentlicht: ${DATUM_LABEL[state.datum] || `letzte ${state.datum} Tage`}`, (s) => (s.datum = ""));
     if (state.ausland) add("Nur Ausland", (s) => (s.ausland = false));
-    if (state.nurOrt) add("Nur Stellen mit bekanntem Ort", (s) => (s.nurOrt = false));
     if (state.neu) add("Neu seit letztem Besuch", (s) => (s.neu = false));
     if (state.ohneVisum) add("Kein Visum nötig", (s) => (s.ohneVisum = false));
     if (state.erasmus) add("Erasmus+-förderfähig", (s) => (s.erasmus = false));
@@ -523,9 +548,18 @@
     jobs.forEach((j) => { if (favs.has(j.link) || status[j.link]) snapshot(j); });
     saveSnaps();
     $("stand").textContent = L.stand || "";
-    $("n-stunden").textContent = `${pflicht} Std.`;
     const uniq = (arr) => [...new Set(arr)].sort((a, b) => a.localeCompare(b, "de"));
-    msLand = multiSelect($("f-land"), { allLabel: "Alle Länder", searchLabel: "Land suchen", onChange: (v) => { state.land = v; refreshGeoSelects(); render(); } });
+    msLand = multiSelect($("f-land"), {
+      allLabel: "Alle Länder", searchLabel: "Land suchen",
+      onChange: (v) => { state.land = v; refreshGeoSelects(); render(); },
+      special: {
+        label: "Nur Ausland (ohne Deutschland)", short: "Nur Ausland",
+        title: "Nur Stellen mit Arbeitsort außerhalb Deutschlands",
+        isOn: () => state.ausland,
+        // silent: Aufruf aus „Auswahl löschen“, das danach selbst neu zeichnet
+        onToggle: (on, silent) => { state.ausland = on; if (silent) return; refreshGeoSelects(); msLand.repaint(); render(); },
+      },
+    });
     msFach = multiSelect($("f-fach"), { allLabel: "Alle Fachbereiche", onChange: (v) => { state.fach = v; render(); } });
     refreshGeoSelects();
     refreshFach();
@@ -538,21 +572,15 @@
     }
     fillSelect($("f-von"), months.map((m) => [m, monthLabel(m)]), "Beliebig", state.von);
     fillSelect($("f-bis"), months.map((m) => [m, monthLabel(m)]), "Beliebig", state.bis);
-    $("f-dauer").value = state.dauer;
     $("f-datum").value = state.datum;
     $("q").value = state.q;
     const upd = new Date(data.aktualisiert);
     $("meta").textContent = jobs.length || data.firmen.length
-      ? `${jobs.length} Praktika · zuletzt aktualisiert am ${upd.toLocaleDateString("de-DE", { day: "2-digit", month: "long", year: "numeric" })}`
+      ? `${jobs.length} Praktika · zuletzt aktualisiert am ${upd.toLocaleDateString("de-DE", { day: "2-digit", month: "long", year: "numeric", timeZone: "Europe/Berlin" })}`
+        + ` um ${upd.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Berlin" })} Uhr`
         + (neuSet.size ? ` · ${neuSet.size} neu seit deinem letzten Besuch` : "")
       : "Noch keine Daten: Der erste automatische Abruf läuft nach dem Eintragen der Firmen.";
     renderSources(data);
-    // Hinweis oben: beobachtete Firmen (ohne Stellenliste) haben neue Links auf ihrer Karriereseite
-    const hits = data.firmen.filter((f) => f.beobachtet && f.ok && (f.hinweise || []).length);
-    $("watch-banner").hidden = !hits.length;
-    $("watch-banner").innerHTML = hits.length ? `<strong>Neu auf beobachteten Karriereseiten</strong> ` +
-      hits.map((f) => `<a href="${esc(f.hinweise[0].url)}" target="_blank" rel="noopener noreferrer">${esc(f.name)}: ${esc(f.hinweise[0].text.slice(0, 50))}</a>`).join(" · ") +
-      `<span class="hint">Diese Firmen haben keine Stellenliste. Bitte die Seite selbst prüfen.</span>` : "";
     const named = data.firmen.filter((f) => f.aktiv !== false && f.stellen > 0).slice(0, 3).map((f) => f.name).join(", ");
     const aktiv = data.firmen.filter((f) => f.aktiv !== false).length;
     $("n-firmen").textContent = aktiv ? `${aktiv} Arbeitgeber${named ? ", z. B. " + named : ""}` : "folgt";
@@ -560,7 +588,7 @@
     function syncInputs() {
       refreshGeoSelects();
       refreshFach();
-      ["firma", "von", "bis", "dauer", "datum"].forEach((k) => ($("f-" + k).value = state[k]));
+      ["firma", "von", "bis", "datum"].forEach((k) => ($("f-" + k).value = state[k]));
       $("q").value = state.q;
     }
     function resetFilters() {
@@ -718,12 +746,12 @@
     });
     bind("f-kont", "kont", true); bind("f-stadt", "stadt");
     bind("f-firma", "firma"); bind("f-von", "von"); bind("f-bis", "bis");
-    bind("f-dauer", "dauer"); bind("f-datum", "datum");
+    bind("f-datum", "datum");
     let qTimer;
     $("q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; render(); }, 150); });
     const toggle = (id, key, geo) => $(id).addEventListener("click", () => { state[key] = !state[key]; if (geo) refreshGeoSelects(); render(); });
     toggle("c-ohnevisum", "ohneVisum"); toggle("c-erasmus", "erasmus"); toggle("c-ohnestart", "ohneStart");
-    toggle("c-ausland", "ausland", true); toggle("c-neu", "neu"); toggle("c-nurort", "nurOrt");
+    toggle("c-neu", "neu");
     $("reset").addEventListener("click", resetFilters);
 
     const copyBtn = $("copy"), copyLabel = $("copy-label"), copyMsg = $("copy-msg"), fallback = $("copy-fallback");

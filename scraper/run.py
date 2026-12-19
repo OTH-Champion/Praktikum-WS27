@@ -374,6 +374,10 @@ def main() -> int:
                     continue
                 old = state["jobs"].get(url, {})
                 entry["first_seen"] = old.get("first_seen", today)
+                # genauer Zeitpunkt der ersten Erfassung (für „Letzte 24/48 Stunden“ auf der Seite)
+                ts = old.get("first_seen_ts") if old else datetime.now(timezone.utc).isoformat(timespec="minutes")
+                if ts:
+                    entry["first_seen_ts"] = ts
                 entry["last_seen"] = today
                 entry["rv"] = EXTRACT_VERSION
                 state["jobs"][url] = entry
@@ -453,6 +457,7 @@ def main() -> int:
             "dauer": j["dauer"], "dauer_wochen": j["dauer_wochen"],
             "stunden": j["stunden"], "stunden_num": j["stunden_num"],
             "veroeffentlicht": posted_ok(j) or j["first_seen"], "datum_geschaetzt": not posted_ok(j),
+            "erfasst": j.get("first_seen_ts"),
             "link": j["url"],
         })
     jobs_out.sort(key=lambda x: x["veroeffentlicht"], reverse=True)

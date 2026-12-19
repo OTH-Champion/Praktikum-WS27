@@ -1,10 +1,10 @@
 # Praktikum WS27
 
-Praktika für BWLer weltweit, mit Visa- und Förder-Infos. Die Seite sammelt Praktika (Internships, Prácticas) ausgewählter Unternehmen in Europa (EU, EWR, Schweiz, UK), in südamerikanischen Wirtschaftszentren, in Australien & Neuseeland und in Asiens großen Wirtschaftszentren. Sie aktualisiert sich montags und donnerstags automatisch.
+Praktika für BWLer weltweit, mit Visa- und Förder-Infos. Die Seite sammelt Praktika (Internships, Prácticas) ausgewählter Unternehmen in Europa (EU, EWR, Schweiz, UK), in südamerikanischen Wirtschaftszentren, in Australien & Neuseeland und in Asiens großen Wirtschaftszentren. Sie aktualisiert sich zweimal täglich automatisch, um 5 und um 17 Uhr deutscher Zeit.
 
 ## So funktioniert es
 
-1. Der GitHub-Workflow (`.github/workflows/update.yml`) startet zweimal pro Woche und zusätzlich, sobald sich etwas in `config/` oder `scraper/` ändert.
+1. Der GitHub-Workflow (`.github/workflows/update.yml`) startet täglich um 5:00 und 17:00 Uhr (Europe/Berlin) und zusätzlich, sobald sich etwas in `config/` oder `scraper/` ändert.
 2. Für jede Firma aus `config/companies.yaml` wird die Stellenliste abgerufen. Bei bekannten Bewerbermanagement-Systemen (Workday, SuccessFactors, SmartRecruiters, Greenhouse, Lever, Ashby, Personio, Recruitee, Eightfold, Phenom, RSS-/Atom-Feeds) läuft das über deren Schnittstelle: schnell und mit sauberen Orts- und Datumsangaben. Alle anderen Seiten öffnet ein echter Browser (`ats: browser`). Workday-Stellenbörsen werden über `wdN.myworkdaysite.com` abgefragt, weil `myworkdayjobs.com` Abrufe vom GitHub-Server seit November 2026 sperrt (HTTP 429 bzw. Sicherheitsprüfung).
 3. Es bleiben nur Praktika übrig (Werkstudent, Trainee, Einstiegsstellen und Abschlussarbeiten fliegen raus).
 4. Ortsfilter: Länder und Städte aus `config/laender.yaml`. In Asien und Südamerika zählen nur die dort eingetragenen Städte.
