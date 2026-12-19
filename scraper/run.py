@@ -90,7 +90,12 @@ def all_companies(company_status: list[dict], jobs_out: list[dict], prev: dict) 
             se = dict(e, name=sub, career_url=(c.get("unterfirmen_urls") or {}).get(sub, career))
             se["stellen"] = sum(1 for j in jobs_out if j["firma"] == sub)
             out.append(se)
-    return out
+    seen, uniq = set(), []
+    for e in out:  # jede Firma nur einmal (Unterfirmen können sonst doppelt erscheinen)
+        if e["name"] not in seen:
+            seen.add(e["name"])
+            uniq.append(e)
+    return uniq
 
 
 # --------------------------------------------------------------------------- Bewertung einer Stelle
@@ -374,11 +379,18 @@ def main() -> int:
                 added += 1
                 print(f"  + {c['title'][:70]} [{', '.join(o['stadt'] + ' ' + o['land'] for o in entry['orte']) or 'Ort unbekannt'}; "
                       f"{entry['fachbereich']}; {entry['dauer']}; {entry['stunden']}; Start {entry['start']}]")
+            if st["found"] == 0 and not comp.get("may_be_empty") and not comp.get("_retry"):
+                comp["_retry"] = True  # leere Liste ist oft ein Ladeproblem: am Ende des Laufs noch einmal versuchen
+                companies.append(comp)
+                print("  ! keine Stellen – neuer Versuch am Ende des Laufs")
+                continue
             if st["found"] == 0 and not comp.get("may_be_empty"):
                 st["ok"] = False
                 st["note"] = "Keine Stellen gefunden (Seite oder Schnittstelle evtl. geändert)"
         except Exception as e:  # noqa: BLE001
-            if e.__class__.__name__ == "WorkdayBlocked" and not comp.get("_retry"):
+            transient = re.search(r"Timeout|ConnectionError|NameResolution|ERR_HTTP2|ERR_CONNECTION|net::|HTTP 5\d\d",
+                                  f"{e.__class__.__name__} {e}")
+            if (e.__class__.__name__ == "WorkdayBlocked" or transient) and not comp.get("_retry"):
                 # Die Sicherheitsprüfung kommt nicht bei jedem Abruf: am Ende des Laufs noch einmal versuchen
                 comp["_retry"] = True
                 companies.append(comp)
