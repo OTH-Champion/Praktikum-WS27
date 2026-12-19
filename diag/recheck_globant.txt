@@ -1,7 +1,8 @@
 Firmen (1): Globant
 
 == Globant ==
-  ! Fehler bei Globant: KeyError('url') (run.py:141 urls = comp.get("urls") or [comp["url"]])
+  132 Stellen gefunden, 0 davon Praktika (Titel)
+  0 nach Ortsfilter (Liste)
 
-Fertig: 1422 Praktika online.
-  ERR Globant: {} 0s Fehler: KeyError
+Fertig: 1406 Praktika online.
+  OK  Globant: {'gefunden': 132, 'praktika': 0, 'ort_ok': 0} 19s 
