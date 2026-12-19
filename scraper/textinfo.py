@@ -87,6 +87,34 @@ MONTH_UNIT = r"(?:monate?n?|monats?|months?|mo\b|meses|mes)"
 WEEK_UNIT = r"(?:wochen|weeks?|semanas)"
 
 
+RANGE_CTX = re.compile(r"praktik|intern|zeitraum|period|placement|duration|dauer|pr[aá]cticas|beca|stage|est[aá]gio", re.I)
+_MR = r"(" + MONTH_RE + r")\.?(?:\s+(20\d\d))?"
+
+
+def month_range(text: str) -> tuple[int, int, int | None, int] | None:
+    """Zeitraum wie "von März bis August 2027", "01.03.2027 – 31.08.2027" im Praktikums-Kontext.
+    -> (Startmonat, Startjahr oder 0, Endmonat, Anzahl Monate)"""
+    t = (text or "").replace("–", "-").replace("—", "-")
+    for m in re.finditer(r"\b(\d{1,2})\.(\d{1,2})\.(20\d\d|\d\d)\s*(?:-|bis|to|until|al|hasta)\s*(\d{1,2})\.(\d{1,2})\.(20\d\d|\d\d)\b", t):
+        d1, m1, y1, d2, m2, y2 = (int(x) for x in m.groups())
+        y1, y2 = (y1 + 2000 if y1 < 100 else y1), (y2 + 2000 if y2 < 100 else y2)
+        if not (1 <= m1 <= 12 and 1 <= m2 <= 12):
+            continue
+        days = (y2 - y1) * 365 + (m2 - m1) * 30.44 + (d2 - d1)
+        n = round(days / 30.44)
+        if 1 <= n <= 12 and RANGE_CTX.search(t[max(0, m.start() - 120): m.end() + 40]):
+            return m1, y1, m2, n
+    for m in re.finditer(r"(?:\b(?:von|from|de|between|zwischen|entre)\s+)?\b" + _MR + r"\s*(?:-|bis|to|until|till|and|und|a|hasta|y)\s*" + _MR + r"\b",
+                         t, re.I):
+        a, ya, b, yb = month_number(m.group(1)), m.group(2), month_number(m.group(3)), m.group(4)
+        if not a or not b or m.group(1).lower() in ("mai", "may", "mar", "a") and not ya and not yb:
+            continue
+        n = (b - a) % 12 + 1
+        if 2 <= n <= 12 and RANGE_CTX.search(t[max(0, m.start() - 120): m.end() + 40]):
+            return a, int(ya) if ya else (int(yb) - (1 if b < a else 0) if yb else 0), b, n
+    return None
+
+
 def extract_duration(text: str) -> tuple[str, float | None]:
     """-> (Anzeige, Wochen). Bevorzugt Angaben mit Praktikums-Kontext, ignoriert Berufserfahrung."""
     t = (text or "").replace("–", "-").replace("—", "-")
@@ -124,6 +152,9 @@ def extract_duration(text: str) -> tuple[str, float | None]:
             if best is None or cand[:2] > best[:2]:
                 best = cand
     if not best or best[0] < 2:
+        r = month_range(text)
+        if r:
+            return (f"{r[3]} {'Monat' if r[3] == 1 else 'Monate'}", round(r[3] * 4.345, 1))
         return KA, None
     _, _, kind, a, b = best
     if kind.startswith("m"):
@@ -210,6 +241,10 @@ def extract_start(text: str, posted: str | None = None) -> tuple[str, str | None
             mo = month_number(m.group(1))
             if mo:
                 return _fmt(int(m.group(2)), mo)
+    # 3b) Beginn eines Zeitraums ("von März bis August 2027")
+    r = month_range(t)
+    if r:
+        return _fmt(r[1] or infer_year(r[0]), r[0])
     # 4) Jahreszeit
     m = re.search(r"\b(" + "|".join(SEASON) + r")\s+(?:of\s+|de\s+)?(20\d\d)\b", t, re.I)
     if m:
