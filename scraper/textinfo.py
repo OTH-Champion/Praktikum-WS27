@@ -227,6 +227,15 @@ def extract_start(text: str, posted: str | None = None) -> tuple[str, str | None
     m = re.search(START_KW + r"[^\n\d]{0,25}(20\d\d)-(\d{2})-(\d{2})", t, re.I)
     if m:
         return _fmt(int(m.group(1)), int(m.group(2)))
+    # "Start: 03/2027", "Beginn ab 04.2027"
+    m = re.search(START_KW + r"[^\n\d]{0,25}(\d{1,2})\s*[./]\s*(20\d\d)\b", t, re.I)
+    if m and 1 <= int(m.group(1)) <= 12:
+        return _fmt(int(m.group(2)), int(m.group(1)))
+    # Quartal: "Start: Q2 2027", "Beginn im 1. Quartal 2027"
+    m = re.search(START_KW + r"[^\n]{0,25}?\b(?:Q([1-4])|([1-4])\.\s*Quartal)\s*[/ ]?\s*(20\d\d)\b", t, re.I)
+    if m:
+        q = int(m.group(1) or m.group(2))
+        return f"Q{q} {m.group(3)}", f"{m.group(3)}-{(q - 1) * 3 + 1:02d}"
     # 2) Monat (+ Jahr) mit Schlüsselwort davor
     m = re.search(START_KW + r"[^\n]{0,30}?\b(" + MONTH_RE + r")\.?\b(?:\s+(?:de\s+|of\s+)?(20\d\d))?", t, re.I)
     if m:
