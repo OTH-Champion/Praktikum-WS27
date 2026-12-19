@@ -178,6 +178,12 @@ def search_warnings(comp: dict, ats: str, zahlen: dict, hstats: dict | None) -> 
     return out
 
 
+def posted_ok(j: dict) -> str | None:
+    """Veröffentlichungsdatum, sofern plausibel (nicht in der Zukunft)."""
+    p = j.get("posted")
+    return p if p and p <= date.today().isoformat() else None
+
+
 def needs_reread(j: dict) -> bool:
     """Gespeicherte Stelle mit vielen fehlenden Angaben, die mit den aktuellen Regeln noch nicht gelesen wurde."""
     if j.get("rv", 1) >= EXTRACT_VERSION:
@@ -432,7 +438,7 @@ def main() -> int:
             "start": j["start"], "start_monat": j["start_monat"],
             "dauer": j["dauer"], "dauer_wochen": j["dauer_wochen"],
             "stunden": j["stunden"], "stunden_num": j["stunden_num"],
-            "veroeffentlicht": j.get("posted") or j["first_seen"], "datum_geschaetzt": not j.get("posted"),
+            "veroeffentlicht": posted_ok(j) or j["first_seen"], "datum_geschaetzt": not posted_ok(j),
             "link": j["url"],
         })
     jobs_out.sort(key=lambda x: x["veroeffentlicht"], reverse=True)
