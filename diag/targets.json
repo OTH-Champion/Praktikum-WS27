@@ -1,8 +1,15 @@
 {
  "api": [],
- "http": [],
+ "http": [
+  "https://careers.booking.com/",
+  "https://careers.axa.com/api/jobs?keywords=intern&page=1&limit=10"
+ ],
  "browser": {
-  "Mercedes job": "https://jobs.mercedes-benz.com/praktikant-in-external-affairs-market-intelligence-trade-geoeconomics-pflicht-praktikum--252386-MER0004BP2"
+  "Booking": "https://careers.booking.com/",
+  "Panasonic": "https://industry.panasonic.eu/careers/job-listing"
  },
- "recheck": []
+ "recheck": [
+  "reckitt-durex",
+  "axa"
+ ]
 }
