@@ -1,0 +1,12 @@
+Firmen (1): Amadeus
+
+== Amadeus ==
+    [workday] Server-Abruf abgelehnt (HTTP 429), weiter über den Browser
+  ! Fehler bei Amadeus: Page.evaluate: TypeError: Failed to fetch
+    at https://cdnssl.clicktale.net/www06/ptc/7aa96ef5-fc05-46ca-96bc-8652493c7458.js:16:2357
+    at eval (eval at evaluate (:377:30), <anonymous>:5:33)
+    at UtilityScript.evaluate (<anonymous>:384:18)
+    at UtilityScript.<anonymous> (<anonymous>:1:47)
+
+Fertig: 1440 Praktika online.
+  ERR Amadeus: {} 17s Fehler: Error
