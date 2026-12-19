@@ -138,7 +138,7 @@ def evaluate(job: dict, comp: dict, geo: Geo, settings: dict) -> tuple[dict | No
 def collect_http(comp: dict, http: Http, settings: dict) -> tuple[list[dict], object]:
     ats = comp.get("ats") or detect_ats(comp.get("url", "") or (comp.get("urls") or [""])[0])
     adapter = ADAPTERS[ats]
-    urls = comp.get("urls") or [comp["url"]]
+    urls = comp.get("urls") or [comp.get("url") or comp.get("career_url")]
     out, seen = [], set()
     for u in urls:  # mehrere Stellenbörsen derselben Firma (z. B. Berufserfahrene + Nachwuchs)
         for j in adapter.list(http, {**comp, "url": u}, settings):
