@@ -456,8 +456,12 @@
   career_url: https://www.lvmh.com/en/join-us
 
 - name: Reckitt (Durex)
-  ats: successfactors   # SuccessFactors (neues Layout): Such-Schnittstelle statt Browser
-  url: https://careers.reckitt.com
+  ats: browser
+  list_url: https://careers.reckitt.com/search/?q=intern&locale=en_US
+  job_link: /job/[^/?#]+/\d+
+  extra_urls:
+    - https://careers.reckitt.com/search/?q=praktikum&locale=de_DE
+  may_be_empty: true   # Dez. 2026: Suchseite lädt, zeigt aber keine Treffer für intern/praktikum
   career_url: https://careers.reckitt.com/
 
 - name: Nokia
@@ -476,9 +480,14 @@
     - https://jobs.totalenergies.com/en_US/careers/SearchJobs?keyword=praktikum&jobRecordsPerPage=50
 
 - name: AXA
-  ats: jibe   # Jibe/iCIMS-Karriereseite (…/careers-home/jobs), Schnittstelle /api/jobs; der Browser lief in Timeouts
-  url: https://careers.axa.com/careers-home/jobs
+  # Dez. 2026: careers.axa.com nimmt vom GitHub-Server keine Verbindung an (Timeout, auch über /api/jobs)
+  ats: browser
   career_url: https://careers.axa.com/
+  list_url: https://careers.axa.com/careers-home/jobs?keywords=intern
+  job_link: careers\.axa\.com/careers-home/jobs/\d+
+  pages:
+    template: https://careers.axa.com/careers-home/jobs?keywords=intern&page={page}
+    max_pages: 10
 
 - name: BNP Paribas
   enabled: false   # Karriereseite blockiert automatische Abrufe

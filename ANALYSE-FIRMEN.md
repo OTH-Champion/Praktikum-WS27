@@ -40,9 +40,17 @@ Amadeus (wd502): myworkdaysite liefert dort Serverfehler, der direkte Abruf klap
 | Capgemini, Globant | Konfiguration ohne `url` → Absturz | `career_url` als Ersatz |
 | Radancy allgemein | blätterte nicht weiter, wenn die Seite 15 statt 100 Treffer liefert | blättern, solange neue Stellen kommen |
 
+## 2b. Noch offen nach dem Volllauf
+
+- AXA: careers.axa.com nimmt seit 19.12. vom GitHub-Server keine Verbindung an (Timeout, auch die
+  Schnittstelle). Gespeicherte Stellen bleiben 4 Läufe sichtbar; bleibt die Sperre, bitte als gesperrt markieren.
+- Booking.com: jobs.booking.com war in zwei Läufen per DNS nicht auflösbar, die Karriereseite verlinkt aber
+  weiter dorthin. Vermutlich vorübergehend.
+- Reckitt, Panasonic: Seiten laden, zeigen aber derzeit keine passenden Stellen.
+
 ## 3. Firma hat aktuell keine offenen Stellen (kein Fehler)
 
-Spotify (0 Stellen weltweit), Greenpeace International (0) → `may_be_empty: true`, erscheinen ohne Fehler.
+Spotify (0 Stellen weltweit), Greenpeace International (0), Horváth (0), Reckitt (keine Treffer) → `may_be_empty: true`, erscheinen ohne Fehler.
 
 ## 4. Firma sperrt automatische Abrufe vom Server (nicht lösbar ohne Umgehung)
 
