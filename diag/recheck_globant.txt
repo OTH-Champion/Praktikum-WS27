@@ -1,0 +1,7 @@
+Firmen (1): Globant
+
+== Globant ==
+  ! Fehler bei Globant: HTTPError('404 Client Error: Not Found for url: https://career.globant.com/search?q=intern&locale=en_US&startrow=0&sortColumn=referencedate&sortDirection=desc') (models.py:1167 raise HTTPError(http_error_msg, response=self))
+
+Fertig: 1422 Praktika online.
+  ERR Globant: {} 0s Fehler: HTTPError
