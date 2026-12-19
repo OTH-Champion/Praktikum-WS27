@@ -826,11 +826,14 @@
   may_be_empty: true   # Dez. 2026: keine offenen Stellen auf der Karriereseite
   career_url: https://www.greenpeace.org/international/jobs/
 
-- name: Greenpeace UK  # Personio-Konto "greenpeace" listet Stellen in London, nicht Hamburg
+- name: Greenpeace UK
   ngo: true   # gelockerter BWL-Filter
-  ats: personio
-  url: https://greenpeace.jobs.personio.de
-  career_url: https://www.greenpeace.org.uk/about-greenpeace/jobs/
+  # Personio-Konto ist abgeschaltet; die Website bindet jetzt ein Recruitee-Widget ein
+  ats: recruitee
+  url: https://career.recruitee.com
+  api_url: https://career.recruitee.com/api/c/5910/widget/?widget=true
+  may_be_empty: true
+  career_url: https://www.greenpeace.org.uk/work-for-greenpeace/
 
 # ---------------------------------------------------------------- UN, Entwicklungszusammenarbeit, NGOs
 - name: Weltbank
@@ -1029,8 +1032,11 @@
 
 # ============================================================ Ergänzt November 2026: Spanien & Portugal
 - name: Iberdrola
-  enabled: false   # Firewall sperrt automatische Abrufe (Access Denied)
-  career_url: https://www.iberdrola.com/talento/ofertas-empleo
+  # iberdrola.com sperrt automatische Abrufe (Access Denied); die Stellen liegen in Workday
+  ats: workday
+  url: https://iberdrola.wd3.myworkdayjobs.com/Iberdrola
+  suchbegriffe: [becario, becaria, prácticas, intern, internship, praktikum, estágio]
+  career_url: https://www.iberdrola.com/trabaja-con-nosotros/empleo
 
 - name: Naturgy
   ats: browser   # klassische SuccessFactors-Stellenbörse

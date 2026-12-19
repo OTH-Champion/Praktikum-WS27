@@ -179,11 +179,15 @@ class Workday:
         d = self._call(http, comp, f"{base}/wday/cxs/{tenant}/{site}{job['ref']}").get("jobPostingInfo", {})
         locs = [d.get("location") or ""] + list(d.get("additionalLocations") or [])
         country = (d.get("country") or {}).get("descriptor")
+        remote = (d.get("remoteType") or "").lower()
         return {
             "text": html_to_text(d.get("jobDescription")),
             "locations": [l for l in locs if l] + ([country] if country and len(locs) <= 1 else []),
             "posted": parse_date(d.get("startDate")) or job.get("posted"),
             "extra": clean(d.get("timeType")),
+            "modell": "Remote" if "remote" in remote and "hybrid" not in remote else
+                      "Hybrid" if "hybrid" in remote or "flex" in remote else
+                      "Präsenz" if re.search(r"on.?site|office", remote) else None,
         }
 
 
@@ -265,6 +269,7 @@ class SmartRecruiters:
                         "department": (p.get("department") or {}).get("label") or "",
                         "modell": "Remote" if loc.get("remote") else ("Hybrid" if loc.get("hybrid") else None),
                         "intern": "intern" in json.dumps(p.get("typeOfEmployment") or {}).lower(),
+                        "extra": clean((p.get("typeOfEmployment") or {}).get("label") or ""),
                         "ref": p["id"],
                     })
                 if len(items) < 100:
@@ -437,7 +442,8 @@ class Recruitee:
 
     def list(self, http, comp, settings):
         u = urlparse(comp["url"] if "://" in comp["url"] else "https://" + comp["url"])
-        data = http.json(f"https://{u.netloc}/api/offers/")
+        # api_url: z. B. das Recruitee-Widget einer eigenen Website (career.recruitee.com/api/c/<id>/widget/)
+        data = http.json(comp.get("api_url") or f"https://{u.netloc}/api/offers/")
         out = []
         for j in data.get("offers", []):
             locs = [", ".join(x for x in (l.get("city"), l.get("country")) if x) for l in j.get("locations") or []]

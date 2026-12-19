@@ -338,7 +338,8 @@ def main() -> int:
                         c["locations"] = list(d["locations"])
                     c["country_hints"] = c.get("country_hints") or d.get("country_hints") or []
                     c["posted"] = c.get("posted") or d.get("posted")
-                    c["extra"] = d.get("extra", "")
+                    c["extra"] = " ".join(x for x in (c.get("extra"), d.get("extra")) if x)
+                    c["modell"] = c.get("modell") or d.get("modell")
                 entry, why = evaluate(c, comp, geo, settings)
                 old = state["jobs"].get(url)
                 if old and not args.reclassify:  # Neu-Lesen einer gespeicherten Stelle: nie entfernen, nur ergänzen

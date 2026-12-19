@@ -1,25 +1,30 @@
 {
  "api": [],
  "http": [
-  "https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Experienced_Careers/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS_Graduate_Careers/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/ubs/External/approot",
-  "https://wd1.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot",
-  "https://wd5.myworkdaysite.com/wday/cxs/ihg/IHG_Careers/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/schneiderelectric/SE_Careers/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/iberdrola/Iberdrola/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/bnpparibas/BNPP/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/kia/Kia_Europe/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/inditex/Inditex/approot"
+  "https://wd3.myworkdaysite.com/wday/cxs/cencosud/Cencosud/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/cencosud/CencosudCareers/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/natura/Natura/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/globant/Globant/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/schneiderelectric/External/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/schneider/External/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/lvmh/LVMH/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/wwf/WWF/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/falabella/Falabella/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/generali/Generali/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ina/INA/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/asb/ASB/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/foodstuffs/Foodstuffs/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/fcbayern/FCBayern/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS/approot",
+  "https://wd3.myworkdaysite.com/wday/cxs/ihg/External/approot",
+  "https://wd1.myworkdaysite.com/wday/cxs/ihg/External/approot"
  ],
  "browser": {
-  "Struktur MP": "https://www.struktur-management-partner.com/karriere/stellenangebote/studierende",
-  "Kia": "https://www.kia.com/eu/about-kia/career/job-opportunities/"
+  "Amadeus": "https://amadeus.com/en/careers/job-search",
+  "Struktur MP": "https://www.struktur-management-partner.com/karriere/stellenangebote/studierende"
  },
  "recheck": [
-  "boston-consulting-group",
-  "amadeus",
-  "sky"
+  "iberdrola",
+  "greenpeace-uk"
  ]
 }
