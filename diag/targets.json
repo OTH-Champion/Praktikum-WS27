@@ -1,30 +1,25 @@
 {
  "api": [],
  "http": [
-  "https://wd3.myworkdaysite.com/wday/cxs/cencosud/Cencosud/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/cencosud/CencosudCareers/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/natura/Natura/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/globant/Globant/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/schneiderelectric/External/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/schneider/External/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/lvmh/LVMH/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/wwf/WWF/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/falabella/Falabella/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/generali/Generali/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/ina/INA/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/asb/ASB/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/foodstuffs/Foodstuffs/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/fcbayern/FCBayern/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/ubs/UBS/approot",
-  "https://wd3.myworkdaysite.com/wday/cxs/ihg/External/approot",
-  "https://wd1.myworkdaysite.com/wday/cxs/ihg/External/approot"
+  "https://fcbayern.jobs.personio.de/xml",
+  "https://fcbayern.softgarden.io/de/vacancies",
+  "https://aktiongegendenhunger.jobs.personio.de/xml",
+  "https://transfair.jobs.personio.de/xml",
+  "https://fairtrade-deutschland.jobs.personio.de/xml",
+  "https://api.lever.co/v0/postings/globant?mode=json",
+  "https://boards-api.greenhouse.io/v1/boards/generali/jobs",
+  "https://boards-api.greenhouse.io/v1/boards/bain/jobs",
+  "https://api.smartrecruiters.com/v1/companies/LVMH/postings?limit=1",
+  "https://api.smartrecruiters.com/v1/companies/Natura/postings?limit=1",
+  "https://api.smartrecruiters.com/v1/companies/Generali/postings?limit=1",
+  "https://api.smartrecruiters.com/v1/companies/Cencosud/postings?limit=1",
+  "https://wd1.myworkdaysite.com/wday/cxs/bain/External/approot",
+  "https://wd5.myworkdaysite.com/wday/cxs/bain/External/approot",
+  "https://wd1.myworkdaysite.com/wday/cxs/bain/Bain/approot",
+  "https://api.smartrecruiters.com/v1/companies/Foodstuffs/postings?limit=1"
  ],
- "browser": {
-  "Amadeus": "https://amadeus.com/en/careers/job-search",
-  "Struktur MP": "https://www.struktur-management-partner.com/karriere/stellenangebote/studierende"
- },
+ "browser": {},
  "recheck": [
-  "iberdrola",
-  "greenpeace-uk"
+  "struktur-management-partner"
  ]
 }
