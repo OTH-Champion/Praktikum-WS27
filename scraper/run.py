@@ -193,8 +193,10 @@ def needs_reread(j: dict) -> bool:
     """Gespeicherte Stelle mit vielen fehlenden Angaben, die mit den aktuellen Regeln noch nicht gelesen wurde."""
     if j.get("rv", 1) >= EXTRACT_VERSION:
         return False
+    if j.get("dauer_wochen") and j["dauer_wochen"] < 5:  # "1 Wochen", "1 Monat": vermutlich falsch gelesen
+        j["dauer"], j["dauer_wochen"] = KA, None
     missing = sum(1 for k in ("arbeitsmodell", "start", "dauer", "stunden") if j.get(k) in (None, "", KA))
-    return missing >= 3 or not j.get("orte")
+    return missing >= 2 or not j.get("orte")
 
 
 def names_of(comp: dict) -> list[str]:

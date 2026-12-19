@@ -146,6 +146,10 @@ def extract_duration(text: str) -> tuple[str, float | None]:
             # "Wochenstunden" o. Ä. ausschließen
             if unit_weeks and re.search(r"^\s*(stunden|hours)", after, re.I):
                 continue
+            if not unit_weeks and a == 1 and b is None and not re.search(
+                    r"(dauer|duration|laufzeit|zeitraum|period|praktikum|internship|für|for|de|durante)\s*(?:von|of|:|-)?\s*(?:ca\.|mind\.|mindestens|minimum|at least)?\s*$",
+                    t[max(0, m.start() - 30): m.start()], re.I):
+                continue  # "1 Monat" ist meist eine Frist ("1 Monat vor Beginn bewerben"), keine Praktikumsdauer
             score = 2 if DUR_CONTEXT.search(ctx) else 0
             score += 1 if kind in ("m2", "w2") else 0
             cand = (score, -m.start(), kind, a, b)
