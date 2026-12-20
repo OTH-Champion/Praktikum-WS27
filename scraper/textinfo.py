@@ -106,6 +106,8 @@ def month_range(text: str) -> tuple[int, int, int | None, int] | None:
             return m1, y1, m2, n
     for m in re.finditer(r"(?:\b(?:von|from|de|between|zwischen|entre)\s+)?\b" + _MR + r"\s*(?:-|bis|to|until|till|and|und|a|hasta|y)\s*" + _MR + r"\b",
                          t, re.I):
+        if re.search(r"graduat|abschluss|egres|expected|degree|class of|studienende", t[max(0, m.start() - 50): m.start()], re.I):
+            continue  # Zeitraum des Studienabschlusses, nicht des Praktikums
         a, ya, b, yb = month_number(m.group(1)), m.group(2), month_number(m.group(3)), m.group(4)
         if not a or not b or m.group(1).lower() in ("mai", "may", "mar", "a") and not ya and not yb:
             continue
@@ -119,7 +121,7 @@ def extract_duration(text: str) -> tuple[str, float | None]:
     """-> (Anzeige, Wochen). Bevorzugt Angaben mit Praktikums-Kontext, ignoriert Berufserfahrung."""
     t = (text or "").replace("–", "-").replace("—", "-")
     patterns = [
-        (rf"\b{NUM}\s*(?:-|bis|to|a|–|or|oder)\s*{NUM}[\s-]*{MONTH_UNIT}", "m2"),
+        (rf"\b{NUM}\s*(?:-|bis|to|a|–|or|oder|up to|bis zu|y|und|and|hasta)\s*{NUM}[\s-]*{MONTH_UNIT}", "m2"),
         (rf"\b{NUM}[\s-]*(?:-|–)?\s*{MONTH_UNIT}(?:ig(?:es|en|e)?|s)?\b", "m1"),
         (rf"\b{NUM}[\s-]*monatig", "m1"),
         (rf"\b{NUM}[\s-]*month[\s-]", "m1"),
@@ -160,6 +162,9 @@ def extract_duration(text: str) -> tuple[str, float | None]:
                       r"sechsmonatig|semestre completo)", t, re.I)
         if m and DUR_CONTEXT.search(t[max(0, m.start() - 70): m.end() + 40]):
             return "6 Monate", 26.1
+        if re.search(r"placement year|industrial placement|year in industry|sandwich (?:year|placement)|"
+                     r"year[- ]long (?:internship|placement)|12[- ]month (?:internship|placement)", t, re.I):
+            return "12 Monate", 52.1
         m = re.search(r"(?:praktikum|internship|placement|pr[aá]cticas)[^.\n]{0,40}\b(?:ein(?:em|es)? (?:ganzes )?jahr|one year|"
                       r"a year|full year|12[- ]month|un año)\b|\b(?:one|1)[- ]year (?:internship|placement)", t, re.I)
         if m and not EXPERIENCE.search(t[m.end(): m.end() + 20].replace("year", "")):
@@ -214,8 +219,9 @@ def weeks_for_hours(hours: float | None, total: int = 720) -> int | None:
 
 
 # --------------------------------------------------------------------------- Start
-START_KW = (r"\b(?:start(?:datum|termin|ing|s)?|beginn(?:end|t)?|ab|zum|from|commencing|eintritt|einstieg|"
-            r"inicio|incorporaci[oó]n|a partir de|desde|zeitraum|period|starting date|start date|available)\b")
+START_KW = (r"\b(?:start(?:datum|termin|ing|s|est|en|et)?|beginn(?:end|t|st|en)?|ab|zum|from|commencing|commence|eintritt|einstieg|"
+            r"inicio|incorporaci[oó]n|a partir de|desde|zeitraum|period|starting date|start date|available|"
+            r"comenzar|comienzo|empezar|incorporarte|iniciar)\b")
 SEASON = {"frühjahr": 3, "fruehjahr": 3, "frühling": 3, "spring": 3, "primavera": 3,
           "sommer": 6, "summer": 6, "verano": 6, "herbst": 9, "autumn": 9, "fall": 9, "otoño": 9}
 
@@ -227,7 +233,8 @@ def _fmt(y: int, m: int) -> tuple[str, str]:
 # Datumsangaben, die nichts mit dem Praktikumsbeginn zu tun haben (Studienabschluss, Bewerbungsfrist, Firmengeschichte)
 NOT_START = re.compile(r"(graduat|abschluss|absolvier|studienende|class of|expected|degree|bachelor|master|enrol|immatrikul|"
                        r"egres|titulaci|bewerbungs(?:frist|schluss|ende)|deadline|apply by|bewirb dich bis|until|bis zum|"
-                       r"closing date|application|seit|since|founded|gegründet|desde hace|stand:|updated|aktualisiert)", re.I)
+                       r"closing date|application|seit|since|founded|gegründet|desde hace|stand:|updated|aktualisiert|holiday|break|"
+                       r"return|closed|urlaub|feiertag|betriebsferien|weihnacht|complet|abgeschlossen|spätestens|no later)", re.I)
 
 
 def _plausible(y: int, m: int, ref: date, explicit_year: bool) -> bool:
@@ -248,7 +255,11 @@ def extract_start(text: str, posted: str | None = None, title: str = "") -> tupl
     base = max(ref, date(today.year, today.month, 1))  # Anzeige ist noch online: Monat ohne Jahr liegt in der Zukunft
 
     def infer_year(m: int) -> int:
-        return base.year + 1 if m < base.month else base.year
+        # Monat ohne Jahr: ab dem Veröffentlichungsmonat (einen Monat Toleranz); alte Daueranzeigen: ab heute
+        y = ref.year if m >= ref.month - 1 else ref.year + 1
+        if y * 12 + m < today.year * 12 + today.month - 2:
+            y = base.year + 1 if m < base.month else base.year
+        return y
 
     def bad_ctx(m) -> bool:
         p0 = m.start(1) if m.lastindex and m.start(1) >= 0 else m.start()  # Position des Datums, nicht des Schlüsselworts
@@ -262,7 +273,14 @@ def extract_start(text: str, posted: str | None = None, title: str = "") -> tupl
         return bool(re.match(r"\s*(?:graduat|abschluss|egres|\(?expected)", after, re.I))
 
     def ok(y: int, mo: int, m, explicit: bool = True) -> bool:
-        return 1 <= mo <= 12 and 2020 <= y <= 2035 and not bad_ctx(m) and _plausible(y, mo, ref, explicit)
+        if not (1 <= mo <= 12 and 2020 <= y <= 2035) or bad_ctx(m):
+            return False
+        if _plausible(y, mo, ref, explicit):
+            return True
+        # "Starting Date: October 2026" in einer älteren Anzeige: Angabe stimmt, liegt nur zurück (max. 12 Monate)
+        strong = explicit and re.search(r"(?:start(?:ing)?\s*(?:date|datum|termin)?|beginn|eintritt)\s*[:\-]?\s*\S{0,12}$",
+                                        t[max(0, m.start(1) - 30): m.start(1)] if m.lastindex else "", re.I)
+        return bool(strong) and ref.year * 12 + ref.month - 12 <= y * 12 + mo <= date.today().year * 12 + date.today().month + 20
 
     # 1) Datum mit Schlüsselwort davor
     for m in re.finditer(START_KW + r"[^\n\d]{0,25}(\d{1,2})[./](\d{1,2})[./](\d{2,4})", t, re.I):
@@ -282,9 +300,25 @@ def extract_start(text: str, posted: str | None = None, title: str = "") -> tupl
         q = int(m.group(1) or m.group(2))
         if ok(int(m.group(3)), (q - 1) * 3 + 1, m) or ok(int(m.group(3)), q * 3, m):
             return f"Q{q} {m.group(3)}", f"{m.group(3)}-{(q - 1) * 3 + 1:02d}"
+    # 1b) Tag + Monatsname + Jahr ("1 July 2027", "1. Februar 2027", "February 1, 2027") mit Start-Wort
+    #     oder in einer Kopfzeile mit Dauer/Arbeitszeit ("Limited 3–6 months | February 1, 2027 | Full-time")
+    day_month = (r"(?:\b\d{1,2}(?:st|nd|rd|th)?\.?\s+(?:of\s+|de\s+)?(" + MONTH_RE + r")\.?,?\s+(?:de\s+)?(20\d\d)|\b("
+                 + MONTH_RE + r")\.?\s+\d{1,2}(?:st|nd|rd|th)?,?\s+(20\d\d))\b")
+    for m in re.finditer(day_month, t, re.I):
+        mo_s, y_s = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+        mo = month_number(mo_s)
+        before = t[max(0, m.start() - 40): m.start()]
+        around = t[max(0, m.start() - 120): m.end() + 120]
+        keyed = re.search(START_KW + r"[^\n]{0,14}$", before, re.I) or (
+            re.match(r"\s*(?:-|–|bis|to|until|al|hasta)\s*\d", t[m.end(): m.end() + 10]) and
+            re.search(r"placement|internship|praktikum|zeitraum|period|pr[aá]cticas|einsatz", t[max(0, m.start() - 60): m.start()], re.I))
+        header = re.search(r"\|", around) and re.search(r"month|monat|full[- ]time|part[- ]time|vollzeit|teilzeit|befristet|limited|"
+                                                        r"permanent|internship|praktikum", around, re.I)
+        if mo and (keyed or header) and ok(int(y_s), mo, m):
+            return _fmt(int(y_s), mo)
     # 2) Monat (+ Jahr) mit Schlüsselwort davor ("ab März 2027", "as of February 2027", "starting September")
     for m in re.finditer(r"(?:\b(?:as of|starting(?: in| from)?|beginning(?: in)?|from|ab|zum|im|in)\s+|" + START_KW + r"[^\n]{0,30}?)\b("
-                         + MONTH_RE + r")\.?\b(?:\s+(?:de\s+|of\s+)?(20\d\d))?", t, re.I):
+                         + MONTH_RE + r")\.?\b(?:\s*(?:/|or|oder|o|y|und|and|-|–)\s*(?:" + MONTH_RE + r")\.?)?(?:\s+(?:de\s+|of\s+)?(20\d\d))?", t, re.I):
         mo = month_number(m.group(1))
         if not mo or (m.group(1).lower() in ("mar", "mai", "may", "ago", "dic", "ene", "a") and not m.group(2)):
             continue
@@ -320,13 +354,28 @@ def extract_start(text: str, posted: str | None = None, title: str = "") -> tupl
                       r"(?:einstieg|beginn|start) (?:ist )?(?:jederzeit|ganzjährig|das ganze jahr)|"
                       r"jederzeit (?:möglich|starten|beginnen|einsteigen)|zu jedem (?:monat|zeitpunkt)|"
                       r"(?:start|beginn) nach (?:absprache|vereinbarung)|nach absprache (?:ab|zum|starten|beginnen)|"
-                      r"(?:ganzjährig|laufend|fortlaufend|rolling basis|all year round|throughout the year))", t, re.I):
+                      r"(?:ganzjährig|laufend|fortlaufend|rolling basis|all year round|throughout the year)|"
+                      r"(?:internship|praktikum|start|begin)[^.\n]{0,30}(?:at any time|jederzeit|zu jedem zeitpunkt|any month))", t, re.I):
         return "flexibel", None
     # 6) ab sofort
     if re.search(r"ab sofort|asap|as soon as possible|immediately|immediate start|lo antes posible|"
                  r"incorporación inmediata|nächstmöglich|zum nächstmöglichen|so bald wie möglich|"
                  r"schnellstmöglich|baldmöglichst|start now|right away", t, re.I):
         return "ab sofort", f"{today.year:04d}-{today.month:02d}"
+    # 7) Titel nennt nur Saison/Jahr: "Summer Internship 2027", "L’Oréal Internship 2027", "2027 Intern – Finance"
+    tt = title or ""
+    ym = re.search(r"(?:intern(?:ship)?s?|praktik\w*|pr[aá]cticas|placement|programm?e?|stage|beca)\W{0,25}(20\d\d)\b|"
+                   r"\b(20\d\d)\W{0,4}(?:summer\s+)?(?:intern(?:ship)?|praktik\w*|placement|pr[aá]cticas)", tt, re.I)
+    if ym:
+        y = int(ym.group(1) or ym.group(2))
+        if today.year <= y <= today.year + 2:
+            sm = re.search(r"\b(summer|sommer|spring|frühjahr|autumn|fall|herbst)\b", tt, re.I) or \
+                re.search(r"\b(summer|sommer)[- ]?(?:intern|internship|praktikum|program)", t[:4000], re.I)
+            if sm:
+                mo = SEASON[sm.group(1).lower()]
+                if y * 12 + mo >= today.year * 12 + today.month:
+                    return f"{sm.group(1).capitalize()} {y}", f"{y}-{mo:02d}"
+            return f"{y}", None
     return KA, None
 
 
@@ -359,6 +408,8 @@ def guess_modell(text: str, locations: list[str] | None = None) -> str:
                            r"days? (?:per|a) week (?:from home|remote|in (?:the|our) office)|"
                            r"(?:\d|two|three|four|zwei|drei|vier) (?:days?|tage) (?:per week |pro woche |die woche )?(?:in (?:the|our) office|im büro|vor ort)|"
                            r"remoto parcial|semipresencial|trabajo flexible|modelo h[ií]brido|smart working|"
+                           r"half (?:of (?:the|their|your) )?time (?:at|in) the office|(?:at|in) the office and (?:half )?(?:working )?remote|"
+                           r"(?:\d|two|three|zwei|drei) (?:days?|tage) (?:per week |pro woche )?(?:remote|from home|im home ?office|mobil)|"
                            r"(?:arbeitsmodell|work model|modalidad)\s*:?\s*h[yí]brid", t):
         return "Hybrid"
     if re.search(r"\bon-?site (?:role|position|internship|work|only|presence|attendance|job)|"
@@ -369,6 +420,7 @@ def guess_modell(text: str, locations: list[str] | None = None) -> str:
                  r"vor ort in unserem|an unserem standort vor ort|presencial(?:idad)? (?:100|total|completa)|"
                  r"(?:arbeitsmodell|work model|modalidad)\s*:?\s*(?:on-?site|präsenz|vor ort|presencial)|"
                  r"no (?:remote|home ?office)|kein (?:home ?office|mobiles arbeiten)|not (?:a )?remote|"
-                 r"working model:? on-?site|\bpresencial\b", t):
+                 r"working model:? on-?site|\bpresencial\b|in-person (?:office )?presence|requires? (?:full[- ]time )?in-person|"
+                 r"fully in[- ]office|in office (?:5|five) days", t):
         return "Präsenz"
     return KA
