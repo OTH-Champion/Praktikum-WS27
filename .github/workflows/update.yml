@@ -53,6 +53,7 @@ jobs:
         run: |
           git fetch -q origin main
           git checkout origin/main -- data docs/data || true
+          git reset -q   # nur Arbeitsverzeichnis aktualisieren, nichts vormerken
           git cat-file -e origin/main:data/TEXTE_SPEICHERN 2>/dev/null || rm -f data/TEXTE_SPEICHERN
 
       - uses: actions/setup-python@v5
@@ -112,11 +113,12 @@ jobs:
             echo "Keine Änderungen."
           else
             git commit -m "Praktika aktualisiert $(date +'%Y-%m-%d')"
+            git stash -u -q || true   # nicht veröffentlichte Arbeitsdateien (z. B. Zwischenspeicher) beiseite legen
             for i in 1 2 3; do
               git fetch origin main
               # bei Konflikten mit einem parallelen Lauf gewinnen die neuen Daten
               if ! git rebase -X theirs origin/main; then
-                git rebase --abort; mine=$(git rev-parse HEAD)
+                git rebase --abort 2>/dev/null || true; mine=$(git rev-parse HEAD)
                 git reset -q --hard origin/main
                 git checkout "$mine" -- data docs/data
                 git commit -q -m "Praktika aktualisiert $(date +'%Y-%m-%d')" || true
