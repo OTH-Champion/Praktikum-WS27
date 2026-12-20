@@ -209,6 +209,9 @@ class Greenhouse:
                 "posted": parse_date(j.get("first_published") or j.get("updated_at")),
                 "department": ", ".join(d.get("name", "") for d in j.get("departments") or []),
                 "text": html_to_text(j.get("content")),
+                # Zusatzfelder der Firma (z. B. "Workplace Type: Hybrid", "Employment Type: Full-time")
+                "extra": " | ".join(f"{m.get('name')}: {m.get('value')}" for m in j.get("metadata") or []
+                                    if m.get("value") and isinstance(m.get("value"), (str, int, float))),
             })
         return out
 
@@ -282,7 +285,14 @@ class SmartRecruiters:
         sec = (d.get("jobAd") or {}).get("sections") or {}
         text = "\n".join(html_to_text((sec.get(k) or {}).get("text")) for k in
                          ("companyDescription", "jobDescription", "qualifications", "additionalInformation"))
-        return {"text": text}
+        # Zusatzfelder (Startdatum, Dauer, Arbeitszeit …) und Beschäftigungsart
+        cf = [f"{c.get('fieldLabel')}: {c.get('valueLabel')}" for c in d.get("customField") or []
+              if c.get("valueLabel") and re.search(r"start|beginn|dauer|duration|zeit|time|hours|stunden|remote|hybrid|"
+                                                    r"arbeitsmodell|work ?model|contract|vertrag|befrist", str(c.get("fieldLabel")), re.I)]
+        toe = (d.get("typeOfEmployment") or {}).get("label") or ""
+        loc = d.get("location") or {}
+        return {"text": text, "extra": " | ".join(x for x in [toe] + cf if x),
+                "modell": "Remote" if loc.get("remote") else ("Hybrid" if loc.get("hybrid") else None)}
 
 
 # --------------------------------------------------------------------------- Ashby
@@ -843,7 +853,24 @@ class Phenom:
         return _uniq(out)
 
     def detail(self, http, comp, job):
-        return fetch_html_detail(http, job["url"])
+        raw = http.get(job["url"], headers={"Accept": "text/html"}).text
+        d = fetch_html_detail(http, job["url"], raw=raw)
+        # Phenom bettet die Stelle als phApp.ddo.jobDetail ein: Felder wie Arbeitszeit, Arbeitsmodell, Start
+        jd = ((self.ddo(raw).get("jobDetail") or {}).get("data") or {}).get("job") or {}
+        bits = []
+        for k, v in jd.items():
+            if isinstance(v, (str, int, float)) and str(v).strip() and len(str(v)) < 120 and \
+                    re.search(r"type|time|remote|workplace|schedule|duration|dauer|start|hours|stunden|contract|befrist", k, re.I):
+                bits.append(f"{k}: {v}")
+        if bits:
+            d["extra"] = " ".join(x for x in (d.get("extra"), " | ".join(bits)) if x)
+            wp = " ".join(str(jd.get(k, "")) for k in jd if re.search(r"remote|workplace|location_?type", k, re.I)).lower()
+            if not d.get("modell") and wp:
+                d["modell"] = ("Hybrid" if "hybrid" in wp else "Remote" if re.search(r"remote|virtual", wp) else
+                               "Präsenz" if re.search(r"on.?site|office", wp) else None)
+        if len(d.get("text") or "") < 300 and jd.get("description"):
+            d["text"] = html_to_text(jd["description"])[:15000]
+        return d
 
 
 # --------------------------------------------------------------------------- Mercedes-Benz
@@ -1164,8 +1191,8 @@ def jsonld_locations(jp: dict) -> tuple[list[str], list[str]]:
     return [l for l in locs if l], hints
 
 
-def fetch_html_detail(http, url: str) -> dict:
-    raw = http.get(url, headers={"Accept": "text/html"}).text
+def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
+    raw = raw if raw is not None else http.get(url, headers={"Accept": "text/html"}).text
     jp = _jsonld(raw)
     locs, hints = jsonld_locations(jp) if jp else ([], [])
     m = re.search(r'<(?:span|div)[^>]+(?:itemprop="description"|class="[^"]*jobdescription[^"]*")[^>]*>(.*)', raw, re.S | re.I)

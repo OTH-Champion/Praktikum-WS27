@@ -12,6 +12,8 @@ Praktika für BWLer weltweit, mit Visa- und Förder-Infos. Die Seite sammelt Pra
 6. Stichwort-Regeln entscheiden über den BWL-Bezug und lesen Gesamtdauer, Wochenstunden, Start und Arbeitsmodell aus der Anzeige.
 7. Das Ergebnis landet in `docs/data/jobs.json`, die Länderinfos in `docs/data/laender.json`. Die Website in `docs/` zeigt beides an (GitHub Pages).
 
+Fehlt eine Angabe, obwohl der Anzeigentext vollständig gelesen wurde, zeigt die Seite „nicht genannt“ statt „k. A.“: Die Anzeige nennt die Angabe dann schlicht nicht. Liegt ein Starttermin laut Anzeige schon in der Vergangenheit, steht ein Hinweis darunter.
+
 Bereits bewertete Stellen werden nicht erneut bewertet. Ausnahme: Werden die Lese-Regeln verbessert (`EXTRACT_VERSION` in `scraper/run.py`), liest der nächste Lauf gespeicherte Stellen mit vielen fehlenden Angaben einmal neu und ergänzt nur die Lücken. Stellen, die auf der Karriereseite verschwinden, verschwinden auch hier.
 
 ## Einmalig einrichten
@@ -27,6 +29,10 @@ Bereits bewertete Stellen werden nicht erneut bewertet. Ausnahme: Werden die Les
 **Stichwörter, Sprachen, Fachbereiche:** `config/settings.yaml`.
 
 **Update sofort starten:** Reiter *Actions* → *Praktika aktualisieren* → *Run workflow*.
+
+**Neue Firmen testen, ohne die Seite zu ändern:** Einträge in `probe/neue_firmen.yaml` schreiben und committen. Der Hilfslauf „Neue Firmen testen“ liest dann nur diese Firmen vollständig und legt das Protokoll in `probe/neu_result.txt` ab (je Stelle: Ort, Fachbereich, Dauer, Stunden, Start). Bewerbersystem unbekannt? Karriereseite in `probe/firms.txt` eintragen (`Name|Adresse`), der Hilfslauf „ATS-Probe“ erkennt das System.
+
+**Anzeigentexte zwischenspeichern:** Eine leere Datei `data/TEXTE_SPEICHERN` anlegen. Der nächste Lauf speichert alle gelesenen Anzeigentexte in `data/texts.json.gz` und löscht die Datei wieder. Nach geänderten Lese-Regeln (`EXTRACT_VERSION`) werden gespeicherte Stellen dann aus diesem Zwischenspeicher neu gelesen, ohne jede Anzeige erneut abzurufen.
 
 **Fehlersuche:** Beim manuellen Start „debug“ anhaken. Dann steht im Ordner `debug/` für jede Firma, welche Stelle aus welchem Grund behalten oder aussortiert wurde.
 

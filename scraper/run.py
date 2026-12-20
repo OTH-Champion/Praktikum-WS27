@@ -300,9 +300,17 @@ def main() -> int:
     print(f"Gespeicherte Anzeigentexte: {len(texts)}")
 
     company_status, active_urls = [], set()
+    t_start = time.time()
+    budget = float(os.environ.get("RUN_BUDGET_MIN", "200")) * 60  # Workflow-Limit 240 min: Ergebnis vorher sichern
     for comp in companies:
         name = comp["name"]
         st = {"name": name, "ok": True, "found": 0, "note": "", "zahlen": {}}
+        if time.time() - t_start > budget:
+            # Zeitbudget erschöpft: Firma auslassen, gespeicherte Stellen bleiben (wie bei einem Abruffehler)
+            st.update(ok=False, note="Zeitbudget des Laufs erreicht, nächster Lauf holt die Firma nach", seconds=0)
+            company_status.append(st)
+            print(f"\n== {name} == übersprungen (Zeitbudget)")
+            continue
         dbg: dict = {"decisions": []} if args.debug else {}
         t0 = time.time()
         print(f"\n== {name} ==")
