@@ -24,7 +24,8 @@ MAX_DETAILS_PER_COMPANY = 800
 STATE_VERSION = 1
 # Bei verbesserten Lese-Regeln erhöhen: gespeicherte Stellen mit vielen fehlenden Angaben werden dann
 # einmal neu gelesen (Detailseite + Bewertung). Eine Stelle wird dabei nie entfernt.
-EXTRACT_VERSION = 3
+EXTRACT_VERSION = 4
+TEXT_CACHE = STATE_FILE.parent / "texts.json.gz"  # Anzeigentexte für neues Lesen ohne erneuten Abruf
 LOC_LABEL = re.compile(r"(?:^|\n)\s*(?:standort|standorte|arbeitsort|einsatzort|dienstort|ort|location|locations|work location|"
                        r"job location|city|ubicaci[oó]n|localizaci[oó]n|lugar de trabajo|sede)\s*[:|]\s*([^\n]{2,80})", re.I)
 
@@ -129,13 +130,16 @@ def evaluate(job: dict, comp: dict, geo: Geo, settings: dict) -> tuple[dict | No
     posted = job.get("posted")
     if posted and posted > date.today().isoformat():  # Datum in der Zukunft ist meist die Bewerbungsfrist
         posted = None
-    start, start_monat = textinfo.extract_start(text, posted or date.today().isoformat())
-    modell = job.get("modell") or textinfo.guess_modell(text)
+    start, start_monat = textinfo.extract_start(f"{text}\n{job.get('extra', '')}", posted or date.today().isoformat(),
+                                                title=job["title"])
+    modell = job.get("modell") or textinfo.guess_modell(f"{job['title']}\n{text}\n{job.get('extra', '')}",
+                                                         job.get("locations"))
     return {
         "url": job["url"], "company": company_for(job, comp), "title": clean(job["title"]),
         "posted": posted, "orte": orte, "fachbereich": a["fachbereich"], "arbeitsmodell": modell,
         "start": start, "start_monat": start_monat, "dauer": dauer, "dauer_wochen": wochen,
         "stunden": stunden, "stunden_num": h, "sprache": lang, "grund": a["grund"],
+        "tl": len(text),  # Länge des gelesenen Anzeigentexts: ab ~400 Zeichen gilt eine fehlende Angabe als "nicht genannt"
     }, "ok"
 
 
@@ -190,13 +194,45 @@ def posted_ok(j: dict) -> str | None:
 
 
 def needs_reread(j: dict) -> bool:
-    """Gespeicherte Stelle mit vielen fehlenden Angaben, die mit den aktuellen Regeln noch nicht gelesen wurde."""
-    if j.get("rv", 1) >= EXTRACT_VERSION:
-        return False
-    if j.get("dauer_wochen") and j["dauer_wochen"] < 5:  # "1 Wochen", "1 Monat": vermutlich falsch gelesen
+    """Gespeicherte Stelle, die mit den aktuellen Lese-Regeln noch nicht gelesen wurde (seit Version 4: alle,
+    damit auch falsch gelesene Angaben korrigiert werden, nicht nur Lücken)."""
+    if j.get("dauer_wochen") and j["dauer_wochen"] < 4:  # "1 Wochen", "1 Monat": vermutlich falsch gelesen
         j["dauer"], j["dauer_wochen"] = KA, None
-    missing = sum(1 for k in ("arbeitsmodell", "start", "dauer", "stunden") if j.get(k) in (None, "", KA))
-    return missing >= 2 or not j.get("orte")
+    return j.get("rv", 1) < EXTRACT_VERSION
+
+
+FIELDS = ("orte", "arbeitsmodell", "start", "start_monat", "dauer", "dauer_wochen", "stunden", "stunden_num", "posted")
+
+
+def sanitize(j: dict) -> None:
+    """Offensichtlich falsche gespeicherte Angaben entfernen (gilt auch für Stellen, die nicht neu gelesen werden)."""
+    sm = j.get("start_monat")
+    if sm and j.get("start") not in ("ab sofort",):
+        y, m = int(sm[:4]), int(sm[5:7])
+        t = date.today()
+        posted = j.get("posted") or j.get("first_seen") or t.isoformat()
+        lo = int(posted[:4]) * 12 + int(posted[5:7]) - 1
+        if not (lo <= y * 12 + m <= t.year * 12 + t.month + 20):  # vor der Veröffentlichung oder > 20 Monate voraus
+            j["start"], j["start_monat"] = KA, None
+    if j.get("dauer_wochen") and j["dauer_wochen"] < 4:
+        j["dauer"], j["dauer_wochen"] = KA, None
+    if j.get("stunden_num") and not (8 <= j["stunden_num"] <= 48):
+        j["stunden"], j["stunden_num"] = KA, None
+
+
+def load_text_cache() -> dict:
+    try:
+        import gzip
+        return json.loads(gzip.decompress(TEXT_CACHE.read_bytes()).decode("utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def save_text_cache(cache: dict, keep: set) -> None:
+    import gzip
+    data = {u: v for u, v in cache.items() if u in keep}
+    raw = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    TEXT_CACHE.write_bytes(gzip.compress(raw, 9, mtime=0))
 
 
 def names_of(comp: dict) -> list[str]:
@@ -244,6 +280,8 @@ def main() -> int:
     ap.add_argument("--reclassify", action="store_true", help="Bereits bewertete Stellen neu bewerten")
     ap.add_argument("--recheck-rejected", action="store_true",
                     help="Nur bisher aussortierte Stellen neu bewerten (z. B. nach geänderten Regeln)")
+    ap.add_argument("--dump-texts", action="store_true",
+                    help="Anzeigentexte in data/texts.json.gz speichern (Prüfung und späteres Neu-Lesen ohne Abruf)")
     args = ap.parse_args()
 
     settings = load_settings()
@@ -258,6 +296,8 @@ def main() -> int:
     http = Http()
     browser = Browser()
     print(f"Firmen ({len(companies)}): {', '.join(c['name'] for c in companies)}")
+    texts = load_text_cache()
+    print(f"Gespeicherte Anzeigentexte: {len(texts)}")
 
     company_status, active_urls = [], set()
     for comp in companies:
@@ -330,6 +370,13 @@ def main() -> int:
                     else:
                         st["note"] = "Limit für Detailseiten erreicht"
                     continue
+                cached = texts.get(url) if url in state["jobs"] else None
+                if not c.get("text") and cached and len(cached.get("x") or "") >= 200:
+                    # gespeicherte Stelle neu lesen: Text aus dem Zwischenspeicher, kein erneuter Abruf nötig
+                    c["text"] = cached["x"]
+                    c["extra"] = " ".join(x for x in (c.get("extra"), cached.get("e")) if x)
+                    c["locations"] = c.get("locations") or cached.get("l") or []
+                    c["modell"] = c.get("modell") or cached.get("m")
                 if not c.get("text"):
                     n_detail += 1
                     try:
@@ -351,17 +398,31 @@ def main() -> int:
                         c["locations"] = list(d["locations"])
                     c["country_hints"] = c.get("country_hints") or d.get("country_hints") or []
                     c["posted"] = c.get("posted") or d.get("posted")
-                    c["extra"] = " ".join(x for x in (c.get("extra"), d.get("extra")) if x)
+                    et = d.get("employment_type")  # JSON-LD: FULL_TIME, PART_TIME, INTERN ...
+                    et = " ".join(et) if isinstance(et, list) else (et or "")
+                    c["extra"] = " ".join(x for x in (c.get("extra"), d.get("extra"), et) if x)
                     c["modell"] = c.get("modell") or d.get("modell")
                 entry, why = evaluate(c, comp, geo, settings)
+                if c.get("text") and (args.dump_texts or url in texts):
+                    texts[url] = {"t": c["title"], "x": (c.get("text") or "")[:15000], "e": c.get("extra") or "",
+                                  "l": c.get("locations") or [], "m": c.get("modell") or "", "p": c.get("posted") or ""}
                 old = state["jobs"].get(url)
-                if old and not args.reclassify:  # Neu-Lesen einer gespeicherten Stelle: nie entfernen, nur ergänzen
+                if old and not args.reclassify:  # Neu-Lesen einer gespeicherten Stelle: nie entfernen
                     old["rv"] = EXTRACT_VERSION
                     old["last_seen"] = today
                     active_urls.add(url)
-                    if entry:
-                        for k in ("orte", "arbeitsmodell", "start", "start_monat", "dauer", "dauer_wochen",
-                                  "stunden", "stunden_num", "posted"):
+                    if entry and len(c.get("text") or "") >= 200:
+                        # voller Anzeigentext gelesen: neue Werte ersetzen die alten (korrigiert Fehllesungen);
+                        # nur der Ort bleibt, wenn er jetzt nicht erkannt wird
+                        for k in FIELDS:
+                            if k == "orte" and not entry.get(k):
+                                continue
+                            if k == "posted" and not entry.get(k):
+                                continue
+                            old[k] = entry[k]
+                        old["tl"] = entry["tl"]
+                    elif entry:
+                        for k in FIELDS:
                             if entry.get(k) not in (None, "", [], KA) and old.get(k) in (None, "", [], KA):
                                 old[k] = entry[k]
                     continue
@@ -445,6 +506,10 @@ def main() -> int:
     for j in state["jobs"].values():
         if j["company"] not in failed:
             j.pop("kept_runs", None)
+    for j in state["jobs"].values():
+        sanitize(j)
+    if args.dump_texts or TEXT_CACHE.exists():
+        save_text_cache(texts, set(state["jobs"]))
     cutoff = date.today().toordinal() - 60
     state["rejected"] = {u: d for u, d in state["rejected"].items() if date.fromisoformat(d).toordinal() >= cutoff}
 
@@ -458,6 +523,7 @@ def main() -> int:
             "stunden": j["stunden"], "stunden_num": j["stunden_num"],
             "veroeffentlicht": posted_ok(j) or j["first_seen"], "datum_geschaetzt": not posted_ok(j),
             "erfasst": j.get("first_seen_ts"),
+            "geprueft": (j.get("tl") or 0) >= 400,  # Anzeigentext vollständig gelesen: fehlende Angabe = nicht genannt
             "link": j["url"],
         })
     jobs_out.sort(key=lambda x: x["veroeffentlicht"], reverse=True)

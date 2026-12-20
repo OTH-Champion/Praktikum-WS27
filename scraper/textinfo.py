@@ -156,6 +156,14 @@ def extract_duration(text: str) -> tuple[str, float | None]:
             if best is None or cand[:2] > best[:2]:
                 best = cand
     if not best or best[0] < 2:
+        m = re.search(r"\b(?:ein(?:em|es)? halbe[sn]? jahr|half a year|half-year|6-monatig|medio año|"
+                      r"sechsmonatig|semestre completo)", t, re.I)
+        if m and DUR_CONTEXT.search(t[max(0, m.start() - 70): m.end() + 40]):
+            return "6 Monate", 26.1
+        m = re.search(r"(?:praktikum|internship|placement|pr[aá]cticas)[^.\n]{0,40}\b(?:ein(?:em|es)? (?:ganzes )?jahr|one year|"
+                      r"a year|full year|12[- ]month|un año)\b|\b(?:one|1)[- ]year (?:internship|placement)", t, re.I)
+        if m and not EXPERIENCE.search(t[m.end(): m.end() + 20].replace("year", "")):
+            return "12 Monate", 52.1
         r = month_range(text)
         if r:
             return (f"{r[3]} {'Monat' if r[3] == 1 else 'Monate'}", round(r[3] * 4.345, 1))
@@ -189,10 +197,14 @@ def extract_hours(text: str) -> tuple[str, float | None]:
         if m and 10 <= int(m.group(1)) <= 45:
             h = float(m.group(1) + ("." + m.group(2) if m.group(2) else ""))
             return f"{m.group(1)}{',' + m.group(2) if m.group(2) else ''} Std.", h
+    m = re.search(r"\b(\d{2})(?:[.,](\d))?\s*h\s*(?:/|pro|per|a la|por)\s*(?:woche|week|wk|semana|wo\.?)\b", t, re.I)
+    if m and 10 <= int(m.group(1)) <= 45:
+        return f"{m.group(1)}{',' + m.group(2) if m.group(2) else ''} Std.", float(m.group(1) + ("." + m.group(2) if m.group(2) else ""))
     tl = t.lower()
-    if re.search(r"\bvollzeit|full[\s-]?time|tiempo completo|jornada completa", tl):
+    if re.search(r"\bvollzeit|full[\s_-]?time|tiempo completo|jornada completa|\bfull[\s-]?day|ganztägig|ganztags|"
+                 r"jornada (?:a )?tiempo completo|temps plein|tempo pieno|heltid", tl):
         return "Vollzeit", None
-    if re.search(r"\bteilzeit|part[\s-]?time|media jornada|tiempo parcial", tl):
+    if re.search(r"\bteilzeit|part[\s_-]?time|media jornada|tiempo parcial|halbtags|jornada parcial", tl):
         return "Teilzeit", None
     return KA, None
 
@@ -212,81 +224,151 @@ def _fmt(y: int, m: int) -> tuple[str, str]:
     return f"{MONATSNAMEN[m - 1]} {y}", f"{y:04d}-{m:02d}"
 
 
-def extract_start(text: str, posted: str | None = None) -> tuple[str, str | None]:
-    """-> (Anzeige, 'YYYY-MM' oder None)."""
-    t = text or ""
+# Datumsangaben, die nichts mit dem Praktikumsbeginn zu tun haben (Studienabschluss, Bewerbungsfrist, Firmengeschichte)
+NOT_START = re.compile(r"(graduat|abschluss|absolvier|studienende|class of|expected|degree|bachelor|master|enrol|immatrikul|"
+                       r"egres|titulaci|bewerbungs(?:frist|schluss|ende)|deadline|apply by|bewirb dich bis|until|bis zum|"
+                       r"closing date|application|seit|since|founded|gegründet|desde hace|stand:|updated|aktualisiert)", re.I)
+
+
+def _plausible(y: int, m: int, ref: date, explicit_year: bool) -> bool:
+    """Start im Fenster [Veröffentlichung - 1 Monat, heute + 20 Monate]."""
+    v = y * 12 + m
+    lo = ref.year * 12 + ref.month - 1
+    today = date.today()
+    hi = today.year * 12 + today.month + 20
+    return lo <= v <= hi
+
+
+def extract_start(text: str, posted: str | None = None, title: str = "") -> tuple[str, str | None]:
+    """-> (Anzeige, 'YYYY-MM' oder None). Titel zuerst ("Internship as of February 2027"),
+    unplausible Daten (Abschlussjahr, Bewerbungsfrist, Daten vor der Veröffentlichung) werden übersprungen."""
+    t = ((title or "") + "\n" + (text or "")) if title else (text or "")
     ref = date.fromisoformat(posted) if posted else date.today()
+    today = date.today()
+    base = max(ref, date(today.year, today.month, 1))  # Anzeige ist noch online: Monat ohne Jahr liegt in der Zukunft
 
     def infer_year(m: int) -> int:
-        y = ref.year
-        return y + 1 if m < ref.month else y
+        return base.year + 1 if m < base.month else base.year
+
+    def bad_ctx(m) -> bool:
+        p0 = m.start(1) if m.lastindex and m.start(1) >= 0 else m.start()  # Position des Datums, nicht des Schlüsselworts
+        before = t[max(0, p0 - 50): p0]
+        after = t[m.end(): m.end() + 25]
+        hits = list(NOT_START.finditer(before))
+        if hits:
+            rest = before[hits[-1].end():]  # Text zwischen dem Störwort und dem Datum
+            if not re.search(r"start|beginn|inicio|commenc|incorpor|\bab\b|\bfrom\b|as of|\bzum\b|eintritt", rest, re.I):
+                return True
+        return bool(re.match(r"\s*(?:graduat|abschluss|egres|\(?expected)", after, re.I))
+
+    def ok(y: int, mo: int, m, explicit: bool = True) -> bool:
+        return 1 <= mo <= 12 and 2020 <= y <= 2035 and not bad_ctx(m) and _plausible(y, mo, ref, explicit)
 
     # 1) Datum mit Schlüsselwort davor
-    m = re.search(START_KW + r"[^\n\d]{0,25}(\d{1,2})[./](\d{1,2})[./](\d{2,4})", t, re.I)
-    if m:
+    for m in re.finditer(START_KW + r"[^\n\d]{0,25}(\d{1,2})[./](\d{1,2})[./](\d{2,4})", t, re.I):
         d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
         y = y + 2000 if y < 100 else y
-        if 1 <= mo <= 12 and 2020 <= y <= 2035:
+        if ok(y, mo, m):
             return _fmt(y, mo)
-    m = re.search(START_KW + r"[^\n\d]{0,25}(20\d\d)-(\d{2})-(\d{2})", t, re.I)
-    if m:
-        return _fmt(int(m.group(1)), int(m.group(2)))
+    for m in re.finditer(START_KW + r"[^\n\d]{0,25}(20\d\d)-(\d{2})-(\d{2})", t, re.I):
+        if ok(int(m.group(1)), int(m.group(2)), m):
+            return _fmt(int(m.group(1)), int(m.group(2)))
     # "Start: 03/2027", "Beginn ab 04.2027"
-    m = re.search(START_KW + r"[^\n\d]{0,25}(\d{1,2})\s*[./]\s*(20\d\d)\b", t, re.I)
-    if m and 1 <= int(m.group(1)) <= 12:
-        return _fmt(int(m.group(2)), int(m.group(1)))
+    for m in re.finditer(START_KW + r"[^\n\d]{0,25}(\d{1,2})\s*[./]\s*(20\d\d)\b", t, re.I):
+        if ok(int(m.group(2)), int(m.group(1)), m):
+            return _fmt(int(m.group(2)), int(m.group(1)))
     # Quartal: "Start: Q2 2027", "Beginn im 1. Quartal 2027"
-    m = re.search(START_KW + r"[^\n]{0,25}?\b(?:Q([1-4])|([1-4])\.\s*Quartal)\s*[/ ]?\s*(20\d\d)\b", t, re.I)
-    if m:
+    for m in re.finditer(START_KW + r"[^\n]{0,25}?\b(?:Q([1-4])|([1-4])\.\s*Quartal)\s*[/ ]?\s*(20\d\d)\b", t, re.I):
         q = int(m.group(1) or m.group(2))
-        return f"Q{q} {m.group(3)}", f"{m.group(3)}-{(q - 1) * 3 + 1:02d}"
-    # 2) Monat (+ Jahr) mit Schlüsselwort davor
-    m = re.search(START_KW + r"[^\n]{0,30}?\b(" + MONTH_RE + r")\.?\b(?:\s+(?:de\s+|of\s+)?(20\d\d))?", t, re.I)
-    if m:
+        if ok(int(m.group(3)), (q - 1) * 3 + 1, m) or ok(int(m.group(3)), q * 3, m):
+            return f"Q{q} {m.group(3)}", f"{m.group(3)}-{(q - 1) * 3 + 1:02d}"
+    # 2) Monat (+ Jahr) mit Schlüsselwort davor ("ab März 2027", "as of February 2027", "starting September")
+    for m in re.finditer(r"(?:\b(?:as of|starting(?: in| from)?|beginning(?: in)?|from|ab|zum|im|in)\s+|" + START_KW + r"[^\n]{0,30}?)\b("
+                         + MONTH_RE + r")\.?\b(?:\s+(?:de\s+|of\s+)?(20\d\d))?", t, re.I):
         mo = month_number(m.group(1))
-        if mo and not (m.group(1).lower() in ("mar", "mai", "may", "ago", "dic", "ene") and not m.group(2)):
-            y = int(m.group(2)) if m.group(2) else infer_year(mo)
+        if not mo or (m.group(1).lower() in ("mar", "mai", "may", "ago", "dic", "ene", "a") and not m.group(2)):
+            continue
+        if not m.group(2) and not re.search(START_KW, m.group(0), re.I):
+            continue  # "in März" ohne Jahr und ohne Start-Wort ist zu unsicher
+        y = int(m.group(2)) if m.group(2) else infer_year(mo)
+        if ok(y, mo, m, bool(m.group(2))):
             return _fmt(y, mo)
     # 3) Monat Jahr ohne Schlüsselwort, aber im Praktikums-Kontext
     for m in re.finditer(r"\b(" + MONTH_RE + r")\.?\s+(?:de\s+)?(20\d\d)\b", t, re.I):
         ctx = t[max(0, m.start() - 80): m.start()]
-        if re.search(r"praktik|intern|start|beginn|ab\b|from|zeitraum|period|inicio|desde", ctx, re.I):
+        if re.search(r"praktik|intern|start|beginn|ab\b|from|zeitraum|period|inicio|desde|as of", ctx, re.I):
             mo = month_number(m.group(1))
-            if mo:
+            if mo and ok(int(m.group(2)), mo, m):
                 return _fmt(int(m.group(2)), mo)
     # 3b) Beginn eines Zeitraums ("von März bis August 2027")
     r = month_range(t)
     if r:
-        return _fmt(r[1] or infer_year(r[0]), r[0])
+        y = r[1] or infer_year(r[0])
+        if _plausible(y, r[0], ref, bool(r[1])):
+            return _fmt(y, r[0])
     # 4) Jahreszeit
-    m = re.search(r"\b(" + "|".join(SEASON) + r")\s+(?:of\s+|de\s+)?(20\d\d)\b", t, re.I)
-    if m:
+    for m in re.finditer(r"\b(" + "|".join(SEASON) + r")\s+(?:of\s+|de\s+)?(20\d\d)\b", t, re.I):
         mo = SEASON[m.group(1).lower()]
-        return f"{m.group(1).capitalize()} {m.group(2)}", f"{m.group(2)}-{mo:02d}"
+        if ok(int(m.group(2)), mo, m):
+            return f"{m.group(1).capitalize()} {m.group(2)}", f"{m.group(2)}-{mo:02d}"
     # 5) flexibler Beginn
     if re.search(START_KW + r"\s*(?:date|datum|termin)?\s*[:\-]?\s*(?:is\s+)?(?:flexibel|flexible|nach absprache|nach vereinbarung|"
-                 r"negotiable|by arrangement|a convenir|a acordar|flexible start)", t, re.I) or \
-            re.search(r"(?:flexible[rn]? (?:start|einstieg|beginn|eintrittstermin|startdatum)|"
-                      r"start(?:termin|datum)? (?:ist )?flexibel|fecha de incorporaci[oó]n flexible)", t, re.I):
+                 r"negotiable|by arrangement|a convenir|a acordar|flexible start|individuell|jederzeit|anytime|any time|"
+                 r"year[- ]round|ganzjährig|laufend)", t, re.I) or \
+            re.search(r"(?:flexible[rn]? (?:start|einstieg|beginn|eintrittstermin|startdatum|starttermin)|"
+                      r"start(?:termin|datum)? (?:ist |is )?(?:flexibel|flexible)|fecha de incorporaci[oó]n flexible|"
+                      r"(?:einstieg|beginn|start) (?:ist )?(?:jederzeit|ganzjährig|das ganze jahr)|"
+                      r"jederzeit (?:möglich|starten|beginnen|einsteigen)|zu jedem (?:monat|zeitpunkt)|"
+                      r"(?:start|beginn) nach (?:absprache|vereinbarung)|nach absprache (?:ab|zum|starten|beginnen)|"
+                      r"(?:ganzjährig|laufend|fortlaufend|rolling basis|all year round|throughout the year))", t, re.I):
         return "flexibel", None
     # 6) ab sofort
     if re.search(r"ab sofort|asap|as soon as possible|immediately|immediate start|lo antes posible|"
-                 r"incorporación inmediata|nächstmöglich|zum nächstmöglichen", t, re.I):
-        return "ab sofort", f"{ref.year:04d}-{ref.month:02d}"
+                 r"incorporación inmediata|nächstmöglich|zum nächstmöglichen|so bald wie möglich|"
+                 r"schnellstmöglich|baldmöglichst|start now|right away", t, re.I):
+        return "ab sofort", f"{today.year:04d}-{today.month:02d}"
     return KA, None
 
 
 # --------------------------------------------------------------------------- Arbeitsmodell
-def guess_modell(text: str) -> str:
+HYBRID_TECH = re.compile(r"\s*-?\s*(?:cloud|fahrzeug|antrieb|vehicle|engine|car|it\b|infrastru|technolog|system|electric|elektr|"
+                         r"solution|lösung|app|mobil|motor|power|bus|truck|lkw|drive|energ|battery|batter|modul|chip|"
+                         r"integration|architekt|architect|environment|umgebung|landschaft|work ?load|platform|plattform|"
+                         r"event|veranstalt|format des events|learning|lern)", re.I)
+
+
+def guess_modell(text: str, locations: list[str] | None = None) -> str:
     t = (text or "").lower()
-    if re.search(r"100\s?% remote|fully remote|vollständig remote|remote-first|100\s?% teletrabajo", t):
+    loc = " ".join(locations or []).lower()
+    if re.search(r"\bremote\b", loc) and not re.search(r"\bhybrid", loc):
         return "Remote"
-    if re.search(r"\bhybrid|mobile[sn]? arbeit|mobile work|teilweise remote|home ?office|work from home|teletrabajo|"
-                 r"remote[- ]work(?:ing)? (?:option|possible|days?)|remote-anteil|flexible[sn]? arbeiten|"
-                 r"flexible (?:working|work arrangements?)|work remotely (?:up to|for)|days? (?:per|a) week (?:from home|remote)|"
-                 r"remoto parcial|semipresencial|trabajo flexible", t):
+    if re.search(r"\bhybrid", loc):
         return "Hybrid"
-    if re.search(r"\bon-?site|vor ort|presencial|in-office|office-based|in (?:the|our) office (?:5|five) days|"
-                 r"100\s?% (?:on-?site|präsenz|presencial)|präsenzpflicht", t):
+    if re.search(r"100\s?% remote|fully remote|vollständig remote|komplett remote|remote-first|100\s?% teletrabajo|"
+                 r"work from anywhere|fully[- ]distributed|100\s?% mobil|ortsunabhängig|(?:arbeitsmodell|work model|"
+                 r"modalidad)\s*:?\s*(?:remote|remoto|teletrabajo)\b", t):
+        return "Remote"
+    hybrid = [m for m in re.finditer(r"\bhybrid\w*", t)
+              if re.fullmatch(r"hybrid(?:e[snrm]?|ly|arbeit\w*|modell\w*|work\w*|office\w*)?", m.group(0))
+              and not HYBRID_TECH.match(t[m.end(): m.end() + 25])]
+    if hybrid or re.search(r"mobile[sn]? arbeit|mobil(?:es)? zu arbeiten|mobile work|teilweise remote|teilweise mobil|"
+                           r"home[ -]?office|work from home|working from home|wfh\b|teletrabajo|"
+                           r"remote[- ]work(?:ing)? (?:option|possible|days?|policy)|remote-anteil|remote-tage|remote möglich|"
+                           r"remote option|flexible[sn]? arbeiten|flexibler arbeitsort|flexible arbeitsorte|"
+                           r"flexible (?:working|work arrangements?|workplace|work location)|work remotely (?:up to|for|\d)|"
+                           r"days? (?:per|a) week (?:from home|remote|in (?:the|our) office)|"
+                           r"(?:\d|two|three|four|zwei|drei|vier) (?:days?|tage) (?:per week |pro woche |die woche )?(?:in (?:the|our) office|im büro|vor ort)|"
+                           r"remoto parcial|semipresencial|trabajo flexible|modelo h[ií]brido|smart working|"
+                           r"(?:arbeitsmodell|work model|modalidad)\s*:?\s*h[yí]brid", t):
+        return "Hybrid"
+    if re.search(r"\bon-?site (?:role|position|internship|work|only|presence|attendance|job)|"
+                 r"(?:role|position|internship|job) is (?:based )?on-?site|fully on-?site|100\s?% on-?site|"
+                 r"in-office|office-based|in (?:the|our) office (?:5|five) days|(?:5|five) days (?:a|per) week in (?:the|our) office|"
+                 r"100\s?% (?:on-?site|präsenz|presencial|vor ort)|präsenzpflicht|präsenztätigkeit|"
+                 r"(?:ausschließlich|vollständig|komplett|nur) vor ort|tätigkeit vor ort|arbeit vor ort|vor ort im büro|"
+                 r"vor ort in unserem|an unserem standort vor ort|presencial(?:idad)? (?:100|total|completa)|"
+                 r"(?:arbeitsmodell|work model|modalidad)\s*:?\s*(?:on-?site|präsenz|vor ort|presencial)|"
+                 r"no (?:remote|home ?office)|kein (?:home ?office|mobiles arbeiten)|not (?:a )?remote|"
+                 r"working model:? on-?site|\bpresencial\b", t):
         return "Präsenz"
     return KA

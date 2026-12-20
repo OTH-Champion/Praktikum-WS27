@@ -81,6 +81,7 @@ jobs:
           [ "$IN_RECLASSIFY" = "true" ] && ARGS+=(--reclassify)
           [ "$IN_RECHECK" = "true" ] && ARGS+=(--recheck-rejected)
           [ "$IN_LIST_ONLY" = "true" ] && ARGS+=(--list-only)
+          [ -f data/TEXTE_SPEICHERN ] && ARGS+=(--dump-texts)   # Anzeigentexte einmalig zwischenspeichern
           if [ -n "$IN_ONLY" ]; then read -ra ONLY <<< "$IN_ONLY"; ARGS+=(--only "${ONLY[@]}"); fi
           python -m scraper.run "${ARGS[@]}" 2>&1 | tee data/last_run.log
           exit ${PIPESTATUS[0]}
@@ -94,6 +95,9 @@ jobs:
           git add data/last_run.log
           [ "$IN_LIST_ONLY" = "true" ] || git add docs/data/jobs.json docs/data/laender.json data/state.json
           if [ -d debug ]; then git add -f debug; fi
+          if [ -f data/TEXTE_SPEICHERN ] && [ "$IN_LIST_ONLY" != "true" ]; then
+            git add data/texts.json.gz && git rm -q data/TEXTE_SPEICHERN
+          fi
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
           else

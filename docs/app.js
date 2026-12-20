@@ -79,6 +79,12 @@
   const DATUM_LABEL = { "24h": "letzte 24 Stunden", "48h": "letzte 48 Stunden" };
   const ka = '<span class="ka">k. A.</span>';
   const val = (v) => (!v || v === "k. A." ? ka : esc(v));
+  // Anzeige vollständig gelesen, Angabe steht nicht drin: ehrlich "nicht genannt" statt "k. A."
+  const ng = '<span class="ka" title="Die Anzeige wurde vollständig gelesen, nennt diese Angabe aber nicht">nicht genannt</span>';
+  const valJ = (j, v) => (!v || v === "k. A." ? (j.geprueft ? ng : ka) : esc(v));
+  const curYM = new Date().toISOString().slice(0, 7);
+  const startCell = (j) => (j.start_monat && j.start !== "ab sofort" && j.start_monat < curYM
+    ? `${esc(j.start)}<div class="hint">Termin laut Anzeige bereits vorbei</div>` : valJ(j, j.start));
   const land = (c) => L.laender[c] || { name: c, kontinent: "", visum: true, erasmus: false };
   const ortText = (o) => (o.stadt && o.stadt !== "k. A." && o.stadt !== land(o.land).name ? `${o.stadt}, ${land(o.land).name}` : land(o.land).name);
   const ORT_UNBEKANNT = "Ort unbekannt";
@@ -316,7 +322,7 @@
       return `${esc(j.stunden)}<div class="hint">≈ ${w} Wochen für ${pflicht} h</div>`;
     }
     if (j.stunden === "Vollzeit") return `Vollzeit<div class="hint">≈ 18–21 Wochen für ${pflicht} h</div>`;
-    return val(j.stunden);
+    return valJ(j, j.stunden);
   }
 
   function statusCell(j) {
@@ -346,8 +352,8 @@
       <tr class="r-data">
         <td class="c-ort" data-l="Ort">${ortCell(j)}</td>
         <td data-l="Fachbereich">${val(j.fachbereich)}</td>
-        <td data-l="Start">${val(j.start)}</td>
-        <td data-l="Gesamtdauer">${val(j.dauer)}</td>
+        <td data-l="Start">${startCell(j)}</td>
+        <td data-l="Gesamtdauer">${valJ(j, j.dauer)}</td>
         <td data-l="Wochenstunden">${stundenCell(j)}</td>
         <td class="c-date" data-l="Veröffentlicht" title="${j.datum_geschaetzt ? "Zuerst erfasst am" : "Veröffentlicht am"}">${j.datum_geschaetzt ? "≈ " : ""}${fmtDate(j.veroeffentlicht)}</td>
       </tr>

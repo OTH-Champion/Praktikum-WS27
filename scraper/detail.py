@@ -10,7 +10,7 @@ from playwright.sync_api import Page, TimeoutError as PWTimeout
 from .common import clean, parse_date
 from .harvest import dismiss_cookies
 
-MAX_TEXT = 9000
+MAX_TEXT = 20000
 
 
 def _jsonld_jobposting(page: Page) -> dict | None:
