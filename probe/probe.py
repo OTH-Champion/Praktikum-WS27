@@ -274,9 +274,10 @@ def extra_api():
     out = []
     for line in [l for l in (HERE / "workday.txt").read_text().split() if l.count("/") == 2]:
         t, w, site = line.split("/")
-        url = f"https://{t}.{w}.myworkdayjobs.com/wday/cxs/{t}/{site}/jobs"
+        url = f"https://{w}.myworkdaysite.com/wday/cxs/{t}/{site}/jobs"  # myworkdayjobs.com sperrt GitHub
         try:
-            r = s.post(url, json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}, timeout=20)
+            r = s.post(url, json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}, timeout=20,
+                       headers={"Content-Type": "application/json", "Accept": "application/json"})
             out.append(f"workday {line}: {r.status_code} total={r.json().get('total') if r.ok else ''}")
             def _fac(fs, par=""):
                 for f in fs or []:
@@ -287,7 +288,8 @@ def extra_api():
                         elif re.search(r"oliver|wyman|consult", str(v.get("descriptor")), re.I):
                             out.append(f"   facet {fp}: {v.get('descriptor')} = {v.get('id')} ({v.get('count')})")
             if r.ok:
-                _fac(r.json().get("facets"))
+                ex = [p.get("title", "") + " @ " + p.get("locationsText", "") for p in r.json().get("jobPostings", [])[:3]]
+                out.append(f"   bsp: {ex}")
         except Exception as e:
             out.append(f"workday {line}: ERR {e}")
     names = [l.split("|", 1)[0].strip() for l in (HERE / "firms.txt").read_text().splitlines() if "|" in l]
