@@ -2198,10 +2198,6 @@
   url: https://jobs.barillagroup.com
   career_url: https://www.barillagroup.com/en/careers/
   locales: [en_US, de_DE]
-- name: Electrolux
-  ats: phenom
-  url: https://career.electroluxgroup.com/global/en/search-results
-  career_url: https://career.electroluxgroup.com/
 - name: Schindler
   ats: successfactors
   url: https://job.schindler.com
@@ -2269,10 +2265,6 @@
     template: https://careers.elcompanies.com/careers?query=intern&sort_by=timestamp&start={offset}
     step: 10
     max_pages: 15
-- name: Saint-Gobain
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/saintgobain
-  career_url: https://joinus.saint-gobain.com/
 - name: Valeo
   ats: workday
   url: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
@@ -2281,8 +2273,3 @@
   ats: smartrecruiters
   url: https://jobs.smartrecruiters.com/hubertburdamedia
   career_url: https://www.burda.com/de/karriere/
-- name: Ahold Delhaize
-  ats: browser
-  career_url: https://careers.aholddelhaize.com/
-  list_url: https://careers.aholddelhaize.com/vacancies?keyword=intern
-  job_link: /vacancy/\d+/
