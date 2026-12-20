@@ -206,10 +206,20 @@ def extract_hours(text: str) -> tuple[str, float | None]:
     if m and 10 <= int(m.group(1)) <= 45:
         return f"{m.group(1)}{',' + m.group(2) if m.group(2) else ''} Std.", float(m.group(1) + ("." + m.group(2) if m.group(2) else ""))
     tl = t.lower()
-    if re.search(r"\bvollzeit|full[\s_-]?time|tiempo completo|jornada completa|\bfull[\s-]?day|ganztägig|ganztags|"
-                 r"jornada (?:a )?tiempo completo|temps plein|tempo pieno|heltid", tl):
+    # "Vollzeitstudium", "full-time MBA program", "part-time student" beschreiben das Studium, nicht die Stelle
+    study = r"\s*-?\s*(?:mba|student|studium|studierend|study|studies|program|programme|degree|bachelor|master|undergrad|enrol|course|kurs)"
+
+    def job_hit(pattern: str) -> bool:
+        for m in re.finditer(pattern, tl):
+            if re.match(study, tl[m.end(): m.end() + 22]) or re.search(r"enrolled (?:as |in )?(?:a )?$|eingeschrieben\s*$",
+                                                                       tl[max(0, m.start() - 25): m.start()]):
+                continue
+            return True
+        return False
+    if job_hit(r"\bvollzeit|full[\s_-]?time|tiempo completo|jornada completa|\bfull[\s-]?day|ganztägig|ganztags|"
+               r"jornada (?:a )?tiempo completo|temps plein|tempo pieno|heltid"):
         return "Vollzeit", None
-    if re.search(r"\bteilzeit|part[\s_-]?time|media jornada|tiempo parcial|halbtags|jornada parcial", tl):
+    if job_hit(r"\bteilzeit|part[\s_-]?time|media jornada|tiempo parcial|halbtags|jornada parcial"):
         return "Teilzeit", None
     return KA, None
 

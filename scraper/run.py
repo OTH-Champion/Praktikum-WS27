@@ -24,7 +24,7 @@ MAX_DETAILS_PER_COMPANY = 800
 STATE_VERSION = 1
 # Bei verbesserten Lese-Regeln erhöhen: gespeicherte Stellen mit vielen fehlenden Angaben werden dann
 # einmal neu gelesen (Detailseite + Bewertung). Eine Stelle wird dabei nie entfernt.
-EXTRACT_VERSION = 4
+EXTRACT_VERSION = 5
 TEXT_CACHE = STATE_FILE.parent / "texts.json.gz"  # Anzeigentexte für neues Lesen ohne erneuten Abruf
 LOC_LABEL = re.compile(r"(?:^|\n)\s*(?:standort|standorte|arbeitsort|einsatzort|dienstort|ort|location|locations|work location|"
                        r"job location|city|ubicaci[oó]n|localizaci[oó]n|lugar de trabajo|sede)\s*[:|]\s*([^\n]{2,80})", re.I)
@@ -432,6 +432,7 @@ def main() -> int:
                                 continue
                             old[k] = entry[k]
                         old["tl"] = entry["tl"]
+                        old["fachbereich"] = entry["fachbereich"]  # verbesserte Zuordnung übernehmen
                     elif entry:
                         for k in FIELDS:
                             if entry.get(k) not in (None, "", [], KA) and old.get(k) in (None, "", [], KA):

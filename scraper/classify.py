@@ -12,20 +12,21 @@ FACH_RULES = [
      r"innendienst|pricing|order management|auftragsabwicklung|e-?commerce|retail|ventas|comercial|kam\b"),
     ("Einkauf & Supply Chain", r"einkauf|procurement|purchas|beschaffung|sourcing|supply|logisti|\bscm\b|materialwirtschaft|"
      r"disposition|lieferanten|zoll|customs|transport|spedition|operations|compras|cadena de suministro|log[ií]stica|aprovisionamiento"),
-    ("Personal (HR)", r"\bhr\b|human resources|personal(?!is)|recruit|talent|\bpeople\b|learning (&|and) development|l&d|employer branding|"
+    ("Personal (HR)", r"\bhr\b|human resources|personal(?!is)|recruit|talent (?:acquisition|management|sourcing|attraction|partner|development)|\bpeople\b|learning (&|and) development|l&d|employer branding|"
      r"recursos humanos|rrhh|selecci[oó]n"),
     ("Marketing & Kommunikation", r"marketing|kommunikation|communication|\bpr\b|public relations|social media|brand|content|"
-     r"event|storytelling|redaktion|comunicaci[oó]n|growth|crm marketing|media"),
+     r"\bevent|storytelling|redaktion|comunicaci[oó]n|growth|crm marketing|media"),
     ("Finanzen & Controlling", r"controlling|controller|finance|finanz|accounting|buchhaltung|rechnungswesen|\bsteuer|\btax|"
      r"treasury|audit|revision|reporting|ifrs|financial|bilanz|investment|m&a|private equity|venture|banking|"
-     r"finanzas|contabilidad|auditor[ií]a|fiscal|tesorer[ií]a|corporate finance|valuation|equity research|asset management"),
+     r"finanzas|contabilidad|auditor[ií]a|fiscal|tesorer[ií]a|corporate finance|valuation|equity research|asset management|"
+     r"portfolio manag|wealth|\bfunds?\b|fondsmanag|credit|kredit|risk|risiko"),
     ("Beratung (Consulting)", r"consult|beratung|berater|advisory|consultor[ií]a"),
     ("Produktmanagement", r"product manag|produktmanag|product owner|product marketing|category manag"),
     ("Business Development & Strategie", r"business development|strateg|corporate development|innovation|geschäftsentwicklung|"
-     r"portfolio|entrepreneur|venture|desarrollo de negocio|estrategia|general management|ceo office|office of the ceo|"
+     r"portfolio (?:strateg|planning|development)|entrepreneur|venture|desarrollo de negocio|estrategia|general management|ceo office|office of the ceo|"
      r"chief of staff|business intelligence|market research|marktforschung"),
     ("Projektmanagement", r"projekt|project|\bpmo\b|program management|koordination|coordination|proyectos"),
-    ("Digitalisierung, Daten & KI", r"digital|data analy|datenanaly|datenmanag|analytics|\bbi\b|power ?bi|business analyst|\bsap\b|\bcrm\b|"
+    ("Digitalisierung, Daten & KI", r"digital|data analy|data governance|data manag|master data|stammdaten|data quality|datenanaly|datenmanag|analytics|\bbi\b|power ?bi|business analyst|\bsap\b|\bcrm\b|"
      r"ai strateg|ai product|ai business|ai transformation|ki-strateg|ki-projekt|prozessmanag|prozessanaly|prozessoptim|"
      r"process manag|process excellence|business process|process improvement|it-?consult|it project|it business|servicenow|"
      r"análisis de datos|transformaci[oó]n digital|automation consultant"),
