@@ -7,8 +7,8 @@ Marke. Vorgehen wie ein IT-/HR-Team: Karriereseiten im Prüflauf (`probe/`, sech
 Bewerbersystem untersuchen, Kandidaten im Hilfslauf „Neue Firmen testen“ vollständig lesen (Liste und Anzeigen),
 erst danach in `config/companies.yaml` übernehmen.
 
-- **162 neue Firmen aktiv** (Abschnitt „Neu im Dezember 2026“ in `companies.yaml`), davon lieferten im Testlauf
-  **rund 105 Firmen mindestens ein passendes Praktikum** (zusammen gut 1.000 Stellen). Die übrigen werden
+- **162 neue Firmen aktiv** (Abschnitt „Neu im Dezember 2026“ in `companies.yaml`), davon liefern im Volllauf vom 20.12.
+  **104 Firmen mindestens ein passendes Praktikum** (zusammen 1.051 Stellen; insgesamt jetzt 2.744 statt 1.699 Praktika online). Die übrigen werden
   technisch sauber abgerufen, haben aber derzeit kein BWL-Praktikum im Suchgebiet (z. B. Personio, N26, GitLab).
 - Deutsche Konzerne u. a.: Deutsche Bank, Deutsche Börse, Daimler Truck, Siemens Healthineers, Fresenius,
   Hannover Rück, EnBW, Covestro, Evonik, Lanxess, Brenntag, Heidelberg Materials, TUI, Fraport, Deutsche Bahn,
