@@ -92,6 +92,10 @@ jobs:
           python -m scraper.run "${ARGS[@]}" 2>&1 | tee data/last_run.log
           exit ${PIPESTATUS[0]}
 
+      - name: Datenqualität (Anteil fehlender Angaben)
+        if: ${{ inputs.list_only != true }}
+        run: python -m scraper.quote | tee -a data/last_run.log || true
+
       - name: Ergebnis speichern
         env:
           IN_LIST_ONLY: ${{ inputs.list_only }}

@@ -24,7 +24,7 @@ MAX_DETAILS_PER_COMPANY = 800
 STATE_VERSION = 1
 # Bei verbesserten Lese-Regeln erhöhen: gespeicherte Stellen mit vielen fehlenden Angaben werden dann
 # einmal neu gelesen (Detailseite + Bewertung). Eine Stelle wird dabei nie entfernt.
-EXTRACT_VERSION = 5
+EXTRACT_VERSION = 6
 TEXT_CACHE = STATE_FILE.parent / "texts.json.gz"  # Anzeigentexte für neues Lesen ohne erneuten Abruf
 LOC_LABEL = re.compile(r"(?:^|\n)\s*(?:standort|standorte|arbeitsort|einsatzort|dienstort|ort|location|locations|work location|"
                        r"job location|city|ubicaci[oó]n|localizaci[oó]n|lugar de trabajo|sede)\s*[:|]\s*([^\n]{2,80})", re.I)
@@ -107,7 +107,7 @@ def evaluate(job: dict, comp: dict, geo: Geo, settings: dict) -> tuple[dict | No
     orte, status = geo.resolve(locs, hints)
     if not orte and status != "fremd" and comp.get("ort_aus_titel"):  # z. B. UNICEF: Ort steht nur im Titel
         orte, status = geo.resolve([job["title"]], None)
-    text = job.get("text") or ""
+    text = textinfo.strip_similar(job.get("text") or "")
     if not orte and status == "unbekannt" and text and not comp.get("nur_land"):
         # Ort steht oft nur als Feld in der Anzeige ("Standort: Stuttgart", "Location: Madrid")
         labels = [m.group(1) for m in LOC_LABEL.finditer(text[:6000])][:3]

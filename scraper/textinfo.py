@@ -298,6 +298,12 @@ def extract_start(text: str, posted: str | None = None, title: str = "") -> tupl
         y = y + 2000 if y < 100 else y
         if ok(y, mo, m):
             return _fmt(y, mo)
+    for m in re.finditer(START_KW + r"[^\n\d]{0,25}(\d{1,2})-(\d{1,2})-(20\d\d)\b", t, re.I):  # "Start date: 04-01-2027"
+        d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if mo > 12 and d <= 12:
+            d, mo = mo, d  # US-Format MM-DD-YYYY
+        if ok(y, mo, m):
+            return _fmt(y, mo)
     for m in re.finditer(START_KW + r"[^\n\d]{0,25}(20\d\d)-(\d{2})-(\d{2})", t, re.I):
         if ok(int(m.group(1)), int(m.group(2)), m):
             return _fmt(int(m.group(1)), int(m.group(2)))
@@ -396,9 +402,32 @@ HYBRID_TECH = re.compile(r"\s*-?\s*(?:cloud|fahrzeug|antrieb|vehicle|engine|car|
                          r"event|veranstalt|format des events|learning|lern)", re.I)
 
 
+MODELL_LABEL = re.compile(
+    r"(?:workplace type|work ?site|remote type|work model|working model|work arrangement|location type|arbeitsmodell|"
+    r"arbeitsform|modalidad(?: de trabajo)?|tipo de trabajo|job type|remote status)\s*[:|]?\s*"
+    r"(fully on-?site|on-?site|onsite|in[- ]office|office[- ]based|hybrid|h[ií]brid[oa]?|fully remote|remote|remoto|"
+    r"teletrabajo|presencial|vor ort|präsenz|mobil)", re.I)
+SIMILAR = re.compile(r"\n\s*(?:similar jobs|ähnliche (?:jobs|stellen)|recommended jobs|weitere stellen|other jobs|related jobs|"
+                     r"jobs you may like|more jobs|vergleichbare stellen|empleos similares|zuletzt angesehene)\b", re.I)
+
+
+def strip_similar(text: str) -> str:
+    """Schneidet "Ähnliche Stellen"-Listen am Seitenende ab (deren Start- und Ortsangaben gehören zu anderen Anzeigen)."""
+    m = SIMILAR.search(text or "", 300)
+    return text[:m.start()] if m else (text or "")
+
+
 def guess_modell(text: str, locations: list[str] | None = None) -> str:
     t = (text or "").lower()
     loc = " ".join(locations or []).lower()
+    m = MODELL_LABEL.search(t)  # ausdrückliches Feld ("Workplace type: Onsite", "Arbeitsmodell: hybrid") geht vor
+    if m:
+        v = m.group(1)
+        if re.match(r"h[yí]brid", v) or v == "mobil":
+            return "Hybrid"
+        if re.match(r"fully remote|remote|remoto|teletrabajo", v):
+            return "Remote"
+        return "Präsenz"
     if re.search(r"\bremote\b", loc) and not re.search(r"\bhybrid", loc):
         return "Remote"
     if re.search(r"\bhybrid", loc):
@@ -407,11 +436,20 @@ def guess_modell(text: str, locations: list[str] | None = None) -> str:
                  r"work from anywhere|fully[- ]distributed|100\s?% mobil|ortsunabhängig|(?:arbeitsmodell|work model|"
                  r"modalidad)\s*:?\s*(?:remote|remoto|teletrabajo)\b", t):
         return "Remote"
+    m4 = re.search(r"on[- ]?site (?:at least |minimum (?:of )?)?(\d|four|three|two|vier|drei|zwei) days", t)
+    if m4 and m4.group(1) not in ("5", "five"):
+        return "Hybrid"
+    pm = re.search(r"präsenz vor ort (?:ist )?(?:erforderlich|notwendig|gewünscht)|anwesenheit vor ort (?:ist )?(?:erforderlich|notwendig)|"
+                   r"(?:presence|attendance) (?:on[- ]?site|in the office) (?:is )?(?:required|mandatory)|"
+                   r"(?:must|need to) (?:be|work) (?:on[- ]?site|in the office) (?:full[- ]time|5 days|every day)", t)
+    if pm:
+        # "Präsenz vor Ort ist erforderlich (teilweise mobiles Arbeiten nach Absprache möglich)" ist hybrid
+        return "Hybrid" if re.search(r"teilweise|mobil|remote|home|hybrid", t[pm.end(): pm.end() + 70]) else "Präsenz"
     hybrid = [m for m in re.finditer(r"\bhybrid\w*", t)
               if re.fullmatch(r"hybrid(?:e[snrm]?|ly|arbeit\w*|modell\w*|work\w*|office\w*)?", m.group(0))
               and not HYBRID_TECH.match(t[m.end(): m.end() + 25])]
     if hybrid or re.search(r"mobile[sn]? arbeit|mobil(?:es)? zu arbeiten|mobile work|teilweise remote|teilweise mobil|"
-                           r"home[ -]?office|work from home|working from home|wfh\b|teletrabajo|"
+                           r"(?<!the )(?<!uk )home[ -]?office(?!'s| visa| eligib)|work from home|working from home|wfh\b|teletrabajo|"
                            r"remote[- ]work(?:ing)? (?:option|possible|days?|policy)|remote-anteil|remote-tage|remote möglich|"
                            r"remote option|flexible[sn]? arbeiten|flexibler arbeitsort|flexible arbeitsorte|"
                            r"flexible (?:working|work arrangements?|workplace|work location)|work remotely (?:up to|for|\d)|"
