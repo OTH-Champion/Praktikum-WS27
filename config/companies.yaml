@@ -2198,10 +2198,6 @@
   url: https://jobs.barillagroup.com
   career_url: https://www.barillagroup.com/en/careers/
   locales: [en_US, de_DE]
-- name: Kering
-  ats: workday
-  url: https://kering.wd3.myworkdayjobs.com/Kering
-  career_url: https://www.kering.com/en/talent/job-offers/
 - name: Electrolux
   ats: phenom
   url: https://career.electroluxgroup.com/global/en/search-results
@@ -2244,10 +2240,49 @@
   ats: greenhouse
   url: https://boards.greenhouse.io/abinbev
   career_url: https://www.ab-inbev.com/careers/
-- name: Tchibo
+# ============================================================ Weitere Firmen (Batch 6)
+- name: Bertelsmann (RTL, Penguin Random House, Arvato …)
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/bertelsmann-jobs
+  career_url: https://jobs.bertelsmann.com/
+- name: IKEA
+  ats: radancy
+  url: https://jobs.ikea.com/en/search-jobs
+  career_url: https://jobs.ikea.com/
+- name: EssilorLuxottica
+  ats: successfactors
+  url: https://careers.essilorluxottica.com
+  locales: [en_US]
+  career_url: https://careers.essilorluxottica.com/
+- name: Coty
+  ats: successfactors
+  url: https://careers.coty.com
+  locales: [en_US]
+  career_url: https://www.coty.com/careers
+- name: Estée Lauder Companies
+  ats: browser   # Eightfold-Seite, Schnittstelle für Server gesperrt; echter Browser wie bei Infineon
+  career_url: https://careers.elcompanies.com/
+  list_url: https://careers.elcompanies.com/careers?query=intern&sort_by=timestamp
+  job_link: /careers/job/\d+
+  job_url: https://careers.elcompanies.com/careers/job/{id}
+  pages:
+    template: https://careers.elcompanies.com/careers?query=intern&sort_by=timestamp&start={offset}
+    step: 10
+    max_pages: 15
+- name: Saint-Gobain
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/saintgobain
+  career_url: https://joinus.saint-gobain.com/
+- name: Valeo
+  ats: workday
+  url: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
+  career_url: https://www.valeo.com/en/careers/
+- name: Hubert Burda Media
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/hubertburdamedia
+  career_url: https://www.burda.com/de/karriere/
+- name: Ahold Delhaize
   ats: browser
-  career_url: https://www.tchibo-karriere.de/jobsuche
-  list_url: https://www.tchibo-karriere.de/jobsuche/suche?q=praktikum
-  job_link: /jobs/\d+
-  extra_urls:
-    - https://www.tchibo-karriere.de/jobsuche/suche
+  career_url: https://careers.aholddelhaize.com/
+  list_url: https://careers.aholddelhaize.com/vacancies?keyword=intern
+  job_link: /vacancy/\d+/

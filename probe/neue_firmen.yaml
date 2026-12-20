@@ -1,139 +1,52 @@
-# Testlauf: Batch 4/5
-- name: Evonik
-  ats: workday
-  url: https://evonik.wd3.myworkdayjobs.com/External_Careers
-  career_url: https://www.evonik.com/de/karriere/jobs.html
-- name: Abbott
-  ats: workday
-  url: https://abbott.wd5.myworkdayjobs.com/abbottcareers
-  career_url: https://www.jobs.abbott/
-- name: Amgen
-  ats: workday
-  url: https://amgen.wd1.myworkdayjobs.com/Careers
-  career_url: https://careers.amgen.com/
-- name: KONE
-  ats: workday
-  url: https://kone.wd3.myworkdayjobs.com/Careers
-  career_url: https://www.kone.com/en/careers/
-- name: Cadence
-  ats: workday
-  url: https://cadence.wd1.myworkdayjobs.com/External_Careers
-  career_url: https://www.cadence.com/en_US/home/company/careers.html
-- name: Dow
-  ats: workday
-  url: https://dow.wd1.myworkdayjobs.com/ExternalCareers
-  career_url: https://corporate.dow.com/en-us/careers.html
-- name: Western Digital
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/WesternDigital
-  career_url: https://www.westerndigital.com/company/careers
-- name: Ubisoft
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Ubisoft2
-  career_url: https://www.ubisoft.com/en-us/company/careers
-- name: ABOUT YOU
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/aboutyougmbh
-  career_url: https://corporate.aboutyou.de/de/karriere
-- name: Contentsquare
-  ats: lever
-  url: https://jobs.lever.co/contentsquare
-  career_url: https://contentsquare.com/careers/
-- name: PVH (Tommy Hilfiger, Calvin Klein)
-  ats: workday
-  url: https://pvh.wd1.myworkdayjobs.com/PVH_Careers
-  career_url: https://careers.pvh.com/
-- name: Kuehne+Nagel
-  ats: phenom
-  url: https://jobs.kuehne-nagel.com/global/en/search-results
-  career_url: https://jobs.kuehne-nagel.com/
-- name: Lloyds Banking Group
-  ats: workday
-  url: https://lbg.wd3.myworkdayjobs.com/lbg_Careers
-  career_url: https://www.lloydsbankinggroup.com/careers.html
-- name: Just Eat Takeaway.com
-  ats: phenom
-  url: https://careers.justeattakeaway.com/global/en/search-results
-  career_url: https://careers.justeattakeaway.com/
-- name: Zurich Insurance
-  ats: successfactors
-  url: https://www.careers.zurich.com
-  career_url: https://www.careers.zurich.com/
-  locales:
-  - en_US
-  - de_DE
-- name: Carlsberg
-  ats: successfactors
-  url: https://careers.carlsberg.com
-  career_url: https://careers.carlsberg.com/
-  locales:
-  - en_US
-  - de_DE
-- name: Pernod Ricard
-  ats: workday
-  url: https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard
-  career_url: https://www.pernod-ricard.com/en/careers
-- name: Barilla
-  ats: successfactors
-  url: https://jobs.barillagroup.com
-  career_url: https://www.barillagroup.com/en/careers/
-  locales:
-  - en_US
-  - de_DE
-- name: Kering
-  ats: workday
-  url: https://kering.wd3.myworkdayjobs.com/Kering
-  career_url: https://www.kering.com/en/talent/job-offers/
+# Testlauf: Batch 6
 - name: Electrolux
   ats: phenom
   url: https://career.electroluxgroup.com/global/en/search-results
   career_url: https://career.electroluxgroup.com/
-- name: Schindler
-  ats: successfactors
-  url: https://job.schindler.com
-  career_url: https://group.schindler.com/en/careers.html
-  locales:
-  - en_US
-  - de_DE
-- name: Danfoss
-  ats: successfactors
-  url: https://jobs.danfoss.com
-  career_url: https://www.danfoss.com/en/about-danfoss/careers/
-  locales:
-  - en_US
-  - de_DE
-- name: State Street
-  ats: workday
-  url: https://statestreet.wd1.myworkdayjobs.com/Global
-  career_url: https://careers.statestreet.com/
-- name: Fidelity International
-  ats: workday
-  url: https://fil.wd3.myworkdayjobs.com/001
-  career_url: https://careers.fidelityinternational.com/
-- name: Schroders
-  ats: oracle
-  url: https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2
-  career_url: https://www.schroders.com/en/global/individual/careers/
-- name: Logitech
-  ats: workday
-  url: https://logitech.wd5.myworkdayjobs.com/Logitech
-  career_url: https://www.logitech.com/en-us/about/careers.html
-- name: Signify (Philips Lighting)
-  ats: workday
-  url: https://lighting.wd3.myworkdayjobs.com/jobs-and-careers
-  career_url: https://www.careers.signify.com/
-- name: Synopsys
+- name: Bertelsmann (RTL, Penguin Random House, Arvato …)
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/bertelsmann-jobs
+  career_url: https://jobs.bertelsmann.com/
+- name: IKEA
   ats: radancy
-  url: https://careers.synopsys.com/search-jobs
-  career_url: https://careers.synopsys.com/
-- name: AB InBev
-  ats: greenhouse
-  url: https://boards.greenhouse.io/abinbev
-  career_url: https://www.ab-inbev.com/careers/
-- name: Tchibo
+  url: https://jobs.ikea.com/en/search-jobs
+  career_url: https://jobs.ikea.com/
+- name: EssilorLuxottica
+  ats: successfactors
+  url: https://careers.essilorluxottica.com
+  locales:
+  - en_US
+  career_url: https://careers.essilorluxottica.com/
+- name: Coty
+  ats: successfactors
+  url: https://careers.coty.com
+  locales:
+  - en_US
+  career_url: https://www.coty.com/careers
+- name: Estée Lauder Companies
   ats: browser
-  career_url: https://www.tchibo-karriere.de/jobsuche
-  list_url: https://www.tchibo-karriere.de/jobsuche/suche?q=praktikum
-  job_link: /jobs/\d+
-  extra_urls:
-  - https://www.tchibo-karriere.de/jobsuche/suche
+  career_url: https://careers.elcompanies.com/
+  list_url: https://careers.elcompanies.com/careers?query=intern&sort_by=timestamp
+  job_link: /careers/job/\d+
+  job_url: https://careers.elcompanies.com/careers/job/{id}
+  pages:
+    template: https://careers.elcompanies.com/careers?query=intern&sort_by=timestamp&start={offset}
+    step: 10
+    max_pages: 15
+- name: Saint-Gobain
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/saintgobain
+  career_url: https://joinus.saint-gobain.com/
+- name: Valeo
+  ats: workday
+  url: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
+  career_url: https://www.valeo.com/en/careers/
+- name: Hubert Burda Media
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/hubertburdamedia
+  career_url: https://www.burda.com/de/karriere/
+- name: Ahold Delhaize
+  ats: browser
+  career_url: https://careers.aholddelhaize.com/
+  list_url: https://careers.aholddelhaize.com/vacancies?keyword=intern
+  job_link: /vacancy/\d+/
