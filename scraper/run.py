@@ -291,6 +291,9 @@ def main() -> int:
     LAENDER_OUT.write_text(json.dumps(build_laender(lcfg, settings), ensure_ascii=False, indent=1), encoding="utf-8")
 
     companies = load_companies(args.only)
+    # Neu eingetragene Firmen zuerst, damit sie auch bei knappem Zeitbudget sicher abgerufen werden
+    known = {f["name"] for f in previous_output().get("firmen", []) if f.get("aktiv") and f.get("ok")}
+    companies.sort(key=lambda c: c["name"] in known)
     state = load_state()
     today = date.today().isoformat()
     http = Http()

@@ -49,6 +49,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Neuesten Datenstand holen (ein wartender Lauf startet sonst mit veralteten Daten)
+        run: |
+          git fetch -q origin main
+          git checkout origin/main -- data docs/data || true
+          git cat-file -e origin/main:data/TEXTE_SPEICHERN 2>/dev/null || rm -f data/TEXTE_SPEICHERN
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
