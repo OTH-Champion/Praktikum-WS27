@@ -1,3 +1,71 @@
+# Update 20.12.2026: 162 neue Firmen und Datenqualität
+
+## Neue Firmen
+
+Gesucht wurden Firmen nach dem Muster Tech, deutscher Konzern, großer deutscher Standort oder allgemein bekannte
+Marke. Vorgehen wie ein IT-/HR-Team: Karriereseiten im Prüflauf (`probe/`, sechs Runden) auf ihr
+Bewerbersystem untersuchen, Kandidaten im Hilfslauf „Neue Firmen testen“ vollständig lesen (Liste und Anzeigen),
+erst danach in `config/companies.yaml` übernehmen.
+
+- **162 neue Firmen aktiv** (Abschnitt „Neu im Dezember 2026“ in `companies.yaml`), davon lieferten im Testlauf
+  **rund 105 Firmen mindestens ein passendes Praktikum** (zusammen gut 1.000 Stellen). Die übrigen werden
+  technisch sauber abgerufen, haben aber derzeit kein BWL-Praktikum im Suchgebiet (z. B. Personio, N26, GitLab).
+- Deutsche Konzerne u. a.: Deutsche Bank, Deutsche Börse, Daimler Truck, Siemens Healthineers, Fresenius,
+  Hannover Rück, EnBW, Covestro, Evonik, Lanxess, Brenntag, Heidelberg Materials, TUI, Fraport, Deutsche Bahn,
+  PUMA, HUGO BOSS, TRUMPF, KION, Jungheinrich, MAHLE, Webasto, Voith, ProSiebenSat.1, REWE Group, DATEV,
+  Vonovia, Sartorius, Zeppelin, Bertelsmann, Hubert Burda Media.
+- Tech: Intel, Cisco, Adobe, HP, HPE, Dell, IBM, Oracle, Qualcomm, ServiceNow, Workday, Palantir, Databricks,
+  Stripe, Airbnb, Uber, Netflix, Datadog, MongoDB, Cloudflare, Micron, Analog Devices, Applied Materials,
+  Red Hat, Hitachi, Logitech, Synopsys, Cadence, Vodafone, Ericsson sowie Start-ups (Celonis, N26, Personio,
+  Delivery Hero, HelloFresh, Flix, Helsing, DeepL, Enpal, Parloa, Isar Aerospace, trivago …).
+- Konsumgüter, Pharma, Banken: P&G, Johnson & Johnson, L'Oréal, Coca-Cola, Mars, Mondelez, Kraft Heinz,
+  Pernod Ricard, Carlsberg, Barilla, Coty, Estée Lauder, EssilorLuxottica, PVH, Novartis, Sanofi, GSK, Pfizer,
+  MSD, Abbott, Amgen, Goldman Sachs, J.P. Morgan, Citi, BlackRock, Lloyds, Zurich, State Street, Fidelity
+  International, Schroders, Visa, Mastercard, PayPal u. v. m.
+- Nicht aufgenommen bzw. deaktiviert (Grund steht in `companies.yaml`): Commerzbank (Stellenbörse zeigt nur die
+  10 neuesten Stellen), American Express (keine Stellenliste für automatische Abrufe), Merck KGaA (leitet
+  den GitHub-Server auf die US-Seite um), Amazon (leitet auf die Lagerjob-Seite um), Heraeus, Kering, Tchibo,
+  Electrolux, Saint-Gobain, Ahold Delhaize. Gesperrt für automatische Abrufe (403/Captcha, wird nicht
+  umgangen): Uniper, Symrise, Hapag-Lloyd, Freudenberg, Festo, Würth, Miele, ALDI SÜD, MAN, TÜV SÜD, METRO,
+  Coca-Cola Europacific Partners, Ford.
+
+Technische Lösungen dabei: Eightfold-Seiten (Qualcomm, Vodafone, Ericsson, Estée Lauder) sperren die
+Schnittstelle für Server und laufen daher über den Browser; Greenhouse- und SmartRecruiters-Zusatzfelder,
+Phenom-Stellendaten, Oracle-Arbeitsmodell und JSON-LD-Beschäftigungsart werden jetzt mitgelesen. Neue Firmen
+werden im Lauf zuerst abgerufen, ein Zeitbudget sichert das Ergebnis vor dem Workflow-Limit, und ein wartender
+Lauf holt sich vor dem Start den neuesten Datenstand.
+
+## Datenqualität („k. A.“)
+
+Ziel: höchstens 1 % „k. A.“, falsche Angaben korrigieren.
+
+- **„k. A.“ heißt jetzt nur noch „unbekannt“** (Anzeigentext nicht vollständig gelesen): Anteil je Feld
+  unter 1 %. Wurde der Anzeigentext vollständig gelesen und die Angabe steht nicht drin, zeigt die Seite
+  ehrlich **„nicht genannt“**. Viele Anzeigen nennen Dauer, Wochenstunden oder Arbeitsmodell schlicht nicht
+  (vor allem US- und Asien-Programme und Talent-Pools); erfinden lassen sich diese Angaben nicht.
+- **Alle gespeicherten Stellen wurden neu gelesen** (Version 4 bis 6), neue Werte ersetzen die alten, nicht
+  nur Lücken. Die Anzeigentexte liegen jetzt in `data/texts.json.gz`, künftige Regeländerungen brauchen
+  keinen erneuten Abruf.
+- **Korrigierte Fehlerquellen** (Stichproben mit Belegstellen geprüft):
+  - Start aus dem Studienabschluss („graduating between December 2027 and June 2028“ → war „Juni 2028“),
+    aus Bewerbungsfristen, Urlaubshinweisen („return from our holiday break on 5 January“) und aus
+    „Ähnliche Stellen“-Listen am Seitenende.
+  - Monat ohne Jahr bezogen auf ein altes Veröffentlichungsdatum („ab September“ in einer Anzeige von 2024 →
+    war „September 2026“). Liegt ein genannter Termin zurück, zeigt die Seite einen Hinweis.
+  - Arbeitsmodell „Hybrid“ aus „Hybridantrieb“, „hybrid cloud“, „hybrid event“ und „UK Home Office“
+    (Visabehörde); „Präsenz“ aus „vor Ort“ in beliebigem Zusammenhang. Ausdrückliche Felder („Workplace type:
+    Onsite“, „Arbeitsmodell: vor Ort“) gehen jetzt vor.
+  - „Vollzeit“ aus „Vollzeitstudium“ oder „full-time MBA program“.
+  - Fachbereich: „Talent Pool“ ist kein HR, „Fraud Prevention“ kein Marketing (Event), „Portfolio Management“
+    ist Finanzen, „Data Governance“ ist Daten.
+- **Neu erkannt:** Start aus dem Titel („Internship as of February 2027“, „Summer Internship 2027“), Datumsformate
+  „1 July 2027“, „February 1, 2027“, „04-01-2027“, „Oktober/November 2026“, Kopfzeilen wie „Limited 3–6 months |
+  February 1, 2027 | Full-time“, spanische Startangaben („comenzar en enero“), „Placement Year“ (12 Monate),
+  „from 3 up to 12 months“, „half of their time at the office“, „Präsenz vor Ort erforderlich (teilweise
+  mobil)“, „40 h/Woche“.
+- `python -m scraper.quote` zeigt nach jedem Lauf die Quoten je Feld (steht auch am Ende von
+  `data/last_run.log`).
+
 # Analyse: Firmen ohne Stellen (Stand 19.12.2026)
 
 **Ergebnis nach dem Volllauf am 19.12. früh:** 1.716 Praktika online (vorher 1.338). Alle aktiven Firmen
