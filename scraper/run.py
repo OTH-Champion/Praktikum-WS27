@@ -193,11 +193,15 @@ def posted_ok(j: dict) -> str | None:
     return p if p and p <= date.today().isoformat() else None
 
 
-def needs_reread(j: dict) -> bool:
+def needs_reread(j: dict, cached: bool = True) -> bool:
     """Gespeicherte Stelle, die mit den aktuellen Lese-Regeln noch nicht gelesen wurde (seit Version 4: alle,
     damit auch falsch gelesene Angaben korrigiert werden, nicht nur Lücken)."""
     if j.get("dauer_wochen") and j["dauer_wochen"] < 4:  # "1 Wochen", "1 Monat": vermutlich falsch gelesen
         j["dauer"], j["dauer_wochen"] = KA, None
+    if j.get("rv", 1) >= 5 and not cached and j.get("rv", 1) < EXTRACT_VERSION:
+        # seit Version 5 nur noch kleine Regeländerungen: ohne gespeicherten Text kein erneuter Abruf nötig
+        j["rv"] = EXTRACT_VERSION
+        return False
     return j.get("rv", 1) < EXTRACT_VERSION
 
 
@@ -365,7 +369,7 @@ def main() -> int:
             n_detail, added = 0, 0
             for c in pre:
                 url = c["url"]
-                if url in state["jobs"] and not args.reclassify and not needs_reread(state["jobs"][url]):
+                if url in state["jobs"] and not args.reclassify and not needs_reread(state["jobs"][url], url in texts):
                     state["jobs"][url]["last_seen"] = today
                     if ats == "browser":  # gespeicherte Titel nachträglich von Kartentext befreien
                         state["jobs"][url]["title"] = better_title(state["jobs"][url]["title"], c.get("title", ""), url)
