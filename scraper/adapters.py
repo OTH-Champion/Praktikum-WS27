@@ -751,7 +751,11 @@ class OracleHCM:
         text = " ".join(html_to_text(d.get(k)) for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr",
                                                           "ExternalQualificationsStr", "CorporateDescriptionStr") if d.get(k))
         locs = [d.get("PrimaryLocation") or ""] + [x.get("Name", "") for x in d.get("secondaryLocations") or []]
-        return {"text": text, "locations": [l for l in locs if l], "extra": clean(d.get("JobSchedule") or "")}
+        wp = f"{d.get('WorkplaceTypeCode') or ''} {d.get('WorkplaceType') or ''}".lower()  # ORA_ON_SITE, ORA_HYBRID, ORA_REMOTE
+        modell = ("Hybrid" if "hybrid" in wp else "Remote" if "remote" in wp else
+                  "Präsenz" if re.search(r"on.?site|office", wp) else None)
+        extra = " ".join(clean(d.get(k) or "") for k in ("JobSchedule", "JobType", "ContractType", "WorkerType") if d.get(k))
+        return {"text": text, "locations": [l for l in locs if l], "extra": extra, "modell": modell}
 
 
 # --------------------------------------------------------------------------- Phenom
@@ -1169,8 +1173,12 @@ def fetch_html_detail(http, url: str) -> dict:
     if len(text) < 300:
         alt = html_to_text(m.group(1)[:200_000]) if m else html_to_text(raw)
         text = alt if len(alt) > len(text) else text
-    return {"text": text[:12000], "locations": locs, "country_hints": hints,
-            "posted": parse_date(jp.get("datePosted")) if jp else None}
+    et = jp.get("employmentType") if jp else None  # FULL_TIME, PART_TIME, INTERN …
+    et = " ".join(et) if isinstance(et, list) else (et or "")
+    jlt = str(jp.get("jobLocationType") or "") if jp else ""
+    return {"text": text[:15000], "locations": locs, "country_hints": hints,
+            "posted": parse_date(jp.get("datePosted")) if jp else None,
+            "extra": clean(et), "modell": "Remote" if "TELECOMMUTE" in jlt.upper() else None}
 
 
 ADAPTERS = {

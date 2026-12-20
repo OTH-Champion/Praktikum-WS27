@@ -292,7 +292,8 @@ def extra_api():
                 out.append(f"   bsp: {ex}")
         except Exception as e:
             out.append(f"workday {line}: ERR {e}")
-    names = [l.split("|", 1)[0].strip() for l in (HERE / "firms.txt").read_text().splitlines() if "|" in l]
+    names = [] if (HERE / "only").exists() else \
+        [l.split("|", 1)[0].strip() for l in (HERE / "firms.txt").read_text().splitlines() if "|" in l]
     names += (HERE / "slugs.txt").read_text().split() if (HERE / "slugs.txt").exists() else []
     for slug in ((HERE / "sr.txt").read_text().split() if (HERE / "sr.txt").exists() else []):
         try:
