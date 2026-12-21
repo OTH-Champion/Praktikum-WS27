@@ -40,7 +40,7 @@ permissions:
 
 concurrency:
   group: update-jobs
-  cancel-in-progress: true   # vorübergehend (21.12.): Volllauf mit neuen Firmen sofort starten
+  cancel-in-progress: false
 
 jobs:
   update:
