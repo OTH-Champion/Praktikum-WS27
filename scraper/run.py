@@ -543,6 +543,8 @@ def main() -> int:
             "link": j["url"],
         })
     jobs_out.sort(key=lambda x: x["veroeffentlicht"], reverse=True)
+    from .ableitung import ableiten  # fehlende Angaben ableiten (Firma, Land, übliche Regel), auf der Seite mit ≈ markiert
+    ableiten(jobs_out)
     out = {
         "aktualisiert": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "firmen": all_companies(company_status, jobs_out, previous_output()),

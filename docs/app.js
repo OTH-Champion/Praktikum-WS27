@@ -81,10 +81,16 @@
   const val = (v) => (!v || v === "k. A." ? ka : esc(v));
   // Anzeige vollständig gelesen, Angabe steht nicht drin: ehrlich "nicht genannt" statt "k. A."
   const ng = '<span class="ka" title="Die Anzeige wurde vollständig gelesen, nennt diese Angabe aber nicht">nicht genannt</span>';
-  const valJ = (j, v) => (!v || v === "k. A." ? (j.geprueft ? ng : ka) : esc(v));
+  // Nicht in der Anzeige: abgeleiteter Wert (Firma, Land oder übliche Regel), mit ≈ markiert, Begründung im Tooltip
+  const QUELLE = { firma: "aus anderen Anzeigen der Firma", land: "üblich in diesem Land", "üblich": "übliche Regel" };
+  const abg = (j, f) => {
+    const a = j.abgeleitet && j.abgeleitet[f];
+    return a ? `<span class="abg" title="${esc(a.info)}">≈ ${esc(a.wert)}<span class="sr"> (abgeleitet, ${esc(QUELLE[a.quelle] || "")})</span></span>` : null;
+  };
+  const valJ = (j, v, f) => (!v || v === "k. A." ? (f && abg(j, f)) || (j.geprueft ? ng : ka) : esc(v));
   const curYM = new Date().toISOString().slice(0, 7);
   const startCell = (j) => (j.start_monat && j.start !== "ab sofort" && j.start_monat < curYM
-    ? `${esc(j.start)}<div class="hint">Termin laut Anzeige bereits vorbei</div>` : valJ(j, j.start));
+    ? `${esc(j.start)}<div class="hint">Termin laut Anzeige bereits vorbei</div>` : valJ(j, j.start, "start"));
   const land = (c) => L.laender[c] || { name: c, kontinent: "", visum: true, erasmus: false };
   const ortText = (o) => (o.stadt && o.stadt !== "k. A." && o.stadt !== land(o.land).name ? `${o.stadt}, ${land(o.land).name}` : land(o.land).name);
   const ORT_UNBEKANNT = "Ort unbekannt";
@@ -322,7 +328,7 @@
       return `${esc(j.stunden)}<div class="hint">≈ ${w} Wochen für ${pflicht} h</div>`;
     }
     if (j.stunden === "Vollzeit") return `Vollzeit<div class="hint">≈ 18–21 Wochen für ${pflicht} h</div>`;
-    return valJ(j, j.stunden);
+    return valJ(j, j.stunden, "stunden");
   }
 
   function statusCell(j) {
@@ -346,14 +352,14 @@
       <tr class="r-head">
         <th scope="rowgroup" colspan="6" class="c-title"><div class="c-row">
           <button type="button" class="fav" data-link="${esc(j.link)}" aria-pressed="${on}" aria-label="${label}: ${esc(j.titel)}" title="${label}">${on ? "★" : "☆"}</button>
-          <div class="title-line"><span class="title">${esc(j.titel)}</span><span class="company">${esc(j.firma)}${j.arbeitsmodell && j.arbeitsmodell !== "k. A." ? " · " + esc(j.arbeitsmodell) : ""}</span>${tags ? `<span class="tags tags-inline">${tags}</span>` : ""}</div>
+          <div class="title-line"><span class="title">${esc(j.titel)}</span><span class="company">${esc(j.firma)}${j.arbeitsmodell && j.arbeitsmodell !== "k. A." ? " · " + esc(j.arbeitsmodell) : (abg(j, "arbeitsmodell") ? " · " + abg(j, "arbeitsmodell") : "")}</span>${tags ? `<span class="tags tags-inline">${tags}</span>` : ""}</div>
         </div></th>
       </tr>
       <tr class="r-data">
         <td class="c-ort" data-l="Ort">${ortCell(j)}</td>
         <td data-l="Fachbereich">${val(j.fachbereich)}</td>
         <td data-l="Start">${startCell(j)}</td>
-        <td data-l="Gesamtdauer">${valJ(j, j.dauer)}</td>
+        <td data-l="Gesamtdauer">${valJ(j, j.dauer, "dauer")}</td>
         <td data-l="Wochenstunden">${stundenCell(j)}</td>
         <td class="c-date" data-l="Veröffentlicht" title="${j.datum_geschaetzt ? "Zuerst erfasst am" : "Veröffentlicht am"}">${j.datum_geschaetzt ? "≈ " : ""}${fmtDate(j.veroeffentlicht)}</td>
       </tr>

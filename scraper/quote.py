@@ -26,6 +26,13 @@ def main() -> int:
         ng = sum(1 for j in miss if j.get("geprueft"))
         ka = len(miss) - ng
         print(f"{f:14} {100 * ka / n:7.1f}% {100 * ng / n:13.1f}% {100 * (n - len(miss)) / n:7.1f}%")
+    print("\nNach Ableitung (Firma / Land / übliche Regel, auf der Seite mit ≈ markiert):")
+    print(f"{'Feld':14} {'Anzeige':>8} {'Firma':>7} {'Land':>7} {'üblich':>7} {'offen':>7}")
+    for f in FELDER:
+        src = Counter("anzeige" if j.get(f) not in (None, "", KA) else
+                      (j.get("abgeleitet") or {}).get(f, {}).get("quelle", "offen") for j in jobs)
+        print(f"{f:14} " + " ".join(f"{100 * src[q] / n:{w}.1f}%" for q, w in
+                                     (("anzeige", 7), ("firma", 6), ("land", 6), ("üblich", 6), ("offen", 6))))
     ort = sum(1 for j in jobs if not j["orte"] or all(o.get("stadt") in (None, KA) for o in j["orte"]))
     print(f"{'Stadt':14} {100 * ort / n:7.1f}% (nur Land oder Ort unbekannt)")
     # Auffälligkeiten

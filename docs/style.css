@@ -455,6 +455,7 @@ table.jobs { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .tag-eras { background: var(--eras-soft); color: var(--eras); }
 .hint { color: var(--muted); font-size: 12px; margin-top: 2px; }
 .ka { color: var(--muted); }
+.abg { color: var(--muted); font-style: italic; cursor: help; border-bottom: 1px dotted currentColor; }
 /* Zeilenaktion als getönte Kapsel: Akzent sparsam, ruhiger als 1434 volle Buttons */
 .go {
   display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 7px 14px;
