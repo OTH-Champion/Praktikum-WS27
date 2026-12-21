@@ -1,156 +1,47 @@
-# Testlauf: Batch 10
-- name: Julius Bär
+# Testlauf: Batch 13
+- name: Prudential plc
   ats: workday
-  url: https://juliusbaer.wd3.myworkdayjobs.com/External
-  career_url: https://www.juliusbaer.com/en/careers/
-- name: Vontobel
+  url: https://prudential.wd3.myworkdayjobs.com/prudential
+  career_url: https://www.prudentialplc.com/en/careers
+- name: M&G
   ats: workday
-  url: https://vontobel.wd3.myworkdayjobs.com/Vontobel_External_Career
-  career_url: https://www.vontobel.com/en-ch/about-vontobel/careers/
-- name: Essity
-  ats: workday
-  url: https://essity.wd3.myworkdayjobs.com/Job_opportunities
-  career_url: https://www.essity.com/careers/
-- name: UPM
-  ats: workday
-  url: https://upm.wd103.myworkdayjobs.com/Careers
-  career_url: https://www.upm.com/careers/
-- name: Stora Enso
-  ats: workday
-  url: https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities
-  career_url: https://www.storaenso.com/en/careers
-- name: Sandvik
-  ats: workday
-  url: https://sandvik.wd3.myworkdayjobs.com/sandvik-jobs
-  career_url: https://www.home.sandvik/en/careers/
-- name: Ferring
-  ats: workday
-  url: https://ferring.wd3.myworkdayjobs.com/Ferring
-  career_url: https://www.ferring.com/careers/
-- name: Wolters Kluwer
-  ats: workday
-  url: https://wk.wd3.myworkdayjobs.com/External
-  career_url: https://careers.wolterskluwer.com/
-- name: RELX (Elsevier, LexisNexis)
-  ats: workday
-  url: https://relx.wd3.myworkdayjobs.com/relx
-  career_url: https://www.relx.com/careers
-- name: Amadeus
-  ats: workday
-  url: https://amadeus.wd502.myworkdayjobs.com/jobs
-  career_url: https://jobs.amadeus.com/
-- name: Prysmian
-  ats: workday
-  url: https://prysmiangroup.wd3.myworkdayjobs.com/Careers
-  career_url: https://www.prysmian.com/en/careers
-- name: Pierre Fabre
-  ats: workday
-  url: https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site
-  career_url: https://www.pierre-fabre.com/en/careers
-- name: Johnson Matthey
-  ats: workday
-  url: https://matthey.wd3.myworkdayjobs.com/Ext_Career_Site
-  career_url: https://matthey.com/careers
-- name: Eiffage
-  ats: workday
-  url: https://eiffage.wd3.myworkdayjobs.com/Eiffage_Careers
-  career_url: https://www.eiffage.com/en/careers
-- name: Zürcher Kantonalbank
-  ats: successfactors
-  url: https://jobs.zkb.ch
-  locales:
-  - en_US
-  - de_DE
-  career_url: https://jobs.zkb.ch/
-- name: Clariant
-  ats: successfactors
-  url: https://careers.clariant.com
-  locales:
-  - en_US
-  - de_DE
-  career_url: https://careers.clariant.com/
-- name: Wärtsilä
-  ats: successfactors
-  url: https://careers.wartsila.com
-  locales:
-  - en_US
-  - de_DE
-  career_url: https://careers.wartsila.com/
-- name: Bel Group
-  ats: successfactors
-  url: https://jobs.groupe-bel.com
-  locales:
-  - en_US
-  - de_DE
-  career_url: https://jobs.groupe-bel.com/
-- name: Breitling
-  ats: successfactors
-  url: https://careers.breitling.com
-  locales:
-  - en_US
-  - de_DE
-  career_url: https://careers.breitling.com/
-- name: Genmab
-  ats: phenom
-  url: https://careers.genmab.com/global/en/search-results
-  career_url: https://careers.genmab.com/
-- name: AkzoNobel
-  ats: phenom
-  url: https://careers.akzonobel.com/global/en/search-results
-  career_url: https://careers.akzonobel.com/
-- name: Proximus
-  ats: phenom
-  url: https://jobs.proximus.com/be/en/search-results
-  career_url: https://jobs.proximus.com/
-- name: VINCI
-  ats: radancy
-  url: https://jobs.vinci.com/en/search-jobs
-  career_url: https://jobs.vinci.com/
-- name: Securitas
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Securitas
-  career_url: https://www.securitas.com/en/careers/
-- name: Coolblue
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Coolblue
-  career_url: https://www.coolblue.nl/en/jobs
-- name: Veolia
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Veolia
-  career_url: https://www.veolia.com/en/careers
-- name: Sodexo
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Sodexo
-  career_url: https://careers.sodexo.com/
-- name: Galeries Lafayette
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/GaleriesLafayette
-  career_url: https://www.galerieslafayette.com/careers
-- name: bol.
+  url: https://mgpru.wd3.myworkdayjobs.com/mandgprudential
+  career_url: https://www.mandg.com/careers
+- name: Pearson
+  ats: oracle
+  url: https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2
+  career_url: https://pearson.jobs/
+- name: Next plc
+  ats: oracle
+  url: https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001
+  career_url: https://careers.next.co.uk/
+- name: Ocado Group
   ats: greenhouse
-  url: https://boards.greenhouse.io/bolcom
-  career_url: https://careers.bol.com/en/
-- name: Cabify
+  url: https://boards.greenhouse.io/ocadogroup
+  career_url: https://careers.ocadogroup.com/
+- name: Deliveroo
   ats: greenhouse
-  url: https://boards.greenhouse.io/cabify
-  career_url: https://cabify.careers/
-- name: Wallapop
+  url: https://boards.greenhouse.io/deliveroo
+  career_url: https://careers.deliveroo.co.uk/
+- name: WPP
   ats: greenhouse
-  url: https://boards.greenhouse.io/wallapop
-  career_url: https://about.wallapop.com/en/careers
-- name: Prosus
-  ats: ashby
-  url: https://jobs.ashbyhq.com/prosus
-  career_url: https://www.prosus.com/careers
-- name: Katjes
-  ats: personio
-  url: https://katjes.jobs.personio.de
-  career_url: https://www.katjes.de/karriere
-- name: Vestiaire Collective
-  ats: lever
-  url: https://jobs.lever.co/vestiairecollective
-  career_url: https://careers.vestiairecollective.com/
-- name: Sopra Steria
+  url: https://boards.greenhouse.io/wpp
+  career_url: https://www.wpp.com/en/careers
+- name: Informa
   ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/SopraSteria1
-  career_url: https://www.soprasteria.de/karriere
+  url: https://jobs.smartrecruiters.com/InformaGroupPlc
+  career_url: https://careers.informa.com/
+- name: BT Group
+  ats: successfactors
+  url: https://jobs.bt.com
+  locales:
+  - en_GB
+  - en_US
+  career_url: https://www.bt.com/careers
+- name: Severn Trent
+  ats: successfactors
+  url: https://www.careers.severntrent.com
+  locales:
+  - en_GB
+  - en_US
+  career_url: https://www.severntrent.com/careers/
