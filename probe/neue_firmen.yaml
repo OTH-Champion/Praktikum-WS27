@@ -1,28 +1,40 @@
-# Testlauf: Batch 16
-- name: Nordex
-  ats: successfactors
-  url: https://jobs.nordex-online.com
-  locales:
-  - de_DE
-  - en_US
-  career_url: https://www.nordex-online.com/de/karriere/
-- name: Thüga
+# Testlauf: Batch 18
+- name: ElringKlinger
+  ats: workday
+  url: https://elringklinger.wd3.myworkdayjobs.com/External
+  career_url: https://elringklinger.de/karriere
+- name: Leonardo
+  ats: workday
+  url: https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite
+  career_url: https://www.leonardo.com/en/careers
+- name: Krombacher
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/krombacher
+  career_url: https://www.krombacher.de/karriere
+- name: voestalpine
   ats: browser
-  list_url: https://thuegaaktiengesellschaft.career.softgarden.de/
-  job_link: /job/\d+
-  career_url: https://www.thuega.de/karriere/
-- name: Siltronic
+  career_url: https://www.voestalpine.com/group/de/karriere/
+  list_url: https://jobs.voestalpine.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=praktikum
+  job_link: ac=jobad&id=\d+
+  extra_urls:
+  - https://jobs.voestalpine.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=internship
+- name: KTM (Pierer Mobility)
   ats: browser
-  list_url: https://siltronic.career.softgarden.de/
-  job_link: /job/\d+
-  career_url: https://www.siltronic.com/de/karriere.html
-- name: Berenberg
+  career_url: https://jobs.ktm.com/Jobs
+  list_url: https://jobs.ktm.com/Jobs
+  job_link: /Jobs/\d+|/job/\d+|jobId=\d+
+- name: STABILO
   ats: browser
-  list_url: https://careers.berenberg.com/de/SearchJobs
+  career_url: https://career.stabilo.com/
+  list_url: https://career.stabilo.com/
+  job_link: /job/\d+|/jobs/\d+
+- name: Bitburger Braugruppe
+  ats: browser
+  career_url: https://karriere.bitburger-braugruppe.de/jobs
+  list_url: https://karriere.bitburger-braugruppe.de/jobs
+  job_link: /jobs?/[\w-]*\d+
+- name: SPAR Österreich
+  ats: browser
+  career_url: https://jobs.spar.at/
+  list_url: https://jobs.spar.at/de_DE/SparCareers/offene-stellen
   job_link: /JobDetail/
-  career_url: https://www.berenberg.de/karriere/
-- name: Flughafen München
-  ats: browser
-  list_url: https://www.munich-airport.de/karriere-86365
-  job_link: dvinci[^\"']*/jobs/\d+|/stellenangebot[^\"']*\d+
-  career_url: https://www.munich-airport.de/karriere
