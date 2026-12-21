@@ -1,0 +1,45 @@
+name: Neue Firmen testen 2 (Hilfslauf)
+
+# Liest die Firmen aus probe/neue_firmen2.yaml vollständig (Liste + Anzeigen) und schreibt das Protokoll nach
+# probe/neu2_result.txt. Ändert nichts an der Website.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "probe/neue_firmen2.yaml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neue-firmen-2
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: Neue Firmen lesen
+        env:
+          PRAKTIKUM_COMPANIES: ../probe/neue_firmen2.yaml
+        run: |
+          echo '{"version": 1, "jobs": {}, "rejected": {}}' > data/state.json
+          timeout 100m python -m scraper.run --dump-texts > probe/neu2_result.txt 2>&1 || true
+          tail -150 probe/neu2_result.txt
+          cp data/texts.json.gz probe/neu2_texts.json.gz || true
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898248+github-actions[bot]@users.noreply.github.com"
+          git add probe/neu2_result.txt probe/neu2_texts.json.gz
+          git commit -m "Test neue Firmen: Ergebnis" || exit 0
+          git stash -u -q || true
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
