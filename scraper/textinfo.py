@@ -244,7 +244,8 @@ def _fmt(y: int, m: int) -> tuple[str, str]:
 NOT_START = re.compile(r"(graduat|abschluss|absolvier|studienende|class of|expected|degree|bachelor|master|enrol|immatrikul|"
                        r"egres|titulaci|bewerbungs(?:frist|schluss|ende)|deadline|apply by|bewirb dich bis|until|bis zum|"
                        r"closing date|application|seit|since|founded|gegründet|desde hace|stand:|updated|aktualisiert|holiday|break|"
-                       r"return|closed|urlaub|feiertag|betriebsferien|weihnacht|complet|abgeschlossen|spätestens|no later)", re.I)
+                       r"return|closed|urlaub|feiertag|betriebsferien|weihnacht|complet|abgeschlossen|spätestens|no later|"
+                       r"assessment|interview|vorstellungsgespr|auswahltag|selection day|recruiting day|webinar|info(?:rmation)? session)", re.I)
 
 
 def _plausible(y: int, m: int, ref: date, explicit_year: bool) -> bool:
@@ -332,6 +333,15 @@ def extract_start(text: str, posted: str | None = None, title: str = "") -> tupl
                                                         r"permanent|internship|praktikum", around, re.I)
         if mo and (keyed or header) and ok(int(y_s), mo, m):
             return _fmt(int(y_s), mo)
+    # 1c) "Start Date 5th July" (Tag + Monat ohne Jahr, ausdrückliches Startdatum)
+    for m in re.finditer(r"(?:start(?:ing)?\s*(?:date|datum|termin)|beginn|eintrittstermin|fecha de (?:inicio|incorporaci[oó]n))\s*[:\-]?\s*"
+                         r"(?:\d{1,2}(?:st|nd|rd|th)?\.?\s+(?:of\s+|de\s+)?(" + MONTH_RE + r")|(" + MONTH_RE + r")\s+\d{1,2}(?:st|nd|rd|th)?)\b(?!\.?,?\s+20\d\d)",
+                         t, re.I):
+        mo = month_number(m.group(1) or m.group(2))
+        if mo:
+            y = infer_year(mo)
+            if ok(y, mo, m, False):
+                return _fmt(y, mo)
     # 2) Monat (+ Jahr) mit Schlüsselwort davor ("ab März 2027", "as of February 2027", "starting September")
     for m in re.finditer(r"(?:\b(?:as of|starting(?: in| from)?|beginning(?: in)?|from|ab|zum|im|in)\s+|" + START_KW + r"[^\n]{0,30}?)\b("
                          + MONTH_RE + r")\.?\b(?:\s*(?:/|or|oder|o|y|und|and|-|–)\s*(?:" + MONTH_RE + r")\.?)?(?:\s+(?:de\s+|of\s+)?(20\d\d))?", t, re.I):
