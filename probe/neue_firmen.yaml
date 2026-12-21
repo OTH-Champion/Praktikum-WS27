@@ -1,61 +1,28 @@
-# Testlauf: Batch 14
-- name: CompuGroup Medical
-  ats: workday
-  url: https://cgm.wd3.myworkdayjobs.com/cgm
-  career_url: https://www.cgm.com/deu_de/karriere.html
-- name: Eli Lilly
-  ats: workday
-  url: https://lilly.wd115.myworkdayjobs.com/LLY
-  career_url: https://careers.lilly.com/
-- name: Phoenix Contact
-  ats: greenhouse
-  url: https://boards.greenhouse.io/phoenixcontact
-  career_url: https://www.phoenixcontact.com/de-de/karriere
-- name: IONOS
-  ats: greenhouse
-  url: https://boards.greenhouse.io/ionos
-  career_url: https://www.ionos-group.com/de/karriere.html
-- name: Viessmann
-  ats: ashby
-  url: https://jobs.ashbyhq.com/viessmann
-  career_url: https://www.viessmann.de/de/karriere.html
-- name: CLAAS
+# Testlauf: Batch 16
+- name: Nordex
   ats: successfactors
-  url: https://recruiting.claas.com
+  url: https://jobs.nordex-online.com
   locales:
   - de_DE
   - en_US
-  - en_GB
-  career_url: https://www.claas.com/de-de/karriere
-- name: DEUTZ
-  ats: successfactors
-  url: https://career.deutz.com
-  locales:
-  - de_DE
-  - en_US
-  - en_GB
-  career_url: https://www.deutz.com/de/unternehmen/karriere/
-- name: Bauer Media Group
-  ats: successfactors
-  url: https://jobs.bauermedia.com
-  locales:
-  - de_DE
-  - en_US
-  - en_GB
-  career_url: https://www.bauermedia.com/karriere
-- name: Scania (TRATON)
-  ats: successfactors
-  url: https://jobs.scania.com
-  locales:
-  - de_DE
-  - en_US
-  - en_GB
-  career_url: https://traton.com/de/karriere.html
-- name: GFT Technologies
-  ats: successfactors
-  url: https://jobs.gft.com
-  locales:
-  - de_DE
-  - en_US
-  - en_GB
-  career_url: https://www.gft.com/de/de/career
+  career_url: https://www.nordex-online.com/de/karriere/
+- name: Thüga
+  ats: browser
+  list_url: https://thuegaaktiengesellschaft.career.softgarden.de/
+  job_link: /job/\d+
+  career_url: https://www.thuega.de/karriere/
+- name: Siltronic
+  ats: browser
+  list_url: https://siltronic.career.softgarden.de/
+  job_link: /job/\d+
+  career_url: https://www.siltronic.com/de/karriere.html
+- name: Berenberg
+  ats: browser
+  list_url: https://careers.berenberg.com/de/SearchJobs
+  job_link: /JobDetail/
+  career_url: https://www.berenberg.de/karriere/
+- name: Flughafen München
+  ats: browser
+  list_url: https://www.munich-airport.de/karriere-86365
+  job_link: dvinci[^\"']*/jobs/\d+|/stellenangebot[^\"']*\d+
+  career_url: https://www.munich-airport.de/karriere
