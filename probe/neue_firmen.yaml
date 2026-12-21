@@ -1,40 +1,49 @@
-# Testlauf: Batch 18
-- name: ElringKlinger
+# Testlauf: Batch 19
+- name: abrdn
   ats: workday
-  url: https://elringklinger.wd3.myworkdayjobs.com/External
-  career_url: https://elringklinger.de/karriere
-- name: Leonardo
+  url: https://abrdn.wd3.myworkdayjobs.com/abrdn
+  career_url: https://www.abrdn.com/en-gb/corporate/careers
+- name: TOM TAILOR
   ats: workday
-  url: https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite
-  career_url: https://www.leonardo.com/en/careers
-- name: Krombacher
+  url: https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor
+  career_url: https://company.tom-tailor.com/karriere/
+- name: Villeroy & Boch
+  ats: workday
+  url: https://villeroyboch.wd3.myworkdayjobs.com/careers
+  career_url: https://www.villeroyboch-group.com/de/karriere.html
+- name: Berner Group
+  ats: workday
+  url: https://bernergroup.wd3.myworkdayjobs.com/Careers_Berner_Group
+  career_url: https://www.berner-group.com/karriere
+- name: Savencia
+  ats: oracle
+  url: https://eoct.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers
+  career_url: https://www.savencia-fromagedairy.com/en/careers
+- name: Nemetschek
   ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/krombacher
-  career_url: https://www.krombacher.de/karriere
-- name: voestalpine
+  url: https://jobs.smartrecruiters.com/NemetschekSE2
+  career_url: https://www.nemetschek.com/de/karriere
+- name: Ontex
+  ats: successfactors
+  url: https://careers.ontex.com
+  locales:
+  - de_DE
+  - en_US
+  career_url: https://ontex.com/careers/
+- name: FUNKE Mediengruppe
+  ats: successfactors
+  url: https://karriere.funkemedien.de
+  locales:
+  - de_DE
+  - en_US
+  career_url: https://www.funkemedien.de/de/karriere/
+- name: GROHE
   ats: browser
-  career_url: https://www.voestalpine.com/group/de/karriere/
-  list_url: https://jobs.voestalpine.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=praktikum
-  job_link: ac=jobad&id=\d+
-  extra_urls:
-  - https://jobs.voestalpine.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=internship
-- name: KTM (Pierer Mobility)
+  list_url: https://grohe.softgarden.io/de/vacancies
+  job_link: /job/\d+
+  career_url: https://www.grohe.com/de-DE/karriere
+- name: INTERSPORT Deutschland
   ats: browser
-  career_url: https://jobs.ktm.com/Jobs
-  list_url: https://jobs.ktm.com/Jobs
-  job_link: /Jobs/\d+|/job/\d+|jobId=\d+
-- name: STABILO
-  ats: browser
-  career_url: https://career.stabilo.com/
-  list_url: https://career.stabilo.com/
-  job_link: /job/\d+|/jobs/\d+
-- name: Bitburger Braugruppe
-  ats: browser
-  career_url: https://karriere.bitburger-braugruppe.de/jobs
-  list_url: https://karriere.bitburger-braugruppe.de/jobs
-  job_link: /jobs?/[\w-]*\d+
-- name: SPAR Österreich
-  ats: browser
-  career_url: https://jobs.spar.at/
-  list_url: https://jobs.spar.at/de_DE/SparCareers/offene-stellen
-  job_link: /JobDetail/
+  list_url: https://karriere.intersport.de/
+  job_link: /job/\d+
+  career_url: https://karriere.intersport.de/
