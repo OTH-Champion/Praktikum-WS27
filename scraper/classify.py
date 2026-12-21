@@ -9,7 +9,7 @@ import re
 
 FACH_RULES = [
     ("Vertrieb & Kundenmanagement", r"vertrieb|\bsales|key account|account manag|kundenbetreuung|customer success|customer service|"
-     r"innendienst|pricing|order management|auftragsabwicklung|e-?commerce|retail|ventas|comercial|kam\b"),
+     r"innendienst|pricing|order management|auftragsabwicklung|e-?commerce|retail|ventas|comercial|kam\b|revenue(?! (?:accounting|assurance|recognition|audit|reporting|control))"),
     ("Einkauf & Supply Chain", r"einkauf|procurement|purchas|beschaffung|sourcing|supply|logisti|\bscm\b|materialwirtschaft|"
      r"disposition|lieferanten|zoll|customs|transport|spedition|operations|compras|cadena de suministro|log[ií]stica|aprovisionamiento"),
     ("Personal (HR)", r"\bhr\b|human resources|personal(?!is)|recruit|talent (?:acquisition|management|sourcing|attraction|partner|development)|\bpeople\b|learning (&|and) development|l&d|employer branding|"
@@ -30,8 +30,8 @@ FACH_RULES = [
      r"ai strateg|ai product|ai business|ai transformation|ki-strateg|ki-projekt|prozessmanag|prozessanaly|prozessoptim|"
      r"process manag|process excellence|business process|process improvement|it-?consult|it project|it business|servicenow|"
      r"análisis de datos|transformaci[oó]n digital|automation consultant"),
-    ("Recht & Compliance", r"legal|\brecht|compliance|contract|vertragsmanagement|export control|governance|datenschutz|"
-     r"privacy|jur[ií]dico|abogad"),
+    ("Recht & Compliance", r"legal|\brecht|compliance|contract(?! logisti)|vertragsmanagement|export control|governance|datenschutz|"
+     r"privacy|jur[ií]dico|abogad|abogac[ií]a|derecho"),
 ]
 FACH_RES = [(n, re.compile(p, re.I)) for n, p in FACH_RULES]
 TECH = re.compile(

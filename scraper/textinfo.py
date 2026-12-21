@@ -346,6 +346,8 @@ def extract_start(text: str, posted: str | None = None, title: str = "") -> tupl
     # 3) Monat Jahr ohne Schlüsselwort, aber im Praktikums-Kontext
     for m in re.finditer(r"\b(" + MONTH_RE + r")\.?\s+(?:de\s+)?(20\d\d)\b", t, re.I):
         ctx = t[max(0, m.start() - 80): m.start()]
+        if re.search(r"\b(?:" + MONTH_RE + r")\.?\s*(?:-|–|—|bis|to|until|till|a|al|hasta)\s*$", t[max(0, m.start() - 25): m.start()], re.I):
+            continue  # Ende eines Zeitraums ("Jun - Nov 2027"): Beginn steht davor, siehe 3b
         if re.search(r"praktik|intern|start|beginn|ab\b|from|zeitraum|period|inicio|desde|as of", ctx, re.I):
             mo = month_number(m.group(1))
             if mo and ok(int(m.group(2)), mo, m):
