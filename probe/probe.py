@@ -36,6 +36,55 @@ def _redact_obj(o):
     return o
 
 
+TXT = HERE / f"result{SUF}.txt"
+
+SIGS = {
+    "workday": re.compile(r"([a-z0-9-]+)\.(wd\d+)\.myworkday(?:jobs|site)\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?:wday/cxs/[a-z0-9-]+/)?([A-Za-z0-9_-]+)"),
+    "greenhouse": re.compile(r"(?:boards|job-boards)(?:-api)?\.greenhouse\.io/(?:v1/boards/|embed/job_board\?for=)?([A-Za-z0-9_-]+)"),
+    "lever": re.compile(r"(?:jobs|api)\.lever\.co/(?:v0/postings/)?([A-Za-z0-9_.-]+)"),
+    "smartrecruiters": re.compile(r"(?:jobs|careers|api)\.smartrecruiters\.com/(?:v1/companies/)?([A-Za-z0-9_-]+)"),
+    "ashby": re.compile(r"jobs\.ashbyhq\.com/([A-Za-z0-9_.-]+)"),
+    "personio": re.compile(r"([a-z0-9-]+)\.jobs\.personio\.(?:de|com)"),
+    "recruitee": re.compile(r"([a-z0-9-]+)\.recruitee\.com"),
+    "successfactors": re.compile(r"(rmkcdn\.successfactors\.com|jobs2web|career\d*\.successfactors\.(?:eu|com)[^\"'\s<>]*|sapsf\.com)"),
+    "eightfold": re.compile(r"([a-z0-9.-]*eightfold\.ai[^\"'\s<>]{0,60}|/api/apply/v2/jobs[^\"'\s<>]{0,80})"),
+    "phenom": re.compile(r"(phenompeople\.com|cdn\.phenompeople|/widgets\b|phApp\.)"),
+    "avature": re.compile(r"([a-z0-9-]+\.avature\.net)"),
+    "taleo": re.compile(r"([a-z0-9-]+\.taleo\.net)"),
+    "icims": re.compile(r"([a-z0-9-]+\.icims\.com)"),
+    "oracle": re.compile(r"([a-z0-9-]+\.fa\.[a-z0-9-]+\.oraclecloud\.com[^\"'\s<>]{0,80})"),
+    "teamtailor": re.compile(r"([a-z0-9-]+\.teamtailor\.com)"),
+    "workable": re.compile(r"apply\.workable\.com/([A-Za-z0-9_-]+)"),
+    "softgarden": re.compile(r"([a-z0-9-]+\.softgarden\.io)"),
+    "dvinci": re.compile(r"([a-z0-9-]+\.dvinci(?:-easy)?\.(?:de|com))"),
+    "umantis": re.compile(r"(recruitingapp-\d+\.umantis\.com|[a-z0-9-]+\.umantis\.com)"),
+    "beesite": re.compile(r"(beesite|milchundzucker)"),
+    "jobvite": re.compile(r"jobs\.jobvite\.com/([A-Za-z0-9_-]+)"),
+    "csod": re.compile(r"([a-z0-9-]+\.csod\.com)"),
+    "radancy": re.compile(r"(tbcdn\.talentbrew\.com|radancy)"),
+    "join": re.compile(r"join\.com/companies/([A-Za-z0-9_-]+)"),
+    "gupy": re.compile(r"([a-z0-9-]+\.gupy\.io)"),
+}
+
+TK = {"name", "title", "jobTitle", "job_title", "positionTitle", "postingTitle", "displayName", "Title", "RecruitPostName", "JobTitle"}
+IK = {"id", "jobId", "job_id", "jobReqId", "reqId", "requisitionId", "displayJobId", "Id", "PostId", "JobId", "slug", "reference"}
+UK = {"url", "jobUrl", "applyUrl", "externalUrl", "link", "href", "PostURL", "canonicalPositionUrl", "positionUrl"}
+JOBLINK = re.compile(r"(job|stelle|position|vacanc|career|karriere|opening)", re.I)
+# Merkmale von Bot-Schutz/Sperrseiten (Text oder Header)
+BLOCK = re.compile(r"(Access Denied|You don't have permission to access|Request unsuccessful\. Incapsula|"
+                   r"Pardon Our Interruption|Just a moment\.\.\.|cf-chl|challenge-platform|captcha|"
+                   r"Attention Required! \| Cloudflare|Sorry, you have been blocked|bot detection|"
+                   r"Reference #\d+\.[0-9a-f]+|errors\.edgesuite\.net|The requested URL was rejected)", re.I)
+# Links, denen der Prüflauf eine Ebene tiefer folgt (Stellenbörse hinter der Karriereseite)
+HOP = re.compile(r"(stellenangebot|stellenbörse|jobsuche|job search|search jobs|find (a )?job|offene stellen|"
+                 r"open positions|vacanc|current openings|job offers|ofertas|empleo|vagas|oportunidades|"
+                 r"all jobs|alle jobs|jobbörse|career opportunities|see jobs|view jobs|explore jobs|search for jobs|"
+                 r"^careers?$|^karriere$|^jobs$|work with us|join us|join our team|trabaja con nosotros|trabaje con nosotros|"
+                 r"trabalhe conosco|carreiras?|karijer|zapošljavanje|posao|ljudski potencijali|apply now|working at|"
+                 r"job opportunities|stellenangebote|empleos?|portal laboral)", re.I)
+SHOTS = HERE / f"shots{SUF}"
+
+
 def plain_get(url: str) -> dict:
     """Abruf ohne Browser, wie ihn die Stellen-Adapter machen."""
     try:
