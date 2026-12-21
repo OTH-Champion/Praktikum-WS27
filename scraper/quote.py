@@ -33,8 +33,11 @@ def main() -> int:
                       (j.get("abgeleitet") or {}).get(f, {}).get("quelle", "offen") for j in jobs)
         print(f"{f:14} " + " ".join(f"{100 * src[q] / n:{w}.1f}%" for q, w in
                                      (("anzeige", 7), ("firma", 6), ("land", 6), ("üblich", 6), ("offen", 6))))
-    ort = sum(1 for j in jobs if not j["orte"] or all(o.get("stadt") in (None, KA) for o in j["orte"]))
-    print(f"{'Stadt':14} {100 * ort / n:7.1f}% (nur Land oder Ort unbekannt)")
+    ohne = [j for j in jobs if not j["orte"] or all(o.get("stadt") in (None, KA, "Remote") for o in j["orte"])]
+    abg = Counter((j.get("abgeleitet") or {}).get("ort", {}).get("quelle", "offen") for j in ohne)
+    print(f"{'Stadt':14} {100 * (n - len(ohne)) / n:7.1f}% " + " ".join(
+        f"{100 * abg[q] / n:6.1f}%" for q in ("firma",)) + f"        " +
+        f"(im Text erwähnt {100 * abg['text'] / n:.1f}%, offen {100 * abg['offen'] / n:.1f}%)")
     # Auffälligkeiten
     ym = date.today().strftime("%Y-%m")
     vorbei = [j for j in jobs if j.get("start_monat") and j["start"] != "ab sofort" and j["start_monat"] < ym]

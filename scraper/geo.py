@@ -66,6 +66,27 @@ KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG
 MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC
 SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ
 VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW""".split())
+# Wörter aus Stellentiteln: ein "Ort" mit solchen Wörtern ist kein Ort (z. B. "Praktikant Einkauf", "Intern")
+JOBWORT = re.compile(r"\b(intern|interns|internship|praktik\w*|werkstudent\w*|analyst|student|graduate|program\w*|consultant|"
+                     r"manager|management|marketing|finance|communications?|analytics|data|digital|transformation|sales|"
+                     r"einkauf|vertrieb|dashboard|supply|chain|customer|service|technology|ops|speichern|gespeichert|"
+                     r"apply|bewerben|job|jobs|career|careers|karriere|team|associate|trainee|engineer\w*|senior|junior|lead|head|"
+                     r"director|specialist|expert|global|international|emea|europe|working|summer|winter|week|"
+                     r"internships?|placement|opportunit\w*|location|locations|various|multiple|share|save|starting|start|from|"
+                     r"months?|business|center|centre|tower|building|park|campus|office|plant|site|hub)\b", re.I)
+
+
+def plausibel(stadt: str | None) -> str | None:
+    """Bereinigte Stadt oder None, wenn der Wert offensichtlich kein Ortsname ist."""
+    if not stadt:
+        return None
+    s = re.sub(r"\s+(?:[A-Za-z]{0,4}\d[\w-]*)+$", "", stadt.strip())      # "Bratislava 22", "… Hrc18773"
+    s = s.strip(" .-,")
+    if not s or len(s) > 40 or len(s.split()) > 5 or JOBWORT.search(s) or re.search(r"\d", s):
+        return None
+    return s
+
+
 MEHRERE = re.compile(r"\b(multiple|various|several|mehrere|verschiedene|varias|diversas|v[áa]rias)\b", re.I)
 REMOTE = re.compile(r"\b(remote|home ?office|work from home|fully remote|teletrabajo|remoto)\b", re.I)
 NOISE = re.compile(r"\b(hybrid|on-?site|office|headquarters|hq|campus|metropolitan area|area|region|"
@@ -164,7 +185,7 @@ class Geo:
             for n in sorted(names, key=len, reverse=True):
                 rest = re.sub(r"(?<![a-z])" + re.escape(n) + r"(?![a-z])", " ", rest)
             rest = clean(NOISE.sub(" ", rest)).strip(" .-,")
-            city = rest.title() if 2 <= len(rest) <= 40 and not MEHRERE.search(rest) else None
+            city = plausibel(rest.title()) if 2 <= len(rest) <= 40 and not MEHRERE.search(rest) else None
         return code, city
 
     def _display_city(self, part: str) -> str:
@@ -183,6 +204,9 @@ class Geo:
         s = re.sub(r"\b\d{4,6}(-\d{3,4})?\b", " ", s)            # PLZ
         s = REMOTE.sub(" ", s)
         s = re.sub(r"\+\s*\d+\s*(more|weitere|más|mais)\b\W*", " ", s, flags=re.I)  # "+1 more…"
+        m3 = re.match(r"^\s*([A-Z]{3})-(?:[^-,]+-)?([^-,]+)(?=,|$)", s)  # "DEU-Lower Saxony-Verden"
+        if m3 and fold(m3.group(1)) in self.iso3:
+            s = f"{m3.group(2)}, {self.iso3[fold(m3.group(1))]}{s[m3.end():]}"
         m = re.match(r"^\s*([A-Z]{2})\s*-\s*(.+)$", s)              # "DE-Munich"
         if m:
             s = f"{m.group(2)}, {m.group(1)}"
@@ -214,6 +238,7 @@ class Geo:
             return None
         if code == "XX":
             return {"land": "XX"}
+        forced_city = plausibel(forced_city)
         if forced_city and (code not in self.hubs or self.city_country.get(forced_city) == code):
             return {"stadt": forced_city, "land": code}
 
@@ -236,8 +261,11 @@ class Geo:
             cand = re.sub(r"\s+[A-Z]{2,3}$", "", cand)          # "Sydney NSW" -> "Sydney"
             if len(cand) < 2 or cand.isdigit() or MEHRERE.search(cand):
                 continue
-            city = self._display_city(cand)
-            break
+            city = plausibel(self._display_city(cand))
+            if city:
+                break
+        if not city and code == "LU" and parts and parts[0] in country_names:
+            city = self.name(code)                                # "Luxembourg, LU": Stadt Luxemburg
         if not city:
             city = "Remote" if remote else "k. A."
         return {"stadt": city, "land": code}

@@ -92,7 +92,7 @@
   const startCell = (j) => (j.start_monat && j.start !== "ab sofort" && j.start_monat < curYM
     ? `${esc(j.start)}<div class="hint">Termin laut Anzeige bereits vorbei</div>` : valJ(j, j.start, "start"));
   const land = (c) => L.laender[c] || { name: c, kontinent: "", visum: true, erasmus: false };
-  const ortText = (o) => (o.stadt && o.stadt !== "k. A." && o.stadt !== land(o.land).name ? `${o.stadt}, ${land(o.land).name}` : land(o.land).name);
+  const ortText = (o) => (o.abg ? "≈ " : "") + (o.stadt && o.stadt !== "k. A." && o.stadt !== land(o.land).name ? `${o.stadt}, ${land(o.land).name}` : land(o.land).name);
   const ORT_UNBEKANNT = "Ort unbekannt";
   const orteText = (j) => (j.offline ? j.ortFallback || "" : j.orte.length ? j.orte.map(ortText).join(" / ") : ORT_UNBEKANNT);
   const erasmusOk = (c) => land(c).erasmus === true || land(c).erasmus === "2027";
@@ -298,7 +298,7 @@
     if (!j.orte.length) return `<div class="ort ort-unbekannt" title="Die Anzeige nennt keinen Ort, den die Seite zuordnen kann. Bitte in der Originalanzeige prüfen.">${ORT_UNBEKANNT}</div>`;
     const show = j.orte.slice(0, 3);
     const more = j.orte.length - show.length;
-    return show.map((o) => `<div class="ort"><button type="button" class="land-link" data-land="${esc(o.land)}" title="Visa- und Förderinfos zu ${esc(land(o.land).name)}">${esc(ortText(o))}</button></div>`).join("")
+    return show.map((o) => `<div class="ort"><button type="button" class="land-link${o.abg ? " abg" : ""}" data-land="${esc(o.land)}" title="${o.abg ? esc(o.abg.info) + ". " : ""}Visa- und Förderinfos zu ${esc(land(o.land).name)}">${esc(ortText(o))}${o.abg ? '<span class="sr"> (Stadt abgeleitet)</span>' : ""}</button></div>`).join("")
       + (more > 0 ? `<div class="ka">+ ${more} weitere Orte</div>` : "");
   }
 
@@ -551,6 +551,13 @@
   // ---------------------------------------------------------------- Start
   function init(data, laender) {
     jobs = data.stellen || [];
+    // Abgeleiteter Ort (≈): ersetzt "Ort unbekannt" bzw. eine fehlende Stadt; Filter und Zähler nutzen ihn mit
+    jobs.forEach((j) => {
+      const a = j.abgeleitet && j.abgeleitet.ort;
+      if (!a) return;
+      if (!j.orte.length) j.orte = [{ stadt: a.stadt, land: a.land, abg: a }];
+      else j.orte = j.orte.map((o) => (o.land === a.land && (!o.stadt || o.stadt === "k. A.") ? { ...o, stadt: a.stadt, abg: a } : o));
+    });
     byLink = new Map(jobs.map((j) => [j.link, j]));
     L = laender;
     pflicht = laender.pflichtstunden || 720;

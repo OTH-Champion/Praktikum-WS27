@@ -543,6 +543,12 @@ def main() -> int:
             "link": j["url"],
         })
     jobs_out.sort(key=lambda x: x["veroeffentlicht"], reverse=True)
+    from .ortsuche import orte_nachbessern  # fehlende Städte: Rohangaben, Anzeigentext, Titel, sonst abgeleitet (≈)
+    print("Orte nachgebessert:", dict(orte_nachbessern(jobs_out, texts, geo)))
+    for j in [j for j in jobs_out if j.pop("_fremd", False)]:  # Ort laut Anzeige außerhalb des Suchgebiets
+        jobs_out.remove(j)
+        state["jobs"].pop(j["link"], None)
+        state["rejected"][j["link"]] = date.today().isoformat()
     from .ableitung import ableiten  # fehlende Angaben ableiten (Firma, Land, übliche Regel), auf der Seite mit ≈ markiert
     ableiten(jobs_out)
     out = {
