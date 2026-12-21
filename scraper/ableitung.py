@@ -98,6 +98,9 @@ def ableiten(jobs: list[dict]) -> dict:
                 }[f] | {"quelle": "üblich"}
             abg[f] = res
             stats[(f, res["quelle"])] += 1
+        ort = (j.get("abgeleitet") or {}).get("ort")  # Ort aus scraper/ortsuche.py behalten
+        if ort:
+            abg["ort"] = ort
         if abg:
             j["abgeleitet"] = abg
         else:
