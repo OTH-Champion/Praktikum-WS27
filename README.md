@@ -12,7 +12,12 @@ Praktika für BWLer weltweit, mit Visa- und Förder-Infos. Die Seite sammelt Pra
 6. Stichwort-Regeln entscheiden über den BWL-Bezug und lesen Gesamtdauer, Wochenstunden, Start und Arbeitsmodell aus der Anzeige.
 7. Das Ergebnis landet in `docs/data/jobs.json`, die Länderinfos in `docs/data/laender.json`. Die Website in `docs/` zeigt beides an (GitHub Pages).
 
-Fehlt eine Angabe, obwohl der Anzeigentext vollständig gelesen wurde, zeigt die Seite „nicht genannt“ statt „k. A.“: Die Anzeige nennt die Angabe dann schlicht nicht. Liegt ein Starttermin laut Anzeige schon in der Vergangenheit, steht ein Hinweis darunter.
+Fehlende Angaben werden nach dem Lauf ergänzt und auf der Seite mit ≈ (kursiv, Begründung beim Darüberfahren) markiert, damit klar bleibt, was in der Anzeige steht und was abgeleitet ist:
+
+- `scraper/ortsuche.py` (Ort): zuerst Angaben, die in der Anzeige stehen (Ortsfelder gemeinsam gelesen, Kopfzeilen wie „Porsche Leipzig GmbH / Leipzig“, „Standort:“-Felder, Stadt im Stellen-Link wie `/job/Nürnberg-Praktikum-…`, dafür eine weltweite Städteliste von GeoNames). Liegt der Ort laut Anzeige außerhalb des Suchgebiets (z. B. „Holland, Michigan, USA“), fliegt die Stelle raus. Erst danach ≈: in der Anzeige erwähnte Stadt oder häufigster Standort der Firma.
+- `scraper/ableitung.py` (Start, Dauer, Wochenstunden, Arbeitsmodell): andere Anzeigen derselben Firma, sonst das, was Praktika im selben Land überwiegend nennen, sonst eine übliche Regel (kein Termin = nach Absprache, kein Homeoffice erwähnt = Präsenz, Vollzeit, 3–6 Monate).
+
+Die Filter für Start, Dauer und Stunden nutzen nur Angaben aus der Anzeige. `python -m scraper.quote` zeigt die Anteile je Quelle. Liegt ein Starttermin laut Anzeige schon in der Vergangenheit, steht ein Hinweis darunter.
 
 Bereits bewertete Stellen werden nicht erneut bewertet. Ausnahme: Werden die Lese-Regeln verbessert (`EXTRACT_VERSION` in `scraper/run.py`), liest der nächste Lauf gespeicherte Stellen mit vielen fehlenden Angaben einmal neu und ergänzt nur die Lücken. Stellen, die auf der Karriereseite verschwinden, verschwinden auch hier.
 
