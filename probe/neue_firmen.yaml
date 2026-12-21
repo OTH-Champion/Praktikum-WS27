@@ -1,47 +1,61 @@
-# Testlauf: Batch 13
-- name: Prudential plc
+# Testlauf: Batch 14
+- name: CompuGroup Medical
   ats: workday
-  url: https://prudential.wd3.myworkdayjobs.com/prudential
-  career_url: https://www.prudentialplc.com/en/careers
-- name: M&G
+  url: https://cgm.wd3.myworkdayjobs.com/cgm
+  career_url: https://www.cgm.com/deu_de/karriere.html
+- name: Eli Lilly
   ats: workday
-  url: https://mgpru.wd3.myworkdayjobs.com/mandgprudential
-  career_url: https://www.mandg.com/careers
-- name: Pearson
-  ats: oracle
-  url: https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2
-  career_url: https://pearson.jobs/
-- name: Next plc
-  ats: oracle
-  url: https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001
-  career_url: https://careers.next.co.uk/
-- name: Ocado Group
+  url: https://lilly.wd115.myworkdayjobs.com/LLY
+  career_url: https://careers.lilly.com/
+- name: Phoenix Contact
   ats: greenhouse
-  url: https://boards.greenhouse.io/ocadogroup
-  career_url: https://careers.ocadogroup.com/
-- name: Deliveroo
+  url: https://boards.greenhouse.io/phoenixcontact
+  career_url: https://www.phoenixcontact.com/de-de/karriere
+- name: IONOS
   ats: greenhouse
-  url: https://boards.greenhouse.io/deliveroo
-  career_url: https://careers.deliveroo.co.uk/
-- name: WPP
-  ats: greenhouse
-  url: https://boards.greenhouse.io/wpp
-  career_url: https://www.wpp.com/en/careers
-- name: Informa
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/InformaGroupPlc
-  career_url: https://careers.informa.com/
-- name: BT Group
+  url: https://boards.greenhouse.io/ionos
+  career_url: https://www.ionos-group.com/de/karriere.html
+- name: Viessmann
+  ats: ashby
+  url: https://jobs.ashbyhq.com/viessmann
+  career_url: https://www.viessmann.de/de/karriere.html
+- name: CLAAS
   ats: successfactors
-  url: https://jobs.bt.com
+  url: https://recruiting.claas.com
   locales:
-  - en_GB
+  - de_DE
   - en_US
-  career_url: https://www.bt.com/careers
-- name: Severn Trent
+  - en_GB
+  career_url: https://www.claas.com/de-de/karriere
+- name: DEUTZ
   ats: successfactors
-  url: https://www.careers.severntrent.com
+  url: https://career.deutz.com
   locales:
-  - en_GB
+  - de_DE
   - en_US
-  career_url: https://www.severntrent.com/careers/
+  - en_GB
+  career_url: https://www.deutz.com/de/unternehmen/karriere/
+- name: Bauer Media Group
+  ats: successfactors
+  url: https://jobs.bauermedia.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://www.bauermedia.com/karriere
+- name: Scania (TRATON)
+  ats: successfactors
+  url: https://jobs.scania.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://traton.com/de/karriere.html
+- name: GFT Technologies
+  ats: successfactors
+  url: https://jobs.gft.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://www.gft.com/de/de/career
