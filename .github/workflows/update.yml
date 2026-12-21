@@ -40,7 +40,7 @@ permissions:
 
 concurrency:
   group: update-jobs
-  cancel-in-progress: true   # vorübergehend
+  cancel-in-progress: false
 
 jobs:
   update:
