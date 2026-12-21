@@ -1,59 +1,37 @@
-# Testlauf: Batch 12
-- name: Northern Trust
+# Testlauf: Batch 15
+- name: Swisscom
   ats: workday
-  url: https://ntrs.wd1.myworkdayjobs.com/northerntrust
-  career_url: https://careers.northerntrust.com/
-- name: Invesco
+  url: https://swisscom.wd103.myworkdayjobs.com/SwisscomExternalCareers
+  career_url: https://www.swisscom.ch/en/about/career.html
+- name: Temenos
   ats: workday
-  url: https://invesco.wd1.myworkdayjobs.com/IVZ
-  career_url: https://careers.invesco.com/
-- name: T. Rowe Price
-  ats: workday
-  url: https://troweprice.wd5.myworkdayjobs.com/TRowePriceInternational
-  career_url: https://www.troweprice.com/corporate/us/en/careers.html
-- name: KLA
-  ats: workday
-  url: https://kla.wd1.myworkdayjobs.com/Search
-  career_url: https://www.kla.com/careers
-- name: Marvell
-  ats: workday
-  url: https://marvell.wd1.myworkdayjobs.com/MarvellCareers
-  career_url: https://www.marvell.com/company/careers.html
-- name: Apollo Global Management
-  ats: ashby
-  url: https://jobs.ashbyhq.com/apollo
-  career_url: https://www.apollo.com/careers
-- name: onsemi
-  ats: oracle
-  url: https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001
-  career_url: https://www.onsemi.com/careers
-- name: Seagate
-  ats: successfactors
-  url: https://seagatecareers.com
-  locales:
-  - en_US
-  career_url: https://www.seagate.com/careers/
-- name: Wipro
-  ats: successfactors
-  url: https://careers.wipro.com
-  locales:
-  - en_US
-  career_url: https://careers.wipro.com/
-- name: Arista Networks
+  url: https://temenos.wd103.myworkdayjobs.com/Temenoscareers
+  career_url: https://www.temenos.com/careers/
+- name: ASM International
+  ats: greenhouse
+  url: https://boards.greenhouse.io/asm
+  career_url: https://www.asm.com/careers
+- name: KPN
   ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/AristaNetworks
-  career_url: https://www.arista.com/en/careers
-- name: Microchip
+  url: https://jobs.smartrecruiters.com/KPN
+  career_url: https://www.kpn.com/werkenbij
+- name: SGS
   ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Microchip
-  career_url: https://careers.microchip.com/
-- name: Lam Research
-  ats: browser
-  career_url: https://careers.lamresearch.com/careers
-  list_url: https://careers.lamresearch.com/careers?query=intern&sort_by=timestamp
-  job_link: /careers/job/\d+
-  job_url: https://careers.lamresearch.com/careers/job/{id}
-  pages:
-    template: https://careers.lamresearch.com/careers?query=intern&sort_by=timestamp&start={offset}
-    step: 10
-    max_pages: 15
+  url: https://jobs.smartrecruiters.com/SGS
+  career_url: https://www.sgs.com/en/careers
+- name: Wise
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Wise
+  career_url: https://wise.jobs/
+- name: Lonza
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Lonza
+  career_url: https://www.lonza.com/careers
+- name: Adecco Group
+  ats: radancy
+  url: https://careers.adeccogroup.com/en/search-jobs
+  career_url: https://careers.adeccogroup.com/en
+- name: Orange
+  ats: phenom
+  url: https://orange.jobs/gb/en/search-results
+  career_url: https://orange.jobs/
