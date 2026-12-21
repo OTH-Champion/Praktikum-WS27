@@ -141,8 +141,10 @@ def orte_nachbessern(jobs: list[dict], texts: dict, geo) -> Counter:
         t = texts.get(j.get("link")) or {}
         roh_all = [p for x in (t.get("l") or []) if x for p in re.split(r"\s*[·|]\s*", x) if p.strip() and len(p) <= 80]
         if roh_all:
-            o0, st0 = geo.resolve(roh_all, land and [land])
-            if not j.get("orte") and not o0 and st0 in ("fremd", "teils fremd"):
+            o0, st0 = geo.resolve(roh_all, None)
+            if land and o0 and all(o["land"] != land for o in o0):
+                o0 = []
+            if not o0 and (st0 == "fremd" or (not j.get("orte") and st0 == "teils fremd")):
                 # Rohangabe eindeutig außerhalb des Suchgebiets (z. B. "Dallas · United States"): gehört nicht auf die Seite
                 j["_fremd"] = True
                 stat["fremd"] += 1
@@ -179,12 +181,21 @@ def orte_nachbessern(jobs: list[dict], texts: dict, geo) -> Counter:
                 continue
         # 2) Ausdrückliche Ortsangabe im Text
         gefunden = None
+        fremd_label = False
         for m in LABEL.finditer(t.get("x") or ""):
             wert = re.split(r"\s{2,}|\(|,\s*(?=[A-ZÄÖÜ][a-zäöü]+\s*(?:,|$))", m.group(1))[0]
+            r0 = geo.resolve_one(m.group(1)[:80], None)
+            if r0 and r0.get("land") == "XX":
+                fremd_label = True  # z. B. "Location: Holland, Michigan, United States"
+                continue
             r = geo.resolve_one(m.group(1)[:80], land) or geo.resolve_one(wert, land)
             if _stadt_ok(r, land) and r["stadt"] in gaz:
                 gefunden = r
                 break
+        if fremd_label and not gefunden:
+            j["_fremd"] = True
+            stat["fremd"] += 1
+            continue
         if gefunden:
             j["orte"] = [{"stadt": gefunden["stadt"], "land": gefunden["land"]}]
             stat["text_angabe"] += 1

@@ -73,7 +73,9 @@ JOBWORT = re.compile(r"\b(intern|interns|internship|praktik\w*|werkstudent\w*|an
                      r"apply|bewerben|job|jobs|career|careers|karriere|team|associate|trainee|engineer\w*|senior|junior|lead|head|"
                      r"director|specialist|expert|global|international|emea|europe|working|summer|winter|week|"
                      r"internships?|placement|opportunit\w*|location|locations|various|multiple|share|save|starting|start|from|"
-                     r"months?|business|center|centre|tower|building|park|campus|office|plant|site|hub)\b", re.I)
+                     r"months?|business|center|centre|tower|building|campus|office|plant|site|hub|unit|process|excellence|empfang|"
+                     r"speaking|french|german|english|spanish|italian|architekt\w*|governance|integration|"
+                     r"services|financial|banking|consulting|m/w/d|m/f/d|w/m/d|f/m/d|d/m/w|m/w/x|f/m/x)\b", re.I)
 
 
 def plausibel(stadt: str | None) -> str | None:
@@ -82,7 +84,9 @@ def plausibel(stadt: str | None) -> str | None:
         return None
     s = re.sub(r"\s+(?:[A-Za-z]{0,4}\d[\w-]*)+$", "", stadt.strip())      # "Bratislava 22", "… Hrc18773"
     s = s.strip(" .-,")
-    if not s or len(s) > 40 or len(s.split()) > 5 or JOBWORT.search(s) or re.search(r"\d", s):
+    if "/" in s and not JOBWORT.search(s):  # "Solothurn/Zuchwil", "Frankfurt/Main"
+        s = s.split("/")[0].strip()
+    if not s or len(s) > 40 or len(s.split()) > 5 or JOBWORT.search(s) or re.search(r"\d|/|\(|\)|:", s):
         return None
     return s
 
@@ -139,6 +143,9 @@ class Geo:
         """Gibt Code (erlaubt), 'XX' (bekannt, aber nicht erlaubt) oder None zurück."""
         found = None
         has_us = False
+        # Länder stehen meist am Ende: "Holland, Michigan, United States" ist USA, nicht Niederlande
+        if len(parts) > 1 and parts[-1] in self.fremd and parts[0] in self.country_alias:
+            return "XX"
         for p, raw in zip(parts, raw_parts):
             if p in self.fremd:
                 has_us = has_us or p in ("usa", "us", "u.s.", "united states", "united states of america")
