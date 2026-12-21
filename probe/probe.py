@@ -14,7 +14,8 @@ import requests
 from playwright.async_api import async_playwright
 
 HERE = Path(__file__).parent
-OUT = HERE / "result.json"
+SUF = __import__("os").environ.get("PROBE_SUFFIX", "")  # zweiter paralleler Prüflauf: firms2.txt -> result2.*
+OUT = HERE / f"result{SUF}.json"
 
 
 def redact(t: str) -> str:
@@ -23,7 +24,7 @@ def redact(t: str) -> str:
     t = re.sub(r"((?:[?&]|%3F|%26|&amp;)(?:code|key|apikey|api_key|api-key|token|access_token|sig|signature|secret|"
                r"client_secret|auth)(?:=|%3D))[^&\"'\s<>%]+", r"\1***", t, flags=re.I)
     return re.sub(r"\b(?=[A-Za-z0-9_\-]*\d)(?=[A-Za-z0-9_\-]*[A-Z])(?=[A-Za-z0-9_\-]*[a-z])[A-Za-z0-9_\-]{40,}={0,2}", "***", t)
-TXT = HERE / "result.txt"
+TXT = HERE / f"result{SUF}.txt"
 
 SIGS = {
     "workday": re.compile(r"([a-z0-9-]+)\.(wd\d+)\.myworkday(?:jobs|site)\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?:wday/cxs/[a-z0-9-]+/)?([A-Za-z0-9_-]+)"),
@@ -69,7 +70,7 @@ HOP = re.compile(r"(stellenangebot|stellenbörse|jobsuche|job search|search jobs
                  r"^careers?$|^karriere$|^jobs$|work with us|join us|join our team|trabaja con nosotros|trabaje con nosotros|"
                  r"trabalhe conosco|carreiras?|karijer|zapošljavanje|posao|ljudski potencijali|apply now|working at|"
                  r"job opportunities|stellenangebote|empleos?|portal laboral)", re.I)
-SHOTS = HERE / "shots"
+SHOTS = HERE / f"shots{SUF}"
 
 
 def plain_get(url: str) -> dict:
@@ -301,7 +302,7 @@ def extra_api():
         except Exception as e:
             out.append(f"workday {line}: ERR {e}")
     names = [] if (HERE / "only").exists() else \
-        [l.split("|", 1)[0].strip() for l in (HERE / "firms.txt").read_text().splitlines() if "|" in l]
+        [l.split("|", 1)[0].strip() for l in (HERE / f"firms{SUF}.txt").read_text().splitlines() if "|" in l]
     names += (HERE / "slugs.txt").read_text().split() if (HERE / "slugs.txt").exists() else []
     for slug in ((HERE / "sr.txt").read_text().split() if (HERE / "sr.txt").exists() else []):
         try:
@@ -321,7 +322,7 @@ def extra_api():
 
 async def main():
     firms = []
-    for line in (HERE / "firms.txt").read_text().splitlines():
+    for line in (HERE / f"firms{SUF}.txt").read_text().splitlines():
         if "|" in line:
             n, u = line.split("|", 1)
             firms.append((n.strip(), [x.strip() for x in u.split("|")]))
