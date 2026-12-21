@@ -64,7 +64,7 @@ def welt() -> dict:
 
 def url_ort(link: str) -> tuple[str, str] | None:
     """Stadt am Anfang des Stellen-Slugs ("/job/Brasov-Intern-507075/", "/job/Puebla-Huejotzingo-…") -> (Name, Land)."""
-    m = re.search(r"/jobs?/([^/?#]+)", link or "")
+    m = re.search(r"/job/([^/?#]+)", link or "") or re.search(r"/jobs/([^/?#]+)", link or "")
     if not m:
         return None
     from urllib.parse import unquote
@@ -157,6 +157,32 @@ def orte_nachbessern(jobs: list[dict], texts: dict, geo) -> Counter:
                 j["orte"] = [{"stadt": o["stadt"], "land": o["land"]} for o in o0]
                 stat["roh"] += 1
                 continue
+        # 1a) Erster Teil eines Ortsfelds als Stadt ("Knutsford, Radbroke Hall", "Kuala Lumpur, MYS", "Nice")
+        treffer = None
+        for x in roh_all:
+            erst = re.sub(r"\(.*?\)", " ", x).split(",")[0].strip()
+            if not erst or plausibel(erst) != erst:
+                continue
+            if erst in gaz and (land is None or gaz[erst] == land) and geo.laender.get(gaz[erst]):
+                treffer = (erst, gaz[erst])
+                break
+            w = welt().get(_f(erst))
+            if w and w[1] >= 50000:
+                if w[0] in geo.laender and (land is None or w[0] == land):
+                    r = geo.resolve_one(f"{erst}, {geo.name(w[0])}", w[0])
+                    treffer = (r["stadt"] if _stadt_ok(r, w[0]) else w[2], w[0])
+                    break
+                if w[0] not in geo.laender and not j.get("orte"):
+                    treffer = ("", "XX")
+                    break
+        if treffer and treffer[1] == "XX":
+            j["_fremd"] = True
+            stat["fremd"] += 1
+            continue
+        if treffer:
+            j["orte"] = [{"stadt": treffer[0], "land": treffer[1]}]
+            stat["roh"] += 1
+            continue
         roh = [x for x in (t.get("l") or []) if x and len(x) <= 120]
         # 1) Rohangaben gemeinsam lesen
         if 2 <= len(roh) <= 4:
