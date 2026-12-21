@@ -1,4 +1,4 @@
-# Firmenliste für Praktikum WS27 (Stand 20.12.2026: 393 Einträge)
+# Firmenliste für Praktikum WS27 (Stand 21.12.2026: 631 Einträge)
 # --------------------------------
 # Neue Firma: Block kopieren, Name und Adresse der Karriereseite eintragen, "Commit changes".
 # enabled: false  -> Firma wird (vorübergehend) nicht abgefragt, erscheint aber in der Firmenliste.
@@ -2273,3 +2273,1084 @@
   ats: smartrecruiters
   url: https://jobs.smartrecruiters.com/hubertburdamedia
   career_url: https://www.burda.com/de/karriere/
+
+# ################################################################ Neu im Dezember 2026, Teil 2 (21.12.2026, Prüflauf und Testlauf je Firma)
+- name: Lindt & Sprüngli
+  ats: workday
+  url: https://lindtspruengli.wd103.myworkdayjobs.com/LindtSpruengliGroupCareers
+  career_url: https://www.lindt-spruengli.com/careers
+- name: Bacardi
+  ats: workday
+  url: https://bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi
+  career_url: https://jobs.bacardilimited.com/
+- name: Restaurant Brands International (Burger King)
+  ats: workday
+  url: https://rbi.wd3.myworkdayjobs.com/RBI_External_Career_Site
+  career_url: https://careers.rbi.com/
+- name: Sonos
+  ats: workday
+  url: https://sonos.wd1.myworkdayjobs.com/Sonos
+  career_url: https://www.sonos.com/en-us/careers
+- name: Zendesk
+  ats: workday
+  url: https://zendesk.wd1.myworkdayjobs.com/zendesk
+  career_url: https://www.zendesk.com/jobs/
+- name: CrowdStrike
+  ats: workday
+  url: https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers
+  career_url: https://www.crowdstrike.com/careers/
+- name: Palo Alto Networks
+  ats: workday
+  url: https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers
+  career_url: https://jobs.paloaltonetworks.com/
+- name: Expedia Group
+  ats: workday
+  url: https://expedia.wd108.myworkdayjobs.com/search
+  career_url: https://careers.expediagroup.com/
+- name: London Stock Exchange Group
+  ats: workday
+  url: https://lseg.wd3.myworkdayjobs.com/Careers
+  career_url: https://www.lseg.com/en/careers
+- name: Blackstone
+  ats: workday
+  url: https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers
+  career_url: https://www.blackstone.com/careers/
+- name: Linklaters
+  ats: workday
+  url: https://linklaters.wd3.myworkdayjobs.com/Linklaters
+  career_url: https://www.linklaters.com/careers
+- name: GE HealthCare
+  ats: workday
+  url: https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite
+  career_url: https://careers.gehealthcare.com/
+- name: GE Aerospace
+  ats: workday
+  url: https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite
+  career_url: https://careers.geaerospace.com/
+- name: GE Vernova
+  ats: workday
+  url: https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite
+  career_url: https://careers.gevernova.com/
+- name: Johnson Controls
+  ats: workday
+  url: https://jci.wd5.myworkdayjobs.com/JCI
+  career_url: https://jobs.johnsoncontrols.com/
+- name: Goodyear
+  ats: workday
+  url: https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers
+  career_url: https://corporate.goodyear.com/us/en/careers.html
+- name: BP
+  ats: workday
+  url: https://bpinternational.wd3.myworkdayjobs.com/bpCareers
+  career_url: https://www.bp.com/en/global/corporate/careers.html
+- name: Europcar
+  ats: workday
+  url: https://europcar.wd103.myworkdayjobs.com/EuropcarCareerPage
+  career_url: https://www.europcar-mobility-group.com/careers
+- name: Warner Bros. Discovery
+  ats: workday
+  url: https://warnerbros.wd5.myworkdayjobs.com/global
+  career_url: https://careers.wbd.com/
+- name: Warner Music Group
+  ats: workday
+  url: https://wmg.wd1.myworkdayjobs.com/WMGGLOBAL
+  career_url: https://www.wmg.com/careers
+- name: Formula 1
+  ats: workday
+  url: https://formulaone.wd3.myworkdayjobs.com/F1
+  career_url: https://corp.formula1.com/careers/
+- name: Houlihan Lokey
+  ats: workday
+  urls:
+  - https://hl.wd1.myworkdayjobs.com/Campus
+  - https://hl.wd1.myworkdayjobs.com/Corporate
+  career_url: https://hl.com/careers/
+- name: Universal Music Group
+  ats: workday
+  urls:
+  - https://umusic.wd5.myworkdayjobs.com/UMGAW
+  - https://umusic.wd5.myworkdayjobs.com/UMGAPAC
+  career_url: https://www.umusiccareers.com/
+- name: Marks & Spencer
+  ats: oracle
+  url: https://fa-eqid-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
+  career_url: https://jobs.marksandspencer.com/
+- name: Texas Instruments
+  ats: oracle
+  url: https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX
+  career_url: https://careers.ti.com/
+- name: Fortinet
+  ats: oracle
+  url: https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001
+  career_url: https://www.fortinet.com/corporate/careers
+- name: Ipsos
+  ats: oracle
+  url: https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers
+  career_url: https://www.ipsos.com/en/careers
+- name: Emerson
+  ats: oracle
+  url: https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1
+  career_url: https://www.emerson.com/en-us/careers
+- name: Lazard
+  ats: oracle
+  urls:
+  - https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers
+  - https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers
+  career_url: https://www.lazard.com/careers/
+- name: Burberry
+  ats: successfactors
+  url: https://burberrycareers.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://burberrycareers.com/
+- name: Colgate-Palmolive
+  ats: successfactors
+  url: https://jobs.colgate.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://jobs.colgate.com/
+- name: CNH
+  ats: successfactors
+  url: https://join.cnh.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://join.cnh.com/
+- name: Paramount
+  ats: successfactors
+  url: https://careers.paramount.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://careers.paramount.com/
+- name: Raiffeisen Bank International
+  ats: successfactors
+  url: https://jobs.rbinternational.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://jobs.rbinternational.com/
+- name: British American Tobacco
+  ats: radancy
+  url: https://careers.bat.com/en/search-jobs
+  career_url: https://careers.bat.com/
+- name: Arm
+  ats: radancy
+  url: https://careers.arm.com/search-jobs
+  career_url: https://careers.arm.com/
+- name: Takeda
+  ats: radancy
+  url: https://jobs.takeda.com/search-jobs
+  career_url: https://jobs.takeda.com/
+- name: Campari Group
+  ats: phenom
+  url: https://people.camparigroup.com/global/en/search-results
+  career_url: https://people.camparigroup.com/
+- name: Walt Disney Company
+  ats: phenom
+  url: https://join.disneycareers.com/global/en/search-results
+  career_url: https://join.disneycareers.com/
+- name: Primark
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Primark
+  career_url: https://careers.primark.com/
+- name: Snowflake
+  ats: ashby
+  url: https://jobs.ashbyhq.com/snowflake
+  career_url: https://careers.snowflake.com/
+- name: Twilio
+  ats: greenhouse
+  url: https://boards.greenhouse.io/twilio
+  career_url: https://www.twilio.com/en-us/company/jobs
+- name: Okta
+  ats: greenhouse
+  url: https://boards.greenhouse.io/okta
+  career_url: https://www.okta.com/company/careers/
+- name: UiPath
+  ats: ashby
+  url: https://jobs.ashbyhq.com/uipath
+  career_url: https://careers.uipath.com/
+- name: Miro
+  ats: ashby
+  url: https://jobs.ashbyhq.com/miro
+  career_url: https://miro.com/careers/
+- name: Back Market
+  ats: ashby
+  url: https://jobs.ashbyhq.com/backmarket
+  career_url: https://jobs.backmarket.com/
+- name: Tripadvisor
+  ats: greenhouse
+  url: https://boards.greenhouse.io/tripadvisor
+  career_url: https://careers.tripadvisor.com/
+- name: Capco
+  ats: greenhouse
+  url: https://boards.greenhouse.io/capco
+  career_url: https://www.capco.com/careers
+- name: NielsenIQ
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/NielsenIQ
+  career_url: https://nielseniq.com/global/en/about-us/careers/
+- name: Grant Thornton
+  ats: recruitee
+  url: https://grantthornton.recruitee.com
+  career_url: https://www.grantthornton.de/karriere/
+- name: Forvis Mazars
+  ats: greenhouse
+  url: https://boards.greenhouse.io/forvismazars
+  career_url: https://www.forvismazars.com/de/de/karriere
+- name: Baker Tilly
+  ats: recruitee
+  url: https://bakertilly.recruitee.com
+  career_url: https://www.bakertilly.de/karriere
+- name: Clifford Chance
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/CliffordChance
+  career_url: https://careers.cliffordchance.com/
+- name: Riot Games
+  ats: greenhouse
+  url: https://boards.greenhouse.io/riotgames
+  career_url: https://www.riotgames.com/en/work-with-us
+- name: Epic Games
+  ats: greenhouse
+  url: https://boards.greenhouse.io/epicgames
+  career_url: https://www.epicgames.com/site/en-US/careers
+- name: Legal & General
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/LegalAndGeneral
+  career_url: https://www.legalandgeneralgroup.com/careers/
+- name: Sportec Solutions (DFL)
+  ats: personio
+  url: https://sportec-solutions.jobs.personio.de
+  career_url: https://www.bundesliga-gruppe.de/jobs/
+- name: Euronext
+  ats: workday
+  url: https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page
+  career_url: https://www.euronext.com/en/about/careers
+- name: Rothschild & Co
+  ats: workday
+  url: https://rothschildandco.wd3.myworkdayjobs.com/Rothschildandco_Lateral
+  career_url: https://www.rothschildandco.com/en/careers/
+- name: Leonardo
+  ats: workday
+  url: https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite
+  career_url: https://www.leonardo.com/en/careers
+- name: Autodesk
+  ats: workday
+  url: https://autodesk.wd1.myworkdayjobs.com/Ext
+  career_url: https://www.autodesk.com/careers
+- name: Equinix
+  ats: workday
+  url: https://equinix.wd1.myworkdayjobs.com/External
+  career_url: https://careers.equinix.com/
+- name: Zebra Technologies
+  ats: workday
+  url: https://zebra.wd501.myworkdayjobs.com/Zebra_careers
+  career_url: https://www.zebra.com/us/en/about-zebra/careers.html
+- name: PTC
+  ats: workday
+  url: https://ptc.wd1.myworkdayjobs.com/PTC
+  career_url: https://www.ptc.com/en/careers
+- name: FactSet
+  ats: workday
+  url: https://factset.wd108.myworkdayjobs.com/FactSetCareers
+  career_url: https://www.factset.com/careers
+- name: Teleperformance
+  ats: workday
+  url: https://onetp.wd1.myworkdayjobs.com/Teleperformance
+  career_url: https://www.teleperformance.com/en-us/careers/
+- name: Danaher (Leica, Beckman Coulter, Cepheid …)
+  ats: workday
+  url: https://danaher.wd1.myworkdayjobs.com/DanaherJobs
+  career_url: https://jobs.danaher.com/
+- name: Stryker
+  ats: workday
+  url: https://stryker.wd1.myworkdayjobs.com/StrykerCareers
+  career_url: https://careers.stryker.com/
+- name: BD (Becton Dickinson)
+  ats: workday
+  url: https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA
+  career_url: https://jobs.bd.com/
+- name: Smith & Nephew
+  ats: workday
+  url: https://smithnephew.wd5.myworkdayjobs.com/External
+  career_url: https://www.smith-nephew.com/en/careers
+- name: Fresenius Medical Care
+  ats: workday
+  url: https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme
+  career_url: https://jobs.freseniusmedicalcare.com/
+- name: QIAGEN
+  ats: workday
+  url: https://qiagen.wd502.myworkdayjobs.com/QIAGEN
+  career_url: https://www.qiagen.com/us/about-us/careers
+- name: Ipsen
+  ats: workday
+  url: https://ipsen.wd103.myworkdayjobs.com/Ipsen_Careers
+  career_url: https://www.ipsen.com/careers/
+- name: Menarini
+  ats: workday
+  url: https://menarini.wd103.myworkdayjobs.com/Menarini_Global_Careers
+  career_url: https://www.menarini.com/en-us/careers
+- name: Tapestry (Coach, Kate Spade)
+  ats: workday
+  url: https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers
+  career_url: https://www.tapestry.com/careers/
+- name: Levi Strauss & Co.
+  ats: workday
+  url: https://levistraussandco.wd5.myworkdayjobs.com/External
+  career_url: https://www.levistrauss.com/work-with-us/
+- name: VF Corporation (The North Face, Vans, Timberland)
+  ats: workday
+  url: https://vfc.wd5.myworkdayjobs.com/vfc_careers
+  career_url: https://www.vfc.com/careers
+- name: Agilent
+  ats: workday
+  urls:
+  - https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers
+  - https://agilent.wd5.myworkdayjobs.com/Agilent_Careers
+  career_url: https://careers.agilent.com/
+- name: Illumina
+  ats: workday
+  urls:
+  - https://illumina.wd1.myworkdayjobs.com/illumina-universityrecruiting
+  - https://illumina.wd1.myworkdayjobs.com/illumina-careers
+  career_url: https://www.illumina.com/company/careers.html
+- name: Nomura
+  ats: successfactors
+  url: https://careers.nomura.com/Nomura
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://careers.nomura.com/Nomura/
+- name: STADA
+  ats: successfactors
+  url: https://jobs.stada.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://jobs.stada.com/
+- name: Daikin Europe
+  ats: successfactors
+  url: https://careers.daikin.eu
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://careers.daikin.eu/
+- name: Neste
+  ats: successfactors
+  url: https://jobs.neste.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://jobs.neste.com/
+- name: BioNTech
+  ats: successfactors
+  url: https://jobs.biontech.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://jobs.biontech.com/
+- name: FrieslandCampina
+  ats: successfactors
+  url: https://mycareers.frieslandcampina.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://mycareers.frieslandcampina.com/
+- name: Under Armour
+  ats: successfactors
+  url: https://careers.underarmour.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://careers.underarmour.com/
+- name: Whirlpool
+  ats: browser
+  career_url: https://www.whirlpoolcareers.com/
+  list_url: https://jobs.whirlpool.com/careers?query=intern&sort_by=timestamp
+  job_link: /careers/job/\d+
+  job_url: https://jobs.whirlpool.com/careers/job/{id}
+  pages:
+    template: https://jobs.whirlpool.com/careers?query=intern&sort_by=timestamp&start={offset}
+    step: 10
+    max_pages: 15
+- name: Boston Scientific
+  ats: browser
+  career_url: https://www.bostonscientific.com/en-US/careers.html
+  list_url: https://bostonscientific.eightfold.ai/careers?query=intern&sort_by=timestamp
+  job_link: /careers/job/\d+
+  job_url: https://bostonscientific.eightfold.ai/careers/job/{id}
+  pages:
+    template: https://bostonscientific.eightfold.ai/careers?query=intern&sort_by=timestamp&start={offset}
+    step: 10
+    max_pages: 15
+- name: Thermo Fisher Scientific
+  ats: phenom
+  url: https://jobs.thermofisher.com/global/en/search-results
+  career_url: https://jobs.thermofisher.com/
+- name: Intuit
+  ats: radancy
+  url: https://jobs.intuit.com/search-jobs
+  career_url: https://jobs.intuit.com/
+- name: Grafana Labs
+  ats: greenhouse
+  url: https://boards.greenhouse.io/grafanalabs
+  career_url: https://grafana.com/about/careers/
+- name: Dropbox
+  ats: greenhouse
+  url: https://boards.greenhouse.io/dropbox
+  career_url: https://jobs.dropbox.com/
+- name: Asana
+  ats: greenhouse
+  url: https://boards.greenhouse.io/asana
+  career_url: https://asana.com/jobs
+- name: Zscaler
+  ats: greenhouse
+  url: https://boards.greenhouse.io/zscaler
+  career_url: https://www.zscaler.com/careers
+- name: Pinterest
+  ats: greenhouse
+  url: https://boards.greenhouse.io/pinterest
+  career_url: https://www.pinterestcareers.com/
+- name: Reddit
+  ats: greenhouse
+  url: https://boards.greenhouse.io/reddit
+  career_url: https://www.redditinc.com/careers
+- name: LG Electronics
+  ats: greenhouse
+  url: https://boards.greenhouse.io/lgelectronics
+  career_url: https://www.lg.com/global/careers
+- name: Coface
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Coface
+  career_url: https://www.coface.com/careers
+- name: bunq
+  ats: recruitee
+  url: https://bunq.recruitee.com
+  career_url: https://www.bunq.com/careers
+- name: Thoughtworks
+  ats: ashby
+  url: https://jobs.ashbyhq.com/thoughtworks
+  career_url: https://www.thoughtworks.com/careers
+- name: Valtech
+  ats: greenhouse
+  url: https://boards.greenhouse.io/valtech
+  career_url: https://www.valtech.com/careers/
+- name: Sia Partners
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Sia
+  career_url: https://www.sia-partners.com/en/careers
+- name: Eraneos
+  ats: recruitee
+  url: https://eraneos.recruitee.com
+  career_url: https://www.eraneos.com/careers/
+- name: JetBrains
+  ats: greenhouse
+  url: https://boards.greenhouse.io/jetbrains
+  career_url: https://www.jetbrains.com/careers/
+- name: ASOS
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/ASOS
+  career_url: https://asoscareers.asos.com/
+- name: JYSK
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/JYSK
+  career_url: https://jysk.com/careers
+- name: Nemetschek
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/NemetschekSE2
+  career_url: https://www.nemetschek.com/en/careers
+- name: Rhenus Logistics
+  ats: workday
+  url: https://rhe.wd3.myworkdayjobs.com/R1111
+  career_url: https://www.rhenus.group/de/de/karriere/
+- name: Debeka
+  ats: workday
+  url: https://debeka.wd3.myworkdayjobs.com/Karriere
+  career_url: https://karriere.debeka.de/
+- name: Fielmann
+  ats: workday
+  url: https://fielmann.wd3.myworkdayjobs.com/External
+  career_url: https://jobs.fielmann.com/
+- name: FTI Consulting
+  ats: workday
+  url: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers
+  career_url: https://www.fticonsulting.com/careers
+- name: Guidehouse
+  ats: workday
+  url: https://guidehouse.wd1.myworkdayjobs.com/External
+  career_url: https://guidehouse.com/careers
+- name: Dürr
+  ats: oracle
+  url: https://fa-eurk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/de/sites/CX_2
+  career_url: https://www.durr-group.com/de/karriere
+- name: FUCHS
+  ats: successfactors
+  url: https://jobs.fuchs.com
+  locales:
+  - de_DE
+  - en_US
+  career_url: https://jobs.fuchs.com/
+- name: Dachser
+  ats: successfactors
+  url: https://careers.dachser.com
+  locales:
+  - de_DE
+  - en_US
+  career_url: https://careers.dachser.com/
+- name: Gerresheimer
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Gerresheimer
+  career_url: https://www.gerresheimer.com/karriere
+- name: Motel One
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/MotelOne
+  career_url: https://www.motel-one.com/de/jobs/
+- name: PA Consulting
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/PAConsulting
+  career_url: https://www.paconsulting.com/careers
+- name: Baringa
+  ats: greenhouse
+  url: https://boards.greenhouse.io/baringa
+  career_url: https://www.baringa.com/en/careers/
+- name: Dataiku
+  ats: greenhouse
+  url: https://boards.greenhouse.io/dataiku
+  career_url: https://www.dataiku.com/careers/
+- name: Mirakl
+  ats: greenhouse
+  url: https://boards.greenhouse.io/mirakl
+  career_url: https://www.mirakl.com/careers
+- name: Algolia
+  ats: greenhouse
+  url: https://boards.greenhouse.io/algolia
+  career_url: https://www.algolia.com/careers/
+- name: FREENOW (Lyft)
+  ats: greenhouse
+  url: https://boards.greenhouse.io/freenow
+  career_url: https://www.free-now.com/careers/
+- name: Solaris
+  ats: greenhouse
+  url: https://boards.greenhouse.io/solarisbank
+  career_url: https://www.solarisgroup.com/en/careers/
+- name: Ledger
+  ats: ashby
+  url: https://jobs.ashbyhq.com/ledger
+  career_url: https://www.ledger.com/careers
+- name: Quantum Systems
+  ats: ashby
+  url: https://jobs.ashbyhq.com/quantum
+  career_url: https://quantum-systems.com/careers/
+- name: Babbel
+  ats: ashby
+  url: https://jobs.ashbyhq.com/babbel
+  career_url: https://jobs.babbel.com/
+- name: Pennylane
+  ats: ashby
+  url: https://jobs.ashbyhq.com/pennylane
+  career_url: https://www.pennylane.com/careers
+- name: Alan
+  ats: ashby
+  url: https://jobs.ashbyhq.com/alan
+  career_url: https://alan.com/careers
+- name: 1KOMMA5°
+  ats: personio
+  url: https://1komma5grad.jobs.personio.de
+  career_url: https://1komma5.com/de/karriere/
+- name: Verivox
+  ats: personio
+  url: https://verivox.jobs.personio.de
+  career_url: https://www.verivox.de/unternehmen/karriere/
+- name: Protiviti
+  ats: recruitee
+  url: https://protiviti.recruitee.com
+  career_url: https://www.protiviti.com/de-de/careers
+- name: Hengeler Mueller
+  ats: workday
+  url: https://hengeler.wd502.myworkdayjobs.com/HM-Careers-Business-Professionals
+  career_url: https://www.hengeler.com/de/karriere
+- name: Noerr
+  ats: workday
+  url: https://noerr.wd3.myworkdayjobs.com/Careers_Business_Professionals
+  career_url: https://www.noerr.com/de/karriere
+- name: Richemont (Montblanc, Cartier, IWC …)
+  ats: workday
+  url: https://richemont.wd3.myworkdayjobs.com/richemont
+  career_url: https://careers.richemont.com/
+- name: Heidelberger Druckmaschinen
+  ats: workday
+  url: https://heidelberg.wd502.myworkdayjobs.com/careersHEIDELBERG
+  career_url: https://www.heidelberg.com/global/de/about_heidelberg/career/
+- name: RATIONAL
+  ats: successfactors
+  url: https://jobs.rational-online.com
+  locales:
+  - de_DE
+  - en_US
+  career_url: https://jobs.rational-online.com/
+- name: Bechtle
+  ats: successfactors
+  url: https://jobs.bechtle.com
+  locales:
+  - de_DE
+  - en_US
+  career_url: https://jobs.bechtle.com/
+- name: A&O Shearman
+  ats: radancy
+  url: https://careers.aoshearman.com/en/search-jobs
+  career_url: https://careers.aoshearman.com/en
+- name: Infront Consulting
+  ats: greenhouse
+  url: https://boards.greenhouse.io/infront
+  career_url: https://www.infront-consulting.com/karriere
+- name: CMS Hasche Sigle
+  ats: recruitee
+  url: https://cms.recruitee.com
+  career_url: https://cms.law/de/deu/karriere
+- name: Taylor Wessing
+  ats: recruitee
+  url: https://taylorwessing.recruitee.com
+  career_url: https://www.taylorwessing.com/de/karriere
+- name: Thomann
+  ats: personio
+  url: https://thomann.jobs.personio.de
+  career_url: https://www.thomann.de/de/jobs.html
+- name: DPD Deutschland
+  ats: recruitee
+  url: https://dpd.recruitee.com
+  career_url: https://www.dpd.com/de/de/karriere/
+- name: Julius Bär
+  ats: workday
+  url: https://juliusbaer.wd3.myworkdayjobs.com/External
+  career_url: https://www.juliusbaer.com/en/careers/
+- name: Vontobel
+  ats: workday
+  url: https://vontobel.wd3.myworkdayjobs.com/Vontobel_External_Career
+  career_url: https://www.vontobel.com/en-ch/about-vontobel/careers/
+- name: Essity
+  ats: workday
+  url: https://essity.wd3.myworkdayjobs.com/Job_opportunities
+  career_url: https://www.essity.com/careers/
+- name: UPM
+  ats: workday
+  url: https://upm.wd103.myworkdayjobs.com/Careers
+  career_url: https://www.upm.com/careers/
+- name: Stora Enso
+  ats: workday
+  url: https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities
+  career_url: https://www.storaenso.com/en/careers
+- name: Sandvik
+  ats: workday
+  url: https://sandvik.wd3.myworkdayjobs.com/sandvik-jobs
+  career_url: https://www.home.sandvik/en/careers/
+- name: Ferring
+  ats: workday
+  url: https://ferring.wd3.myworkdayjobs.com/Ferring
+  career_url: https://www.ferring.com/careers/
+- name: Wolters Kluwer
+  ats: workday
+  url: https://wk.wd3.myworkdayjobs.com/External
+  career_url: https://careers.wolterskluwer.com/
+- name: RELX (Elsevier, LexisNexis)
+  ats: workday
+  url: https://relx.wd3.myworkdayjobs.com/relx
+  career_url: https://www.relx.com/careers
+- name: Prysmian
+  ats: workday
+  url: https://prysmiangroup.wd3.myworkdayjobs.com/Careers
+  career_url: https://www.prysmian.com/en/careers
+- name: Pierre Fabre
+  ats: workday
+  url: https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site
+  career_url: https://www.pierre-fabre.com/en/careers
+- name: Johnson Matthey
+  ats: workday
+  url: https://matthey.wd3.myworkdayjobs.com/Ext_Career_Site
+  career_url: https://matthey.com/careers
+- name: Eiffage
+  ats: workday
+  url: https://eiffage.wd3.myworkdayjobs.com/Eiffage_Careers
+  career_url: https://www.eiffage.com/en/careers
+- name: Zürcher Kantonalbank
+  ats: successfactors
+  url: https://jobs.zkb.ch
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://jobs.zkb.ch/
+- name: Clariant
+  ats: successfactors
+  url: https://careers.clariant.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://careers.clariant.com/
+- name: Wärtsilä
+  ats: successfactors
+  url: https://careers.wartsila.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://careers.wartsila.com/
+- name: Bel Group
+  ats: successfactors
+  url: https://jobs.groupe-bel.com
+  locales:
+  - en_US
+  - de_DE
+  career_url: https://jobs.groupe-bel.com/
+- name: Genmab
+  ats: phenom
+  url: https://careers.genmab.com/global/en/search-results
+  career_url: https://careers.genmab.com/
+- name: AkzoNobel
+  ats: phenom
+  url: https://careers.akzonobel.com/global/en/search-results
+  career_url: https://careers.akzonobel.com/
+- name: Proximus
+  ats: phenom
+  url: https://jobs.proximus.com/be/en/search-results
+  career_url: https://jobs.proximus.com/
+- name: VINCI
+  ats: radancy
+  url: https://jobs.vinci.com/en/search-jobs
+  career_url: https://jobs.vinci.com/
+- name: Securitas
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Securitas
+  career_url: https://www.securitas.com/en/careers/
+- name: Coolblue
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Coolblue
+  career_url: https://www.coolblue.nl/en/jobs
+- name: Veolia
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Veolia
+  career_url: https://www.veolia.com/en/careers
+- name: Sodexo
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Sodexo
+  career_url: https://careers.sodexo.com/
+- name: bol.
+  ats: greenhouse
+  url: https://boards.greenhouse.io/bolcom
+  career_url: https://careers.bol.com/en/
+- name: Cabify
+  ats: greenhouse
+  url: https://boards.greenhouse.io/cabify
+  career_url: https://cabify.careers/
+- name: Wallapop
+  ats: greenhouse
+  url: https://boards.greenhouse.io/wallapop
+  career_url: https://about.wallapop.com/en/careers
+- name: Prosus
+  ats: ashby
+  url: https://jobs.ashbyhq.com/prosus
+  career_url: https://www.prosus.com/careers
+- name: Katjes
+  ats: personio
+  url: https://katjes.jobs.personio.de
+  career_url: https://www.katjes.de/karriere
+- name: Vestiaire Collective
+  ats: lever
+  url: https://jobs.lever.co/vestiairecollective
+  career_url: https://careers.vestiairecollective.com/
+- name: Sopra Steria
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/SopraSteria1
+  career_url: https://www.soprasteria.de/karriere
+- name: Prudential plc
+  ats: workday
+  url: https://prudential.wd3.myworkdayjobs.com/prudential
+  career_url: https://www.prudentialplc.com/en/careers
+- name: M&G
+  ats: workday
+  url: https://mgpru.wd3.myworkdayjobs.com/mandgprudential
+  career_url: https://www.mandg.com/careers
+- name: Pearson
+  ats: oracle
+  url: https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2
+  career_url: https://pearson.jobs/
+- name: Next plc
+  ats: oracle
+  url: https://ekeq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001
+  career_url: https://careers.next.co.uk/
+- name: Ocado Group
+  ats: greenhouse
+  url: https://boards.greenhouse.io/ocadogroup
+  career_url: https://careers.ocadogroup.com/
+- name: Deliveroo
+  ats: greenhouse
+  url: https://boards.greenhouse.io/deliveroo
+  career_url: https://careers.deliveroo.co.uk/
+- name: WPP
+  ats: greenhouse
+  url: https://boards.greenhouse.io/wpp
+  career_url: https://www.wpp.com/en/careers
+- name: Informa
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/InformaGroupPlc
+  career_url: https://careers.informa.com/
+- name: BT Group
+  ats: successfactors
+  url: https://jobs.bt.com
+  locales:
+  - en_GB
+  - en_US
+  career_url: https://www.bt.com/careers
+- name: Severn Trent
+  ats: successfactors
+  url: https://www.careers.severntrent.com
+  locales:
+  - en_GB
+  - en_US
+  career_url: https://www.severntrent.com/careers/
+- name: Northern Trust
+  ats: workday
+  url: https://ntrs.wd1.myworkdayjobs.com/northerntrust
+  career_url: https://careers.northerntrust.com/
+- name: Invesco
+  ats: workday
+  url: https://invesco.wd1.myworkdayjobs.com/IVZ
+  career_url: https://careers.invesco.com/
+- name: T. Rowe Price
+  ats: workday
+  url: https://troweprice.wd5.myworkdayjobs.com/TRowePriceInternational
+  career_url: https://www.troweprice.com/corporate/us/en/careers.html
+- name: KLA
+  ats: workday
+  url: https://kla.wd1.myworkdayjobs.com/Search
+  career_url: https://www.kla.com/careers
+- name: Marvell
+  ats: workday
+  url: https://marvell.wd1.myworkdayjobs.com/MarvellCareers
+  career_url: https://www.marvell.com/company/careers.html
+- name: Apollo Global Management
+  ats: ashby
+  url: https://jobs.ashbyhq.com/apollo
+  career_url: https://www.apollo.com/careers
+- name: onsemi
+  ats: oracle
+  url: https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001
+  career_url: https://www.onsemi.com/careers
+- name: Seagate
+  ats: successfactors
+  url: https://seagatecareers.com
+  locales:
+  - en_US
+  career_url: https://www.seagate.com/careers/
+- name: Wipro
+  ats: successfactors
+  url: https://careers.wipro.com
+  locales:
+  - en_US
+  career_url: https://careers.wipro.com/
+- name: Arista Networks
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/AristaNetworks
+  career_url: https://www.arista.com/en/careers
+- name: Microchip
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Microchip
+  career_url: https://careers.microchip.com/
+- name: Lam Research
+  ats: browser
+  career_url: https://careers.lamresearch.com/careers
+  list_url: https://careers.lamresearch.com/careers?query=intern&sort_by=timestamp
+  job_link: /careers/job/\d+
+  job_url: https://careers.lamresearch.com/careers/job/{id}
+  pages:
+    template: https://careers.lamresearch.com/careers?query=intern&sort_by=timestamp&start={offset}
+    step: 10
+    max_pages: 15
+- name: CompuGroup Medical
+  ats: workday
+  url: https://cgm.wd3.myworkdayjobs.com/cgm
+  career_url: https://www.cgm.com/deu_de/karriere.html
+- name: Eli Lilly
+  ats: workday
+  url: https://lilly.wd115.myworkdayjobs.com/LLY
+  career_url: https://careers.lilly.com/
+- name: Phoenix Contact
+  ats: greenhouse
+  url: https://boards.greenhouse.io/phoenixcontact
+  career_url: https://www.phoenixcontact.com/de-de/karriere
+- name: Viessmann
+  ats: ashby
+  url: https://jobs.ashbyhq.com/viessmann
+  career_url: https://www.viessmann.de/de/karriere.html
+- name: CLAAS
+  ats: successfactors
+  url: https://recruiting.claas.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://www.claas.com/de-de/karriere
+- name: DEUTZ
+  ats: successfactors
+  url: https://career.deutz.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://www.deutz.com/de/unternehmen/karriere/
+- name: Bauer Media Group
+  ats: successfactors
+  url: https://jobs.bauermedia.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://www.bauermedia.com/karriere
+- name: Scania (TRATON)
+  ats: successfactors
+  url: https://jobs.scania.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://traton.com/de/karriere.html
+- name: GFT Technologies
+  ats: successfactors
+  url: https://jobs.gft.com
+  locales:
+  - de_DE
+  - en_US
+  - en_GB
+  career_url: https://www.gft.com/de/de/career
+- name: Swisscom
+  ats: workday
+  url: https://swisscom.wd103.myworkdayjobs.com/SwisscomExternalCareers
+  career_url: https://www.swisscom.ch/en/about/career.html
+- name: Temenos
+  ats: workday
+  url: https://temenos.wd103.myworkdayjobs.com/Temenoscareers
+  career_url: https://www.temenos.com/careers/
+- name: ASM International
+  ats: greenhouse
+  url: https://boards.greenhouse.io/asm
+  career_url: https://www.asm.com/careers
+- name: KPN
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/KPN
+  career_url: https://www.kpn.com/werkenbij
+- name: SGS
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/SGS
+  career_url: https://www.sgs.com/en/careers
+- name: Wise
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Wise
+  career_url: https://wise.jobs/
+- name: Adecco Group
+  ats: radancy
+  url: https://careers.adeccogroup.com/en/search-jobs
+  career_url: https://careers.adeccogroup.com/en
+- name: Orange
+  ats: phenom
+  url: https://orange.jobs/gb/en/search-results
+  career_url: https://orange.jobs/
+- name: Nordex
+  ats: successfactors
+  url: https://jobs.nordex-online.com
+  locales:
+  - de_DE
+  - en_US
+  career_url: https://www.nordex-online.com/de/karriere/
+- name: Thüga
+  ats: browser
+  list_url: https://thuegaaktiengesellschaft.career.softgarden.de/
+  job_link: /job/\d+
+  career_url: https://www.thuega.de/karriere/
+- name: Siltronic
+  ats: browser
+  list_url: https://siltronic.career.softgarden.de/
+  job_link: /job/\d+
+  career_url: https://www.siltronic.com/de/karriere.html
+- name: Aircall
+  ats: greenhouse
+  url: https://boards.greenhouse.io/aircallioinc
+  career_url: https://aircall.io/careers/
+- name: Typeform
+  ats: greenhouse
+  url: https://boards.greenhouse.io/typeform
+  career_url: https://www.typeform.com/careers/
+- name: GoCardless
+  ats: greenhouse
+  url: https://boards.greenhouse.io/gocardless
+  career_url: https://gocardless.com/about/careers/
+- name: Tide
+  ats: greenhouse
+  url: https://boards.greenhouse.io/tide
+  career_url: https://www.tide.co/careers/
+- name: Grover
+  ats: greenhouse
+  url: https://boards.greenhouse.io/grover
+  career_url: https://www.grover.com/de-en/careers
+- name: Satispay
+  ats: ashby
+  url: https://jobs.ashbyhq.com/satispay
+  career_url: https://www.satispay.com/en-it/careers/
+- name: Checkout.com
+  ats: ashby
+  url: https://jobs.ashbyhq.com/checkout.com
+  career_url: https://www.checkout.com/careers
+- name: Thought Machine
+  ats: ashby
+  url: https://jobs.ashbyhq.com/thought-machine
+  career_url: https://www.thoughtmachine.net/careers
+- name: Marshmallow
+  ats: ashby
+  url: https://jobs.ashbyhq.com/marshmallow
+  career_url: https://www.marshmallow.com/careers
+- name: Statista
+  ats: ashby
+  url: https://jobs.ashbyhq.com/statista
+  career_url: https://www.statista.com/careers/
+- name: Cleo
+  ats: greenhouse
+  url: https://boards.greenhouse.io/cleo
+  career_url: https://web.meetcleo.com/careers
+- name: Holded
+  ats: recruitee
+  url: https://holded.recruitee.com
+  career_url: https://www.holded.com/careers
+- name: Jobandtalent
+  ats: lever
+  url: https://jobs.lever.co/jobandtalent
+  career_url: https://jobs.jobandtalent.com/
+- name: Pigment
+  ats: lever
+  url: https://jobs.lever.co/pigment
+  career_url: https://www.pigment.com/careers
+- name: Malt
+  ats: lever
+  url: https://jobs.lever.co/malt
+  career_url: https://careers.malt.com/
+- name: Zopa
+  ats: lever
+  url: https://jobs.lever.co/zopa
+  career_url: https://www.zopa.com/careers
+- name: ElringKlinger
+  ats: workday
+  url: https://elringklinger.wd3.myworkdayjobs.com/External
+  career_url: https://elringklinger.de/karriere
+- name: Krombacher
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/krombacher
+  career_url: https://www.krombacher.de/karriere
+- name: voestalpine
+  ats: browser
+  career_url: https://www.voestalpine.com/group/de/karriere/
+  list_url: https://jobs.voestalpine.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=praktikum
+  job_link: ac=jobad&id=\d+
+  extra_urls:
+  - https://jobs.voestalpine.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=internship
+- name: STABILO
+  ats: browser
+  career_url: https://career.stabilo.com/
+  list_url: https://career.stabilo.com/
+  job_link: /job/\d+|/jobs/\d+
