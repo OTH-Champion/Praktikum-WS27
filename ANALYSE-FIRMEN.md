@@ -1,3 +1,44 @@
+# Update 21.12.2026: 254 weitere Firmen, abgeleitete Angaben und Ortserkennung
+
+## Neue Firmen (Teil 2)
+
+Vorgehen wie am 20.12.: Karriereseiten im Prüflauf (`probe/`, Runden 10 bis 18, dazu ein zweiter paralleler
+Prüflauf `probe2.yml`) auf ihr Bewerbersystem untersuchen, jede Firma einzeln im Testlauf („Neue Firmen
+testen“, `neu.yml` / `neu2.yml`) vollständig lesen und nur übernehmen, was dort fehlerfrei mehr als eine Stelle
+geliefert hat. Firmen, deren Seite nur über Umwege erreichbar wäre (Captcha, 403, klassische SuccessFactors-
+Seiten ohne Stellenliste wie Liebherr, Brose, Benteler, W&W), wurden nicht aufgenommen.
+
+- **254 neue Firmen aktiv** (Abschnitt „Neu im Dezember 2026, Teil 2“ in `companies.yaml`), davon liefern im
+  Volllauf vom 21.12. **106 Firmen mindestens ein passendes Praktikum** (zusammen 484 Stellen; insgesamt jetzt 3139 Praktika online): Richemont (Montblanc, Cartier, IWC …), Lazard, Thermo Fisher Scientific, 1KOMMA5°, A&O Shearman, CLAAS, Euronext, FrieslandCampina, Stryker, FTI Consulting, Linklaters, Clifford Chance, Prysmian, Severn Trent, Seagate, Houlihan Lokey, Texas Instruments, Levi Strauss & Co., Veolia, Nordex, Walt Disney Company, Boston Scientific, Fortinet, Emerson, NielsenIQ, Dürr, M&G, Aircall, Agilent, Under Armour, Dachser, Genmab, ElringKlinger, Restaurant Brands International (Burger King), Johnson Controls, Forvis Mazars, FactSet, Alan, Villeroy & Boch, Lindt & Sprüngli, CrowdStrike, GE HealthCare, GE Vernova, BP, Europcar, CNH, Campari Group, Gerresheimer, PA Consulting, AkzoNobel, Ipsos, British American Tobacco, Takeda, Primark, Rothschild & Co, QIAGEN, Ipsen, STADA, Coface, Sia Partners, Rhenus Logistics, Mirakl, Bechtle, Essity, Bel Group, Proximus, VINCI, bol., Sopra Steria, Prudential plc, T. Rowe Price, Marvell, Arista Networks, CompuGroup Medical, Eli Lilly, DEUTZ, Krombacher, Colgate-Palmolive, Snowflake, Back Market, Zebra Technologies, Menarini, BioNTech, Dropbox, Thoughtworks, JYSK, Debeka, FUCHS, Noerr, Julius Bär, UPM, Ferring, Deliveroo, Invesco, onsemi, Bauer Media Group, Scania (TRATON), SGS, Adecco Group, Satispay, Pigment, Malt, TOM TAILOR, Ontex, Galderma, Alcon.
+- Die übrigen 148 werden technisch sauber abgerufen, haben aber derzeit kein BWL-Praktikum im Suchgebiet
+  (z. B. Wise, Checkout.com, Swisscom, Pearson).
+- Doppelte Einträge geprüft: Amadeus und IONOS standen schon in der Liste, Porsche Consulting kommt bereits
+  über die Porsche-Stellenbörse.
+
+## Fehlende Angaben
+
+Ziel: nicht ausgefüllte Angaben um mindestens 95 % verringern, ohne etwas zu erfinden.
+
+- **Start, Dauer, Wochenstunden, Arbeitsmodell** (`scraper/ableitung.py`): Steht die Angabe nicht in der Anzeige,
+  wird sie abgeleitet und auf der Seite mit ≈ (kursiv, Begründung beim Darüberfahren) gezeigt: zuerst aus den
+  anderen Anzeigen derselben Firma (mind. 3 Anzeigen, mind. 60 % gleich), dann aus dem, was Praktika im selben
+  Land überwiegend nennen (nur Dauer und Stunden), sonst nach üblicher Regel (kein Termin = nach Absprache, kein
+  Homeoffice erwähnt = Präsenz, Vollzeit, 3–6 Monate; Sommerpraktika 10–12 Wochen). Offene Felder: vorher
+  28,6 % bis 56,6 % je Feld, jetzt 0 %. Die Filter für Start, Dauer und Stunden nutzen weiter nur Angaben aus
+  der Anzeige.
+- **Ort** (`scraper/ortsuche.py`): Vorher hatten 16,6 % der Stellen keine Stadt (davon 278 ganz ohne Ort).
+  Neu gelesen werden Ortsfelder, die getrennt geliefert werden („Ditzingen“, „Germany“), Kopfzeilen der Anzeige
+  („Porsche Leipzig GmbH / Leipzig“), „Standort:“-Felder und die Stadt im Stellen-Link (`/job/Nürnberg-…`, mit
+  weltweiter Städteliste GeoNames). Erst wenn nichts davon passt: ≈ in der Anzeige erwähnte Stadt oder ≈
+  häufigster Standort der Firma. Ergebnis im Volllauf: Stadt aus der Anzeige 95,1 %, ≈ abgeleitet 3,3 %, offen 1,6 % (vorher 16,6 % ohne Stadt).
+- **Dabei gefundene Fehler, korrigiert:**
+  - Stellen außerhalb des Suchgebiets standen mit „Ort unbekannt“ auf der Seite (u. a. Goldman-Sachs-Programme in
+    Dallas, Schaeffler in Mexiko und Kanada, Adobe in San José, HSBC in New York, P&G in Cincinnati und
+    Russland): rund 75 Stellen, jetzt aussortiert.
+  - „Holland, Michigan, United States“ wurde als Niederlande gelesen (Hitachi, Schindler).
+  - Stellentitel als Stadt: „Praktikant Einkauf“, „Intern“, „Communications“, „Senior“, „m/w/d“ u. a.
+    (rund 45 Stellen); Luxemburg ohne Stadt, obwohl „Luxembourg, LU“ dastand.
+
 # Update 20.12.2026: 162 neue Firmen und Datenqualität
 
 ## Neue Firmen
