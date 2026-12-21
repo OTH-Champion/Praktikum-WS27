@@ -15,6 +15,14 @@ from playwright.async_api import async_playwright
 
 HERE = Path(__file__).parent
 OUT = HERE / "result.json"
+
+
+def redact(t: str) -> str:
+    """Schlüssel aus Adressen der Karriereseiten entfernen (z. B. Azure-Funktionsschlüssel ?code=...);
+    GitHub lehnt sonst den Push wegen vermeintlich geheimer Daten ab."""
+    t = re.sub(r"((?:[?&]|%3F|%26|&amp;)(?:code|key|apikey|api_key|api-key|token|access_token|sig|signature|secret|"
+               r"client_secret|auth)(?:=|%3D))[^&\"'\s<>%]+", r"\1***", t, flags=re.I)
+    return re.sub(r"\b(?=[A-Za-z0-9_\-]*\d)(?=[A-Za-z0-9_\-]*[A-Z])(?=[A-Za-z0-9_\-]*[a-z])[A-Za-z0-9_\-]{40,}={0,2}", "***", t)
 TXT = HERE / "result.txt"
 
 SIGS = {
@@ -329,7 +337,7 @@ async def main():
     results = [r for grp in nested for r in grp]
     results.append({"name": "_API", "url": "", "final": None, "title": None, "sigs": {}, "links": [], "error": None,
                     "patterns": [], "api": extra_api()})
-    OUT.write_text(json.dumps(results, ensure_ascii=False, indent=1))
+    OUT.write_text(redact(json.dumps(results, ensure_ascii=False, indent=1)))
     lines = []
     for r in results:
         lines.append(f"## {r['name']}  {r['url']}")
@@ -352,7 +360,7 @@ async def main():
             lines.append(f"   pattern: {l}")
         for l in r["links"][:30]:
             lines.append(f"   link: {l}")
-    TXT.write_text("\n".join(lines))
+    TXT.write_text(redact("\n".join(lines)))
 
 
 if __name__ == "__main__":
