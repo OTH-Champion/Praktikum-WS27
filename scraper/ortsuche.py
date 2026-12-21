@@ -23,6 +23,62 @@ LABEL = re.compile(
     r"city|stadt|ville|ciudad|lokalizacja|miejsce pracy)\s*[:：]\s*([^\n|;•]{2,80})", re.I)
 
 
+_WELT: dict | None = None
+_KEIN_ORT = {"central", "north", "south", "east", "west", "global", "remote", "home", "new", "san", "santa", "saint",
+             "city", "industrial", "intern", "internship", "praktikum", "student", "summer", "graduate", "trainee",
+             "working", "werkstudent", "junior", "senior", "data", "sales", "marketing", "finance", "hr", "it"}
+
+
+def _f(x: str) -> str:
+    return fold(x).replace("ł", "l").replace("ø", "o").replace("æ", "ae").replace("ß", "ss").replace("đ", "d")
+
+
+def welt() -> dict:
+    """Weltweite Städteliste (GeoNames, ab 15.000 Einwohnern): Name -> (Land, Einwohner, Anzeigename)."""
+    global _WELT
+    if _WELT is None:
+        _WELT = {}
+        try:
+            import geonamescache
+            staedte = geonamescache.GeonamesCache(min_city_population=15000).get_cities().values()
+            # erst Hauptnamen (größte Stadt gewinnt), dann Zweitnamen großer Städte nur für noch freie Namen
+            # (sonst würde "Parma" als Zweitname von Perm gelesen)
+            for zweit in (False, True):
+                frei = set() if not zweit else None
+                for v in staedte:
+                    if zweit and v["population"] < 100000:
+                        continue
+                    for n in (v.get("alternatenames") or []) if zweit else [v["name"]]:
+                        k = _f(n)
+                        if len(k) < 4 or k in _KEIN_ORT or not re.fullmatch(r"[a-z .'-]+", k):
+                            continue
+                        if zweit:
+                            if k in _WELT and _WELT[k][3] == "haupt":
+                                continue
+                        if k not in _WELT or _WELT[k][1] < v["population"]:
+                            _WELT[k] = (v["countrycode"], v["population"], v["name"], "zweit" if zweit else "haupt")
+        except Exception:  # Paket fehlt: Stufe entfällt
+            pass
+    return _WELT
+
+
+def url_ort(link: str) -> tuple[str, str] | None:
+    """Stadt am Anfang des Stellen-Slugs ("/job/Brasov-Intern-507075/", "/job/Puebla-Huejotzingo-…") -> (Name, Land)."""
+    m = re.search(r"/jobs?/([^/?#]+)", link or "")
+    if not m:
+        return None
+    from urllib.parse import unquote
+    toks = [x for x in re.split(r"[-_+%20]+|\s", unquote(m.group(1))) if x]
+    w = welt()
+    for k in (3, 2, 1):
+        if len(toks) >= k:
+            kand = _f(" ".join(toks[:k]))
+            if kand in w and not kand.isdigit():
+                land, _, name, _ = w[kand]
+                return name, land
+    return None
+
+
 def _hat_stadt(j: dict) -> bool:
     return any(o.get("stadt") not in (None, "", KA, "Remote") for o in j.get("orte") or [])
 
@@ -83,7 +139,7 @@ def orte_nachbessern(jobs: list[dict], texts: dict, geo) -> Counter:
             continue
         land = _land(j)
         t = texts.get(j.get("link")) or {}
-        roh_all = [p for x in (t.get("l") or []) if x for p in re.split(r"\s*[·|]\s*", x) if p.strip()]
+        roh_all = [p for x in (t.get("l") or []) if x for p in re.split(r"\s*[·|]\s*", x) if p.strip() and len(p) <= 80]
         if roh_all:
             o0, st0 = geo.resolve(roh_all, land and [land])
             if not j.get("orte") and not o0 and st0 in ("fremd", "teils fremd"):
@@ -106,6 +162,20 @@ def orte_nachbessern(jobs: list[dict], texts: dict, geo) -> Counter:
             if _stadt_ok(r, land) and (r["stadt"] in gaz or r["stadt"].lower() in {x.strip().lower() for x in roh}):
                 j["orte"] = [{"stadt": r["stadt"], "land": r["land"]}]
                 stat["roh"] += 1
+                continue
+        # 1b) Stadt im Stellen-Link (Radancy, SuccessFactors: "/job/Nürnberg-Praktikum-…/")
+        u = url_ort(j.get("link"))
+        if u:
+            name, code = u
+            if code in geo.laender and (land is None or code == land):
+                r = geo.resolve_one(f"{name}, {geo.name(code)}", code)
+                stadt = r["stadt"] if _stadt_ok(r, code) else name
+                j["orte"] = [{"stadt": stadt, "land": code}]
+                stat["link"] += 1
+                continue
+            if code not in geo.laender and not j.get("orte"):
+                j["_fremd"] = True  # Ort laut Link außerhalb des Suchgebiets (z. B. Puebla, Mexiko)
+                stat["fremd"] += 1
                 continue
         # 2) Ausdrückliche Ortsangabe im Text
         gefunden = None
@@ -144,7 +214,7 @@ def orte_nachbessern(jobs: list[dict], texts: dict, geo) -> Counter:
                 for teil in [z] + re.split(r"\s[–-]\s|,\s(?=[A-ZÄÖÜŁŚŻ])", z)[1:]:
                     r = geo.resolve_one(teil, land)
                     alias = geo.city_alias.get(fold(teil.split(",")[0].strip()))
-                    if _stadt_ok(r, land) and alias and alias == r["stadt"]:
+                    if _stadt_ok(r, land) and (r["stadt"] in gaz or (alias and alias == r["stadt"])):
                         gefunden = r
                         break
                     if r and r.get("land") == "XX" and not j.get("orte") and alias:
