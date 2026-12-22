@@ -149,6 +149,27 @@ def _click_next(page: Page, selector: str | None = None) -> bool:
     return False
 
 
+NUMMER_JS = """(n) => {
+  const gut = /pag(e|in|er)|seite|blätter/i;
+  for (const e of document.querySelectorAll('a, button, [role=button], [role=link]')) {
+    if ((e.innerText || '').trim() !== String(n) || !e.getClientRects().length) continue;
+    let k = e, treffer = false;
+    for (let i = 0; i < 5 && k; i++, k = k.parentElement)
+      if (gut.test((k.getAttribute('aria-label') || '') + ' ' + (k.className.baseVal ?? k.className ?? '') + ' ' + (k.id || ''))) { treffer = true; break; }
+    if (treffer) { e.scrollIntoView({block: 'center'}); e.click(); return true; }
+  }
+  return false;
+}"""
+
+
+def _click_nummer(page: Page, n: int) -> bool:
+    """Klickt in einer Seitenleiste (1 2 3 …) auf die Seite n."""
+    try:
+        return bool(page.evaluate(NUMMER_JS, n))
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def _settle(page: Page, ms: int = 2500) -> None:
     try:
         page.wait_for_load_state("networkidle", timeout=ms * 4)
@@ -316,7 +337,7 @@ def harvest(page: Page, company: dict, debug: dict | None = None) -> list[dict]:
     if auto_max and not (company.get("next_click") or company.get("follow") or pages_cfg) and raw_links:
         stale = 0
         for i in range(auto_max):
-            if not _click_next(page):
+            if not _click_nummer(page, i + 2) and not _click_next(page):
                 break
             _settle(page, 1500)
             if urlparse(page.url).netloc != start_host:  # Knopf hat woandershin geführt
