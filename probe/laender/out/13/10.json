@@ -1,0 +1,248 @@
+[
+ {
+  "name": "Telefónica",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.telefonica.com/?locale=en_GB",
+     "status": 200,
+     "titel": "Jobs at Telefónica Global",
+     "url": "https://jobs.telefonica.com/"
+    },
+    {
+     "final": "https://jobs.telefonica.com/?locale=en_GB",
+     "status": 200,
+     "titel": "Jobs at Telefónica Global",
+     "url": "https://jobs.telefonica.com"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "career5.successfactors.eu",
+     "career5.successfactors.eu/career?site=&amp;company=Telefonica&amp;lang=en%5FGB&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE",
+     "career5.successfactors.eu/careers?company=Telefonica&amp;site=&amp;lang=en_US&amp;requestParams=&amp;navBarLevel=MY_PROFILE&amp;_s.crb=4ex0I8385panbgevxe73ssdDj7A%3d&amp;_ga=2.10528948.1605791153.1636534564-832949460.1636036227",
+     "career5.successfactors.eu/careers?company=Telefonica&site=&lang=en_US&requestParams=&navBarLevel=MY_PROFILE&_s.crb=4ex0I8385panbgevxe73ssdDj7A%3d&_ga=2.10528948.1605791153.1636534564-832949460.1636036227",
+     "jobs2web",
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "jobs.telefonica.com": 62,
+    "www.telefonica.com": 10,
+    "www.youtube-nocookie.com": 4,
+    "career5.successfactors.eu": 4,
+    "rmk-map-12.jobs2web.com": 2,
+    "twitter.com": 2,
+    "www.linkedin.com": 2,
+    "www.instagram.com": 2,
+    "www.youtube.com": 2,
+    "www.onetrust.com": 2
+   },
+   "laenderlinks": {
+    "English (United Kingdom)": "https://jobs.telefonica.com/?locale=en_GB"
+   }
+  },
+  "basis": {
+   "stellen": 33,
+   "praktika": 5,
+   "laender_alle": {
+    "ES": 27,
+    "DE": 2,
+    "BE": 2,
+    "fremd": 1,
+    "PE": 1
+   },
+   "laender_praktika": {
+    "ES": 5
+   }
+  },
+  "spezial": {
+   "aktiv": [
+    "en_US"
+   ],
+   "sprachen": [
+    "de_DE",
+    "en_GB",
+    "es_ES",
+    "pt_BR"
+   ],
+   "weitere": {
+    "de_DE": {
+     "stellen": 10,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "en_GB": {
+     "stellen": 4,
+     "praktika": 1,
+     "neu": 1,
+     "neu_laender": {
+      "ES": 1
+     },
+     "bsp": [
+      "Agentic AI Engineering Internship 1 | MADRID, ES"
+     ]
+    },
+    "es_ES": {
+     "stellen": 24,
+     "praktika": 5,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt_BR": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": [
+    "https://career5.successfactors.eu/careers?company=Telefonica&amp;site=&amp;lang=es_ES&amp;requestParams=&amp;navBarLevel=MY_PROFILE&amp;_s.crb=4ex0I8385panbgevxe73ssdDj7A%3d"
+   ]
+  },
+  "sek": 25
+ },
+ {
+  "name": "eBay",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.ebayinc.com/",
+     "status": 403,
+     "titel": "Error Page | eBay",
+     "url": "https://jobs.ebayinc.com/"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.ebay.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 126,
+   "praktika": 2,
+   "laender_alle": {
+    "unbekannt": 47,
+    "fremd": 41,
+    "JP": 12,
+    "IE": 10,
+    "NL": 5,
+    "GB": 4,
+    "CN": 3,
+    "DE": 2,
+    "LU": 1,
+    "IT": 1
+   },
+   "laender_praktika": {
+    "IE": 2
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "apply",
+   "sites": {},
+   "gesamt": 287,
+   "laender_facette": [
+    "United States of America=89",
+    "India=87",
+    "Canada=41",
+    "Japan=18",
+    "Germany=12",
+    "Ireland=12",
+    "United Kingdom=8",
+    "Netherlands=6",
+    "China=3",
+    "Malaysia=3",
+    "Luxembourg=3",
+    "Australia=2",
+    "Norway=1",
+    "Korea, Republic of=1",
+    "Italy=1"
+   ]
+  },
+  "sek": 56
+ },
+ {
+  "name": "Illumina",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.illumina.com/company/careers.html",
+     "status": 200,
+     "titel": "Careers | Biotech and genomics job opportunities",
+     "url": "https://www.illumina.com/company/careers.html"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "illumina/wd1/illumina-careers",
+     "illumina/wd1/illumina-universityrecruiting"
+    ]
+   },
+   "hosts": {
+    "www.illumina.com": 187,
+    "support.illumina.com": 28,
+    "investor.illumina.com": 7,
+    "www.youtube.com": 7,
+    "illumina.wd1.myworkdayjobs.com": 5,
+    "knowledge.illumina.com": 1,
+    "workflowfinder.illumina.com": 1,
+    "twitter.com": 1,
+    "www.facebook.com": 1,
+    "www.linkedin.com": 1,
+    "www.instagram.com": 1,
+    "www.onetrust.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 104,
+   "praktika": 0,
+   "laender_alle": {
+    "fremd": 47,
+    "SG": 33,
+    "unbekannt": 11,
+    "GB": 4,
+    "NL": 2,
+    "ES": 2,
+    "JP": 1,
+    "DE": 1,
+    "KR": 1,
+    "BE": 1,
+    "CN": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "illumina-universityrecruiting",
+   "sites": {
+    "illumina-careers": {
+     "treffer": {
+      "intern": 149,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 0,
+   "laender_facette": []
+  },
+  "sek": 76
+ }
+]
