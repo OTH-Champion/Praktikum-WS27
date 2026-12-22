@@ -158,6 +158,64 @@ def collect_http(comp: dict, http: Http, settings: dict) -> tuple[list[dict], ob
     return out, adapter
 
 
+def quellen(comp: dict) -> list[dict]:
+    """Hauptquelle der Firma plus "weitere_quellen" (z. B. Länderportale mit eigenem Bewerbersystem).
+    Eine weitere Quelle ist ein eigener Block mit ats/url bzw. list_url/job_link; Name, Tochterfirmen und
+    ngo kommen von der Firma. Optional land: Hinweis für das Protokoll, default_land wie sonst auch."""
+    erbe = {k: comp[k] for k in ("name", "career_url", "unterfirmen", "ngo", "suchbegriffe") if k in comp}
+    return [comp] + [{**erbe, **q, "_weitere": True} for q in comp.get("weitere_quellen") or []]
+
+
+def ats_von(q: dict) -> str:
+    return q.get("ats") or detect_ats(q.get("url", "")) or "browser"
+
+
+class Vorabruf:
+    """Liest die Stellenlisten aller Firmen mit Schnittstelle gleichzeitig (eigene Verbindung je Firma, höchstens
+    zwei Abrufe je Server). Der Hauptlauf holt sich die Ergebnisse ab. Klappt ein Abruf hier nicht, wiederholt
+    ihn der Hauptlauf wie bisher selbst (dort steht auch der Browser als Rückfall bereit)."""
+
+    def __init__(self, companies: list[dict], settings: dict, threads: int = 10):
+        from collections import defaultdict
+        from concurrent.futures import ThreadPoolExecutor
+        from threading import Lock, Semaphore
+        self.settings, self.lock = settings, Lock()
+        self.sem = defaultdict(lambda: Semaphore(2))
+        self.pool = ThreadPoolExecutor(threads)
+        self.fut = {}
+        for c in companies:
+            for i, q in enumerate(quellen(c)):
+                if ats_von(q) not in ("browser", "beobachten"):
+                    self.fut[(c["name"], i)] = self.pool.submit(self._lesen, dict(q))
+
+    @staticmethod
+    def _server(q: dict) -> str:
+        from urllib.parse import urlparse
+        host = urlparse(q.get("url") or (q.get("urls") or [q.get("career_url") or ""])[0]).netloc
+        m = re.search(r"\.(wd\d+)\.myworkdayjobs\.com$", host)
+        return m.group(1) if m else ats_von(q) if ats_von(q) in ("smartrecruiters", "greenhouse", "ashby", "lever") else host
+
+    def _lesen(self, q: dict):
+        with self.lock:
+            sem = self.sem[self._server(q)]
+        with sem:
+            q.pop("_browser", None)
+            return collect_http(q, Http(), self.settings)
+
+    def holen(self, name: str, i: int):
+        f = self.fut.pop((name, i), None)
+        if f is None:
+            return None
+        try:
+            return f.result()
+        except Exception as e:  # noqa: BLE001
+            print(f"    [vorab] {e.__class__.__name__}: {str(e)[:120]} – Abruf wird wiederholt")
+            return None
+
+    def ende(self):
+        self.pool.shutdown(wait=False, cancel_futures=True)
+
+
 KEEP_FAILED_RUNS = 4  # bei wöchentlichem Lauf ca. 2 Wochen (zwei Termine je Woche)
 
 PAGE_SIZES = {10, 12, 15, 20, 24, 25, 30, 40, 50, 100}
@@ -306,6 +364,7 @@ def main() -> int:
     texts = load_text_cache()
     print(f"Gespeicherte Anzeigentexte: {len(texts)}")
 
+    vorab = Vorabruf(companies, settings, int(os.environ.get("RUN_THREADS", "10")))
     company_status, active_urls = [], set()
     t_start = time.time()
     budget = float(os.environ.get("RUN_BUDGET_MIN", "200")) * 60  # Workflow-Limit 240 min: Ergebnis vorher sichern
@@ -320,6 +379,9 @@ def main() -> int:
             continue
         dbg: dict = {"decisions": []} if args.debug else {}
         t0 = time.time()
+        if browser.ctx:  # Seiten der vorigen Firma schließen (Speicher)
+            for pg in [p for p in browser.ctx.pages if "myworkday" not in p.url]:
+                pg.close()
         print(f"\n== {name} ==")
         if comp.get("ats") == "beobachten":  # Firma ohne Stellenliste: Karriereseite auf neue Stellenlinks prüfen
             from .watch import watch_company
@@ -328,19 +390,44 @@ def main() -> int:
             company_status.append(st)
             continue
         try:
-            ats = comp.get("ats") or detect_ats(comp.get("url", "")) or "browser"
-            comp["_browser"] = browser  # Workday u. a.: Rückfall auf den Browser, wenn der Server-Abruf gesperrt ist
-            if ats == "browser":
-                from .detail import fetch_detail
-                from .harvest import harvest
-                page = browser.page()
-                raw = harvest(page, comp, dbg if args.debug else None)
-                for r in raw:
-                    r["locations"] = [x for x in (r.get("location"), r.get("card", "")[:300]) if x]
-                adapter = None
-            else:
-                raw, adapter = collect_http(comp, http, settings)
-                page = None
+            raw, page, hstats, fehler, teile = [], None, None, [], []
+            alle_q = quellen(comp)
+            gesehen: set[str] = set()
+            for qi, q in enumerate(alle_q):
+                q["_browser"] = browser  # Workday u. a.: Rückfall auf den Browser, wenn der Server-Abruf gesperrt ist
+                q_ats = ats_von(q)
+                try:
+                    if q_ats == "browser":
+                        from .harvest import LAST_STATS, harvest
+                        page = page or browser.page()
+                        teil = harvest(page, q, dbg if args.debug else None)
+                        for r in teil:
+                            r["locations"] = [x for x in (r.get("location"), r.get("card", "")[:300]) if x]
+                        q_adapter = None
+                        if qi == 0:
+                            hstats = dict(LAST_STATS)
+                    else:
+                        teil, q_adapter = vorab.holen(name, qi) or collect_http(q, http, settings)
+                except Exception as e:  # noqa: BLE001
+                    if len(alle_q) == 1:
+                        raise
+                    fehler.append(e)
+                    print(f"  ! Quelle {q.get('land') or q.get('url') or q.get('list_url')}: {e!r}"[:300])
+                    continue
+                teile.append((q.get("land") or ("Hauptportal" if qi == 0 else q_ats), len(teil)))
+                for r in teil:
+                    if r["url"] not in gesehen:
+                        gesehen.add(r["url"])
+                        r["_q"], r["_ats"], r["_adapter"] = q, q_ats, q_adapter
+                        raw.append(r)
+            if fehler and len(fehler) == len(alle_q):
+                raise fehler[0]
+            if fehler:  # Rest zählt, gespeicherte Stellen der ausgefallenen Quelle bleiben vorerst stehen
+                st["teilfehler"] = True
+                st["note"] = f"{len(fehler)} von {len(alle_q)} Länderportalen derzeit nicht erreichbar"
+            if len(alle_q) > 1:
+                print("  Quellen: " + ", ".join(f"{n} {z}" for n, z in teile))
+            ats = ats_von(comp)
             st["found"] = len(raw)
             cands = [r for r in raw if r.get("title") and (title_is_internship(r["title"], settings) or
                      (r.get("intern") and not any(p.search(r["title"]) for p in settings["_exclude"])))]
@@ -349,15 +436,11 @@ def main() -> int:
             pre = []
             for c in cands:
                 orte, status = geo.resolve(c.get("locations") or [], c.get("country_hints"))
-                if status == "fremd" and ats != "browser":
+                if status == "fremd" and c["_ats"] != "browser":
                     continue
                 pre.append(c)
             print(f"  {len(pre)} nach Ortsfilter (Liste)")
             st["zahlen"] = {"gefunden": len(raw), "praktika": len(cands), "ort_ok": len(pre)}
-            hstats = None
-            if ats == "browser":
-                from .harvest import LAST_STATS
-                hstats = dict(LAST_STATS)
             st["warnungen"] = search_warnings(comp, ats, st["zahlen"], hstats)
             for h in st["warnungen"]:
                 print(f"  ⚠ {h}")
@@ -369,9 +452,10 @@ def main() -> int:
             n_detail, added = 0, 0
             for c in pre:
                 url = c["url"]
+                q, adapter = c["_q"], c["_adapter"]  # Quelle, aus der die Stelle stammt
                 if url in state["jobs"] and not args.reclassify and not needs_reread(state["jobs"][url], url in texts):
                     state["jobs"][url]["last_seen"] = today
-                    if ats == "browser":  # gespeicherte Titel nachträglich von Kartentext befreien
+                    if c["_ats"] == "browser":  # gespeicherte Titel nachträglich von Kartentext befreien
                         state["jobs"][url]["title"] = better_title(state["jobs"][url]["title"], c.get("title", ""), url)
                     active_urls.add(url)
                     continue
@@ -396,10 +480,10 @@ def main() -> int:
                     n_detail += 1
                     try:
                         if adapter is None:
-                            d = fetch_detail(page, url, fast=comp.get("detail_fast", False))
+                            d = fetch_detail(page, url, fast=q.get("detail_fast", False))
                             d["locations"] = [d.get("location")] if d.get("location") else []
                         elif hasattr(adapter, "detail"):
-                            d = adapter.detail(http, {**comp, "url": c.get("_src") or comp.get("url")}, c)
+                            d = adapter.detail(http, {**q, "url": c.get("_src") or q.get("url")}, c)
                         else:
                             d = {}
                     except Exception as e:  # noqa: BLE001
@@ -417,7 +501,7 @@ def main() -> int:
                     et = " ".join(et) if isinstance(et, list) else (et or "")
                     c["extra"] = " ".join(x for x in (c.get("extra"), d.get("extra"), et) if x)
                     c["modell"] = c.get("modell") or d.get("modell")
-                entry, why = evaluate(c, comp, geo, settings)
+                entry, why = evaluate(c, q, geo, settings)
                 if c.get("text") and (args.dump_texts or url in texts):
                     texts[url] = {"t": c["title"], "x": (c.get("text") or "")[:15000], "e": c.get("extra") or "",
                                   "l": c.get("locations") or [], "m": c.get("modell") or "", "p": c.get("posted") or ""}
@@ -493,6 +577,7 @@ def main() -> int:
             (d / "decisions.json").write_text(json.dumps(dbg, ensure_ascii=False, indent=1, default=str)[:5_000_000],
                                               encoding="utf-8")
     browser.close()
+    vorab.ende()
 
     def print_warnings():
         flagged = [s for s in company_status if s.get("warnungen")]
@@ -509,7 +594,7 @@ def main() -> int:
 
     # Firmen mit Fehler: alte Stellen einen Lauf lang behalten
     by_name = {c["name"]: c for c in companies}
-    failed = {n for s in company_status if not s["ok"] for n in names_of(by_name[s["name"]])}
+    failed = {n for s in company_status if not s["ok"] or s.get("teilfehler") for n in names_of(by_name[s["name"]])}
     for url, j in state["jobs"].items():
         # Bei Abruffehlern (z. B. Drosselung HTTP 429) Stellen bis zu KEEP_FAILED_RUNS Läufe behalten
         if j["company"] in failed and url not in active_urls and j.get("kept_runs", 0) < KEEP_FAILED_RUNS:
