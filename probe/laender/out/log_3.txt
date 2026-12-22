@@ -1,3 +1,0 @@
-  P 3x empleo.es.deloitte.com/go/StrategyRisk&Transactions_ES/#/ | Strategy, Risk & Transactions -> https://empleo.es.deloitte.com/go/StrategyRisk&Transactions_ES/9271701/
-  P 3x empleo.es.deloitte.com/go/Tax&Legal_ES/#/ | Tax & Legal -> https://empleo.es.deloitte.com/go/Tax&Legal_ES/3617601/
-  J 12 POST https://empleo.es.deloitte.com/services/jobs/options/facetValues/ BODY {"page":0,"keywords":"","locationsearch":"","sortby":"referencedate","sortdir":"desc","sortfield":"title","recordsperpage":25,"startrow":0,"facetquery":{"facet":true,"mincount":1,"limit":5000,"fields":["shifttype","customfield1","dept"],"sort":"index","showPicklistAllLocales":false},"filterquery":{} REC {"translated": "", "name": "Estudiantes y Recién Titulados", "count": 98}

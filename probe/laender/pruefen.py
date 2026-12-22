@@ -15,13 +15,13 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 from scraper import adapters as A
-from scraper.common import Http, load_companies, load_settings, load_yaml, title_is_internship
+from scraper.common import Http, clean, load_companies, load_settings, load_yaml, title_is_internship
 from scraper.geo import Geo
 from scraper.run import Browser, collect_http
 from probe.probe import SIGS, BLOCK, HOP, redact
 
 TEIL, TEILE = int(os.environ.get("TEIL", 0)), int(os.environ.get("TEILE", 1))
-OUT = Path(__file__).parent / "out" / f"{TEIL}.json"
+OUT = Path(__file__).parent / "out" / os.environ.get("LAUF", "0") / f"{TEIL}.json"
 S = load_settings()
 GEO = Geo(load_yaml("laender.yaml"))
 KURZ = {**S, "suchbegriffe": ["intern", "praktikum"]}
@@ -247,13 +247,16 @@ def lese_seite(br, url, tief=True):
             f = sorted({m if isinstance(m, str) else "/".join(m) for m in rx.findall(blob)})
             if f:
                 sig[k] = f[:12]
+        body = page.evaluate("document.body ? document.body.innerText : ''")
+        zahl = [clean(m.group(0))[:60] for m in ZAHL.finditer(body)][:5]
         block = BLOCK.search(html[:200000]) if len(html) < 60000 else None
         return {"final": final, "status": resp.status if resp else None, "titel": titel[:80], "sigs": sig, "block": block.group(0) if block else "",
-                "links": pairs}
+                "links": pairs, "zahl": zahl}
     finally:
         page.close()
 
 
+ZAHL = re.compile(r"(?:\\b(?:of|von|de|total|all)\\s+)?\\b\\d{1,3}(?:[.,' ]?\\d{3})*\\+?\\s*(?:offene|open|current|results?|jobs?|stellen\\w*|ergebnisse?|treffer|positions?|vacanc\\w+|roles?|openings|opportunit\\w+|resultados|empleos|ofertas|offres)\\b", re.I)
 LANDWORT = re.compile(r"\b(" + "|".join(re.escape(n) for c in GEO.laender.values() for n in (c.get("namen") or []) + [c["name"]] if len(n) > 3) + r"|worldwide|weltweit|country|countries|länder|global)\b", re.I)
 
 
@@ -265,7 +268,7 @@ def karriereseite(br, comp):
     def nimm(u):
         done.add(u)
         d = versuch(lese_seite, br, u)
-        out["seiten"].append({k: d.get(k) for k in ("final", "status", "titel", "block", "fehler") if d.get(k)} | {"url": u})
+        out["seiten"].append({k: d.get(k) for k in ("final", "status", "titel", "block", "fehler", "zahl") if d.get(k)} | {"url": u})
         for k, v in (d.get("sigs") or {}).items():
             out["sigs"][k] = sorted(set(out["sigs"].get(k, [])) | set(v))[:15]
         for h, t, tag in d.get("links") or []:

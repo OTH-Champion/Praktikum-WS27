@@ -1,6 +1,0 @@
-  P 5x careers.audi.com/desktop.html | Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
-  P 3x www.audi.com/careers | Audi Careers -> https://www.audi.com/careers
-  J 3 POST https://prod3-live-chat.sprinklr.com/api/livechat/handshake/v2/appHandshake BODY p=%7B%22appId%22%3A%2265eac51a4aeff56c86ee54f1_app_300186998%22%2C%22page%22%3A%22https%3A%2F%2Fcareers.audi.com%2Fdesktop.html%23%2FSEARCH%2FRESULTS%2F%22%2C%22pageTitle%22%3A%22Audi%20Job%20Portal%22%2C%22referralPage%22%3A%22%22%2C%22timezone%22%3A%22UTC%22%2C%22userAgent%22%3A%22Mozilla%2F5.0%20 REC {"name": "AudiType-WideNormal", "default": true, "src": {"regular": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')", "bold": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')"}}
-  P 3x www.bmwgroup.jobs/en/benefits.html | Benefits -> https://www.bmwgroup.jobs/en/benefits.html
-  P 3x www.bmwgroup.jobs/en/our-culture.html | Our Corporate Culture -> https://www.bmwgroup.jobs/en/our-culture.html
-  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:40:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}

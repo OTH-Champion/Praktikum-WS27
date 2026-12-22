@@ -58,7 +58,7 @@ for l in z:
     except Exception as e:
         out.append(f"  FEHLER {str(e)[:150]}")
     page.close()
-    (HERE / "out").mkdir(exist_ok=True)
-    (HERE / "out" / f"schau_{T}.txt").write_text(redact("\n".join(out)), encoding="utf-8")
+    (HERE / "out" / os.environ.get("LAUF", "0")).mkdir(parents=True, exist_ok=True)
+    (HERE / "out" / os.environ.get("LAUF", "0") / f"schau_{T}.txt").write_text(redact("\n".join(out)), encoding="utf-8")
     print("\n".join(out[-3:]), flush=True)
 br.close()
