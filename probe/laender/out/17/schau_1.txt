@@ -1,0 +1,29 @@
+
+## UBS | https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012
+  -> https://jobs.ubs.com/TGNewUI/Search/Home/Home?partnerid=25008&siteid=5155#home 200 Search Jobs at UBS - Experienced professionals - job boards
+  X GET https://jobs.ubs.com/TgNewUI/CandidateZone/Ajax/AngularTgsettingLoad?partnerId=25008&siteId=5012 
+  X POST https://jobs.ubs.com/TgNewUI/Search/Ajax/HomeSearch partnerId=25008&siteId=5012
+  X POST https://jobs.ubs.com/TgNewUI/WebTracker/WebTracker/GetScript {"PartnerId":"25008","SiteId":"5012","PageId":"/TGNewUI/Home","GetBodyTag":true}
+  X GET https://jobs.ubs.com/TGNewUI/NG-Widgets/browser/assets/i18n/GlobalResources.en-US.json 
+  X GET https://jobs.ubs.com/TgNewUI/CandidateZone/Ajax/AngularTgsettingLoad?partnerId=25008&siteId=5155 
+  X POST https://jobs.ubs.com/TgNewUI/Search/Ajax/HomeSearch partnerId=25008&siteId=5155
+  X POST https://jobs.ubs.com/TgNewUI/WebTracker/WebTracker/GetScript {"PartnerId":"25008","SiteId":"5155","PageId":"/TGNewUI/Home","GetBodyTag":true}
+  X GET https://jobs.ubs.com/TGNewUI/NG-Widgets/browser/assets/i18n/GlobalResources.en-US.json 
+  T Opportunityawaits... http://jobs.ubs.com/TGNewUI/Search/Home/Home?partnerid=25008&siteid=5155 Skip to main content Job search About us Professional careers Early careers Apprentices FAQ Sign In Search from over 606 opportunities Search job opportunities that match your interests title, function category, business divisions, city, keywords Search location location Search Most recent jobs posted Client Account Manager（ウェルス・マネジメント/営業サポート） Japan Business management, administration and support Global Wealth Management (English follows Japanese)  仕事内容  富裕層顧客を対象に、営業担当者（クライアント・アドバイザー）と共にウェルス・マネジメントサービスを提供する仕事です  チームアシスタントではなく、クライアント・アドバイザーを個々に担当し、顧客対応から各種取引の受注・発注・事務手続きまで一連の流れを担当します  他部署との連携をはかり、
+  P 39x jobs.ubs.com/ | Back -> https://jobs.ubs.com/#0
+  P 10x jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid&siteid&PageType&jobid | Client Account Manager（ウェルス・マネジメント/営業サポート） -> https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5155&PageType=JobDetails&jobid=339938
+
+## Tencent | https://careers.tencent.com/en-us/search.html?query=intern
+  -> https://careers.tencent.com/en-us/search.html?query=intern 200 Search | Tencent Careers
+  X GET https://careers.tencent.com/tencentcareer/api/data/GetMultiDictionary?timestamp=1797969417357&language=en-us&type=Nationality,WorkPlace,OuterType,BG,PostAttr 
+  X GET https://careers.tencent.com/tencentcareer/api/post/Query?timestamp=1797969417357&countryId=&cityId=&bgIds=&productId=&categoryId=&parentCategoryId=&attrId=&recruitYear=&keyword=&pageIndex=1&pageSize=10&language=en-us&area=us 
+  X POST https://oth.str.beacon.qq.com/trpc.beacon.configserver.BeaconConfigService/QueryConfig {"platformId":"3","mainAppKey":"0WEB04UJFI4O8YXQ","appVersion":"","sdkVersion":"4.5.24-web","osVersion":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36","model":"","packageName":"","params":{"A3":"S2PJ1NRKB5EsaHRSEmx5aCK3x7Ea8G3Y"}}
+  X GET https://hr-robot.sdc.qq.com/ 
+  X GET https://hr-robot.sdc.qq.com/static/TCaptcha.js 
+  X GET https://hr-robot.sdc.qq.com/js/chunk-vendors.4b073378.js 
+  X GET https://hr-robot.sdc.qq.com/js/app.cd448528.js 
+  T Sign in Jobs Students Life at Tencent Products & Services Locations Blog Find jobs Filter by Country/region City Job category Business group Recruitment type Recruitment year Most recent Showing 1-10 of 1934 jobs LLM Inference Platform Engineer Palo Alto CSIG Technology Updated on December 21,2026 Business Unit Cloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud and industry Internet strategy. CSIG explores the interactions between users and industries to create innovative solutions for smart industries via technological advancements such as cloud, AI, and network security. While driving the digitalization of retail, medical, education, transportation and o
+  P 10x careers.tencent.com/en-us/search.html?query |  -> https://careers.tencent.com/en-us/search.html?query=intern
+  P 8x ; | Country/region -> javascript:;
+  P 6x void(0) |  -> javascript:void(0)
+  J 10 GET https://careers.tencent.com/tencentcareer/api/post/Query?timestamp=1797969417357&countryId=&cityId=&bgIds=&productId=&categoryId=&parentCategoryId=&attrId=&recruitYear=&keyword=&pageIndex=1&pageSize=10&language=en-us&are BODY  REC {"Id": 0, "PostId": "2135168482092961792", "RecruitPostId": 10003096, "RecruitPostName": "LLM Inference Platform Engineer", "CountryName": "USA", "LocationName": "Palo Alto", "BGName": "CSIG", "ComCode": "", "ComName": "", "ProductName": "", "CategoryName": "Technology", "Responsibility": "Business Unit\nCloud & Smart Industries Group (CSIG) is responsible for promoting the company's cloud and industry Internet strategy. CSIG explores the interactions between users and industries to create innovative solutions for smart industries via technological advancements such as cloud, AI, and network security. While driving the digitalization of retail, medical, education, transportation and other in
