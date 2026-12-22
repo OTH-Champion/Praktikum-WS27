@@ -1,126 +1,115 @@
 
-## BMW Intern | https://www.bmwgroup.jobs/de/en/jobs.html?textSearch=intern
-  -> https://www.bmwgroup.jobs/de/en/jobs.html?textSearch=intern 200 Jobs | BMW Group Careers
-  FRAME 
+## KPMG IT | https://kpmg.com/it/it/careers.html
+  -> https://kpmg.com/it/it/careers.html 200 Careers
   FRAME about:blank
+  L Job Search -> https://careers.kpmg.it/
+  P 6x kpmg.com/it/it/careers/our-culture/~ | Learn for a lifetime -> https://kpmg.com/it/it/careers/our-culture/learn-for-a-lifetime.html
+  P 4x kpmg.com/it/it/careers.html | Skip to main content -> https://kpmg.com/it/it/careers.html#teaser-daee401892
+  P 4x kpmg.com/it/it/misc/rfp.html | mail_outline Richiedi un servizio -> https://kpmg.com/it/it/misc/rfp.html
+  P 4x kpmg.com/it/it.html |  -> https://kpmg.com/it/it.html
+  P 4x kpmg.com/it/it/industries/~ | Government & Public Sector -> https://kpmg.com/it/it/industries/government-and-public-sector.html
+  P 4x kpmg.com/it/it/about.html | Vai -> https://kpmg.com/it/it/about.html
+  J 162 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/it/it BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Global", "linkURL": "https://kpmg.com/xx/en.html"}
+
+## Deloitte NL | https://werkenbijdeloitte.nl/vacatures
+  -> https://werkenbijdeloitte.nl/vacatures/ 200 Vacatures
   FRAME about:blank
-  SIG successfactors: ['career5.successfactors.eu/career?company=bmwag&amp;lang=en_DE&amp;site=&amp;loginFlowRequired=true', 'career5.successfactors.eu/career?company=bmwag&lang=en_DE&site=&loginFlowRequired=true']
-  L Praktikant Absicherung Karosserie, Tür- und Dachsysteme, Glas und Sich -> https://www.bmwgroup.jobs/de/en/jobfinder/job-description-copy.203907.html
-  L Werkstudent KI-gestützte Softwareentwicklung und E/E-Architektur (w/m/ -> https://www.bmwgroup.jobs/de/en/jobfinder/job-description-copy.203901.html
-  L Praktikant Fahrzeugmontage und Projektmanagement (w/m/x) Published: 22 -> https://www.bmwgroup.jobs/de/en/jobfinder/job-description-copy.203741.html
-  L Praktikant Berufsausbildung und Veranstaltungsmanagement (w/m/x) Publi -> https://www.bmwgroup.jobs/de/en/jobfinder/job-description-copy.200594.html
-  L Praktikant Gastronomie und Qualitätsmanagement (w/m/x) Published: 21.1 -> https://www.bmwgroup.jobs/de/en/jobfinder/job-description-copy.203904.html
-  P 7x www.bmwgroup.jobs/de/en/about-us.html | Beyond The Road -> https://www.bmwgroup.jobs/de/en/about-us.html
-  P 5x www.bmwgroup.jobs/de/en/jobfinder/~ | Praktikant Absicherung Karosserie, Tür- und Dachsy -> https://www.bmwgroup.jobs/de/en/jobfinder/job-description-copy.203907.html
-  P 4x www.bmwgroup.jobs/de/en.html |  -> https://www.bmwgroup.jobs/de/en.html
-  P 4x www.bmwgroup.jobs/de/en/location/dealerships-germany.html | Dealerships in Germany -> https://www.bmwgroup.jobs/de/en/location/dealerships-germany.html
-  P 4x www.bmwgroup.jobs/de/en/job-fields.html | Overview -> https://www.bmwgroup.jobs/de/en/job-fields.html
-  P 4x www.bmwgroup.jobs/de/en/job-fields/it/artificial-intelligence.html | Artificial Intelligence -> https://www.bmwgroup.jobs/de/en/job-fields/it/artificial-intelligence.html
-  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:20:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}
+  FRAME https://consentcdn.cookiebot.eu/sdk/bc-v5.min.html
+  L Ga naar de inhoud -> https://werkenbijdeloitte.nl/vacatures/#content
+  L Vacatures -> https://werkenbijdeloitte.nl/vacatures/
+  L Login -> https://werkenbijdeloitte.nl/auth/login?RelayState=%2Fvacatures%2F
+  L NL -> https://werkenbijdeloitte.nl/vacatures/
+  L Log in -> https://werkenbijdeloitte.nl/auth/login?RelayState=%2Fvacatures%2F
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/project-controller-ref1476v/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/senior-consultant-technology-strategy-ref3978o/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/senior-manager-technology-strategy-and-transformation-investment-management-ref4425l/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/junior-consultant-logistics-and-procurement-technology-sap-ref4259s/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/werkstudent-indirect-tax-ref1247k/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/junior-strategy-consultant-at-customer-strategy-monitor-deloitte-ref3725k/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/werkstudent-tax-reporting-ref3073s/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/meewerkstage-mkb-accountancy-and-advies-ref705x/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/analyst-tax-global-employer-services-ref2861a/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/senior-consultant-programma-management-ref3995y/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/hr-business-partner-audit-and-assurance-ref3775e/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/werkstudent-recruitment-ref2012l/
+  L Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/senior-consultant-cyber-transformation-financial-services-ref4860q/
+  P 14x werkenbijdeloitte.nl/vacature/~/ | Bekijk vacature -> https://werkenbijdeloitte.nl/vacature/project-controller-ref1476v/
+  P 6x werkenbijdeloitte.nl/job-alert/ |  -> https://werkenbijdeloitte.nl/job-alert/
+  P 5x werkenbijdeloitte.nl/contact/ |  -> https://werkenbijdeloitte.nl/contact/
+  P 4x werkenbijdeloitte.nl/vacatures/ | Ga naar de inhoud -> https://werkenbijdeloitte.nl/vacatures/#content
+  J 4896 GET https://werkenbijdeloitte.nl/data/jobpostings.json BODY  REC {"id": 591893, "documentId": "a008npiiwac8cv5tbfbz1dlx", "datePosted": "2026-12-21T09:24:37.440Z", "workHours": null, "validThrough": null, "directApply": null, "industry": "Financial Services", "minSalary": null, "maxSalary": null, "salaryPeriod": null, "identifier": "3390caa7-84a3-46cc-b246-04452fa91a20", "createdAt": "2026-12-21T09:24:40.582Z", "updatedAt": "2026-12-21T12:37:25.535Z", "publishedAt": "2026-12-21T12:37:25.630Z", "locale": "nl", "source": "ATS", "hiringOrganization": null, "slug": "/vacature/project-controller-ref1476v/", "name": "Project Controller", "abstract": null, "url": null, "eyes": [{"id": 1542778, "key": "wherePackage", "value": "\"\""}, {"id": 1542779, "key": "what
+  J 649 GET https://werkenbijdeloitte.nl/data/categories.json BODY  REC {"id": 1262, "documentId": "jz02enj92w6lq6mzcsx4thm9", "name": "interests", "order": null, "createdAt": "2026-02-02T12:54:50.126Z", "updatedAt": "2026-02-02T12:54:50.126Z", "publishedAt": "2026-02-02T12:54:50.125Z", "locale": "nl", "children": [{"id": 1647, "documentId": "ecvkfn0x3v5znojrnqk58mnh", "name": "Administration", "order": null, "createdAt": "2026-04-13T13:05:50.855Z", "updatedAt": "2026-04-13T13:05:50.855Z", "publishedAt": "2026-04-13T13:05:50.841Z", "locale": "nl", "localizations": [], "label": "Administration", "filterLabel": "Administration"}, {"id": 1280, "documentId": "uuif2rffgqp96le7diwvccyp", "name": "Business Development", "order": null, "createdAt": "2026-02-02T12:54:50.
 
-## KPMG NL | https://www.werkenbijkpmg.nl/
-  -> https://www.werkenbijkpmg.nl/ 200 Ontdek werken bij KPMG | Werkenbij KPMG
-  L Alle vacatures -> https://www.werkenbijkpmg.nl/vacatures
-  L Stage en scripties -> https://www.werkenbijkpmg.nl/vacatures/stages-scripties
-  L Audit & Assurance -> https://www.werkenbijkpmg.nl/vakgebieden/audit-assurance-vacatures
-  L Technology, Data & IT -> https://www.werkenbijkpmg.nl/vakgebieden/technology-data-it-vacatures
-  L Finance & Strategy -> https://www.werkenbijkpmg.nl/vakgebieden/finance-strategy-vacatures
-  L Central Services -> https://www.werkenbijkpmg.nl/vakgebieden/central-services-vacatures
-  L Sustainability Ben jij benieuwd naar de mogelijkheden in sustainabilit -> https://www.werkenbijkpmg.nl/vakgebieden/sustainability-vacatures
-  L Accountancy Heb jij interesse in een baan in de accountancy? Ontdek me -> https://www.werkenbijkpmg.nl/vakgebieden/accountancy-vacatures
-  L Show all results -> https://www.werkenbijkpmg.nl/vacatures
-  L Ontdek meer -> https://www.werkenbijkpmg.nl/vakgebieden/audit-assurance-vacatures
-  L Ontdek meer -> https://www.werkenbijkpmg.nl/vakgebieden/technology-data-it-vacatures
-  L Ontdek meer -> https://www.werkenbijkpmg.nl/vakgebieden/finance-strategy-vacatures
-  L Ontdek meer -> https://www.werkenbijkpmg.nl/vakgebieden/central-services-vacatures
-  L Stagiair(e) Strategy & Operations - Financial Sector -> https://www.werkenbijkpmg.nl/vacature/stagiaire-strategy-operations-financial-sector
-  L Consultant Integrity & Compliance -> https://www.werkenbijkpmg.nl/vacature/consultant-integrity-compliance
-  L Bekijk alle jobs -> https://www.werkenbijkpmg.nl/vacatures
-  L Bekijk vacatures -> https://www.werkenbijkpmg.nl/vacatures
-  P 8x www.werkenbijkpmg.nl/vakgebieden/~ | Audit & Assurance -> https://www.werkenbijkpmg.nl/vakgebieden/audit-assurance-vacatures
-  P 6x www.werkenbijkpmg.nl/ | Overslaan en naar de inhoud gaan -> https://www.werkenbijkpmg.nl/#main-content
-  P 4x www.werkenbijkpmg.nl/vacatures | Alle vacatures -> https://www.werkenbijkpmg.nl/vacatures
-  J 210 GET https://www.werkenbijkpmg.nl/_lunr/search_nl BODY  REC {"title": "Test I am interested In", "location": {"": ""}, "url": "", "_itemsjs_id": "d1793a05-ef0a-4c16-8c6b-c9957d1db2a8"}
-
-## Deloitte UK | https://www.deloitte.com/uk/en/careers.html
-  -> https://www.deloitte.com/uk/en/careers.html 200 Careers | Deloitte UK
+## PwC IT | https://www.pwc.com/it/it/careers.html
+  -> https://jobs-it.pwc.com/it/it 200 Opportunità di lavoro in PwC Italia | Offerte di lavoro per PwC Italia
+  FRAME https://www.youtube-nocookie.com/embed/GX-bnocxVW4?rel=0&modestbranding=1&enablejsapi=1&origin=https%3A%2F%2Fjobs-it.pwc.com&widgetid=1&forigin=https%3A%2F%2Fjo
   FRAME about:blank
-  L Search jobs -> https://www.deloitte.com/uk/en/careers/search-jobs.html?icid=top_search-jobs
-  L Search Early Career Opportunities -> https://apply.deloitte.co.uk/UKEarlyCareers
-  L Search Professional Career Opportunities -> https://apply.deloitte.co.uk/UKCareers/
-  L Search Jobs -> https://www.deloitte.com/uk/en/careers/search-jobs.html
-  L Read more -> https://www.deloitte.com/uk/en/careers/recruitment-scams-targeting-jobseekers.html
-  L Search jobs -> https://www.deloitte.com/uk/en/careers/search-jobs.html?icid=bn_search-jobs
-  P 89x www.deloitte.com/uk/en/careers.html | Who we are -> https://www.deloitte.com/uk/en/careers.html#
-  P 24x www.deloitte.com/uk/en/services/consulting/services/~?icid | Engineering, AI & Data -> https://www.deloitte.com/uk/en/services/consulting/services/engineering-ai-data.html?icid=top_core-business-operations
-  P 16x www.deloitte.com/uk/en/careers/discover-deloitte/~ | Diversity, Inclusion & Wellbeing Careers -> https://www.deloitte.com/uk/en/careers/discover-deloitte/careers-diversity-and-inclusion.html
-  P 15x www.deloitte.com/uk/en/about/governance/content/annual-review.html | Deloitte UK Yearbook 2026 -> https://www.deloitte.com/uk/en/about/governance/content/annual-review.html
-  P 12x www.deloitte.com/uk/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/uk/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview
-  P 10x www.deloitte.com/uk/en/~/capabilities/~?icid | Digital business -> https://www.deloitte.com/uk/en/what-we-do/capabilities/digital-business-transformation.html?icid=top_digital-business-transformation
+  SIG phenom: ['/widgets', 'cdn.phenompeople', 'phApp.', 'phenompeople.com']
+  L Search results -> https://jobs-it.pwc.com/it/search-results
+  L Skip to main content -> https://jobs-it.pwc.com/it/it#skipToMainContent
+  L Careers -> https://jobs-it.pwc.com/it/it/home
+  L Preferiti (0) -> https://jobs-it.pwc.com/it/it/jobcart
+  L Scopri le opportunità di lavoro -> https://jobs-it.pwc.com/it/it/search-results
+  L Microsoft Dynamics 365 F&O Finance | Senior Associate | Advisory -> https://jobs-it.pwc.com/it/it/job/778145WD/***
+  L Digital Process & Hyperautomation Junior Consultant | Financial Servic -> https://jobs-it.pwc.com/it/it/job/778096WD/Digital-Process-Hyperautomation-Junior-Consultant-Financial-Services-Trento-ADV
+  L Capital Markets & Accounting Advisory Industrial Senior Associate - Mi -> https://jobs-it.pwc.com/it/it/job/739996WD/Capital-Markets-Accounting-Advisory-Industrial-Senior-Associate-Milano-OTS
+  L Sviluppa il tuo percorso in PwC -> https://jobs-it.pwc.com/it/it/search-results
+  L Unisciti alla nostra Talent Community -> https://jobs-it.pwc.com/it/it/jointalentcommunity
+  L Scopri dove incontrarci -> https://jobs-it.pwc.com/it/it/events
+  L Per maggiori informazioni. -> https://jobs-it.pwc.com/it/it/disclaimer-fraudulent-ads
+  L See how -> https://jobs-it.pwc.com/it/it/jointalentcommunity
+  L  -> https://jobs-it.pwc.com/
+  L Privacy Statement -> https://jobs-it.pwc.com/it/it/privacy-policy
+  L Cookie Policy -> https://jobs-it.pwc.com/it/it/cookie-policy
+  P 5x void(0) | Sign up -> javascript:void(0)
+  P 3x jobs-it.pwc.com/it/it/job/#/~ | Microsoft Dynamics 365 F&O Finance | Senior Associ -> https://jobs-it.pwc.com/it/it/job/778145WD/***
+  J 26 POST https://jobs-it.pwc.com/widgets BODY {"eagerLoadParamsFromUI":{},"lang":"it_it","deviceType":"desktop","country":"it","pageName":"home","refNum":"PWAPIUIT","siteType":"external","pageId":"page1-ds","ddoKey":"canvasPxPageWidgetConfig"} REC {"widgetName": "Phw-Apw-Default-Default-V1", "displayName": "Px container", "enabled": true, "px-block": "block-2", "widgetConfigMode": "type3", "widgetId": "vP2Utb"}
+  J 12 POST https://jobs-it.pwc.com/widgets BODY {"data":{"hf-standard-header":"KZFVv6","hf-standard-header$$z4HDz3vS":"gbobHe","hf-standard-header$$4HDz3vS":"fmAme4","hf-standard-header$$Aq1abxJ":"q1abxJ","hf-standard-header$$Ahl5Fa2":"hl5Fa2","DRYq7B":"ph-cookie-popup-v2-default","ME1h5T":"ph-hero-content-cc-view1-option1-theme6","nKdohy":"ph-fi REC {"_cid": "XjIHih2b-g75RRvGG", "link": {"linkType": "weburl", "href": "https://jobs-it.pwc.com/it/it/privacy-policy", "text": "Privacy Statement", "title": "", "pageId": "", "ariaLabel": "", "innerPageLocale": "", "innerPagePersona": "", "target": "_self"}, "position": 1, "title": "Privacy Statement"}
+  J 5 GET https://content-ir.phenompeople.com/api/PWAPIUIT/fyfConfig?locale=it_it&siteType=external&deviceType=desktop& BODY  REC {"orderType": "custom", "stepType": "categories", "displayName": "categories", "order": "0"}
 
-## Porsche | https://jobs.porsche.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=intern
-  -> https://jobs.porsche.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=intern&search_criterion_channel%5B%5D=12 200 Our vacancies | Career-Portal | Dr. Ing. h.c. F. Porsche AG
-  SIG phenom: ['/widgets']
-  L Skip to the application -> #skip-to-application-page-heading
-  L  -> https://jobs.porsche.com/index.php?ac=statuspage
-  L Praktimant (m/w/d) Agile Softwareentwicklung & DevOps -> https://jobs.porsche.com/index.php?ac=jobad&id=22510
-  L (Junior) Manager Key Account Management East Asia (m/w/d) -> https://jobs.porsche.com/index.php?ac=jobad&id=3890
-  L Cloud Full Stack Developer - Consultant (f/m/d) -> https://jobs.porsche.com/index.php?ac=jobad&id=22495
-  L Head of Sales Governance & Strategy (all genders) -> https://jobs.porsche.com/index.php?ac=jobad&id=22504
-  L Manager Data Privacy & Datenschutzmanagement (all genders) -> https://jobs.porsche.com/index.php?ac=jobad&id=22503
-  L Candidatura Spontanea - Porsche Experience Center Franciacorta -> https://jobs.porsche.com/index.php?ac=jobad&id=22477
-  L Candidatura Spontanea - Porsche Italia -> https://jobs.porsche.com/index.php?ac=jobad&id=22475
-  L Candidatura Spontanea - Porsche Retail Italia -> https://jobs.porsche.com/index.php?ac=jobad&id=22476
-  L Spezialist (m/w/d) Versicherungsmanagement -> https://jobs.porsche.com/index.php?ac=jobad&id=22480
-  L Werkstudent Risiko- und Prozessmanagement (m/w/d) -> https://jobs.porsche.com/index.php?ac=jobad&id=22458
-  L Previous page -> javascript:void(0);
-  L 1 Current page 1 -> javascript:void(0);
-  L 2 Switch to page 2 -> javascript:void(0);
-  L 3 Switch to page 3 -> javascript:void(0);
-  L 4 Switch to page 4 -> javascript:void(0);
-  L 5 Switch to page 5 -> javascript:void(0);
-  L Next page -> javascript:void(0);
-  P 27x jobs.porsche.com/index.php?ac&search_criterion_keyword%5B%5D&search | Skip to the content -> https://jobs.porsche.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=intern&search_criterion_channel%5B%5D=12#skip-to-main-heading
-  P 20x jobs.porsche.com/index.php?ac | Login -> https://jobs.porsche.com/index.php?ac=login
-  P 11x void(0); | Job title -> javascript:void(0);
-  P 10x jobs.porsche.com/index.php?ac&id | Praktimant (m/w/d) Agile Softwareentwicklung & Dev -> https://jobs.porsche.com/index.php?ac=jobad&id=22510
-  J 74 GET https://config.eu.usercentrics.eu/settings/ipmlalhY8/latest/en.json BODY  REC {"name": "Optin"}
-  J 46 GET https://aggregator.eu.usercentrics.eu/aggregate/en?templates=-CRbjonRd@17.10.29,1L-Rpd6cFmOVqs@1.0.0,2FWKyVsr7@10.5.8,3kCQnSlAw@25.10.42,57TiV9UxA@8.3.1,5WjkDJNIi@15.5.35,6PNi88i8w@17.5.37,6ZuPyprcf@14.4.28,8N9MTHoYu@13. BODY  REC {"identifier": "", "name": "s_ecid", "maxAgeSeconds": 63115200, "domain": "", "description": "This cookie is used to allow persistent ID tracking in the 1st party state and is used as a reference ID if the AMCV cookie has expired. ", "type": "cookie"}
-  J 4 GET https://jobs.porsche.com/assets/js/jobboard-pag.config.json BODY  REC {"uri": "PositionShortURI", "id": "ID", "title": "PositionTitle", "job_id": "PositionID", "date": "PublicationStartDate", "location": "PositionLocation", "organization_id": "ParentOrganization", "channel": "PublicationChannel"}
+## KPMG AT | https://bewerbung.kpmg.at/
+  -> https://bewerbung.kpmg.at/ 200 KPMG Onlinebewerbung
+  SIG successfactors: ['rmkcdn.successfactors.com']
+  L Jobportal Grafiken Advisory -> https://kpmg.com/at/de/careers/bereiche-bei-kpmg.html#advisory
+  L Jobportal Grafiken Audit -> https://kpmg.com/at/de/careers/bereiche-bei-kpmg.html#audit
+  L Jobportal Grafiken Law -> https://kpmg.com/at/de/careers/bereiche-bei-kpmg.html#law
+  L Jobportal Grafiken Tax -> https://kpmg.com/at/de/careers/bereiche-bei-kpmg.html#tax
+  L Jobportal Grafiken Services -> https://kpmg.com/at/de/careers/bereiche-bei-kpmg.html#services
+  P 17x bewerbung.kpmg.at/ |  -> https://bewerbung.kpmg.at/#content
+  P 10x kpmg.com/at/de/careers/~ |  -> https://kpmg.com/at/de/careers/bereiche-bei-kpmg.html#advisory
+  P 9x bewerbung.kpmg.at/go/~/#/ | Deals & Strategy -> https://bewerbung.kpmg.at/go/Deals-&-Strategy/9401855/
+  P 6x bewerbung.kpmg.at/?locale | Deutsch (Österreich) -> https://bewerbung.kpmg.at/?locale=de_DE
+  P 5x kpmg.com/at/de/home/careers/bewerbung.html | Bewerbung bei KPMG -> https://kpmg.com/at/de/home/careers/bewerbung.html
+  P 5x kpmg.com/at/de/home/careers/karriereblog.html | Karriereblog -> https://kpmg.com/at/de/home/careers/karriereblog.html
+  J 9 GET https://prod-origin.truendo.com/jsons/42280c9e-50b1-4b8c-9140-4e212706b99f/de BODY  REC {"id": "google_youtube", "name": "YouTube", "activity_id": "social_media", "activity_name": "Social Media", "purpose_id": "social_content", "purpose_name": "Social-Media Inhalte", "cookie_category_id": "social_content", "cookie_category_name": "Social-Media Inhalte", "legalbasis_id": "legalbasis.consent_name", "region": "USA", "retention": "at.general.zero", "datatypes": ["ipaddress", "browserattr"], "cookies": [], "vendor": {"id": "e962ee3f-6e36-4431-ab59-cd32a51c70fd", "short_name": "Google", "company_name": "Google Ireland Ltd", "company_address": "Gordon House, Barrow Street, Dublin 4, D04E5W5 Ireland", "website": "https://www.google.com", "policy_link": "https://policies.google.com/priv
 
-## REWE AT | https://www.rewe-group.at/karriere
-  -> https://rewe-group.at/karriere 404 Page Not Found - REWE GROUP
-  FRAME https://web.cmp.usercentrics.eu/cdcs/v/1.1.0/index.html
-  L Wir sind Arbeitgeber -> https://rewe-group.jobs/de
-  L Karriere -> https://rewe-group.jobs/de
-  P 10x rewe-group.at/de/~/ | REWE GROUP in Österreich -> https://rewe-group.at/de/rewe-group-oesterreich/
-  P 5x rewe-group.jobs/de | Wir sind Arbeitgeber -> https://rewe-group.jobs/de
-  P 3x rewe-group.at/karriere | Zum Inhalt springen -> https://rewe-group.at/karriere#wp--skip-link--target
-  P 3x rewe-group.at/de/ueber-uns/ | Über uns -> https://rewe-group.at/de/ueber-uns/
-  P 3x rewe-group.at/de/ueber-uns/vorstand/ | Vorstand -> https://rewe-group.at/de/ueber-uns/vorstand/
-  P 3x rewe-group.at/de/ueber-uns/zahlen-fakten/ | Zahlen & Fakten -> https://rewe-group.at/de/ueber-uns/zahlen-fakten/
-
-## Baker Tilly | https://www.bakertilly.de/karriere/stellenangebote.html
-  -> https://karriere.bakertilly.de/ 200 Karriere bei Baker Tilly
+## Fresenius | https://karriere.fresenius.de/job-suche?search=praktikum&page=2
+  -> https://karriere.fresenius.de/job-suche?search=praktikum&page=2 200 Jobsuche
   FRAME about:blank
-  FRAME https://consentcdn.cookiebot.com/sdk/bc-v5.min.html
-  L MERKLISTE (0) -> https://karriere.bakertilly.de/jobs/merkliste
-  L 0 -> https://karriere.bakertilly.de/jobs/merkliste
-  L JOBS -> https://karriere.bakertilly.de/jobs
-  L Karriere bei Baker Tilly Zum Jobportal -> https://karriere.bakertilly.de/jobs
-  L Alle Positionen anzeigen -> https://karriere.bakertilly.de/jobs
-  L  -> mailto:?subject=Job%20bei%20Baker%20Tilly&body=
-  L  -> https://www.linkedin.com/shareArticle?mini=true&title=Job+bei+Baker+Tilly&url=
-  L Consultant Audit & Advisory (m/w/d) -> https://karriere.bakertilly.de/job/consultant-audit-advisory-m-w-d-hamburg-5162
-  L Jetzt bewerben -> https://karriere.bakertilly.de/job/consultant-audit-advisory-m-w-d-hamburg-5162
-  L Steuerberater als (Senior) Manager im Bereich China Desk (m/w/d) -> https://karriere.bakertilly.de/job/steuerberater-als-senior-manager-im-bereich-china-desk-m-w-d-5982
-  L Jetzt bewerben -> https://karriere.bakertilly.de/job/steuerberater-als-senior-manager-im-bereich-china-desk-m-w-d-5982
-  L Jobs -> https://karriere.bakertilly.de/jobs
-  L Jobportal -> https://karriere.bakertilly.de/jobs
-  L Merkliste -> https://karriere.bakertilly.de/jobs/merkliste
-  P 18x karriere.bakertilly.de/ | Zustimmung -> https://karriere.bakertilly.de/#
-  P 7x void(0) |  -> javascript:void(0)
-  P 6x karriere.bakertilly.de/jobs | JOBS -> https://karriere.bakertilly.de/jobs
-  P 5x karriere.bakertilly.de/~ | ⚠ HINWEIS ZU FAKE-STELLENANZEIGEN -> https://karriere.bakertilly.de/hinweis-zu-fake-stellenanzeigen
-  P 4x karriere.bakertilly.de/einstieg | EINSTIEG -> https://karriere.bakertilly.de/einstieg
-  P 4x karriere.bakertilly.de/einstieg/~/internationalbakertilly-legal/~ | Erfahrungsbericht Richard Micek -> https://karriere.bakertilly.de/einstieg/referendariat-wissenschaftliche-mitarbeit/internationalbakertilly-legal/erfahrungsbericht-richard-micek
+  L  -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
+  L Expert Quality Control (m/w/d) - Validierung & Qualifizierung -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
+  L  -> https://karriere.fresenius.de/job-detail/9b0a6c4e-ed31-5a4c-b84e-48d8e7511eef/facharzt-sapv-m-w-d-als-krankheitsvertretung
+  L Facharzt SAPV (m/w/d) als Krankheitsvertretung -> https://karriere.fresenius.de/job-detail/9b0a6c4e-ed31-5a4c-b84e-48d8e7511eef/facharzt-sapv-m-w-d-als-krankheitsvertretung
+  L  -> https://karriere.fresenius.de/job-detail/4dcdf1c6-ad61-5eef-a718-da2a7ab63c70/process-architect-store-to-ship-m-f-d
+  L Process Architect Store-to-Ship (m/f/d) -> https://karriere.fresenius.de/job-detail/4dcdf1c6-ad61-5eef-a718-da2a7ab63c70/process-architect-store-to-ship-m-f-d
+  L  -> https://karriere.fresenius.de/job-detail/aa3aa091-3f9d-563c-a85d-7a7a8482b5bd/stellvertr-leitung-op-m-w-d
+  L Stellvertr. Leitung OP (m/w/d) -> https://karriere.fresenius.de/job-detail/aa3aa091-3f9d-563c-a85d-7a7a8482b5bd/stellvertr-leitung-op-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/40df1c97-588b-5a0d-949a-889d1cac7255/sales-process-specialist-pricing-sap-m-w-d
+  L Sales Process Specialist - Pricing & SAP (m/w/d) -> https://karriere.fresenius.de/job-detail/40df1c97-588b-5a0d-949a-889d1cac7255/sales-process-specialist-pricing-sap-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/a94f46bc-7683-5479-8475-67d686fcc572/personalreferent-m-w-d
+  L Personalreferent (m/w/d) -> https://karriere.fresenius.de/job-detail/a94f46bc-7683-5479-8475-67d686fcc572/personalreferent-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/b981694e-af44-5215-ab49-45aabcdbc308/sachbearbeiter-entgeltabrechnung-lohn-gehaltsbuchhalter-m-w-d
+  L Sachbearbeiter Entgeltabrechnung / Lohn- & Gehaltsbuchhalter (m/w/d) -> https://karriere.fresenius.de/job-detail/b981694e-af44-5215-ab49-45aabcdbc308/sachbearbeiter-entgeltabrechnung-lohn-gehaltsbuchhalter-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/7d763a40-fddb-55f7-a80a-ed3f5dc0d5c5/assistenzarzt-strahlentherapie-m-w-d
+  L Assistenzarzt Strahlentherapie (m/w/d) -> https://karriere.fresenius.de/job-detail/7d763a40-fddb-55f7-a80a-ed3f5dc0d5c5/assistenzarzt-strahlentherapie-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/519ee605-50fd-524d-b9f0-f36af584c372/facharzt-strahlentherapie-m-w-d
+  L Facharzt Strahlentherapie (m/w/d) -> https://karriere.fresenius.de/job-detail/519ee605-50fd-524d-b9f0-f36af584c372/facharzt-strahlentherapie-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/56abe8c5-fdfd-59e2-9e75-414f6079e900/ausbildung-medizinischer-technologe-radiologie-mtr-m-w-d
+  L Ausbildung Medizinischer Technologe Radiologie / MTR (m/w/d) -> https://karriere.fresenius.de/job-detail/56abe8c5-fdfd-59e2-9e75-414f6079e900/ausbildung-medizinischer-technologe-radiologie-mtr-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/722e9577-c8fe-5205-8abe-7e7b532471a6/director-third-party-management-biopharma-m-f-d
+  L Director Third Party Management Biopharma (m/f/d) -> https://karriere.fresenius.de/job-detail/722e9577-c8fe-5205-8abe-7e7b532471a6/director-third-party-management-biopharma-m-f-d
+  L  -> https://karriere.fresenius.de/job-detail/2ee8364e-2f6e-5924-86c0-55f25298c3a3/global-business-analyst-admin-m-f-d-content-product-platforms
+  L Global Business Analyst/Admin (m/f/d) - Content & Product Platforms -> https://karriere.fresenius.de/job-detail/2ee8364e-2f6e-5924-86c0-55f25298c3a3/global-business-analyst-admin-m-f-d-content-product-platforms
+  L  -> https://karriere.fresenius.de/job-detail/e3a97952-0592-577a-88fc-fda496e03ffd/physician-assistant-m-w-d-zentrale-notaufnahme
+  P 40x karriere.fresenius.de/job-detail/~/~ |  -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
+  P 4x karriere.fresenius.de/ | Zur Startseite -> https://karriere.fresenius.de/
