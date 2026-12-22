@@ -1,0 +1,386 @@
+[
+ {
+  "name": "GIZ",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.giz.de/de/karriere/jobs",
+     "status": 200,
+     "titel": "Karrieremöglichkeiten | GIZ",
+     "url": "https://www.giz.de/de/karriere/jobs"
+    },
+    {
+     "final": "https://jobs.giz.de/index.php?ac=search_result&search_criterion_keyword%5B%5D=praktikum&search_criterion_channel%5B%5D=12",
+     "status": 200,
+     "titel": "Our vacancies | Career-Portal | Deutsche Gesellschaft für Internationale Zusamme",
+     "zahl": [
+      "36 jobs",
+      "1 Current",
+      "1 Current"
+     ],
+     "url": "https://jobs.giz.de/index.php?ac=search_result&search_criterion_keyword=praktikum"
+    },
+    {
+     "final": "https://jobs.giz.de/index.php?ac=search_result&search_criterion_channel%5B%5D=12",
+     "status": 200,
+     "titel": "Our vacancies | Career-Portal | Deutsche Gesellschaft für Internationale Zusamme",
+     "zahl": [
+      "53 jobs",
+      "1 Current",
+      "1 Current"
+     ],
+     "url": "https://jobs.giz.de/index.php?ac=search_result"
+    }
+   ],
+   "sigs": {
+    "phenom": [
+     "/widgets"
+    ],
+    "beesite": [
+     "beesite",
+     "milchundzucker"
+    ]
+   },
+   "hosts": {
+    "www.giz.de": 105,
+    "jobs.giz.de": 99,
+    "www.linkedin.com": 3,
+    "www.openstreetmap.org": 2,
+    "www.facebook.com": 2,
+    "twitter.com": 2,
+    "www.xing.com": 2,
+    "wa.me": 2,
+    "berichterstattung.giz.de": 1,
+    "bsky.app": 1,
+    "www.youtube.com": 1,
+    "akademie.giz.de": 1
+   },
+   "laenderlinks": {
+    "HL de": "https://www.giz.de/de/karriere/jobs",
+    "HL en": "https://www.giz.de/en/career/jobs",
+    "Mehr\nWeltweit für die GIZ arbeiten": "https://www.giz.de/de/karriere/jobs/weltweit",
+    "Mehr\nIn Deutschland für die GIZ arbeiten": "https://www.giz.de/de/karriere/jobs/deutschland"
+   }
+  },
+  "basis": {
+   "stellen": 11,
+   "praktika": 8,
+   "laender_alle": {
+    "unbekannt": 8,
+    "DE": 3
+   },
+   "laender_praktika": {
+    "unbekannt": 7,
+    "DE": 1
+   }
+  },
+  "sek": 28
+ },
+ {
+  "name": "Bitpanda",
+  "ats": "greenhouse",
+  "karriere": {
+   "seiten": [
+    {
+     "fehler": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.bitpanda.com/\nCall log:\n  - navigating to \"https://careers.bitp",
+     "url": "https://careers.bitpanda.com/"
+    },
+    {
+     "final": "https://job-boards.greenhouse.io/bitpanda",
+     "status": 200,
+     "titel": "Jobs at Bitpanda",
+     "block": "CAPTCHA",
+     "zahl": [
+      "20 jobs"
+     ],
+     "url": "https://boards.greenhouse.io/bitpanda"
+    }
+   ],
+   "sigs": {
+    "greenhouse": [
+     "bitpanda"
+    ]
+   },
+   "hosts": {
+    "job-boards.eu.greenhouse.io": 20,
+    "my.greenhouse.io": 1,
+    "www.greenhouse.com": 1
+   },
+   "laenderlinks": {
+    "Intern, Engineering\n\nVienna, Vienna, Aus": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
+    "Product Manager\n\nVienna, Vienna, Austria": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5047568101"
+   }
+  },
+  "basis": {
+   "stellen": 20,
+   "praktika": 1,
+   "laender_alle": {
+    "AT": 19,
+    "RO": 4,
+    "ES": 3,
+    "DE": 3
+   },
+   "laender_praktika": {
+    "AT": 1
+   }
+  },
+  "sek": 4
+ },
+ {
+  "name": "Agilent",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.agilent.com/",
+     "status": 200,
+     "titel": "Agilent Careers",
+     "url": "https://careers.agilent.com/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "agilent/wd5/Agilent_Careers",
+     "agilent/wd5/Agilent_Student_Careers"
+    ]
+   },
+   "hosts": {
+    "careers.agilent.com": 20,
+    "agilent.wd5.myworkdayjobs.com": 6,
+    "www.youtube.com": 3,
+    "www.agilent.com": 1,
+    "www.linkedin.com": 1,
+    "www.glassdoor.com": 1,
+    "www.facebook.com": 1,
+    "www.instagram.com": 1,
+    "twitter.com": 1,
+    "www.kununu.com": 1,
+    "www.rallypoint.com": 1,
+    "5695836.fls.doubleclick.net": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 144,
+   "praktika": 11,
+   "laender_alle": {
+    "fremd": 68,
+    "unbekannt": 27,
+    "DK": 8,
+    "ES": 7,
+    "CN": 6,
+    "SG": 6,
+    "GB": 4,
+    "DE": 4,
+    "KR": 4,
+    "CH": 3,
+    "IT": 3,
+    "FR": 1,
+    "NL": 1,
+    "AU": 1,
+    "JP": 1
+   },
+   "laender_praktika": {
+    "ES": 5,
+    "CN": 4,
+    "unbekannt": 1,
+    "GB": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Agilent_Student_Careers",
+   "sites": {
+    "Agilent_Careers": {
+     "treffer": {
+      "intern": 163,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 50,
+   "laender_facette": [
+    "Australia=2",
+    "Brazil=1",
+    "China=15",
+    "Denmark=3",
+    "France=2",
+    "Germany=9",
+    "Hong Kong=1",
+    "Italy=1",
+    "Japan=2",
+    "Korea, Republic of=1",
+    "Malaysia=1",
+    "Spain=5",
+    "Switzerland=3",
+    "Taiwan=1",
+    "United Kingdom=1",
+    "United States of America=4"
+   ]
+  },
+  "sek": 74
+ },
+ {
+  "name": "Servier",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://servier.com/en/careers/",
+     "status": 200,
+     "titel": "Join us on a journey that truly matters.",
+     "url": "https://servier.com/en/careers/"
+    },
+    {
+     "final": "https://jobs.servier.com/",
+     "status": 200,
+     "url": "https://jobs.servier.com"
+    },
+    {
+     "final": "https://jobs.servier.com/?locale=en_US",
+     "status": 200,
+     "url": "https://jobs.servier.com/?locale=en_US"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "jobs.servier.com": 118,
+    "servier.com": 84,
+    "vimeo.com": 6,
+    "policies.google.com": 6,
+    "twitter.com": 4,
+    "www.linkedin.com": 4,
+    "servier-2022.licornpreprod2.fr": 3,
+    "www.instagram.com": 3,
+    "servier.fr": 2,
+    "www.facebook.com": 2,
+    "linkedin.com": 1,
+    "instagram.com": 1,
+    "facebook.com": 1,
+    "fr-fr.facebook.com": 1,
+    "tarteaucitron.io": 1
+   },
+   "laenderlinks": {
+    "HL fr": "https://servier.com/carrieres/",
+    "HL en": "https://servier.com/en/careers/",
+    "Join our global team": "https://jobs.servier.com/?locale=en_US",
+    "Deutsch (Deutschland)": "https://jobs.servier.com/?locale=de_DE",
+    "English (United Kingdom)": "https://jobs.servier.com/?locale=en_GB",
+    "Español (España)": "https://jobs.servier.com/?locale=es_ES",
+    "Français (France)": "https://jobs.servier.com/?locale=fr_FR",
+    "Magyar (Magyarország)": "https://jobs.servier.com/?locale=hu_HU",
+    "Italiano (Italia)": "https://jobs.servier.com/?locale=it_IT",
+    "Português (Brasil)": "https://jobs.servier.com/?locale=pt_BR"
+   }
+  },
+  "basis": {
+   "stellen": 152,
+   "praktika": 13,
+   "laender_alle": {
+    "unbekannt": 152
+   },
+   "laender_praktika": {
+    "unbekannt": 13
+   }
+  },
+  "spezial": {
+   "aktiv": [
+    "en_US",
+    "de_DE",
+    "fr_FR"
+   ],
+   "sprachen": [
+    "ar_SA",
+    "de_DE",
+    "en_GB",
+    "en_US",
+    "es_ES",
+    "fr_FR",
+    "hu_HU",
+    "it_IT",
+    "pl_PL",
+    "pt_BR",
+    "ru_RU",
+    "zh_CN"
+   ],
+   "weitere": {
+    "ar_SA": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "en_GB": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es_ES": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "hu_HU": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "it_IT": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pl_PL": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt_BR": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "ru_RU": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "zh_CN": {
+     "stellen": 148,
+     "praktika": 13,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": []
+  },
+  "sek": 114
+ }
+]
