@@ -30,7 +30,7 @@ STADT_LAND = {
     "Lissabon": "PT", "Brüssel": "BE", "Antwerpen": "BE", "Kopenhagen": "DK", "Athen": "GR",
     "Bukarest": "RO", "Sofia": "BG", "Budapest": "HU", "Den Haag": "NL", "Göteborg": "SE",
     "Luxemburg": "LU", "Barcelona": "ES", "Madrid": "ES", "Sevilla": "ES", "Valencia": "ES",
-    "Paris": "FR", "Lyon": "FR", "Marseille": "FR", "London": "GB", "Edinburgh": "GB",
+    "Paris": "FR", "Lyon": "FR", "Marseille": "FR", "London": "GB", "Edinburgh": "GB", "Belfast": "GB",
     "Dublin": "IE", "Stockholm": "SE", "Helsinki": "FI", "Oslo": "NO", "Amsterdam": "NL",
     "Rotterdam": "NL", "Tallinn": "EE", "Riga": "LV", "Vilnius": "LT", "Sydney": "AU",
     "Melbourne": "AU", "Auckland": "NZ",
