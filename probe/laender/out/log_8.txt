@@ -1,12 +1,22 @@
-  P 5x www.werkenbijbdo.nl/ |  -> https://www.werkenbijbdo.nl/
-  P 4x www.werkenbijbdo.nl/~?_locale |  -> https://www.werkenbijbdo.nl/solliciteren-bij-bdo?_locale=nl
-  P 4x www.werkenbijbdo.nl/jobalert | JOBALERT -> https://www.werkenbijbdo.nl/jobalert
-  P 30x ?subject&body | Email -> mailto:?subject=AT%20-%20INT%2BEXT%20-%20UCBA%20-%20Professional%20%E2%80%93%20CORP%20%E2%80%93%20Analyst%20Corporate%20Structured%20Finance%20(f%2Fm%
-  P 26x careers.unicredit.eu/en_GB/jobsearch/JobDetail/~/# | Analyst - Corporate Structured Finance (f/m/d) -> https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/AT-INT-EXT-UCBA-Professional-CORP-Analyst-Corporate-Structured-Finance-f-m-d-EN/124375
-  J 3 GET https://careers.unicredit.eu/4/_portalCookieUserConsent?method=getAll BODY  REC {"id": 1, "name": "Technical cookies", "languageId": 14, "description": "Cookies that are essential for the portal to function properly. They can't be switched off.", "variableName": "essential", "isBuiltin": 1, "sortOrder": 1, "canBeDisabled": false, "isEnabled": true}
-  P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/se/en/careers/ | Careers -> https://www.oaklins.com/se/en/careers/
-  P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
-  FRAME https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCnAO2hHxPe472SLN872FK4PlEoVCdz06uFjN1tVbph123ydqF1lk-aCkXjLHeCBdMgthNjKPT1ye
-  P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
+  P 6x kpmg.com/at/de/media/newsletter.html | Übersicht Newsletter -> https://kpmg.com/at/de/media/newsletter.html
+  P 5x kpmg.com/at/de/misc/kontaktformular.html | mail_outline Kontaktieren Sie uns -> https://kpmg.com/at/de/misc/kontaktformular.html
+  J 163 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/at/de BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Austria", "linkURL": "/at/en.html"}
+  P 7x www.pwc.com/gx/en/services/tax/~ | M&A tax -> https://www.pwc.com/gx/en/services/tax/mergers-and-acquisitions.html
+  J 192 GET https://www.pwc.com/gx/en/careers/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 192 GET https://www.pwc.com/gx/en/careers/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  P 4x jobs.bawaggroup.at/search/?q&locationsearch&searchResultView&locale | Deutsch (Deutschland) -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST&locale=de_DE
+  P 3x www.bawag.at/bawag/ueber-uns/karriere | Deine BAWAG Karriere -> https://www.bawag.at/bawag/ueber-uns/karriere
+  T Mit der weiteren Nutzung dieser Website und der Navigation auf dieser Website stimmen Sie der Verwendung von Cookies zu. Akzeptieren Schließen Deine BAWAG Karriere Das kannst Du erwarten Sprache Profil anzeigen Mitarbeiter-Anmeldung Stellen suchen Suche verfeinern Suche verfeinern Land Arbeitsort Unternehmen Tätigkeitsbereich Berufserfahrung 1 bis 10 von 21 Ergebnissen 1 bis 10 von 21 Ergebnissen 
+  L  -> https://karriere.fresenius.de/job-detail/2ee8364e-2f6e-5924-86c0-55f25298c3a3/global-business-analyst-admin-m-f-d-content-product-platforms
+  P 40x karriere.fresenius.de/job-detail/~/~ |  -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
+  P 4x karriere.fresenius.de/ | Zur Startseite -> https://karriere.fresenius.de/
+
+## Enel | https://jobs.enel.com/en_US/careers/SearchJobs/intern
+  -> https://jobs.enel.com/en_US/careers/SearchJobs/intern/ 404 
+  T Oops! It looks like you're lost... The page you requested may have moved, been deleted or never existed.
+  T Oops! It looks like you're lost... The page you requested may have moved, been deleted or never existed.
+
+## Volksbank OOE | https://www.volksbank-ooe.at/karriere
+  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.volksbank-ooe.at/karriere
+Call log:
+  - navigating to "https://www.volksbank-ooe.at/karriere", wa

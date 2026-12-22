@@ -1,42 +1,96 @@
 
-## BDO NL Stage | https://www.werkenbijbdo.nl/studenten
-  -> https://www.werkenbijbdo.nl/studenten 404 
+## KPMG AT | https://kpmg.com/at/de/karriere.html
+  -> https://kpmg.com/at/de/karriere.html 404 Error 404
+  L Zurück zur Inhaltsseite -> https://kpmg.com/at/de/karriere.html#kpmg-accessibility-main
+  L Übersicht Karriere -> https://kpmg.com/at/de/careers.html
+  L Karriereblog -> https://kpmg.com/at/de/insights/karriere.html
+  L Offene Stellen -> https://bewerbung.kpmg.at/go/Alle-Stellen/9402055/
+  L Offene Stellen wird in einer neuen Registerkarte geöffnet -> https://bewerbung.kpmg.at/
+  P 10x kpmg.com/at/de/insights/~ | KPMG KI-Services -> https://kpmg.com/at/de/insights/kpmg-ki-services.html
+  P 10x kpmg.com/at/de/services/tax/~ | Tax Transformation & Technology Schaffung einer ag -> https://kpmg.com/at/de/services/tax/tax-transformation-and-technology.html
+  P 6x kpmg.com/at/de/services/advisory/~ | Cybersecurity & IT Risk Risiken erkennen, Chancen  -> https://kpmg.com/at/de/services/advisory/cybersecurity-it-risk.html
+  P 6x kpmg.com/at/de/media/events.html | Events & Webinare -> https://kpmg.com/at/de/media/events.html
+  P 6x kpmg.com/at/de/media/newsletter.html | Übersicht Newsletter -> https://kpmg.com/at/de/media/newsletter.html
+  P 5x kpmg.com/at/de/misc/kontaktformular.html | mail_outline Kontaktieren Sie uns -> https://kpmg.com/at/de/misc/kontaktformular.html
+  J 163 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/at/de BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Austria", "linkURL": "/at/en.html"}
+
+## PwC global | https://www.pwc.com/gx/en/careers.html
+  -> https://www.pwc.com/gx/en/careers.html 200 Careers at PwC | PwC
   FRAME about:blank
-  FRAME https://consentcdn.cookiebot.com/sdk/bc-v5.min.html
-  P 31x www.werkenbijbdo.nl/studenten | Toestemming -> https://www.werkenbijbdo.nl/studenten#
-  P 6x www.werkenbijbdo.nl/option/interessegebied/~ |  -> https://www.werkenbijbdo.nl/option/interessegebied/tax-legal-1
-  P 6x www.werkenbijbdo.nl/~ |  -> https://www.werkenbijbdo.nl/Innovatie-en-AI-bij-BDO
-  P 5x www.werkenbijbdo.nl/ |  -> https://www.werkenbijbdo.nl/
-  P 4x www.werkenbijbdo.nl/~?_locale |  -> https://www.werkenbijbdo.nl/solliciteren-bij-bdo?_locale=nl
-  P 4x www.werkenbijbdo.nl/jobalert | JOBALERT -> https://www.werkenbijbdo.nl/jobalert
+  L Search for a job -> https://www.pwc.com/gx/en/careers.html#territory-selector
+  L Search PwC jobs -> https://www.pwc.com/us/en/careers.html
+  L Search Strategy& jobs -> https://www.strategyand.pwc.com/us/en/careers.html
+  P 79x www.pwc.com/gx/en/careers.html | Skip to content -> https://www.pwc.com/gx/en/careers.html#title
+  P 14x www.pwc.com/m1/en.html | Bahrain -> https://www.pwc.com/m1/en.html
+  P 11x www.pwc.com/gx/en/about/~ | Asia Pac -> https://www.pwc.com/gx/en/about/pwc-asia-pacific.html
+  P 10x www.pwc.com/gx/en/ghost/~/~ | Humans depicted in this image are AI generated The -> https://www.pwc.com/gx/en/ghost/aem-ghost-pages/ai-value-motion-guide.html
+  P 8x www.pwc.com/gx/en/services/workforce/~ | Culture, leadership and change -> https://www.pwc.com/gx/en/services/workforce/culture-change-and-leadership.html
+  P 7x www.pwc.com/gx/en/services/tax/~ | M&A tax -> https://www.pwc.com/gx/en/services/tax/mergers-and-acquisitions.html
+  J 192 GET https://www.pwc.com/gx/en/careers/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 192 GET https://www.pwc.com/gx/en/careers/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
 
-## UniCredit Such2 | https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=50
-  -> https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=50 200 Job Search | UniCredit
-  L 2 -> https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset=15
-  L 3 -> https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset=30
-  L 4 -> https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset=45
-  L 5 -> https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset=60
-  L 6 -> https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset=75
-  L Next >> -> https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset=15
-  P 30x www.facebook.com/sharer/sharer.php?u&display | Facebook -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareers.unicredit.eu%2Fen_GB%2Fjobsearch%2FJobDetail%2FAT-INT-EXT-UCBA-Professional-CORP-An
-  P 30x careers.unicredit.eu/_linkedinApiv2?portalUrl&portalUrlPath&action&shareUrl | LinkedIn -> https://careers.unicredit.eu/_linkedinApiv2?portalUrl=https%3A%2F%2Fcareers.unicredit.eu%2F&portalUrlPath=jobsearch&action=INIT_SHARE&shareUrl=https%3
-  P 30x twitter.com/intent/tweet?url&text | X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fcareers.unicredit.eu%2Fen_GB%2Fjobsearch%2FJobDetail%***
-  P 30x www.xing.com/spi/shares/new?url | Xing -> https://www.xing.com/spi/shares/new?url=https%3A%2F%2Fcareers.unicredit.eu%2Fen_GB%2Fjobsearch%2FJobDetail%***
-  P 30x ?subject&body | Email -> mailto:?subject=AT%20-%20INT%2BEXT%20-%20UCBA%20-%20Professional%20%E2%80%93%20CORP%20%E2%80%93%20Analyst%20Corporate%20Structured%20Finance%20(f%2Fm%
-  P 26x careers.unicredit.eu/en_GB/jobsearch/JobDetail/~/# | Analyst - Corporate Structured Finance (f/m/d) -> https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/AT-INT-EXT-UCBA-Professional-CORP-Analyst-Corporate-Structured-Finance-f-m-d-EN/124375
-  J 3 GET https://careers.unicredit.eu/4/_portalCookieUserConsent?method=getAll BODY  REC {"id": 1, "name": "Technical cookies", "languageId": 14, "description": "Cookies that are essential for the portal to function properly. They can't be switched off.", "variableName": "essential", "isBuiltin": 1, "sortOrder": 1, "canBeDisabled": false, "isEnabled": true}
+## BAWAG | https://jobs-talent.bawag.at/
+  -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST 200 bawagpskba - Stellen
+  SIG successfactors: ['jobs2web', 'rmkcdn.successfactors.com']
+  SIG phenom: ['/widgets']
+  L  -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST#content
+  L Sprache -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST#
+  L Deutsch (Deutschland) -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST&locale=de_DE
+  L English (United States) -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST&locale=en_US
+  L Profil anzeigen -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST#
+  L Menü -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST#
+  L Kundenberater Filiale Innsbruck* -> https://jobs.bawaggroup.at/job/Kundenberater-Filiale-Innsbruck/787-de_DE
+  L Mitarbeiter Postlogistik und Dokumentendigitalisierung* -> https://jobs.bawaggroup.at/job/Mitarbeiter-Postlogistik-und-Dokumentendigitalisierung/825-de_DE
+  L Kundenberater mit Berufserfahrung Filiale Dornbirn* -> https://jobs.bawaggroup.at/job/Kundenberater-mit-Berufserfahrung-Filiale-Dornbirn/782-de_DE
+  L Kundenberater Filiale Linz* -> https://jobs.bawaggroup.at/job/Kundenberater-Filiale-Linz/650-de_DE
+  L Leasingabwicklung Vertriebsinnendienst Klagenfurt * -> https://jobs.bawaggroup.at/job/Leasingabwicklung-Vertriebsinnendienst-Klagenfurt/798-de_DE
+  L Kundenbetreuer mit Berufserfahrung Knittelfeld* -> https://jobs.bawaggroup.at/job/Kundenbetreuer-mit-Berufserfahrung-Knittelfeld/799-de_DE
+  L Sachbearbeiter Patientenservice* -> https://jobs.bawaggroup.at/job/Sachbearbeiter-Patientenservice/832-de_DE
+  L Customer Relationship Manager Dental & Healthcare* -> https://jobs.bawaggroup.at/job/Customer-Relationship-Manager-Dental-&amp;-Healthcare/833-de_DE
+  L Kundenberater mit Berufserfahrung* St. Pölten -> https://jobs.bawaggroup.at/job/Kundenberater-mit-Berufserfahrung-St_-P%C3%B6lten/736-de_DE
+  L Senior Java Backend Engineer* -> https://jobs.bawaggroup.at/job/Senior-Java-Backend-Engineer/802-de_DE
+  P 9x jobs.bawaggroup.at/job/~/# | Kundenberater Filiale Innsbruck* -> https://jobs.bawaggroup.at/job/Kundenberater-Filiale-Innsbruck/787-de_DE
+  P 6x jobs.bawaggroup.at/search/?q&locationsearch&searchResultView |  -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST#content
+  P 4x jobs.bawaggroup.at/search/?q&locationsearch&searchResultView&locale | Deutsch (Deutschland) -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST&locale=de_DE
+  P 3x www.bawag.at/bawag/ueber-uns/karriere | Deine BAWAG Karriere -> https://www.bawag.at/bawag/ueber-uns/karriere
+  T Mit der weiteren Nutzung dieser Website und der Navigation auf dieser Website stimmen Sie der Verwendung von Cookies zu. Akzeptieren Schließen Deine BAWAG Karriere Das kannst Du erwarten Sprache Profil anzeigen Mitarbeiter-Anmeldung Stellen suchen Suche verfeinern Suche verfeinern Land Arbeitsort Unternehmen Tätigkeitsbereich Berufserfahrung 1 bis 10 von 21 Ergebnissen 1 bis 10 von 21 Ergebnissen 
 
-## Oaklins SE | https://www.oaklins.com/se/en/careers/
-  -> https://www.oaklins.com/se/en/careers/ 200 Careers | Oaklins Sweden: Mid-market M&A and financial advice globally
-  FRAME https://player.vimeo.com/video/747941246?dnt=1&app_id=122963
-  FRAME https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/***
-  P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/se/en/careers/ | Careers -> https://www.oaklins.com/se/en/careers/
-  P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
+## Fresenius | https://karriere.fresenius.de/job-suche?search=intern
+  -> https://karriere.fresenius.de/job-suche?search=intern 200 Jobsuche
+  FRAME about:blank
+  L Job finden -> https://karriere.fresenius.de/job-suche
+  L  -> https://twitter.com/Fresenius_Jobs
+  L  -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
+  L Expert Quality Control (m/w/d) - Validierung & Qualifizierung -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
+  L  -> https://karriere.fresenius.de/job-detail/9b0a6c4e-ed31-5a4c-b84e-48d8e7511eef/facharzt-sapv-m-w-d-als-krankheitsvertretung
+  L Facharzt SAPV (m/w/d) als Krankheitsvertretung -> https://karriere.fresenius.de/job-detail/9b0a6c4e-ed31-5a4c-b84e-48d8e7511eef/facharzt-sapv-m-w-d-als-krankheitsvertretung
+  L  -> https://karriere.fresenius.de/job-detail/4dcdf1c6-ad61-5eef-a718-da2a7ab63c70/process-architect-store-to-ship-m-f-d
+  L Process Architect Store-to-Ship (m/f/d) -> https://karriere.fresenius.de/job-detail/4dcdf1c6-ad61-5eef-a718-da2a7ab63c70/process-architect-store-to-ship-m-f-d
+  L  -> https://karriere.fresenius.de/job-detail/aa3aa091-3f9d-563c-a85d-7a7a8482b5bd/stellvertr-leitung-op-m-w-d
+  L Stellvertr. Leitung OP (m/w/d) -> https://karriere.fresenius.de/job-detail/aa3aa091-3f9d-563c-a85d-7a7a8482b5bd/stellvertr-leitung-op-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/40df1c97-588b-5a0d-949a-889d1cac7255/sales-process-specialist-pricing-sap-m-w-d
+  L Sales Process Specialist - Pricing & SAP (m/w/d) -> https://karriere.fresenius.de/job-detail/40df1c97-588b-5a0d-949a-889d1cac7255/sales-process-specialist-pricing-sap-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/a94f46bc-7683-5479-8475-67d686fcc572/personalreferent-m-w-d
+  L Personalreferent (m/w/d) -> https://karriere.fresenius.de/job-detail/a94f46bc-7683-5479-8475-67d686fcc572/personalreferent-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/b981694e-af44-5215-ab49-45aabcdbc308/sachbearbeiter-entgeltabrechnung-lohn-gehaltsbuchhalter-m-w-d
+  L Sachbearbeiter Entgeltabrechnung / Lohn- & Gehaltsbuchhalter (m/w/d) -> https://karriere.fresenius.de/job-detail/b981694e-af44-5215-ab49-45aabcdbc308/sachbearbeiter-entgeltabrechnung-lohn-gehaltsbuchhalter-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/7d763a40-fddb-55f7-a80a-ed3f5dc0d5c5/assistenzarzt-strahlentherapie-m-w-d
+  L Assistenzarzt Strahlentherapie (m/w/d) -> https://karriere.fresenius.de/job-detail/7d763a40-fddb-55f7-a80a-ed3f5dc0d5c5/assistenzarzt-strahlentherapie-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/519ee605-50fd-524d-b9f0-f36af584c372/facharzt-strahlentherapie-m-w-d
+  L Facharzt Strahlentherapie (m/w/d) -> https://karriere.fresenius.de/job-detail/519ee605-50fd-524d-b9f0-f36af584c372/facharzt-strahlentherapie-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/56abe8c5-fdfd-59e2-9e75-414f6079e900/ausbildung-medizinischer-technologe-radiologie-mtr-m-w-d
+  L Ausbildung Medizinischer Technologe Radiologie / MTR (m/w/d) -> https://karriere.fresenius.de/job-detail/56abe8c5-fdfd-59e2-9e75-414f6079e900/ausbildung-medizinischer-technologe-radiologie-mtr-m-w-d
+  L  -> https://karriere.fresenius.de/job-detail/722e9577-c8fe-5205-8abe-7e7b532471a6/director-third-party-management-biopharma-m-f-d
+  L Director Third Party Management Biopharma (m/f/d) -> https://karriere.fresenius.de/job-detail/722e9577-c8fe-5205-8abe-7e7b532471a6/director-third-party-management-biopharma-m-f-d
+  L  -> https://karriere.fresenius.de/job-detail/2ee8364e-2f6e-5924-86c0-55f25298c3a3/global-business-analyst-admin-m-f-d-content-product-platforms
+  P 40x karriere.fresenius.de/job-detail/~/~ |  -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
+  P 4x karriere.fresenius.de/ | Zur Startseite -> https://karriere.fresenius.de/
 
-## Oaklins SG | https://www.oaklins.com/sg/en/careers/
-  -> https://www.oaklins.com/sg/en/careers/ 200 Careers | Oaklins Singapore: Mid-market M&A and financial advice globa
-  FRAME https://player.vimeo.com/video/747941246?dnt=1&app_id=122963
-  FRAME https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/***
-  P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
+## Enel | https://jobs.enel.com/en_US/careers/SearchJobs/intern
+  -> https://jobs.enel.com/en_US/careers/SearchJobs/intern/ 404 
+  T Oops! It looks like you're lost... The page you requested may have moved, been deleted or never existed.
+
+## Volksbank OOE | https://www.volksbank-ooe.at/karriere
+  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.volksbank-ooe.at/karriere
+Call log:
+  - navigating to "https://www.volksbank-ooe.at/karriere", wa
