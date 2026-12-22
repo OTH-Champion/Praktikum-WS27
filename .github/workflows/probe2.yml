@@ -2,7 +2,7 @@ name: ATS-Probe 2 (Hilfslauf)
 
 on:
   push:
-    branches: [main]
+    branches: [main, laender-abdeckung]
     paths:
       - "probe/firms2.txt"
   workflow_dispatch:

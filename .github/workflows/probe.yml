@@ -2,7 +2,7 @@ name: ATS-Probe (Hilfslauf)
 
 on:
   push:
-    branches: [main]
+    branches: [main, laender-abdeckung]
     paths:
       - "probe/firms.txt"
       - "probe/probe.py"

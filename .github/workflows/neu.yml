@@ -4,7 +4,7 @@ name: Neue Firmen testen (Hilfslauf)
 # probe/neu_result.txt. Ändert nichts an der Website.
 on:
   push:
-    branches: [main]
+    branches: [main, laender-abdeckung]
     paths:
       - "probe/neue_firmen.yaml"
   workflow_dispatch:
