@@ -1,12 +1,15 @@
-  L Ledende revisor til BDO Public Audit i Roskilde -> https://jobs.bdo.dk/ad/ledende-revisor-til-bdo-public-audit-i-roskilde/6rezou
-  L Legal Counsel til Corporate Commercial hos BDO i Esbjerg -> https://jobs.bdo.dk/ad/legal-counsel-til-corporate-commercial-hos-bdo-i-esbjerg/6emgct
-  P 68x void(0); | Log ind -> javascript:void(0);
-  P 30x ?subject&body | Email -> mailto:?subject=AT%20-%20INT%2BEXT%20-%20UCBA%20-%20Professional%20%E2%80%93%20CORP%20%E2%80%93%20Analyst%20Corporate%20Structured%20Finance%20(f%2Fm%
-  P 26x careers.unicredit.eu/en_GB/jobsearch/JobDetail/~/# | Analyst - Corporate Structured Finance (f/m/d) -> https://careers.unicredit.eu/en_GB/jobsearch/JobDetail/AT-INT-EXT-UCBA-Professional-CORP-Analyst-Corporate-Structured-Finance-f-m-d-EN/124375
-  J 3 GET https://careers.unicredit.eu/4/_portalCookieUserConsent?method=getAll BODY  REC {"id": 1, "name": "Technical cookies", "languageId": 14, "description": "Cookies that are essential for the portal to function properly. They can't be switched off.", "variableName": "essential", "isBuiltin": 1, "sortOrder": 1, "canBeDisabled": false, "isEnabled": true}
-  P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/fi/en/careers/ | Careers -> https://www.oaklins.com/fi/en/careers/
-  P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
-  FRAME https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCsitTyxdL6rF7Y9Kfxd-Y8BWzM_AKb4x3pwHDctmDlWwyg9HA4_KQU1D6pI4qfDbqd8YssnWA3ZC
-  P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
+  P 4x kpmg.com/ch/en/misc/rfp.html | description Request RFP -> https://kpmg.com/ch/en/misc/rfp.html
+  J 164 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/ch/en BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Switzerland", "linkURL": "/ch/de.html"}
+  J 1 GET https://players.brightcove.net/3755095886001/default_default/config.json BODY  REC {"injected_version": "1.4.0", "name": "qualityMenu", "options": {"useResolutionLabels": true}, "registry_id": "@brightcove/videojs-quality-menu", "scripts": ["//players.brightcove.net/videojs-quality-menu/1.4.0/videojs-quality-menu.min.js", "//players.brightcove.net/videojs-quality-menu/1.4.0/lang/ar.js", "//players.brightcove.net/videojs-quality-menu/1.4.0/lang/de.js", "//players.brightcove.net/videojs-quality-menu/1.4.0/lang/es.js", "//players.brightcove.net/videojs-quality-menu/1.4.0/lang/fr.js", "//players.brightcove.net/videojs-quality-menu/1.4.0/lang/ja.js", "//players.brightcove.net/videojs-quality-menu/1.4.0/lang/ko.js", "//players.brightcove.net/videojs-quality-menu/1.4.0/lang/zh-Ha
+  P 6x www.pwc.co.uk/careers/people-stories.html | Our people, their stories. -> https://www.pwc.co.uk/careers/people-stories.html
+  P 5x www.pwc.com/us/en.html | America -> https://www.pwc.com/us/en.html
+  J 192 GET https://www.pwc.co.uk/careers/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  P 3x www.grantthornton.de/services/audit_assurance/ |  -> https://www.grantthornton.de/services/audit_assurance/
+  P 3x www.grantthornton.de/services/advisory/ |  -> https://www.grantthornton.de/services/advisory/
+  P 3x www.grantthornton.de/services/tax/ |  -> https://www.grantthornton.de/services/tax/
+  P 7x www.beiersdorf.com/meta-pages/~ | Conditions of Use -> https://www.beiersdorf.com/meta-pages/conditions-of-use
+  P 7x www.beiersdorf.de/karriere/jobs/# | Ausbildung Mechatroniker (w/m/d) 2027 Production & -> https://www.beiersdorf.de/karriere/jobs/d21a398b57fb315af2b7ca90679b4a39
+  P 6x www.beiersdorf.com/investor-relations/compliance/~ | Incident Reporting -> https://www.beiersdorf.com/investor-relations/compliance/incident-reporting-platform
+  P 6x recruitment.macquarie.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage&jobOffset | 2 -> https://recruitment.macquarie.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=9&jobOffset=9
+  P 3x www.macquarie.com/disclosures/~ | Important information -> https://www.macquarie.com/disclosures/important-terms-and-information.html
+  J 4 GET https://recruitment.macquarie.com/46/_portalCookieUserConsent?method=getAll BODY  REC {"id": 1, "name": "Strictly necessary cookies", "languageId": 1, "description": "These cookies are necessary for the website to function and cannot be switched off. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but then some parts of the site will not work. These cookies do not store any personally identifiable information.", "variableName": "essential", "isBuiltin": 1, "sortOrder": 1, "canBeDisabled": false, "isEnabled": true}
