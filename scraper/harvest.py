@@ -151,7 +151,7 @@ def _click_next(page: Page, selector: str | None = None) -> bool:
 
 NUMMER_JS = """(n) => {
   const gut = /pag(e|in|er)|seite|blätter/i;
-  for (const e of document.querySelectorAll('a, button, [role=button], [role=link]')) {
+  for (const e of document.querySelectorAll('a, button, [role=button], [role=link], [data-page], span[class*=pagin], li[class*=pagin]')) {
     if ((e.innerText || '').trim() !== String(n) || !e.getClientRects().length) continue;
     let k = e, treffer = false;
     for (let i = 0; i < 5 && k; i++, k = k.parentElement)

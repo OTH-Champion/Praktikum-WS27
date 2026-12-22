@@ -1,4 +1,4 @@
-# Firmenliste für Praktikum WS27 (Stand 21.12.2026: 647 Einträge)
+# Firmenliste für Praktikum WS27 (Stand 22.12.2026: 658 Einträge)
 # --------------------------------
 # Neue Firma: Block kopieren, Name und Adresse der Karriereseite eintragen, "Commit changes".
 # enabled: false  -> Firma wird (vorübergehend) nicht abgefragt, erscheint aber in der Firmenliste.
@@ -36,6 +36,7 @@
 #   career_url    Link, der auf der Seite bei "Berücksichtigte Unternehmen" erscheint
 #   suchbegriffe  eigene Suchbegriffe statt der aus settings.yaml
 #   urls          mehrere Stellenbörsen derselben Firma (statt url)
+#   softgarden      https://firma.career.softgarden.de  (liest /jobs.feed.json, alle Stellen)
 #   weitere_quellen  Länderportale mit eigener Adresse oder eigenem Bewerbersystem. Jeder Eintrag ist ein eigener Block mit
 #                 land (Anzeigename im Protokoll), ats, url usw.; default_land = Land der Stellen, wenn die Anzeige keines nennt.
 #                 Beispiel: - {land: Österreich, ats: recruitee, url: "https://firma-at.recruitee.com", default_land: AT}
