@@ -1,21 +1,25 @@
-  P 4x www.bmwgroup.jobs/en/application-tips.html | Application Tips -> https://www.bmwgroup.jobs/en/application-tips.html
-  P 4x www.bmwgroup.jobs/en/our-culture.html | Our Corporate Culture -> https://www.bmwgroup.jobs/en/our-culture.html
-  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:20:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}
-  P 5x kpmg.com/ie/en/careers/global-mobility.html | Global mobility -> https://kpmg.com/ie/en/careers/global-mobility.html
-  P 4x kpmg.com/ie/en.html |  -> https://kpmg.com/ie/en.html
-  J 6 POST https://kpmg.com/ecsearch/ie_en BODY {"id":"universal_filtering_template_onload","params":{"sort":"desc","size":6,"from":0,"filter_tags_1":["kpmg-tags:ie/en/careers"],"primary_tag":"kpmg-tags:ie/en/careers","document_type":["INSIGHT","GENERIC"],"sortByFilterDate":true}} REC {"cqTagsWithTitle": ["Careers~kpmg-tags:ie/en/careers", "Experienced~kpmg-tags:ie/en/careers/experienced"], "description": "Support jobs for experienced professionals at KPMG", "title": "Support", "document_id": "a76c0a3a-b756-40e8-a7cc-b79622007222", "original_pub_date": "2026-08-05T14:48:54", "filter_year": 2026, "formatted_filter_date": "19-11-2026", "document_type": "GENERIC", "formatted_original_pub_date": "05-08-2026", "qualified_url": "https://kpmg.com/ie/en/careers/experienced-professionals/support.html", "image_url": "https://assets.kpmg.com/is/image/kpmgcloud/ie-eh-support", "cqTags": ["kpmg-tags:ie/en/careers", "kpmg-tags:ie/en/careers/experienced"], "image_alt_text": "Smiling wom
-  P 6x www.deloitte.com/at/de/services/consulting/services/~?icid | Engineering, AI & Data -> https://www.deloitte.com/at/de/services/consulting/services/engineering-ai-data.html?icid=top_engineering-ai-data
-  P 6x careers.smartrecruiters.com/DeloitteAT/deloitte-jobs | Jobportal -> https://careers.smartrecruiters.com/DeloitteAT/deloitte-jobs
-  P 6x careers.smartrecruiters.com/DeloitteAT/deloitte-jobs.html | Jetzt bewerben -> https://careers.smartrecruiters.com/DeloitteAT/deloitte-jobs.html
-  P 6x wa.me/?text | WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574
-  P 6x twitter.com/intent/tweet?url&text | X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574&text=Business+Intern+%2812+months%29
-  J 158 GET https://api.usercentrics.eu/settings/GXj83XOdm/latest/en.json BODY  REC {"name": "Usercentrics Consent Management Platform + Bridge"}
-  J 158 GET https://api.usercentrics.eu/settings/GXj83XOdm/latest/en.json BODY  REC {"name": "Usercentrics Consent Management Platform + Bridge"}
+  P 3x www.werkenbijkpmg.nl/privacy-statement | hier -> https://www.werkenbijkpmg.nl/privacy-statement
+  P 3x www.werkenbijkpmg.nl/ |  -> https://www.werkenbijkpmg.nl/
+  P 3x www.werkenbijkpmg.nl/vacatures | Alle vacatures -> https://www.werkenbijkpmg.nl/vacatures
+  P 3x www.werkenbijkpmg.nl/vacatures | Alle vacatures -> https://www.werkenbijkpmg.nl/vacatures
 
-## Honda2 | https://www.hondacareers.eu/
-  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.hondacareers.eu/
+## Deloitte ES | https://empleo.es.deloitte.com/
+  FEHLER Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - navigating to "https://www.hondacareers.eu/", waiting until "domco
-  P 6x careers.woolworthsgroup.com.au/_linkedinApiv2?portalUrl&portalUrlPath&action&shareUrl | LinkedIn -> https://careers.woolworthsgroup.com.au/_linkedinApiv2?portalUrl=https%3A%2F%2Fcareers.woolworthsgroup.com.au%2F&portalUrlPath=apply&action=INIT_SHARE&
-  P 4x careers.woolworthsgroup.com.au/en_GB/apply/~ | Careers at Woolworths Careers at Woolworths -> https://careers.woolworthsgroup.com.au/en_GB/apply/careers-at-woolworths
-  P 3x careers.woolworthsgroup.com.au/en_GB/apply/search-jobs/intern/?jobRecordsPerPage&jobOffset | 2 -> https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs/intern/?jobRecordsPerPage=6&jobOffset=6
+  - navigating to "https://empleo.es.deloitte.com/", waiting until "domcontentloaded"
+
+  FEHLER Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://empleo.es.deloitte.com/", waiting until "domcontentloaded"
+
+
+## PwC NL | https://www.werkenbijpwc.nl/
+  FEHLER Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at https://www.werkenbijpwc.nl/
+Call log:
+  - navigating to "https://www.werkenbijpwc.nl/", waiting un
+  P 7x www.telekom.hu/karrier | Ugrás az elsődleges navigációhoz -> https://www.telekom.hu/karrier#frame-megamenu
+  P 3x www.telekom.hu/karrier/magentalife | Milyen itt dolgozni? -> https://www.telekom.hu/karrier/magentalife
+  J 31 GET https://www.telekom.hu/karrier/api/jobs?keyword=&areas= BODY  REC {"id": 704495767, "name": "Ügyfélkapcsolat és értékesítés", "tooltip": false}
+  P 3x db.jobs/de-de/berufe |  -> https://db.jobs/de-de/berufe
+  P 3x db.jobs/de-de/~ |  -> https://db.jobs/de-de/warum-zur-db
+  P 3x db.jobs/de-de/bewerbungstipps |  -> https://db.jobs/de-de/bewerbungstipps
