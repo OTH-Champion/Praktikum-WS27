@@ -188,6 +188,31 @@ def main() -> int:
     assert run.better_title("Praktikum Einkauf", "Praktikum Vertrieb", "https://x.de/a") == "Praktikum Einkauf"
     print("Titel-Tests bestanden.")
 
+    # Avature: Suchbegriff im Pfad, Blättern über den vom Portal genannten Parameter
+    def av_get(url, **kw):
+        def karte(n, t, o):
+            return (f'<article class="article"><h3><a href="/en_US/x/JobDetail/{n}">{t}</a></h3><span>{o}</span>'
+                    f'<a href="/en_US/x/JobDetail/{n}">Learn more</a></article>')
+        blatt = '<a href="?folderRecordsPerPage=6&amp;folderOffset=6">2</a>'
+        if "/JobDetail/" in url:
+            return SimpleNamespace(text=f"<div>{DESC_DE}</div>", status_code=200)
+        if "/SearchJobs/intern/" in url:
+            txt = karte(1001, "Marketing Intern", "Vienna, Austria") + blatt if "Offset" not in url else \
+                karte(1002, "Finance Intern", "Milan, Italy")
+            return SimpleNamespace(text=txt, status_code=200)
+        return SimpleNamespace(text="", status_code=200)
+    av = adapters.ADAPTERS["avature"].list(SimpleNamespace(get=av_get), {"name": "AV", "url": "https://j.x.com/en_US/x"}, settings)
+    assert [j["title"] for j in av] == ["Marketing Intern", "Finance Intern"], av
+    assert geo.resolve(av[0]["locations"])[0] == [{"stadt": "Wien", "land": "AT"}], av[0]
+    assert geo.resolve(["Italy-Milan"])[0] == [{"stadt": "Mailand", "land": "IT"}]
+    assert geo.resolve(["United States-Austin"])[1] == "fremd"
+
+    # Mehrere Quellen je Firma (Länderportale)
+    q = run.quellen({"name": "F", "ats": "greenhouse", "url": "https://boards.greenhouse.io/f", "default_land": "DE",
+                     "weitere_quellen": [{"land": "Österreich", "ats": "recruitee", "url": "https://f.recruitee.com"}]})
+    assert len(q) == 2 and q[1]["name"] == "F" and "default_land" not in q[1] and run.ats_von(q[1]) == "recruitee"
+    print("Avature- und Quellen-Tests bestanden.")
+
     results = {}
     for comp in comps:
         ad = adapters.ADAPTERS[comp["ats"]]

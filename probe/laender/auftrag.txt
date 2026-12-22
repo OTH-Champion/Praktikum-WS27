@@ -1,60 +1,48 @@
 schau
-BMW|https://www.bmwgroup.jobs/de/de/jobs.html?textSearch=praktikum|job-description|jobs.html
-BMW global|https://www.bmwgroup.jobs/en/en/jobs.html|job-description|jobs.html|/en.html
-BMW start|https://www.bmwgroup.jobs/|bmwgroup.jobs/[a-z]{2}/
-BMW AT|https://www.bmwgroup.jobs/at/de/jobs.html|job-description
-BMW Intern|https://www.bmwgroup.jobs/de/en/jobs.html?textSearch=intern|job-description
-Audi|https://careers.audi.com/|job|search
-Audi2|https://www.audi.com/de/career.html|job|stelle
-VW|https://jobs.volkswagen-group.com/|/[A-Z][a-z]+/|search
-KPMG AT|https://kpmg.com/at/de/karriere.html|job|stelle|karriere
-KPMG CH|https://kpmg.com/ch/en/careers.html|job|apply|vacanc
-KPMG UK|https://www.kpmgcareers.co.uk/|job|search|vacanc
-KPMG ES|https://kpmg.com/es/es/carreras.html|empleo|job|oferta
-KPMG IE|https://kpmg.com/ie/en/careers.html|job|apply|vacanc
-KPMG LU|https://kpmg.com/lu/en/careers.html|job|apply|vacanc
-KPMG NL|https://www.werkenbijkpmg.nl/|vacatur|stage
-KPMG AU|https://kpmg.com/au/en/careers.html|job|apply|vacation
-PwC AT|https://www.pwc.at/de/karriere.html|job|stelle
-PwC CH|https://www.pwc.ch/en/careers-with-pwc.html|job|open
-PwC global|https://www.pwc.com/gx/en/careers.html|job|workday
-PwC UK|https://www.pwc.co.uk/careers.html|job|search|workday
-PwC ES|https://www.pwc.es/es/talento.html|job|oferta|workday
-PwC LU|https://www.pwc.lu/en/careers.html|job|open|workday
-Deloitte AT|https://www.deloitte.com/at/de/careers.html|job|smart
-Deloitte CH|https://www.deloitte.com/ch/en/careers.html|job|apply
-Deloitte UK|https://www.deloitte.com/uk/en/careers.html|job|apply|search
-Deloitte ES|https://www.deloitte.com/es/es/careers.html|job|empleo|oferta
-Deloitte LU|https://www.deloitte.com/lu/en/careers.html|job|apply
-Deloitte global|https://apply.deloitte.com/|job
-BAWAG|https://jobs-talent.bawag.at/|job
-GT DE|https://www.grantthornton.de/karriere/|job|stelle|recruit
-GT DE2|https://grantthornton-de.recruitee.com/|/o/
-EON|https://jobs.eon.com/en?search=intern|/jobs/|job
-Siemens|https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?search=intern|JobDetail|jobOffset|next
-Siemens2|https://jobs.siemens.com/en_US/externaljobs/SearchJobs/intern|JobDetail|jobOffset|next
-Porsche|https://jobs.porsche.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=intern|ac=jobad|next|page
-Telekom|https://careers.telekom.com/en/jobs|job|country
-Magenta|https://karriere.magenta.at/|job
-MTU|https://www.mtu.de/careers/|job|poland|polska
-Fresenius|https://karriere.fresenius.de/job-suche?search=intern|job
-Beiersdorf|https://www.beiersdorf.com/career/your-application/job-search|job
-PUMA|https://about.puma.com/en/careers/job-openings|job
-Honda|https://careers.honda.eu/|job
-Honda2|https://www.hondacareers.eu/|job
-Hyundai|https://jobs.hyundai-europe.com/|job|search
-REWE AT|https://www.rewe-group.at/karriere|job
-Deutsche Bahn|https://db.jobs/en-en/Search?query=intern|job|search
-BearingPoint|https://www.bearingpoint.com/en/careers/open-roles/|country=|open-roles
-Hilti|https://careers.hilti.group/en/jobs/?search=intern|/jobs/|next|page
-Enel|https://jobs.enel.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
-Macquarie|https://recruitment.macquarie.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
-Lenovo|https://jobs.lenovo.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
-Total|https://jobs.totalenergies.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
-Woolworths|https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs/intern|JobDetail|job
-Fonterra|https://careers.fonterra.com/careers/SearchJobs/intern|JobDetail|jobOffset
-Baker Tilly|https://www.bakertilly.de/karriere/stellenangebote.html|job|recruitee
-Baker Tilly AT|https://www.bakertilly.at/karriere|job|stelle
-Forvis Mazars|https://www.forvismazars.com/de/de/karriere|job|stelle|greenhouse
-Forvis Mazars AT|https://www.forvismazars.com/at/de/karriere|job|stelle|greenhouse
-Volksbank OOE|https://www.volksbank-ooe.at/karriere|job
+KPMG UK|https://www.kpmgcareers.co.uk/search/|job|intern|apply
+KPMG CH|https://kpmg.com/ch/en/careers/jobs.html|job
+KPMG NL|https://www.werkenbijkpmg.nl/vacatures/stages-scripties|vacature
+KPMG IE|https://kpmg.com/ie/en/careers/student.html|apply|job|intern
+KPMG IT|https://kpmg.com/it/it/careers.html|job|offerte|lavora
+KPMG FR|https://kpmg.com/fr/fr/carrieres.html|offre|job
+KPMG BE|https://kpmg.com/be/en/careers.html|job|vacanc
+KPMG SG|https://kpmg.com/sg/en/careers.html|job|intern
+KPMG HU|https://kpmg.com/hu/en/careers.html|job|apply
+KPMG PL|https://kpmg.com/pl/pl/careers.html|oferty|praca|job
+KPMG CZ|https://kpmg.com/cz/cs/careers.html|pozice|job
+Deloitte CH|https://apply.deloitte.ch/|job|Search
+Deloitte ES|https://empleo.es.deloitte.com/|job|oferta|search
+Deloitte UK|https://apply.deloitte.co.uk/UKEarlyCareers|Job|Search
+Deloitte NL|https://werkenbijdeloitte.nl/vacatures|vacature
+Deloitte IE|https://www.deloitte.com/ie/en/careers.html|job|apply
+Deloitte IT|https://www.deloitte.com/it/it/careers.html|job|posizioni|offerte
+Deloitte BE|https://www.deloitte.com/be/en/careers.html|job|vacanc
+Deloitte CE|https://www.deloitte.com/ce/en/careers.html|job|apply
+Deloitte AU|https://www.deloitte.com/au/en/careers.html|job|intern
+Deloitte SEA|https://www.deloitte.com/southeast-asia/en/careers.html|job|apply
+PwC CH|https://www.pwc.ch/en/careers-with-pwc/open-positions.html|job|workday|phenom
+PwC NL|https://www.werkenbijpwc.nl/|vacature|stage
+PwC AU|https://www.pwc.com.au/careers.html|job|search
+PwC IT|https://www.pwc.com/it/it/careers.html|job|workday
+PwC AT|https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant|job|workday
+Audi|https://careers.audi.com/desktop.html#/SEARCH/RESULTS/|job|SEARCH
+Audi Karriere|https://www.audi.com/de/karriere-bei-audidriven-by-tech-driven-by-people-17124|job|stelle|career
+GT DE|https://gtde-career.talent-soft.com/|job|stelle|offer
+GT DE2|https://gtde-career.talent-soft.com/job/list-of-jobs.aspx|job|stelle
+MTU Polska|https://www.mtu.de/mtupolska/career/|job|career
+Telekom AT|https://www.magenta.at/karriere|job
+Telekom HU|https://www.telekom.hu/rolunk/karrier|allas|job
+Porsche Holding|https://www.porsche-holding.com/de/karriere|job
+KPMG AT|https://bewerbung.kpmg.at/|job
+Forvis Mazars CH|https://www.forvismazars.com/ch/en/careers|job|vacanc
+BearingPoint AT|https://www.bearingpoint.com/de-at/karriere/stellenangebote/|country|id=
+BearingPoint ES|https://www.bearingpoint.com/en/careers/open-roles/?country=ES|\?id=|country
+BearingPoint all|https://www.bearingpoint.com/en/careers/open-roles/?country=IT|\?id=
+Enel|https://jobs.enel.com/en_US/careers|SearchJobs|JobDetail
+Siemens Seiten|https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship|Offset|page
+Deutsche Bahn|https://db.jobs/service/search/de-de/5441588?query=praktikum|job|Suche
+DB start|https://db.jobs/de-de/Suche|/de-de/Suche|job
+Hilti|https://careers.hilti.group/en/jobs/?search=intern&page=2|/jobs/[0-9]
+Fresenius|https://karriere.fresenius.de/job-suche?search=praktikum&page=2|job-detail
+Beiersdorf|https://www.beiersdorf.com/career/your-application/job-search?search=intern|karriere/jobs|career/jobs|intern
+PUMA|https://about.puma.com/en/careers/job-openings?search=intern|node/|page=

@@ -1,41 +1,82 @@
-# Testlauf: Batch 20
-- name: Galderma
-  ats: workday
-  url: https://galderma.wd3.myworkdayjobs.com/External
-  career_url: https://www.galderma.com/careers
-- name: Alcon
-  ats: workday
-  url: https://alcon.wd5.myworkdayjobs.com/careers_alcon
-  career_url: https://www.alcon.com/careers
-- name: Georg Fischer
-  ats: workday
-  url: https://georgfischer.wd103.myworkdayjobs.com/GeorgFischer_Careers
-  career_url: https://www.georgfischer.com/en/careers.html
-- name: Husqvarna Group
-  ats: workday
-  url: https://husqvarnagroup.wd3.myworkdayjobs.com/External_Career_Site
-  career_url: https://www.husqvarnagroup.com/en/careers
-- name: Valmet
-  ats: workday
-  url: https://valmet.wd103.myworkdayjobs.com/External
-  career_url: https://www.valmet.com/careers/
-- name: JCDecaux
-  ats: greenhouse
-  url: https://boards.greenhouse.io/jcdecaux
-  career_url: https://www.jcdecaux.com/careers
-- name: Oerlikon
+# Testlauf 22.12.2026: Länderportale vorhandener Firmen
+- name: UniCredit
+  ats: avature
+  urls: [https://careers.unicredit.eu/en_GB/jobsearch, https://careers.unicredit.eu/de_DE/jobsearch]
+  unterfirmen: {Bank Austria: '\bUCBA\b|Bank Austria'}
+- name: Siemens
+  ats: avature
+  urls: [https://jobs.siemens.com/en_US/externaljobs, https://jobs.siemens.com/de_DE/externaljobs]
+- name: Lenovo
+  ats: avature
+  url: https://jobs.lenovo.com/en_US/careers
+- name: TotalEnergies
+  ats: avature
+  url: https://jobs.totalenergies.com/en_US/careers
+- name: Macquarie Group
+  ats: avature
+  url: https://recruitment.macquarie.com/en_US/careers
+- name: Woolworths
+  ats: avature
+  url: https://careers.woolworthsgroup.com.au/en_GB/apply
+  suchpfad: search-jobs
+- name: Fonterra
+  ats: avature
+  url: https://careers.fonterra.com/careers
+- name: Fletcher Building
+  ats: avature
+  url: https://careers.fbcareers.com/careers
+- name: Enel
+  ats: avature
+  url: https://jobs.enel.com/en_US/careers
+- name: KPMG
   ats: successfactors
-  url: https://careers.oerlikon.com
-  locales:
-  - en_US
-  - de_DE
-  - fr_FR
-  career_url: https://www.oerlikon.com/en/careers/
-- name: Servier
+  url: https://bewerbung.kpmg.at
+  locales: [de_DE, en_US]
+  default_land: AT
+  weitere_quellen:
+    - {land: Spanien, ats: successfactors, url: "https://carreras.kpmg.es", locales: [es_ES, en_US], default_land: ES}
+    - {land: Luxemburg, ats: successfactors, url: "https://careers.kpmg.lu", locales: [en_US, en_GB], default_land: LU}
+    - {land: Australien, ats: smartrecruiters, url: "https://jobs.smartrecruiters.com/KPMGAustralia1"}
+- name: PwC
+  ats: workday
+  urls:
+    - https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers
+    - https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers
+  weitere_quellen:
+    - {land: Großbritannien, ats: phenom, url: "https://jobs.pwc.co.uk/uk/en/search-results", default_land: GB}
+- name: Deloitte
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/DeloitteAT
+  weitere_quellen:
+    - {land: Luxemburg, ats: successfactors, url: "https://jobs.deloitte.lu", locales: [en_US, en_GB], default_land: LU}
+    - {land: Großbritannien, ats: avature, url: "https://apply.deloitte.co.uk/UKEarlyCareers", default_land: GB}
+    - {land: Schweiz, ats: avature, url: "https://apply.deloitte.ch/en_US/careers", default_land: CH}
+- name: BAWAG
   ats: successfactors
-  url: https://jobs.servier.com
-  locales:
-  - en_US
-  - de_DE
-  - fr_FR
-  career_url: https://servier.com/en/careers/
+  url: https://jobs.bawaggroup.at
+  locales: [de_DE, en_US]
+  default_land: AT
+- name: Forvis Mazars
+  ats: browser
+  list_url: https://karriere-de.forvismazars.com/stellensuche
+  job_link: karriere-de\.forvismazars\.com/(job|stelle)[^?#]*/[^/?#]+
+  default_land: DE
+  weitere_quellen:
+    - {land: Österreich, ats: browser, list_url: "https://karriere-at.forvismazars.com/unsere-jobs/", job_link: 'karriere-at\.forvismazars\.com/job-offer/[^/?#]+', default_land: AT}
+- name: Baker Tilly
+  ats: browser
+  list_url: https://karriere.bakertilly.de/jobs
+  job_link: karriere\.bakertilly\.de/job/[^/?#]+
+  default_land: DE
+- name: Volkswagen
+  ats: successfactors
+  url: https://jobs.volkswagen-group.com
+  locales: [de_DE, en_US]
+- name: Worldline
+  ats: successfactors
+  url: https://jobs.worldline.com
+  unterfirmen: {PAYONE: 'PAYONE'}
+- name: OMV Petrom
+  ats: successfactors
+  url: https://careers.omv.com/Petrom
+  locales: [en_GB, ro_RO]

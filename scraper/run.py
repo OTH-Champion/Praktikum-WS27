@@ -437,7 +437,7 @@ def main() -> int:
             pre = []
             for c in cands:
                 orte, status = geo.resolve(c.get("locations") or [], c.get("country_hints"))
-                if status == "fremd" and c["_ats"] != "browser":
+                if status == "fremd" and c["_ats"] not in ("browser", "avature"):  # dort ist der Ort nur Kartentext
                     continue
                 pre.append(c)
             print(f"  {len(pre)} nach Ortsfilter (Liste)")

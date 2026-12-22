@@ -928,6 +928,87 @@ class MercedesBenz:
         return d
 
 
+# --------------------------------------------------------------------------- Avature
+class Avature:
+    """Karriereseiten von Avature, erkennbar an …/SearchJobs und …/JobDetail/<titel>/<nr>.
+    Konfiguration: url = Portal ohne /SearchJobs, z. B. https://jobs.siemens.com/en_US/externaljobs
+    (mehrere Sprachen oder Portale über urls). Optional: suchpfad (Standard SearchJobs), max_pages.
+
+    Der Suchbegriff gehört in den Pfad (/SearchJobs/praktikum). ?search= und ?keyword= ignorieren die meisten
+    Portale und liefern dann nur die neuesten Stellen aller Bereiche.
+    """
+
+    LINK = re.compile(r'<a[^>]+href="([^"]*/JobDetail[/?][^"]*)"[^>]*>(.*?)</a>', re.S | re.I)
+    SEITE = re.compile(r"[?&;](\w*?)RecordsPerPage=(\d+)(?:&|&amp;)\1Offset=(\d+)")
+
+    def __init__(self):
+        self._pages = {}  # Server -> Browser-Seite, wenn der einfache Abruf abgelehnt wird
+
+    def _html(self, http, comp, url):
+        host = urlparse(url).netloc
+        page = self._pages.get(host)
+        if page is None or page.is_closed() or comp.get("_browser") is None:
+            try:
+                return http.get(url, headers={"Accept": "text/html"}, tries=2).text
+            except Exception:  # noqa: BLE001
+                if comp.get("_browser") is None:
+                    raise
+                page = self._pages[host] = comp["_browser"].page()  # im Browser lesen
+        page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        page.wait_for_timeout(1500)
+        return page.content()
+
+    def _treffer(self, raw, base):
+        out, seen = [], set()
+        teile = re.split(r"<article[\s>]", raw)
+        teile = teile[1:] if len(teile) > 1 else re.split(r"<(?:li|tr)[\s>]", raw)[1:]
+        for t in teile:
+            for m in self.LINK.finditer(t):
+                url = urljoin(base, m.group(1).replace("&amp;", "&")).split("#")[0]
+                title = clean(html_to_text(m.group(2)))
+                if len(title) < 4 or re.fullmatch(r"(view|learn|read|mehr|details|apply|ver|leer).{0,20}", title, re.I):
+                    continue
+                key = (re.findall(r"\d{3,}", url) or [url])[-1]
+                if key in seen:
+                    break
+                seen.add(key)
+                karte = clean(html_to_text(t[:t.find("</article>")] if "</article>" in t else t[:4000]))
+                out.append({"url": url, "title": title, "locations": [karte.replace(title, " ", 1)[:250]],
+                            "posted": parse_date(karte), "key": key})
+                break
+        return out
+
+    def list(self, http, comp, settings):
+        from urllib.parse import quote
+        from .common import title_is_internship
+        base = comp["url"].rstrip("/")
+        pfad = comp.get("suchpfad", "SearchJobs")
+        out, seen = [], set()
+        for ti, term in enumerate(_search_terms(comp, settings)):
+            offset, dry, param, step = 0, 0, "job", 50
+            for page in range(comp.get("max_pages", 40)):
+                url = f"{base}/{pfad}/{quote(term)}/?{param}RecordsPerPage={step}" + (f"&{param}Offset={offset}" if offset else "")
+                raw = self._html(http, comp, url)
+                if page == 0:  # Blätter-Parameter und Seitengröße nennt das Portal selbst
+                    m = self.SEITE.search(raw)
+                    if m:
+                        param, step = m.group(1), int(m.group(2))
+                rows = self._treffer(raw, base)
+                neu = [r for r in rows if r["key"] not in seen]
+                if ti == 0 and page == 0:
+                    print(f"    [avature] {base}: {len(rows)} Stellen auf Seite 1, {step} je Seite")
+                seen |= {r["key"] for r in neu}
+                out += neu
+                dry = 0 if any(title_is_internship(r["title"], settings) for r in rows) else dry + 1
+                offset += step
+                if not rows or dry >= 6 or not re.search(rf"{param}Offset=(?:{offset}|{offset + step})(?!\d)", raw):
+                    break
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        return fetch_html_detail(http, job["url"], raw=self._html(http, comp, job["url"]))
+
+
 # --------------------------------------------------------------------------- Pinpoint
 class Pinpoint:
     """Karriereseiten von Pinpoint (…/postings.json)"""
@@ -1210,7 +1291,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(),
+    "radancy": Radancy(), "avature": Avature(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),
@@ -1234,4 +1315,6 @@ def detect_ats(url: str) -> str | None:
         return "personio"
     if "recruitee.com" in h:
         return "recruitee"
+    if "avature.net" in h:
+        return "avature"
     return None
