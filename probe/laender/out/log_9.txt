@@ -1,0 +1,19 @@
+  P 7x www.raiffeisenbank.jobs/de/~/~ |  -> https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/raiffeisen-als-arbeitgeber.html#skiplinks
+  P 6x www.raiffeisenbank.jobs/de/~/bewerbung-.html | Bewerbung -> https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/bewerbung-.html
+  P 5x www.raiffeisenbank.jobs/de/~/stellenangebote.html | Jobangebote -> https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/stellenangebote.html
+  P 3x www.bdo.lu/en-gb/-/~/about-us |  -> https://www.bdo.lu/en-gb/-/careers-bdo-luxembourg/about-us
+  P 3x www.bdo.lu/en-gb/-/~/why-bdo | Why BDO? -> https://www.bdo.lu/en-gb/-/careers-bdo-luxembourg/why-bdo
+  P 3x www.bdo.lu/en-gb/-/~/contact-us | Contact us -> https://www.bdo.lu/en-gb/-/careers-bdo-luxembourg/contact-us
+  P 3x ; | Hier geht's zur Anmeldung - Interne Karriereseite  -> javascript:;
+  P 3x www.dataprivacyframework.gov/s/ | Data Privacy Framework Program -> https://www.dataprivacyframework.gov/s/
+  J 27 POST https://karriere.post.at/services/jobs/options/facetValues/ BODY {"page":0,"keywords":"","locationsearch":"","sortby":"referencedate","sortdir":"desc","sortfield":"title","recordsperpage":25,"startrow":0,"facetquery":{"facet":true,"mincount":1,"limit":5000,"fields":["dept","facility","shifttype"],"sort":"index","showPicklistAllLocales":false},"filterquery":{}} REC {"translated": "", "name": "Experte", "count": 7}
+  P 3x www.grantthornton.ie/service/audit/~/ |  -> https://www.grantthornton.ie/service/audit/corporate-accounting-and-outsourcing/
+  P 3x www.grantthornton.ie/about/~/ |  -> https://www.grantthornton.ie/about/grant-thornton-alumni-network/
+  P 3x www.grantthornton.ie/policies/privacy-policy/ | Cookie policy -> https://www.grantthornton.ie/policies/privacy-policy/#cookie-policy
+
+## Erste HR | https://local.erstebank.hr/app/human-resources/#/
+  -> https://local.erstebank.hr/app/human-resources/#/ 200 Lista otvorenih natječaja - On-line natječaji za posao
+  J 6 GET https://local.erstebank.hr/api/v1/human-resources/jobs BODY  REC {"id": 60370, "type": "standard", "title": "Erste studentski posao", "department": "Otvorena prijava", "city": "Zagreb", "schedule": {"from": null, "to": null}, "status": "published"}
+  P 3x jobs.mckinsey.com/en_US/careers/Login?r | Skip to content -> https://jobs.mckinsey.com/en_US/careers/Login?r=t#main
+  J 3 GET https://jobs.mckinsey.com/44/_portalCookieUserConsent?method=getAll BODY  REC {"id": 1, "name": "Essential", "languageId": 1, "description": "Cookies that are essential for the portal to function properly. They can't be switched off.", "variableName": "essential", "isBuiltin": 1, "sortOrder": 1, "canBeDisabled": false, "isEnabled": true}
+  J 3 GET https://jobs.mckinsey.com/44/_portalCookieUserConsent?method=getAll BODY  REC {"id": 1, "name": "Essential", "languageId": 1, "description": "Cookies that are essential for the portal to function properly. They can't be switched off.", "variableName": "essential", "isBuiltin": 1, "sortOrder": 1, "canBeDisabled": false, "isEnabled": true}
