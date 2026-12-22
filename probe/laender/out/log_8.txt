@@ -1,22 +1,12 @@
-  P 6x kpmg.com/at/de/media/newsletter.html | Übersicht Newsletter -> https://kpmg.com/at/de/media/newsletter.html
-  P 5x kpmg.com/at/de/misc/kontaktformular.html | mail_outline Kontaktieren Sie uns -> https://kpmg.com/at/de/misc/kontaktformular.html
-  J 163 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/at/de BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Austria", "linkURL": "/at/en.html"}
-  P 7x www.pwc.com/gx/en/services/tax/~ | M&A tax -> https://www.pwc.com/gx/en/services/tax/mergers-and-acquisitions.html
-  J 192 GET https://www.pwc.com/gx/en/careers/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  J 192 GET https://www.pwc.com/gx/en/careers/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  P 4x jobs.bawaggroup.at/search/?q&locationsearch&searchResultView&locale | Deutsch (Deutschland) -> https://jobs.bawaggroup.at/search/?q=&locationsearch=&searchResultView=LIST&locale=de_DE
-  P 3x www.bawag.at/bawag/ueber-uns/karriere | Deine BAWAG Karriere -> https://www.bawag.at/bawag/ueber-uns/karriere
-  T Mit der weiteren Nutzung dieser Website und der Navigation auf dieser Website stimmen Sie der Verwendung von Cookies zu. Akzeptieren Schließen Deine BAWAG Karriere Das kannst Du erwarten Sprache Profil anzeigen Mitarbeiter-Anmeldung Stellen suchen Suche verfeinern Suche verfeinern Land Arbeitsort Unternehmen Tätigkeitsbereich Berufserfahrung 1 bis 10 von 21 Ergebnissen 1 bis 10 von 21 Ergebnissen 
-  L  -> https://karriere.fresenius.de/job-detail/2ee8364e-2f6e-5924-86c0-55f25298c3a3/global-business-analyst-admin-m-f-d-content-product-platforms
-  P 40x karriere.fresenius.de/job-detail/~/~ |  -> https://karriere.fresenius.de/job-detail/8a6a75d1-63fa-5cbd-9efd-399099f9ee72/expert-quality-control-m-w-d-validierung-qualifizierung
-  P 4x karriere.fresenius.de/ | Zur Startseite -> https://karriere.fresenius.de/
-
-## Enel | https://jobs.enel.com/en_US/careers/SearchJobs/intern
-  -> https://jobs.enel.com/en_US/careers/SearchJobs/intern/ 404 
-  T Oops! It looks like you're lost... The page you requested may have moved, been deleted or never existed.
-  T Oops! It looks like you're lost... The page you requested may have moved, been deleted or never existed.
-
-## Volksbank OOE | https://www.volksbank-ooe.at/karriere
-  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.volksbank-ooe.at/karriere
-Call log:
-  - navigating to "https://www.volksbank-ooe.at/karriere", wa
+  P 4x kpmg.com/hu/en/misc/~ | mail_outline Request for proposal -> https://kpmg.com/hu/en/misc/request-for-proposal.html
+  P 4x kpmg.com/hu/en/careers/intern.html | Intern -> https://kpmg.com/hu/en/careers/intern.html
+  P 4x kpmg.com/hu/en/careers/fresh-graduate.html | Fresh graduate -> https://kpmg.com/hu/en/careers/fresh-graduate.html
+  P 10x www.deloitte.com/ce/en/industries/~?icid | Banking & Capital Markets -> https://www.deloitte.com/ce/en/industries/banking-capital-markets.html?icid=top_banking-capital-markets
+  P 7x www.deloitte.com/ce/en/industries/~/about.html?icid | Life Sciences & Health Care -> https://www.deloitte.com/ce/en/industries/life-sciences-health-care/about.html?icid=top_about
+  P 6x www.deloitte.com/ce/en/contact/contact-us.html?icid | Contact Us -> https://www.deloitte.com/ce/en/contact/contact-us.html?icid=top_contact-us
+  L Consultant M&A Operational Deal Services (m/w/d) -> https://gtde-career.talent-soft.com/stelle/stelle-consultant-m-a-operational-deal-services-m-w-d-_922.aspx
+  P 21x gtde-career.talent-soft.com/stelle/~ | RSS-Feeds und andere Feeds -> https://gtde-career.talent-soft.com/stelle/alle-rss-feeds.aspx
+  P 5x gtde-career.talent-soft.com/accueil.aspx?LCID |  -> https://gtde-career.talent-soft.com/accueil.aspx?LCID=1031#smp_SkipLink
+  P 18x www.bearingpoint.com/en/services/~/~/ |  -> https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
+  P 16x www.bearingpoint.com/en/services/spotlight/~/ |  -> https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
+  P 14x www.bearingpoint.com/en/industries/telecommunications/~/ |  -> https://www.bearingpoint.com/en/industries/telecommunications/marketing-and-customer-experience/
