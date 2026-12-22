@@ -2460,8 +2460,6 @@
   ats: successfactors
   url: https://jobs.colgate.com
   locales: [en_US, en_GB, de_DE]
-  - en_US
-  - de_DE
   career_url: https://jobs.colgate.com/
 - name: CNH
   ats: successfactors
@@ -2697,8 +2695,6 @@
   ats: successfactors
   url: https://jobs.stada.com
   locales: [en_US, de_DE, fr_FR]
-  - en_US
-  - de_DE
   career_url: https://jobs.stada.com/
 - name: Daikin Europe
   ats: successfactors
@@ -2861,8 +2857,6 @@
   ats: successfactors
   url: https://jobs.fuchs.com
   locales: [en_US, de_DE, fr_FR]
-  - de_DE
-  - en_US
   career_url: https://jobs.fuchs.com/
 - name: Dachser
   ats: successfactors
