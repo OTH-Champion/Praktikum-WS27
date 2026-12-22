@@ -1,0 +1,83 @@
+
+## Skoda | https://www.skoda-career.com/work-at-skoda?categories[0]=graduates&categories[1]=students&categories[4]=interns
+  -> https://www.skoda-career.com/work-at-skoda?categories[0]=graduates&categories[1]=students&categories[4]=interns 200 Work at Škoda
+  FRAME https://consent.cookies.skoda-auto.com/
+  FRAME about:blank
+  P 11x www.skoda-career.com/~ | Open positions -> https://www.skoda-career.com/work-at-skoda
+  P 3x www.skoda-career.com/blog | Blog -> https://www.skoda-career.com/blog
+
+## Sodexo DE | https://www.sodexo.de/
+  -> https://www.sodexo.de/ 200 Sodexo Deutschland – Gebäudedienstleistungen aus einer Hand
+  FRAME about:blank
+  L  -> https://www.sodexo.de/karriere/arbeiten-bei-sodexo
+  L  -> https://www.sodexo.de/karriere/ausbildung-bei-sodexo
+  L  -> https://www.sodexo.de/karriere/einblicke-in-unsere-arbeit/video-einblicke-arbeitsalltag
+  L  -> https://www.sodexo.de/karriere/einblicke-in-unsere-arbeit/berufe-sodexo
+  L  -> https://sodexo.helixjobs.com/services/
+  L Zu unseren Stellenanzeigen -> https://sodexo.helixjobs.com/services/
+  L Arbeiten bei Sodexo -> https://www.sodexo.de/karriere/arbeiten-bei-sodexo
+  P 5x www.sodexo.de/ | Sodexo DE Startseite -> https://www.sodexo.de/
+  P 5x www.sodexo.de/presse | Newsroom -> https://www.sodexo.de/presse
+  P 5x www.sodexo.de/services-brands/food-services/betriebsgastronomie |  -> https://www.sodexo.de/services-brands/food-services/betriebsgastronomie
+  P 5x www.sodexo.de/services-brands/Facility-Management |  -> https://www.sodexo.de/services-brands/Facility-Management
+  P 5x www.sodexo.de/ueber-sodexo/nachhaltigkeit-strategie |  -> https://www.sodexo.de/ueber-sodexo/nachhaltigkeit-strategie
+  P 4x www.sodexo.de/branchen/unternehmen |  -> https://www.sodexo.de/branchen/unternehmen
+  J 18 GET https://www.sodexo.de/_next/data/IyB3dSIhaQSgizZJIVODR/de-DE/ueber-sodexo/nachhaltigkeit-strategie.json?path=ueber-sodexo&path=nachhaltigkeit-strategie BODY  REC {"menuItems": [{"value": {"text": "Betriebsgastronomie", "anchor": "", "linktype": "internal", "class": "", "title": "", "target": "", "querystring": "", "id": "{1D5BA870-E86F-4DCE-B28C-A795A3E5963E}", "href": "/services-brands/food-services/betriebsgastronomie"}}, {"value": {"class": "", "id": "{42AB949D-82C4-4C3D-9FDC-A3D427CD8E29}", "querystring": "", "anchor": "", "target": "", "title": "", "linktype": "internal", "text": "Modern Recipe", "url": "/Sodexo Corp/Europe/DE/startseite/services/food-services/modern recipe", "href": "/services-brands/food-services/modern-recipe"}}, {"value": {"class": "", "id": "{7D0B5A44-1E8B-472B-B89D-AFFABCDF1EB1}", "querystring": "", "anchor": "", "target":
+  J 17 GET https://www.sodexo.de/_next/data/IyB3dSIhaQSgizZJIVODR/de-DE/presse.json?path=presse BODY  REC {"id": "EFF18F368CCB492B9ACDE04F7FE0680E", "language": {"name": "de-DE", "__typename": "ItemLanguage"}, "displayName": "Startseite", "name": "startseite", "template": {"id": "F1567E8424B74AD88A97CC46E9885453", "name": "App Route", "__typename": "ItemTemplate"}, "url": {"path": "/", "__typename": "ItemUrl"}, "__typename": "C__AppRoute"}
+  J 17 GET https://www.sodexo.de/_next/data/IyB3dSIhaQSgizZJIVODR/de-DE/blog.json?path=blog BODY  REC {"id": "EFF18F368CCB492B9ACDE04F7FE0680E", "language": {"name": "de-DE", "__typename": "ItemLanguage"}, "displayName": "Startseite", "name": "startseite", "template": {"id": "F1567E8424B74AD88A97CC46E9885453", "name": "App Route", "__typename": "ItemTemplate"}, "url": {"path": "/", "__typename": "ItemUrl"}, "__typename": "C__AppRoute"}
+
+## Kia DE | https://kia-deutschland-gmbh.hirehive.com/tv
+  -> https://kia-deutschland-gmbh.hirehive.com/tv 200 tv
+  T 
+
+## Eraneos | https://careers.eraneos.com/
+  -> https://careers.eraneos.com/nl/en/ 200 Working at our international consultancy firm | Eraneos Careers
+  FRAME about:blank
+  FRAME https://consentcdn.cookiebot.com/sdk/bc-v5.min.html
+  L Vacancies -> https://careers.eraneos.com/nl/en/vacancies/
+  L Open Application – m/f/x -> https://careers.eraneos.com/nl/en/vacancies/open-application/
+  L  -> https://careers.eraneos.com/nl/en/vacancies/
+  L  -> https://careers.eraneos.com/nl/en/vacancies/open-application/
+  L Open Application -> https://careers.eraneos.com/nl/en/vacancies/open-application/
+  L All vacancies -> https://careers.eraneos.com/nl/en/vacancies/
+  P 21x business.safety.google/privacy/ | Google -> https://business.safety.google/privacy/
+  P 14x careers.eraneos.com/nl/en/working-area/~/ |  -> https://careers.eraneos.com/nl/en/working-area/healthcare-life-sciences/
+  P 10x careers.eraneos.com/nl/en/working-areas/ | Working areas -> https://careers.eraneos.com/nl/en/working-areas/
+  P 7x legal.hubspot.com/privacy-policy | HubSpot -> https://legal.hubspot.com/privacy-policy
+  P 7x careers.eraneos.com/nl/en/vacancies/ | Vacancies -> https://careers.eraneos.com/nl/en/vacancies/
+  P 6x privacy.microsoft.com/en-us/privacystatement | Microsoft -> https://privacy.microsoft.com/en-us/privacystatement
+
+## Westwing | https://www.westwing.com/careers/
+  -> https://www.westwing.com/careers/ 200 Careers | Westwing
+  FRAME about:blank
+  L VIEW ALL JOBS -> https://www.westwing.com/careers/#jobs
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=design--creative
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=marketing
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=technology
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=buying--brand-partnerships
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=sales--category-management
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=logistics--supply-chain
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=business-development
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=people--culture
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=finance--legal
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=retail
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=westwing-delivery-service
+  L View open jobs -> https://www.westwing.com/careers/#jobs?department=customer-care
+  L View open positions -> https://www.westwing.com/careers/#jobs?department=design--creative
+  L submit a general application -> https://www.westwing.com/careers/position/?job=1286118
+  L apply specifically for internships and positions for working students -> https://www.westwing.com/careers/position/?job=1286134
+  L (Senior) B2B Account Manager CEE (all genders) B2B Services Munich Exp -> https://www.westwing.com/careers/position/?job=2879185
+  L (Senior) B2B Account Manager France/Italy (all genders) B2B Services M -> https://www.westwing.com/careers/position/?job=2789834
+  L (Senior) Commercial Producer (all genders) Marketing Munich Experience -> https://www.westwing.com/careers/position/?job=2814781
+  L (Senior) Legal Counsel (all genders) Legal Munich Experienced Full-tim -> https://www.westwing.com/careers/position/?job=2706187
+  L (Senior) Manager Finance Transformation (all genders) Finance Munich E -> https://www.westwing.com/careers/position/?job=2901019
+  L (Senior) Sales Expert Berlin (all genders) Stores Berlin Store Experie -> https://www.westwing.com/careers/position/?job=1845039
+  L (Senior) Sales Expert Frankfurt (all genders) Stores Frankfurt Store E -> https://www.westwing.com/careers/position/?job=2503003
+  L (Senior) Sales Expert Hamburg (all genders) Stores Hamburg Store Exper -> https://www.westwing.com/careers/position/?job=1283130
+  L (Senior) Sales Expert München (all genders) Stores Munich Store Experi -> https://www.westwing.com/careers/position/?job=1971768
+  P 58x www.westwing.com/careers/position/?job | submit a general application -> https://www.westwing.com/careers/position/?job=1286118
+  P 41x www.westwing.com/careers/ | Toggle -> https://www.westwing.com/careers/#
+  P 6x www.westwing.com/careers/~/ | Working at Westwing -> https://www.westwing.com/careers/working-at-westwing/
+  P 5x www.westwing.com/company | Mission -> https://www.westwing.com/company
+  P 4x www.westwing.com/careers/blog/ | Careers Blog -> https://www.westwing.com/careers/blog/
+  P 4x www.westwing.com/sustainability/ | Sustainability -> https://www.westwing.com/sustainability/

@@ -1,0 +1,16 @@
+  FRAME about:blank
+  P 11x www.skoda-career.com/~ | Open positions -> https://www.skoda-career.com/work-at-skoda
+  P 3x www.skoda-career.com/blog | Blog -> https://www.skoda-career.com/blog
+  J 18 GET https://www.sodexo.de/_next/data/IyB3dSIhaQSgizZJIVODR/de-DE/ueber-sodexo/nachhaltigkeit-strategie.json?path=ueber-sodexo&path=nachhaltigkeit-strategie BODY  REC {"menuItems": [{"value": {"text": "Betriebsgastronomie", "anchor": "", "linktype": "internal", "class": "", "title": "", "target": "", "querystring": "", "id": "{1D5BA870-E86F-4DCE-B28C-A795A3E5963E}", "href": "/services-brands/food-services/betriebsgastronomie"}}, {"value": {"class": "", "id": "{42AB949D-82C4-4C3D-9FDC-A3D427CD8E29}", "querystring": "", "anchor": "", "target": "", "title": "", "linktype": "internal", "text": "Modern Recipe", "url": "/Sodexo Corp/Europe/DE/startseite/services/food-services/modern recipe", "href": "/services-brands/food-services/modern-recipe"}}, {"value": {"class": "", "id": "{7D0B5A44-1E8B-472B-B89D-AFFABCDF1EB1}", "querystring": "", "anchor": "", "target":
+  J 17 GET https://www.sodexo.de/_next/data/IyB3dSIhaQSgizZJIVODR/de-DE/presse.json?path=presse BODY  REC {"id": "EFF18F368CCB492B9ACDE04F7FE0680E", "language": {"name": "de-DE", "__typename": "ItemLanguage"}, "displayName": "Startseite", "name": "startseite", "template": {"id": "F1567E8424B74AD88A97CC46E9885453", "name": "App Route", "__typename": "ItemTemplate"}, "url": {"path": "/", "__typename": "ItemUrl"}, "__typename": "C__AppRoute"}
+  J 17 GET https://www.sodexo.de/_next/data/IyB3dSIhaQSgizZJIVODR/de-DE/blog.json?path=blog BODY  REC {"id": "EFF18F368CCB492B9ACDE04F7FE0680E", "language": {"name": "de-DE", "__typename": "ItemLanguage"}, "displayName": "Startseite", "name": "startseite", "template": {"id": "F1567E8424B74AD88A97CC46E9885453", "name": "App Route", "__typename": "ItemTemplate"}, "url": {"path": "/", "__typename": "ItemUrl"}, "__typename": "C__AppRoute"}
+
+## Kia DE | https://kia-deutschland-gmbh.hirehive.com/tv
+  -> https://kia-deutschland-gmbh.hirehive.com/tv 200 tv
+  T 
+  P 7x legal.hubspot.com/privacy-policy | HubSpot -> https://legal.hubspot.com/privacy-policy
+  P 7x careers.eraneos.com/nl/en/vacancies/ | Vacancies -> https://careers.eraneos.com/nl/en/vacancies/
+  P 6x privacy.microsoft.com/en-us/privacystatement | Microsoft -> https://privacy.microsoft.com/en-us/privacystatement
+  P 5x www.westwing.com/company | Mission -> https://www.westwing.com/company
+  P 4x www.westwing.com/careers/blog/ | Careers Blog -> https://www.westwing.com/careers/blog/
+  P 4x www.westwing.com/sustainability/ | Sustainability -> https://www.westwing.com/sustainability/
