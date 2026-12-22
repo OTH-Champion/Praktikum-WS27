@@ -1,0 +1,4024 @@
+[
+ {
+  "name": "Siemens",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.siemens.com/en_US/externaljobs",
+     "status": 200,
+     "titel": "Jobs at Siemens",
+     "url": "https://jobs.siemens.com/"
+    },
+    {
+     "final": "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/?search=praktikum&jobRecordsPerPage=50",
+     "status": 200,
+     "titel": "Job Search | Careers Marketplace - Siemens",
+     "url": "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/?search=praktikum&jobRecordsPerPage=50"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "jobs.siemens.com": 64,
+    "www.siemens.com": 23,
+    "www.linkedin.com": 7,
+    "www.facebook.com": 7,
+    "twitter.com": 7,
+    "wa.me": 5,
+    "www.youtube.com": 3,
+    "www.instagram.com": 2
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 17,
+   "praktika": 14,
+   "laender_alle": {
+    "unbekannt": 12,
+    "fremd": 2,
+    "DE": 1,
+    "BR": 1,
+    "GB": 1
+   },
+   "laender_praktika": {
+    "unbekannt": 11,
+    "fremd": 2,
+    "GB": 1
+   }
+  },
+  "sek": 40
+ },
+ {
+  "name": "BASF",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://basf.jobs/",
+     "status": 200,
+     "titel": "BASF Jobs | Careers & Job Opportunities",
+     "url": "https://basf.jobs/"
+    },
+    {
+     "final": "https://basf.jobs/",
+     "status": 200,
+     "titel": "BASF Jobs | Careers & Job Opportunities",
+     "url": "https://basf.jobs"
+    },
+    {
+     "final": "https://www.basf.com/global/en/careers",
+     "status": 200,
+     "titel": "Careers at BASF | Jobs worldwide",
+     "url": "https://www.basf.com/global/en/careers.html"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "career5.successfactors.eu",
+     "jobs2web",
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "basf.jobs": 77,
+    "www.basf.com": 52,
+    "cookiepedia.co.uk": 28,
+    "www.onetrust.com": 8,
+    "basf-se.jobs2web.com": 6,
+    "community.tealiumiq.com": 5,
+    "www.atinternet.com": 5,
+    "www.linkedin.com": 3,
+    "www.facebook.com": 3,
+    "www.youtube.com": 3,
+    "www.youtube-nocookie.com": 2,
+    "policies.google.com": 2,
+    "www.datenschutz.rlp.de": 2,
+    "products.basf.com": 2,
+    "www.instagram.com": 1,
+    "bsky.app": 1,
+    "secure.ethicspoint.eu": 1,
+    "my.basf.com": 1
+   },
+   "laenderlinks": {
+    "Dansk (Danmark)": "https://basf.jobs/?locale=da_DK",
+    "Deutsch (Deutschland)": "https://basf.jobs/?locale=de_DE",
+    "Español (España)": "https://basf.jobs/?locale=es_ES",
+    "Français (France)": "https://basf.jobs/?locale=fr_FR",
+    "Magyar (Magyarország)": "https://basf.jobs/?locale=hu_HU",
+    "Italiano (Italia)": "https://basf.jobs/?locale=it_IT",
+    "Nederlands (België / Nederland)": "https://basf.jobs/?locale=nl_NL",
+    "Polski (Polska)": "https://basf.jobs/?locale=pl_PL",
+    "Português (Brasil)": "https://basf.jobs/?locale=pt_BR",
+    "Português (Portugal)": "https://basf.jobs/?locale=pt_PT",
+    "Slovencina (Slovensko)": "https://basf.jobs/?locale=sk_SK",
+    "Svenska (Konungariket Sverige)": "https://basf.jobs/?locale=sv_SE"
+   }
+  },
+  "basis": {
+   "stellen": 324,
+   "praktika": 34,
+   "laender_alle": {
+    "unbekannt": 145,
+    "ES": 44,
+    "DE": 34,
+    "fremd": 29,
+    "CN": 24,
+    "RO": 10,
+    "PL": 10,
+    "AU": 7,
+    "SK": 4,
+    "SG": 3,
+    "JP": 3,
+    "BE": 3,
+    "HK": 2,
+    "ID": 2,
+    "GB": 1,
+    "IT": 1,
+    "NL": 1,
+    "FR": 1,
+    "CH": 1
+   },
+   "laender_praktika": {
+    "unbekannt": 15,
+    "DE": 9,
+    "CN": 4,
+    "HK": 2,
+    "SG": 2,
+    "SK": 1,
+    "fremd": 1
+   }
+  },
+  "spezial": {
+   "aktiv": [
+    "en_US"
+   ],
+   "sprachen": [
+    "cs_CZ",
+    "da_DK",
+    "de_DE",
+    "el_GR",
+    "en_US",
+    "es_ES",
+    "es_MX",
+    "fi_FI",
+    "fr_FR",
+    "hu_HU",
+    "it_IT",
+    "ja_JP",
+    "ko_KR",
+    "nb_NO",
+    "nl_NL",
+    "pl_PL",
+    "pt_BR",
+    "pt_PT",
+    "ro_RO",
+    "ru_RU",
+    "sk_SK",
+    "sv_SE",
+    "th_TH",
+    "tr_TR",
+    "zh_CN",
+    "zh_TW"
+   ],
+   "weitere": {
+    "cs_CZ": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "da_DK": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "de_DE": {
+     "stellen": 23,
+     "praktika": 19,
+     "neu": 12,
+     "neu_laender": {
+      "DE": 12
+     },
+     "bsp": [
+      "Praktikum Fungizid-Versuchsanlage (Semi-Freiland) (m/w/d) | Limburgerhof, DEU",
+      "Praktikum im landwirtschaftlichen Versuchswesen (m/w/d) | Limburgerhof, DEU",
+      "Praktikum Positive Psychologie und Leadership (m/w/d) | Ludwigshafen, DEU",
+      "Praktikum Global Controlling (m/w/d) | Frankfurt am Main, DEU"
+     ]
+    },
+    "el_GR": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es_ES": {
+     "stellen": 3,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es_MX": {
+     "stellen": 8,
+     "praktika": 1,
+     "neu": 1,
+     "neu_laender": {
+      "unbekannt": 1
+     },
+     "bsp": [
+      "Becario/a de Finanzas | MEX"
+     ]
+    },
+    "fi_FI": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr_FR": {
+     "stellen": 6,
+     "praktika": 2,
+     "neu": 1,
+     "neu_laender": {
+      "FR": 1
+     },
+     "bsp": [
+      "Stagiaire QHSE (h/f) | Clermont de l Oise, FRA"
+     ]
+    },
+    "hu_HU": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "it_IT": {
+     "stellen": 1,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "ja_JP": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "ko_KR": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "nb_NO": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "nl_NL": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pl_PL": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt_BR": {
+     "stellen": 6,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt_PT": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "ro_RO": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "ru_RU": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "sk_SK": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "sv_SE": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "th_TH": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "tr_TR": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "zh_CN": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "zh_TW": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": [
+    "https://basf-se.jobs2web.com",
+    "https://basf-se.jobs2web.com/search",
+    "https://www.basf.com/ca/en/careers/why-join-basf/what-you-will-get.html",
+    "https://www.basf.com/ca/fr/careers.html",
+    "https://www.basf.com/global/en/careers"
+   ]
+  },
+  "sek": 93
+ },
+ {
+  "name": "MTU Aero Engines",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.mtu.de/de/karriere/jobboerse/s/all/all/all/all/",
+     "status": 200,
+     "titel": "Jobbörse - MTU Aero Engines",
+     "url": "https://www.mtu.de/de/karriere/jobboerse/"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.mtu.de": 760,
+    "power.mtu.de": 4,
+    "aeroreport.de": 4,
+    "www.linkedin.com": 2,
+    "www.instagram.com": 2,
+    "www.facebook.com": 2,
+    "www.youtube.com": 2,
+    "mtu.integrityline.app": 1,
+    "www.mtu-portal.com": 1
+   },
+   "laenderlinks": {
+    "HL en-GB": "https://www.mtu.de/careers/online-job-market/",
+    "HL de-DE": "https://www.mtu.de/de/karriere/jobboerse/",
+    "HL pl-PL": "https://www.mtu.de/pl/",
+    "HL rs-SR": "https://www.mtu.de/sr/about-us/mtu-worldwide/mtu-maintenance-serbia/mtu-maintenance-serbia/berza-poslova/",
+    "HL x-default": "https://www.mtu.de/careers/online-job-market/",
+    "MTU weltweit": "https://www.mtu.de/de/ueber-uns/mtu-weltweit/",
+    "MTU Aero Engines Polska": "https://www.mtu.de/de/ueber-uns/mtu-weltweit/mtu-aero-engines-polska/",
+    "MTU Maintenance do Brasil": "https://www.mtu.de/de/ueber-uns/mtu-weltweit/mtu-maintenance-do-brasil-ltda/",
+    "MTU Maintenance Australia": "https://www.mtu.de/de/ueber-uns/mtu-weltweit/mtu-maintenance-australia/"
+   }
+  },
+  "basis": {
+   "stellen": 268,
+   "praktika": 58,
+   "laender_alle": {
+    "HR": 265,
+    "unbekannt": 3
+   },
+   "laender_praktika": {
+    "HR": 57,
+    "unbekannt": 1
+   }
+  },
+  "sek": 25
+ },
+ {
+  "name": "Tencent",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.tencent.com/en-us/",
+     "status": 200,
+     "titel": "Home | Tencent Careers",
+     "url": "https://careers.tencent.com/en-us/"
+    },
+    {
+     "final": "https://careers.tencent.com/en-us/search.html?query=intern",
+     "status": 200,
+     "titel": "Search | Tencent Careers",
+     "url": "https://careers.tencent.com/en-us/search.html?query=intern"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "careers.tencent.com": 18,
+    "www.tencent.com": 4,
+    "gongyi.qq.com": 2,
+    "kf.qq.com": 2,
+    "cdn.multilingualres.hr.tencent.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 20,
+   "praktika": 5,
+   "laender_alle": {
+    "unbekannt": 20
+   },
+   "laender_praktika": {
+    "unbekannt": 5
+   }
+  },
+  "sek": 21
+ },
+ {
+  "name": "AXA",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "fehler": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.axa.com/\", waiting until \"domcontentlo",
+     "url": "https://careers.axa.com/"
+    },
+    {
+     "fehler": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.axa.com/careers-home/jobs?keywords=int",
+     "url": "https://careers.axa.com/careers-home/jobs?keywords=intern"
+    }
+   ],
+   "sigs": {},
+   "hosts": {},
+   "laenderlinks": {}
+  },
+  "basis": {
+   "fehler": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://careers.axa.com/careers-home/jobs?keywords=int"
+  },
+  "sek": 150
+ },
+ {
+  "name": "Volvo Cars",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.volvocars.com/",
+     "status": 200,
+     "titel": "Careers | Volvo Cars",
+     "url": "https://jobs.volvocars.com/"
+    },
+    {
+     "final": "https://jobs.volvocars.com/",
+     "status": 200,
+     "titel": "Careers | Volvo Cars",
+     "url": "https://jobs.volvocars.com"
+    },
+    {
+     "final": "https://group.volvocars.com/careers",
+     "status": 403,
+     "titel": "Access Denied",
+     "block": "Access Denied",
+     "url": "https://group.volvocars.com/careers"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "career5.successfactors.eu",
+     "career5.successfactors.eu/career?site=&amp;company=C0000870892P&amp;lang=en%5FUS&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE",
+     "jobs2web",
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "jobs.volvocars.com": 100,
+    "policies.google.com": 16,
+    "www.linkedin.com": 10,
+    "vimeo.com": 6,
+    "group.volvocars.com": 4,
+    "rmk-map-12.jobs2web.com": 2,
+    "www.volvocars.com": 2,
+    "www.facebook.com": 2,
+    "twitter.com": 2,
+    "www.youtube.com": 2,
+    "www.instagram.com": 2
+   },
+   "laenderlinks": {
+    "Belgium": "https://jobs.volvocars.com/search/?q=&locationsearch=Belgium",
+    "Sweden": "https://jobs.volvocars.com/search/?q=&locationsearch=Sweden",
+    "China": "https://jobs.volvocars.com/search/?q=&locationsearch=China",
+    "Slovakia": "https://jobs.volvocars.com/search/?q=&locationsearch=Slovakia",
+    "Poland": "https://jobs.volvocars.com/search/?q=&locationsearch=Poland"
+   }
+  },
+  "basis": {
+   "stellen": 27,
+   "praktika": 0,
+   "laender_alle": {
+    "fremd": 12,
+    "SK": 7,
+    "BE": 3,
+    "SE": 2,
+    "GB": 2,
+    "DK": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "aktiv": [
+    "en_GB",
+    "sv_SE",
+    "de_DE",
+    "en_US"
+   ],
+   "sprachen": [
+    "de_DE",
+    "en_US",
+    "es_ES",
+    "fr_FR",
+    "nl_BE",
+    "sv_SE",
+    "zh_CN"
+   ],
+   "weitere": {
+    "es_ES": {
+     "stellen": 27,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr_FR": {
+     "stellen": 27,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "nl_BE": {
+     "stellen": 27,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "zh_CN": {
+     "stellen": 27,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": [
+    "https://group.volvocars.com/careers"
+   ]
+  },
+  "sek": 91
+ },
+ {
+  "name": "Woolworths",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.woolworthsgroup.com.au/en_GB/apply",
+     "status": 200,
+     "titel": "Find Jobs - External Careers",
+     "url": "https://careers.woolworthsgroup.com.au/"
+    },
+    {
+     "final": "https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?keyword=intern&jobRecordsPerPage=50",
+     "status": 200,
+     "titel": "Job Search | Woolworths",
+     "url": "https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?keyword=intern&jobRecordsPerPage=50"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "careers.woolworthsgroup.com.au": 104,
+    "www.woolworthsgroup.com.au": 35,
+    "www.youtube.com": 10,
+    "www.woolworths.co.nz": 2,
+    "www.linkedin.com": 2,
+    "chatwidget.woolworths.com.au": 2
+   },
+   "laenderlinks": {
+    "Australia": "https://www.woolworthsgroup.com.au/au/en/privacy/policy-documents/privacy-policy.html",
+    "New Zealand": "https://www.woolworths.co.nz/info/policies/privacy-policy",
+    "OPT Select a country": "",
+    "OPT Australia": "11322",
+    "OPT New Zealand": "11323"
+   }
+  },
+  "basis": {
+   "stellen": 6,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 6
+   },
+   "laender_praktika": {}
+  },
+  "sek": 19
+ },
+ {
+  "name": "Hyatt",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.hyatt.com/en-US/careers/",
+     "status": 200,
+     "titel": "Hyatt - Careers",
+     "url": "https://careers.hyatt.com/en-US/careers/"
+    },
+    {
+     "final": "https://careers.hyatt.com/en-US/careers/search?searchable=%5B%5D&keyword=intern",
+     "status": 200,
+     "titel": "Hyatt - Careers - Search",
+     "url": "https://careers.hyatt.com/en-US/careers/search?keyword=intern"
+    },
+    {
+     "final": "https://www.hyatt.com/careers",
+     "status": 403,
+     "titel": "Hyatt Hotels and Resorts",
+     "url": "https://www.hyatt.com/careers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "careers.hyatt.com": 43,
+    "www.hyatt.com": 22,
+    "help.hyatt.com": 4,
+    "world.hyatt.com": 3,
+    "www.amresorts-jobs.com": 2,
+    "investors.hyatt.com": 2,
+    "thrive.hyatt.com": 2,
+    "hyattdevelopment.com": 2,
+    "www.hyattresidenceclub.com": 2,
+    "newsroom.hyatt.com": 2,
+    "residences.hyatt.com": 2,
+    "www.buyatab.com": 2,
+    "roomkey.com": 2,
+    "about.hyatt.com": 2,
+    "www.onetrust.com": 2,
+    "hyatt.demdex.net": 1,
+    "click.appcast.io": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 84,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 84
+   },
+   "laender_praktika": {}
+  },
+  "sek": 29
+ },
+ {
+  "name": "UNHCR",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.unhcr.org/careers-unhcr",
+     "status": 200,
+     "titel": "Careers at UNHCR | UNHCR",
+     "url": "https://www.unhcr.org/careers"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "unhcr/wd3/External"
+    ]
+   },
+   "hosts": {
+    "www.unhcr.org": 176,
+    "donate.unhcr.org": 6,
+    "www.acnur.org": 5,
+    "help.unhcr.org": 4,
+    "unhcr.wd3.myworkdayjobs.com": 3,
+    "www.unv.org": 1,
+    "bit.ly": 1,
+    "whed.net": 1,
+    "x.com": 1,
+    "www.facebook.com": 1,
+    "www.instagram.com": 1,
+    "www.youtube.com": 1,
+    "www.tiktok.com": 1,
+    "www.linkedin.com": 1,
+    "www.threads.net": 1,
+    "10037187.fls.doubleclick.net": 1
+   },
+   "laenderlinks": {
+    "HL x-default": "https://www.unhcr.org/careers-unhcr",
+    "HL en-rw": "https://www.unhcr.org/rw/careers-unhcr",
+    "HL en": "https://www.unhcr.org/careers-unhcr",
+    "HL ar": "https://www.unhcr.org/ar/careers-unhcr",
+    "HL es": "https://www.acnur.org/vacantes",
+    "HL fr": "https://www.unhcr.org/fr/carrieres",
+    "HL es-es": "https://www.acnur.org/es-es/vacantes",
+    "HL en-au": "https://www.unhcr.org/au/careers-unhcr",
+    "HL es-mx": "https://www.acnur.org/mx/node/27322",
+    "HL fr-fr": "https://www.unhcr.org/fr-fr/carrieres",
+    "HL en-gb": "https://www.unhcr.org/uk/careers-unhcr",
+    "HL en-in": "https://www.unhcr.org/in/careers-unhcr",
+    "HL en-ie": "https://www.unhcr.org/ie/careers-unhcr",
+    "HL en-us": "https://www.unhcr.org/us/careers-unhcr",
+    "Global Compact on Refugees": "https://www.unhcr.org/about-unhcr/overview/global-compact-refugees",
+    "Global Appeal": "https://www.unhcr.org/publications/global-appeal",
+    "Global Report": "https://www.unhcr.org/publications/global-report",
+    "Annual country reports": "https://www.unhcr.org/where-we-work/countries?arr=1&sort_by=region",
+    "OPT Select a country": "none",
+    "OPT Argentina": "508",
+    "OPT Australia": "576",
+    "OPT Austria": "537",
+    "OPT Belgium": "516",
+    "OPT Brazil": "492",
+    "OPT Bulgaria": "379",
+    "OPT Chile": "493",
+    "OPT China": "561",
+    "OPT Colombia": "390",
+    "OPT Croatia": "429",
+    "OPT Cyprus": "525",
+    "OPT Czechia": "549",
+    "OPT Democratic People's Republic of Korea": "461",
+    "OPT Denmark": "527",
+    "OPT Estonia": "528",
+    "OPT Finland": "532",
+    "OPT France": "522",
+    "OPT Germany": "513",
+    "OPT Greece": "506",
+    "OPT Hong Kong (Special Administrative Region": "500",
+    "OPT Hungary": "550",
+    "OPT Iceland": "531",
+    "OPT Indonesia": "562",
+    "OPT Ireland": "515",
+    "OPT Italy": "433",
+    "OPT Japan": "563",
+    "OPT Latvia": "533",
+    "OPT Liechtenstein": "521",
+    "OPT Lithuania": "514",
+    "OPT Luxembourg": "520",
+    "OPT Macau (Special Administrative Region of ": "501",
+    "OPT Malta": "517",
+    "OPT Netherlands (Kingdom of the)": "518",
+    "OPT Netherlands Antilles": "442",
+    "OPT New Zealand": "577",
+    "OPT Norway": "534",
+    "OPT Peru": "453",
+    "OPT Poland": "524",
+    "OPT Portugal": "470",
+    "OPT Republic of Korea": "564",
+    "OPT Romania": "373",
+    "OPT Singapore": "468",
+    "OPT Slovakia": "551",
+    "OPT Slovenia": "552",
+    "OPT Spain": "554",
+    "OPT Sweden": "535",
+    "OPT Switzerland": "519",
+    "OPT United Kingdom of Great Britain and Nort": "526",
+    "OPT Uruguay": "498",
+    "Global social media accounts": "https://www.unhcr.org/news-and-stories/media-centre/global-social-media-accounts",
+    "Global sites": "https://www.unhcr.org/careers-unhcr#global-sites"
+   }
+  },
+  "basis": {
+   "stellen": 92,
+   "praktika": 2,
+   "laender_alle": {
+    "unbekannt": 52,
+    "fremd": 19,
+    "CN": 4,
+    "DK": 4,
+    "CH": 4,
+    "PE": 3,
+    "HK": 3,
+    "NL": 1,
+    "DE": 1,
+    "SI": 1
+   },
+   "laender_praktika": {
+    "CH": 1,
+    "fremd": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "External",
+   "sites": {},
+   "gesamt": 92,
+   "laender_facette": [
+    "Burkina Faso=1",
+    "Chad=16",
+    "China=7",
+    "Denmark=4",
+    "Ethiopia=1",
+    "Germany=1",
+    "Honduras=2",
+    "Kenya=1",
+    "Lebanon=1",
+    "Libya=1",
+    "Malaysia=4",
+    "Mauritania=1",
+    "Mexico=8",
+    "Myanmar=2",
+    "Netherlands=1",
+    "Peru=3",
+    "Senegal=2",
+    "Slovenia=1",
+    "Somalia=4",
+    "Switzerland=5",
+    "Syria=21",
+    "Tunisia=3",
+    "Ukraine=1",
+    "United States of America=2"
+   ]
+  },
+  "sek": 63
+ },
+ {
+  "name": "Brot für die Welt",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.brot-fuer-die-welt.de/ueber-uns/stellenangebote/",
+     "status": 200,
+     "titel": "Stellenangebote | Brot für die Welt",
+     "url": "https://www.brot-fuer-die-welt.de/ueber-uns/stellenangebote/"
+    },
+    {
+     "final": "https://www.brot-fuer-die-welt.de/ueber-uns/stellenangebote/bei-uns-arbeiten/",
+     "status": 200,
+     "titel": "Jobs | Brot für die Welt",
+     "url": "https://www.brot-fuer-die-welt.de/ueber-uns/stellenangebote/bei-uns-arbeiten/"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.brot-fuer-die-welt.de": 209,
+    "shop.brot-fuer-die-welt.de": 4,
+    "www.facebook.com": 2,
+    "www.instagram.com": 2,
+    "bsky.app": 2,
+    "www.youtube.com": 2,
+    "de.linkedin.com": 2,
+    "www.diakonie-katastrophenhilfe.de": 2,
+    "www.entwicklung-hilft.de": 2,
+    "actalliance.org": 2,
+    "ewde.integrityline.app": 2,
+    "web.cmp.usercentrics.eu": 2
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 2,
+   "praktika": 1,
+   "laender_alle": {
+    "unbekannt": 2
+   },
+   "laender_praktika": {
+    "unbekannt": 1
+   }
+  },
+  "sek": 18
+ },
+ {
+  "name": "BBVA",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.bbva.com/es/empleo/",
+     "status": 200,
+     "titel": "Empleo | BBVA",
+     "url": "https://careers.bbva.com/"
+    },
+    {
+     "final": "https://www.bbva.com/es/empleo/",
+     "status": 200,
+     "titel": "Empleo | BBVA",
+     "url": "https://www.bbva.com/es/empleo"
+    },
+    {
+     "final": "https://www.bbva.com/es/empleo/",
+     "status": 200,
+     "titel": "Empleo | BBVA",
+     "url": "https://www.bbva.com/es/empleo/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "bbva/wd3/es"
+    ]
+   },
+   "hosts": {
+    "www.bbva.com": 588,
+    "accionistaseinversores.bbva.com": 216,
+    "bbva.wd3.myworkdayjobs.com": 72,
+    "bbva.info": 15,
+    "www.bbvacib.com": 12,
+    "vdp.bbva.com": 9,
+    "www.bkms-system.com": 9,
+    "careers.bbva.com": 6,
+    "aprendemosjuntos.bbva.com": 6,
+    "www.fbbva.es": 6,
+    "www.fundacionmicrofinanzasbbva.org": 6,
+    "www.linkedin.com": 6,
+    "tools.eurolandir.com": 3,
+    "es.indeed.com": 3,
+    "www.glassdoor.es": 3,
+    "www.facebook.com": 3,
+    "twitter.com": 3,
+    "www.youtube.com": 3,
+    "instagram.com": 3,
+    "x.com": 3,
+    "www.onetrust.com": 3
+   },
+   "laenderlinks": {
+    "HL en": "https://www.bbva.com/en/careers/",
+    "HL es": "https://www.bbva.com/es/empleo/",
+    "HL x-default": "https://www.bbva.com/es/empleo/"
+   }
+  },
+  "basis": {
+   "stellen": 160,
+   "praktika": 4,
+   "laender_alle": {
+    "fremd": 52,
+    "unbekannt": 33,
+    "ES": 25,
+    "PE": 10,
+    "CO": 8,
+    "GB": 8,
+    "CH": 5,
+    "HK": 4,
+    "CN": 3,
+    "IT": 2,
+    "CL": 2,
+    "DE": 2,
+    "JP": 2,
+    "SG": 2,
+    "KR": 1,
+    "UY": 1
+   },
+   "laender_praktika": {
+    "ES": 3,
+    "unbekannt": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "BBVA",
+   "sites": {
+    "Bbva": {
+     "treffer": {
+      "intern": 176,
+      "praktikum": 0
+     },
+     "praktika": 2,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "bbva": {
+     "treffer": {
+      "intern": 176,
+      "praktikum": 0
+     },
+     "praktika": 2,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 596,
+   "laender_facette": [
+    "Argentina=5",
+    "Chile=9",
+    "China=4",
+    "Colombia=19",
+    "Germany=2",
+    "Hong Kong=10",
+    "Indonesia=1",
+    "Italy=2",
+    "Japan=2",
+    "Korea, Republic of=1",
+    "Mexico=416",
+    "Peru=59",
+    "Singapore=3",
+    "Spain=33",
+    "Switzerland=5",
+    "Taiwan=1",
+    "United Kingdom=10",
+    "United States of America=36",
+    "Uruguay=2",
+    "Venezuela=28"
+   ]
+  },
+  "sek": 92
+ },
+ {
+  "name": "Statkraft",
+  "ats": "smartrecruiters",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.statkraft.com/careers/",
+     "status": 200,
+     "titel": "Statkraft Careers | Building a better way",
+     "url": "https://www.statkraft.com/careers/"
+    },
+    {
+     "final": "https://careers.smartrecruiters.com/Statkraft1",
+     "status": 200,
+     "titel": "Careers at Statkraft",
+     "url": "https://jobs.smartrecruiters.com/Statkraft1"
+    }
+   ],
+   "sigs": {
+    "smartrecruiters": [
+     "Statkraft1",
+     "cdn-cgi",
+     "oneclick-ui"
+    ]
+   },
+   "hosts": {
+    "www.statkraft.com": 127,
+    "jobs.smartrecruiters.com": 50,
+    "careers.smartrecruiters.com": 7,
+    "www.microsoft.com": 6,
+    "cookieinformation.com": 5,
+    "policies.google.com": 5,
+    "www.statkraft.no": 4,
+    "www.statkraft.co.uk": 3,
+    "aws.amazon.com": 2,
+    "support.microsoft.com": 2,
+    "support.google.com": 2,
+    "support.apple.com": 2,
+    "www.statkraft.us": 2,
+    "www.statkraft.al": 2,
+    "www.statkraft.de": 2,
+    "www.statkraft.it": 2,
+    "www.statkraft.es": 2,
+    "policy.app.cookieinformation.com": 1,
+    "business.safety.google": 1,
+    "www.skyra.no": 1,
+    "www.optimizely.com": 1,
+    "www.cloudflare.com": 1,
+    "tools.google.com": 1,
+    "support.mozilla.org": 1,
+    "help.opera.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.statkraft.com/careers/",
+    "HL no": "https://www.statkraft.no/karriere/",
+    "Takes you to the Norway page via the men": "https://www.statkraft.com/global-presence/norway/",
+    "Takes you to the Brazil page via the men": "https://www.statkraft.com/global-presence/brazil/",
+    "Takes you to the Chile page via the menu": "https://www.statkraft.com/global-presence/chile/",
+    "Takes you to the Finland page via the me": "https://www.statkraft.com/global-presence/finland/",
+    "Takes you to the France page via the men": "https://www.statkraft.com/global-presence/france/",
+    "Takes you to the Germany page via the me": "https://www.statkraft.com/global-presence/germany/",
+    "Takes you to the Ireland page via the me": "https://www.statkraft.com/global-presence/ireland/",
+    "Takes you to the Italy page via the menu": "https://www.statkraft.com/global-presence/italy/",
+    "Takes you to the Peru page via the menu": "https://www.statkraft.com/global-presence/peru/",
+    "Takes you to the Poland page via the men": "https://www.statkraft.com/global-presence/poland/",
+    "Takes you to the Spain page via the menu": "https://www.statkraft.com/global-presence/spain/",
+    "Takes you to the Sweden page via the men": "https://www.statkraft.com/global-presence/sweden/",
+    "Enterprise Data Steward\nOslo, Norway": "https://jobs.smartrecruiters.com/Statkraft1/744000167859700-enterprise-data-steward",
+    "Senior R&D Advisor\nOslo, Norway": "https://jobs.smartrecruiters.com/Statkraft1/744000167377199-senior-r-d-advisor",
+    "Legal Counsel\nSantiago, Chile": "https://jobs.smartrecruiters.com/Statkraft1/744000167308809-legal-counsel",
+    "Power Platform Expert\nOslo, Norway": "https://jobs.smartrecruiters.com/Statkraft1/744000166955556-power-platform-expert",
+    "Senior Developer ServiceNow\nOslo, Norway": "https://jobs.smartrecruiters.com/Statkraft1/744000166934380-senior-developer-servicenow",
+    "Hydrologist / Data Scientist\nOslo, Norwa": "https://jobs.smartrecruiters.com/Statkraft1/744000166462809-hydrologist-data-scientist",
+    "SCADA Ingeniør - Dalen\nDalen, Norway": "https://jobs.smartrecruiters.com/Statkraft1/744000165998289-scada-ingeni-r-dalen",
+    "SCADA Ingeniør - Sauda\nSauda, Norway": "https://jobs.smartrecruiters.com/Statkraft1/744000165997669-scada-ingeni-r-sauda",
+    "Maskiningeniør\nSauda, Norway": "https://jobs.smartrecruiters.com/Statkraft1/744000165774929-maskiningeni-r",
+    "Project Manager - Solar\nCork, Ireland": "https://jobs.smartrecruiters.com/Statkraft1/744000165079418-project-manager-solar",
+    "Senior Energy Market Analyst\nOslo, Norwa": "https://jobs.smartrecruiters.com/Statkraft1/744000164804750-senior-energy-market-analyst"
+   }
+  },
+  "basis": {
+   "stellen": 37,
+   "praktika": 11,
+   "laender_alle": {
+    "NO": 18,
+    "DE": 8,
+    "NL": 2,
+    "fremd": 2,
+    "IT": 1,
+    "CL": 1,
+    "IE": 1,
+    "FR": 1,
+    "GB": 1,
+    "ES": 1,
+    "PE": 1
+   },
+   "laender_praktika": {
+    "NO": 9,
+    "IT": 1,
+    "DE": 1
+   }
+  },
+  "sek": 10
+ },
+ {
+  "name": "Telstra",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.telstra.com.au/careers",
+     "status": 200,
+     "titel": "Careers at Telstra - Telstra",
+     "url": "https://www.telstra.com.au/careers"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "telstra/wd3/Telstra_Careers"
+    ]
+   },
+   "hosts": {
+    "www.telstra.com.au": 62,
+    "telstra.wd3.myworkdayjobs.com": 2,
+    "www.youtube.com": 2,
+    "fix.telstra.com": 1,
+    "www.telstrawholesale.com.au": 1,
+    "media.telstra.com.au": 1,
+    "www.telstrahealth.com": 1,
+    "plus.telstra.com.au": 1,
+    "infraco.telstra.com.au": 1,
+    "www.facebook.com": 1,
+    "twitter.com": 1,
+    "www.instagram.com": 1,
+    "lpcdn.lpsnmedia.net": 1
+   },
+   "laenderlinks": {
+    "prosperous and inclusive Australia": "https://www.telstra.com.au/first-nations-australians"
+   }
+  },
+  "basis": {
+   "stellen": 1,
+   "praktika": 0,
+   "laender_alle": {
+    "AU": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Telstra_Careers",
+   "sites": {},
+   "gesamt": 103,
+   "laender_facette": [
+    "Australia=103"
+   ]
+  },
+  "sek": 59
+ },
+ {
+  "name": "L.E.K. Consulting",
+  "ats": "feed",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.lek.com/careers",
+     "status": 200,
+     "titel": "Careers | L.E.K. Consulting",
+     "url": "https://www.lek.com/careers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.lek.com": 84,
+    "lek.tal.net": 10,
+    "info.lek.com": 5,
+    "network.lek.com": 2,
+    "www.onetrust.com": 2,
+    "player.vimeo.com": 1,
+    "www.linkedin.com": 1,
+    "x.com": 1,
+    "www.instagram.com": 1,
+    "www.youtube.com": 1,
+    "www.facebook.com": 1,
+    "s.company-target.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.lek.com/careers",
+    "HL en-ae": "https://www.lek.com/en-gcc/careers",
+    "HL en-au": "https://www.lek.com/careers",
+    "HL en-bh": "https://www.lek.com/en-gcc/careers",
+    "HL en-gb": "https://www.lek.com/careers",
+    "HL en-in": "https://www.lek.com/careers",
+    "HL en-qa": "https://www.lek.com/en-gcc/careers",
+    "HL en-sa": "https://www.lek.com/en-gcc/careers",
+    "HL ja": "https://www.lek.com/ja/careers",
+    "HL pt-br": "https://www.lek.com/pt-br/careers",
+    "HL zh-hans": "https://www.lek.com/zh-hans/careers",
+    "HL x-default": "https://www.lek.com/careers",
+    "Global (English)": "https://www.lek.com/",
+    "Brazil (Portuguese)": "https://www.lek.com/pt-br",
+    "France (Francais)": "https://info.lek.com/fr",
+    "Germany (Deutsch)": "https://info.lek.com/de",
+    "China (中文版)": "https://www.lek.com/zh-hans",
+    "Japan (日本語)": "https://www.lek.com/ja",
+    "View roles in Australia": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-4/brand-2/candidate/jobboard/vacancy/7/adv/",
+    "View all openings in Australia": "https://lek.tal.net/vx/lang-en-GB/mobile-0/system-42/appcentre-4/brand-2/candidate/jobboard/vacancy/7/adv/"
+   }
+  },
+  "basis": {
+   "stellen": 20,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 17,
+    "teils fremd": 2,
+    "fremd": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 5
+ },
+ {
+  "name": "Mücke, Roth & Company",
+  "ats": "personio",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.muecke-roth.de/de/karriere",
+     "status": 200,
+     "titel": "Karriere bei Mücke Roth & Company – Consulting München",
+     "url": "https://www.muecke-roth.de/de/karriere"
+    },
+    {
+     "final": "https://muecke-roth-company.jobs.personio.de/",
+     "status": 200,
+     "titel": "Jobs bei Mücke Roth & Company GmbH",
+     "url": "https://muecke-roth-company.jobs.personio.de"
+    }
+   ],
+   "sigs": {
+    "personio": [
+     "muecke-roth-company"
+    ]
+   },
+   "hosts": {
+    "www.muecke-roth.de": 55,
+    "muecke-roth-company.jobs.personio.de": 8,
+    "www.linkedin.com": 3,
+    "in-and-out-consulting.com": 1,
+    "www.brandeins.de": 1,
+    "www.kununu.com": 1,
+    "www.youtube.com": 1,
+    "www.personio.com": 1
+   },
+   "laenderlinks": {
+    "HL de": "https://www.muecke-roth.de/de/karriere"
+   }
+  },
+  "basis": {
+   "stellen": 2,
+   "praktika": 1,
+   "laender_alle": {
+    "DE": 2
+   },
+   "laender_praktika": {
+    "DE": 1
+   }
+  },
+  "spezial": {
+   "aktiv": "en",
+   "weitere": {
+    "de": {
+     "stellen": 2,
+     "praktika": 1,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es": {
+     "stellen": 2,
+     "praktika": 1,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr": {
+     "stellen": 2,
+     "praktika": 1,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "it": {
+     "stellen": 2,
+     "praktika": 1,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "nl": {
+     "stellen": 2,
+     "praktika": 1,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   }
+  },
+  "sek": 9
+ },
+ {
+  "name": "Brenntag",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.brenntag.com/de-de/karriere/",
+     "status": 200,
+     "titel": "Karriere bei Brenntag | Brenntag",
+     "url": "https://www.brenntag.com/de-de/karriere/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "brenntag/wd3/brenntag_jobs"
+    ]
+   },
+   "hosts": {
+    "www.brenntag.com": 29,
+    "corporate.brenntag.com": 6,
+    "brenntag.wd3.myworkdayjobs.com": 4,
+    "x.com": 2,
+    "www.facebook.com": 2,
+    "www.linkedin.com": 2,
+    "app.brenntagconnect.com": 1,
+    "www.youtube.com": 1,
+    "news.brenntag.com": 1,
+    "youtube.com": 1,
+    "cookiepedia.co.uk": 1,
+    "www.onetrust.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 90,
+   "praktika": 0,
+   "laender_alle": {
+    "fremd": 44,
+    "unbekannt": 11,
+    "DE": 6,
+    "FR": 5,
+    "teils fremd": 5,
+    "PL": 5,
+    "CN": 3,
+    "BE": 2,
+    "SG": 2,
+    "ID": 2,
+    "DK": 1,
+    "CH": 1,
+    "HK": 1,
+    "AU": 1,
+    "NL": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "brenntag_jobs",
+   "sites": {},
+   "gesamt": 363,
+   "laender_facette": [
+    "United States of America=151",
+    "Germany=54",
+    "United Kingdom=21",
+    "Malaysia=16",
+    "Canada=15",
+    "China=14",
+    "France=13",
+    "Singapore=10",
+    "Belgium=8",
+    "Thailand=7",
+    "Poland=7",
+    "Brazil=6",
+    "Spain=6",
+    "Netherlands=5",
+    "Australia=4",
+    "Indonesia=4",
+    "Switzerland=4",
+    "Saudi Arabia=4",
+    "Mexico=4",
+    "Vietnam=4",
+    "Colombia=3",
+    "India=2",
+    "Taiwan=2",
+    "Dominican Republic=1",
+    "United Arab Emirates=1",
+    "Costa Rica=1",
+    "Denmark=1",
+    "Algeria=1",
+    "Hong Kong=1",
+    "Hungary=1",
+    "Portugal=1",
+    "Philippines=1",
+    "New Zealand=1",
+    "Korea, Republic of=1"
+   ]
+  },
+  "sek": 62
+ },
+ {
+  "name": "REWE Group",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.rewe-group.com/",
+     "status": 200,
+     "titel": "Mach Karriere bei der REWE Group",
+     "url": "https://jobs.rewe-group.com/"
+    },
+    {
+     "final": "https://jobs.rewe-group.com/jobs/suchen?term=praktikum&sort=date",
+     "status": 200,
+     "titel": "Finde deinen Job bei der REWE Group",
+     "url": "https://jobs.rewe-group.com/jobs/suchen?term=praktikum&sort=date"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "jobs.rewe-group.com": 122,
+    "karriere.rewe-group.com": 5,
+    "www.rewe-group.com": 2,
+    "www.xing.com": 2,
+    "de.linkedin.com": 2,
+    "www.facebook.com": 2,
+    "www.instagram.com": 2,
+    "www.youtube.com": 2,
+    "www.kununu.com": 2,
+    "app.usercentrics.eu": 2,
+    "usercentrics.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 23,
+   "praktika": 15,
+   "laender_alle": {
+    "DE": 23
+   },
+   "laender_praktika": {
+    "DE": 15
+   }
+  },
+  "sek": 25
+ },
+ {
+  "name": "Helsing",
+  "ats": "greenhouse",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://helsing.ai/careers",
+     "status": 429,
+     "titel": "Careers – Helsing",
+     "url": "https://helsing.ai/careers"
+    },
+    {
+     "final": "https://helsing.ai/jobs",
+     "status": 200,
+     "titel": "Jobs – Helsing",
+     "url": "https://boards.greenhouse.io/helsing"
+    },
+    {
+     "final": "https://helsing.ai/jobs",
+     "status": 200,
+     "titel": "Jobs – Helsing",
+     "url": "https://helsing.ai/jobs"
+    }
+   ],
+   "sigs": {
+    "greenhouse": [
+     "helsing"
+    ]
+   },
+   "hosts": {
+    "helsing.ai": 411,
+    "localhost:3000": 4,
+    "blog.helsing.ai": 3,
+    "developer.helsing.ai": 3,
+    "www.linkedin.com": 3,
+    "x.com": 3,
+    "youtube.com": 3
+   },
+   "laenderlinks": {
+    "HL en": "http://localhost:3000/careers",
+    "HL de": "http://localhost:3000/de/careers",
+    "HL fr": "http://localhost:3000/fr/careers",
+    "HL x-default": "http://localhost:3000/careers"
+   }
+  },
+  "basis": {
+   "stellen": 152,
+   "praktika": 0,
+   "laender_alle": {
+    "DE": 107,
+    "GB": 31,
+    "fremd": 23,
+    "FR": 16,
+    "ES": 12,
+    "unbekannt": 2,
+    "SE": 2,
+    "EE": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 30
+ },
+ {
+  "name": "Workday",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.workday.com/en-us/company/careers/overview.html",
+     "status": 200,
+     "titel": "Workday Careers | Your work days are brighter here. | Workday US",
+     "url": "https://www.workday.com/en-us/company/careers/overview.html"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "workday/wd5/Workday"
+    ]
+   },
+   "hosts": {
+    "www.workday.com": 166,
+    "developer.workday.com": 5,
+    "clients.evisort.com": 4,
+    "login.adaptiveinsights.com": 4,
+    "app.peakon.com": 4,
+    "community.workday.com": 4,
+    "digital.workday.com": 4,
+    "workday.wd5.myworkdayjobs.com": 4,
+    "marketplace.workday.com": 2,
+    "forms.workday.com": 2,
+    "www.youtube.com": 2,
+    "13175845.fls.doubleclick.net": 2,
+    "rising.workday.com": 1,
+    "workdaylifeblog.medium.com": 1,
+    "x.com": 1,
+    "www.linkedin.com": 1,
+    "www.facebook.com": 1,
+    "www.instagram.com": 1,
+    "blog.workday.com": 1,
+    "investor.workday.com": 1,
+    "newsroom.workday.com": 1,
+    "info.workday.com": 1,
+    "policies.google.com": 1,
+    "s.company-target.com": 1,
+    "i.liadm.com": 1
+   },
+   "laenderlinks": {
+    "Bahasa Indonesia": "https://www.workday.com/en-sg/company/workday-for-indonesia.html"
+   }
+  },
+  "basis": {
+   "stellen": 113,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 40,
+    "fremd": 33,
+    "IE": 14,
+    "JP": 8,
+    "PL": 4,
+    "SG": 4,
+    "GB": 3,
+    "IT": 2,
+    "SE": 2,
+    "ES": 1,
+    "HK": 1,
+    "DE": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Workday",
+   "sites": {
+    "WORKDAY": {
+     "treffer": {
+      "intern": 192,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "workday": {
+     "treffer": {
+      "intern": 192,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 368,
+   "laender_facette": [
+    "United States of America=198",
+    "Ireland=27",
+    "Canada=24",
+    "India=19",
+    "United Kingdom=18",
+    "Germany=13",
+    "Japan=13",
+    "Poland=9",
+    "Australia=8",
+    "Italy=7",
+    "France=5",
+    "Sweden=5",
+    "New Zealand=5",
+    "Netherlands=5",
+    "Costa Rica=4",
+    "Singapore=4",
+    "Malaysia=4",
+    "Spain=3",
+    "Israel=3",
+    "Vietnam=3",
+    "United Arab Emirates=2",
+    "Hong Kong=2",
+    "Saudi Arabia=2",
+    "Norway=1",
+    "Switzerland=1",
+    "Denmark=1"
+   ]
+  },
+  "sek": 110
+ },
+ {
+  "name": "Procter & Gamble",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.pgcareers.com/us/en",
+     "status": 200,
+     "titel": "P&G Careers US – Jobs, Internships & Vacancies",
+     "url": "https://www.pgcareers.com/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "pg/wd5/1000"
+    ],
+    "phenom": [
+     "/widgets",
+     "cdn.phenompeople",
+     "phApp.",
+     "phenompeople.com"
+    ]
+   },
+   "hosts": {
+    "www.pgcareers.com": 165,
+    "careers.pg.com.cn": 3,
+    "www.pgplantjobs.com": 3,
+    "pg.wd5.myworkdayjobs.com": 2,
+    "www.linkedin.com": 2,
+    "www.instagram.com": 2,
+    "privacypolicy.pg.com": 2,
+    "www.livehire.com": 1,
+    "www.facebook.com": 1,
+    "www.youtube.com": 1,
+    "accessibility.pg.com": 1,
+    "preferencecenter.pg.com": 1,
+    "termsandconditions.pg.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.pgcareers.com/global/en",
+    "HL ja-JP": "https://www.pgcareers.com/jp/ja",
+    "HL fr-CA": "https://www.pgcareers.com/ca/fr",
+    "HL en-MX": "https://www.pgcareers.com/mx/en",
+    "HL en-BR": "https://www.pgcareers.com/br/en",
+    "HL en-SG": "https://www.pgcareers.com/sg/en",
+    "HL en-GB": "https://www.pgcareers.com/uk/en",
+    "HL en-PL": "https://www.pgcareers.com/pl/en",
+    "HL en-DE": "https://www.pgcareers.com/de/en",
+    "HL en-US": "https://www.pgcareers.com/us/en",
+    "HL en-PR": "https://www.pgcareers.com/us/en",
+    "HL en-IN": "https://www.pgcareers.com/in/en",
+    "HL en-PH": "https://www.pgcareers.com/ph/en",
+    "HL en-EG": "https://www.pgcareers.com/mea/en",
+    "HL en-KE": "https://www.pgcareers.com/mea/en",
+    "HL en-MA": "https://www.pgcareers.com/mea/en",
+    "HL en-NG": "https://www.pgcareers.com/mea/en",
+    "HL en-SA": "https://www.pgcareers.com/mea/en",
+    "HL en-ZA": "https://www.pgcareers.com/mea/en",
+    "HL en-AE": "https://www.pgcareers.com/mea/en",
+    "HL en-PK": "https://www.pgcareers.com/mea/en",
+    "HL en-AU": "https://www.pgcareers.com/apac/en",
+    "HL en-ID": "https://www.pgcareers.com/apac/en",
+    "HL en-KR": "https://www.pgcareers.com/apac/en",
+    "HL en-MY": "https://www.pgcareers.com/apac/en",
+    "HL en-NZ": "https://www.pgcareers.com/apac/en",
+    "HL en-TH": "https://www.pgcareers.com/apac/en",
+    "HL en-VN": "https://www.pgcareers.com/apac/en",
+    "HL en-AL": "https://www.pgcareers.com/eu/en",
+    "HL en-AM": "https://www.pgcareers.com/eu/en",
+    "HL en-AT": "https://www.pgcareers.com/eu/en",
+    "HL en-BE": "https://www.pgcareers.com/eu/en",
+    "HL en-BG": "https://www.pgcareers.com/eu/en",
+    "HL en-HR": "https://www.pgcareers.com/eu/en",
+    "HL en-CZ": "https://www.pgcareers.com/eu/en",
+    "HL en-DK": "https://www.pgcareers.com/eu/en",
+    "HL en-EE": "https://www.pgcareers.com/eu/en",
+    "HL en-FI": "https://www.pgcareers.com/eu/en",
+    "HL en-FR": "https://www.pgcareers.com/eu/en",
+    "HL en-GR": "https://www.pgcareers.com/eu/en",
+    "HL en-HU": "https://www.pgcareers.com/eu/en",
+    "HL en-IS": "https://www.pgcareers.com/eu/en",
+    "HL en-IE": "https://www.pgcareers.com/eu/en",
+    "HL en-IT": "https://www.pgcareers.com/eu/en",
+    "HL en-LV": "https://www.pgcareers.com/eu/en",
+    "HL en-LT": "https://www.pgcareers.com/eu/en",
+    "HL en-LU": "https://www.pgcareers.com/eu/en",
+    "HL en-MT": "https://www.pgcareers.com/eu/en",
+    "HL en-NL": "https://www.pgcareers.com/eu/en",
+    "HL en-NO": "https://www.pgcareers.com/eu/en",
+    "HL en-PT": "https://www.pgcareers.com/eu/en",
+    "HL en-RO": "https://www.pgcareers.com/eu/en",
+    "HL en-CH": "https://www.pgcareers.com/eu/en",
+    "HL en-RS": "https://www.pgcareers.com/eu/en",
+    "HL en-SK": "https://www.pgcareers.com/eu/en",
+    "HL en-SI": "https://www.pgcareers.com/eu/en",
+    "HL en-ES": "https://www.pgcareers.com/eu/en",
+    "HL en-SE": "https://www.pgcareers.com/eu/en",
+    "HL en-UA": "https://www.pgcareers.com/eu/en",
+    "HL en-TR": "https://www.pgcareers.com/eu/en",
+    "HL en-BA": "https://www.pgcareers.com/eu/en",
+    "HL en-CY": "https://www.pgcareers.com/eu/en",
+    "HL en-ME": "https://www.pgcareers.com/eu/en",
+    "HL en-MD": "https://www.pgcareers.com/eu/en",
+    "HL en-AR": "https://www.pgcareers.com/latam/en",
+    "HL en-CL": "https://www.pgcareers.com/latam/en",
+    "HL en-CO": "https://www.pgcareers.com/latam/en",
+    "HL en-CR": "https://www.pgcareers.com/latam/en",
+    "HL en-DO": "https://www.pgcareers.com/latam/en",
+    "HL en-EC": "https://www.pgcareers.com/latam/en"
+   }
+  },
+  "basis": {
+   "stellen": 394,
+   "praktika": 108,
+   "laender_alle": {
+    "unbekannt": 280,
+    "PL": 22,
+    "SG": 12,
+    "fremd": 10,
+    "RO": 10,
+    "FR": 9,
+    "ID": 9,
+    "IT": 6,
+    "CZ": 6,
+    "NL": 5,
+    "HU": 5,
+    "BR": 3,
+    "CL": 2,
+    "BE": 2,
+    "ES": 2,
+    "GR": 2,
+    "CH": 2,
+    "AU": 2,
+    "PE": 1,
+    "CO": 1,
+    "SE": 1,
+    "PT": 1,
+    "GB": 1
+   },
+   "laender_praktika": {
+    "unbekannt": 75,
+    "SG": 6,
+    "fremd": 4,
+    "NL": 4,
+    "ID": 4,
+    "IT": 4,
+    "FR": 3,
+    "CL": 2,
+    "BE": 2,
+    "PE": 1,
+    "ES": 1,
+    "GR": 1,
+    "CO": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "1000",
+   "sites": {},
+   "gesamt": 757,
+   "laender_facette": [
+    "Australia=5",
+    "Austria=9",
+    "Belgium=5",
+    "Brazil=31",
+    "Canada=24",
+    "Chile=3",
+    "Colombia=6",
+    "Costa Rica=3",
+    "Croatia=1",
+    "Czechia=20",
+    "Denmark=2",
+    "Dominican Republic=1",
+    "Ecuador=1",
+    "Egypt=14",
+    "France=29",
+    "Germany=27",
+    "Greece=5",
+    "Guatemala=1",
+    "Hungary=14",
+    "India=36",
+    "Indonesia=14",
+    "Italy=12",
+    "Japan=17",
+    "Kazakhstan=2",
+    "Korea, Republic of=2",
+    "Malaysia=8",
+    "Mexico=22",
+    "Morocco=7",
+    "Netherlands=5",
+    "Peru=1",
+    "Philippines=21",
+    "Poland=40",
+    "Portugal=1",
+    "Romania=23",
+    "Russian Federation=11",
+    "Saudi Arabia=3",
+    "Singapore=21",
+    "Slovakia=1",
+    "South Africa=6",
+    "Spain=19",
+    "Sweden=3",
+    "Switzerland=2",
+    "Thailand=16",
+    "Türkiye=1",
+    "Ukraine=9",
+    "United Arab Emirates=8",
+    "United Kingdom=23",
+    "United States of America=214",
+    "Vietnam=11"
+   ]
+  },
+  "sek": 111
+ },
+ {
+  "name": "n8n",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://n8n.io/careers/",
+     "status": 200,
+     "titel": "Careers at n8n",
+     "url": "https://n8n.io/careers/"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/n8n",
+     "status": 200,
+     "titel": "n8n Jobs",
+     "url": "https://jobs.ashbyhq.com/n8n"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "n8n"
+    ]
+   },
+   "hosts": {
+    "jobs.ashbyhq.com": 83,
+    "n8n.io": 22,
+    "www.ashbyhq.com": 4,
+    "app.n8n.cloud": 3,
+    "github.com": 2,
+    "docs.n8n.io": 2,
+    "merch.n8n.io": 1,
+    "status.n8n.cloud": 1,
+    "luma.com": 1,
+    "x.com": 1,
+    "discord.gg": 1,
+    "www.linkedin.com": 1,
+    "www.youtube.com": 1
+   },
+   "laenderlinks": {
+    "OPT Austria (33)": "8f71e0f3-dab5-4fba-ad1c-00dba620e543",
+    "OPT Belgium (33)": "cb0d752d-0b72-48e5-a172-c033045448fb",
+    "OPT Berlin, Germany (2)": "4e335ce6-0120-4a45-a2cb-d03ebd0aa39f",
+    "OPT Bulgaria (28)": "c6e9d20b-5a89-4440-adc0-5f52108d6272",
+    "OPT Croatia (26)": "e5cac243-0b11-485e-bd70-86f3e289354d",
+    "OPT Czech Republic (31)": "d62c7c11-880b-4a95-9c18-37a40b405536",
+    "OPT Denmark (32)": "c6fb5fd8-20ef-437e-9988-52c8cd3e4e42",
+    "OPT Denmark (1)": "daa4991f-70ec-404d-8c46-0fc92eed5997",
+    "OPT Estonia (25)": "2297168d-e64d-4bb5-a31e-32a1e449ed1a",
+    "OPT Finland (33)": "93b8800c-d917-4026-8ff1-0e14ad4ed99e",
+    "OPT France (4)": "773684f6-33f4-4b2d-8abb-aaf3772a44cf",
+    "OPT Germany (40)": "8d1b70be-27d1-4228-9883-4099d26bc3b6",
+    "OPT Greece (25)": "eecadf5d-b3ee-47e7-9e41-237521345b5e",
+    "OPT Hungary (30)": "505dedd0-7ded-42d0-b247-1b3c2c443775",
+    "OPT Ireland (33)": "c36d9454-199d-4b4b-9e08-13b8f1ffbdaf",
+    "OPT Italy (3)": "3a7a3c52-029e-4bdc-a279-ffe773d84161",
+    "OPT Latvia (22)": "3361a727-1142-4f97-ba2c-7f1d2983c93d",
+    "OPT Lithuania (22)": "a1f6346a-0089-4d9b-a3a9-a775cdeb7d78",
+    "OPT London, United Kingdom (2)": "99d279fc-a28a-40ff-b00d-c647f68ca36e",
+    "OPT Netherlands (34)": "3ab5791c-97d4-472a-b382-c74673da7da4",
+    "OPT Norway (25)": "14563a6b-4351-4115-b1cf-416936c46207",
+    "OPT Poland (27)": "7deaf640-03dc-4aeb-9eb9-6cbe22f379e1",
+    "OPT Poland (1)": "2a16ce1a-d7da-49a7-b842-b86392bcaafa",
+    "OPT Portugal (35)": "6ea785e9-550b-4c78-ba83-0131675fddf8",
+    "OPT Romania (7)": "09afdd98-f94c-4abe-92ca-278cdc236eb9",
+    "OPT Slovakia (24)": "a2f87239-621e-44ed-97bf-0e93978ca3fb",
+    "OPT Slovenia (22)": "39cc7e47-6a94-4251-b2db-8e86be8a4474",
+    "OPT Spain (36)": "ee101a4a-a29f-4258-b5a8-03429fa4722f",
+    "OPT Sweden (2)": "fb11d5b5-d6ca-4262-ae78-db1f9aa81628",
+    "OPT United Kingdom (38)": "ddd1b6fa-81bb-4078-b4c8-2e86314c26be"
+   }
+  },
+  "basis": {
+   "stellen": 76,
+   "praktika": 0,
+   "laender_alle": {
+    "DE": 41,
+    "GB": 39,
+    "ES": 36,
+    "PT": 35,
+    "NL": 34,
+    "FI": 33,
+    "DK": 33,
+    "BE": 33,
+    "IE": 33,
+    "AT": 33,
+    "CZ": 31,
+    "HU": 30,
+    "PL": 28,
+    "BG": 28,
+    "HR": 26,
+    "NO": 25,
+    "GR": 25,
+    "EE": 25,
+    "SK": 24,
+    "fremd": 23,
+    "LT": 22,
+    "SI": 22,
+    "LV": 22,
+    "RO": 7,
+    "FR": 4,
+    "IT": 3,
+    "SE": 2
+   },
+   "laender_praktika": {}
+  },
+  "sek": 8
+ },
+ {
+  "name": "Doctolib",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.doctolib.com/",
+     "status": 200,
+     "titel": "Doctolib Careers – Build the Future of Healthcare",
+     "url": "https://careers.doctolib.com/"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/doctolib",
+     "status": 200,
+     "titel": "Doctolib Jobs",
+     "url": "https://jobs.ashbyhq.com/doctolib"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "doctolib"
+    ]
+   },
+   "hosts": {
+    "jobs.ashbyhq.com": 115,
+    "careers.doctolib.com": 36,
+    "doctolib.legal": 8,
+    "www.ashbyhq.com": 4,
+    "apps.apple.com": 1,
+    "play.google.com": 1,
+    "www.linkedin.com": 1,
+    "www.instagram.com": 1,
+    "www.tiktok.com": 1,
+    "medium.com": 1,
+    "about.doctolib.com": 1,
+    "pro.doctolib.fr": 1,
+    "about.doctolib.fr": 1
+   },
+   "laenderlinks": {
+    "Operations Intern (x/f/m)\n\nMilan, Italy": "https://careers.doctolib.com/jobs/operations-intern-x-f-m-c2ef8ded-5efb-44d2-b289-3efd69aeee3d/",
+    "Privacy policy (Netherlands)": "https://doctolib.legal/B2C-Privacy-Policy-Career-COM",
+    "Privacy policy (France)": "https://doctolib.legal/B2C-Privacy-Policy-Career-FR",
+    "Privacy policy (Italy)": "https://doctolib.legal/B2C-Privacy-Policy-Career-IT",
+    "Privacy policy (Germany)": "https://doctolib.legal/B2C-Privacy-Policy-Career-DE",
+    "OPT Ile-de-France (1)": "5c6cae19-0dbf-48e5-8b08-933300112b4a"
+   }
+  },
+  "basis": {
+   "stellen": 115,
+   "praktika": 12,
+   "laender_alle": {
+    "DE": 56,
+    "FR": 52,
+    "IT": 6,
+    "NL": 1
+   },
+   "laender_praktika": {
+    "FR": 7,
+    "DE": 3,
+    "IT": 2
+   }
+  },
+  "sek": 14
+ },
+ {
+  "name": "Analog Devices",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.analog.com/en/careers.html",
+     "status": 200,
+     "titel": "Explore Careers | Analog Devices",
+     "url": "https://careers.analog.com/"
+    },
+    {
+     "final": "https://www.analog.com/en/careers/software-jobs.html",
+     "status": 200,
+     "titel": "Software Career Opportunities | Analog Devices",
+     "url": "https://www.analog.com/en/careers/software-jobs.html"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "analogdevices/wd1/External"
+    ]
+   },
+   "hosts": {
+    "www.analog.com": 35,
+    "analogdevices.wd1.myworkdayjobs.com": 6,
+    "www.onetrust.com": 2,
+    "insight.adsrvr.org": 2,
+    "gum.criteo.com": 2,
+    "www.wsj.com": 1,
+    "www.forbes.com": 1,
+    "rankings.newsweek.com": 1,
+    "www.instagram.com": 1,
+    "www.glassdoor.com": 1
+   },
+   "laenderlinks": {
+    "HL x-default": "https://www.analog.com/en/careers.html",
+    "HL en-US": "https://www.analog.com/en/careers.html",
+    "HL zh-Hans-CN": "https://www.analog.com/cn/careers.html",
+    "HL ja-JP": "https://www.analog.com/jp/careers.html"
+   }
+  },
+  "basis": {
+   "stellen": 276,
+   "praktika": 85,
+   "laender_alle": {
+    "fremd": 150,
+    "unbekannt": 36,
+    "IE": 18,
+    "IT": 16,
+    "DE": 15,
+    "GB": 11,
+    "ES": 9,
+    "CN": 8,
+    "JP": 5,
+    "FR": 2,
+    "KR": 2,
+    "FI": 1,
+    "DK": 1,
+    "SG": 1,
+    "SE": 1
+   },
+   "laender_praktika": {
+    "fremd": 36,
+    "unbekannt": 14,
+    "IT": 11,
+    "ES": 9,
+    "GB": 9,
+    "DE": 5,
+    "IE": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "External",
+   "sites": {},
+   "gesamt": 744,
+   "laender_facette": [
+    "Australia=2",
+    "Canada=5",
+    "China=25",
+    "Denmark=1",
+    "Egypt=1",
+    "Finland=1",
+    "France=4",
+    "Germany=31",
+    "India=63",
+    "Ireland=68",
+    "Italy=23",
+    "Japan=6",
+    "Korea, Republic of=3",
+    "Malaysia=5",
+    "Philippines=117",
+    "Poland=1",
+    "Romania=2",
+    "Singapore=5",
+    "Spain=18",
+    "Sweden=1",
+    "Taiwan=15",
+    "Thailand=25",
+    "Türkiye=14",
+    "United Kingdom=19",
+    "United States of America=307"
+   ]
+  },
+  "sek": 91
+ },
+ {
+  "name": "Moonfare",
+  "ats": "greenhouse",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.moonfare.com/careers",
+     "status": 200,
+     "titel": "Working at Moonfare | Moonfare",
+     "url": "https://www.moonfare.com/careers"
+    },
+    {
+     "final": "https://www.moonfare.com/careers",
+     "status": 200,
+     "titel": "Working at Moonfare | Moonfare",
+     "url": "https://boards.greenhouse.io/moonfare"
+    },
+    {
+     "final": "https://www.moonfare.com/current-openings",
+     "status": 200,
+     "titel": "Open Positions | Moonfare",
+     "url": "https://www.moonfare.com/current-openings"
+    }
+   ],
+   "sigs": {
+    "greenhouse": [
+     "moonfare"
+    ]
+   },
+   "hosts": {
+    "www.moonfare.com": 216,
+    "us.moonfare.com": 18,
+    "brokercheck.finra.org": 6,
+    "www.osano.com": 3,
+    "www.linkedin.com": 3,
+    "open.spotify.com": 3,
+    "www.instagram.com": 3,
+    "www.youtube.com": 3,
+    "www.facebook.com": 3,
+    "s3.eu-central-1.amazonaws.com": 3,
+    "www.finra.org": 3,
+    "www.sipc.org": 3,
+    "alhena.ai": 3
+   },
+   "laenderlinks": {
+    "HL en": "https://www.moonfare.com/careers",
+    "HL en-US": "https://www.moonfare.com/us/careers",
+    "HL en-FR": "https://www.moonfare.com/fr/careers",
+    "HL en-DE": "https://www.moonfare.com/de/careers",
+    "HL en-IT": "https://www.moonfare.com/it/careers",
+    "HL en-GB": "https://www.moonfare.com/uk/careers",
+    "HL en-HK": "https://www.moonfare.com/hk/careers",
+    "HL en-SG": "https://www.moonfare.com/sg/careers",
+    "HL x-default": "https://www.moonfare.com/careers",
+    "Legal Counsel - Funds\nLuxembourg, Luxemb": "https://www.moonfare.com/open-position/?gh_jid=7979196003",
+    "Content Producer (m/f/d)\nBerlin, Germany": "https://www.moonfare.com/open-position/?gh_jid=8039960003"
+   }
+  },
+  "basis": {
+   "stellen": 10,
+   "praktika": 0,
+   "laender_alle": {
+    "DE": 6,
+    "fremd": 3,
+    "LU": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 14
+ },
+ {
+  "name": "Contentsquare",
+  "ats": "lever",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://contentsquare.com/careers/",
+     "status": 200,
+     "titel": "Careers - Working at Contentsquare",
+     "url": "https://contentsquare.com/careers/"
+    },
+    {
+     "final": "https://jobs.lever.co/contentsquare",
+     "status": 200,
+     "titel": "Contentsquare",
+     "url": "https://jobs.lever.co/contentsquare"
+    },
+    {
+     "final": "https://jobs.lever.co/contentsquare/",
+     "status": 200,
+     "titel": "Contentsquare",
+     "url": "https://jobs.lever.co/contentsquare/"
+    }
+   ],
+   "sigs": {
+    "lever": [
+     "cdn-cgi",
+     "contentsquare",
+     "img",
+     "js"
+    ]
+   },
+   "hosts": {
+    "jobs.lever.co": 164,
+    "contentsquare.com": 124,
+    "community.contentsquare.com": 2,
+    "support.contentsquare.com": 2,
+    "learn.contentsquare.com": 2,
+    "www.contentsquare.com": 2,
+    "www.lever.co": 2,
+    "partners.contentsquare.com": 1,
+    "go.contentsquare.com": 1,
+    "app.contentsquare.com": 1,
+    "docs.contentsquare.com": 1,
+    "www.linkedin.com": 1,
+    "www.youtube.com": 1,
+    "www.instagram.com": 1,
+    "trust.contentsquare.com": 1,
+    "www.onetrust.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://contentsquare.com/careers/",
+    "HL x-default": "https://contentsquare.com/careers/",
+    "France": "https://jobs.lever.co/contentsquare?location=France",
+    "Paris Area, France": "https://jobs.lever.co/contentsquare?location=Paris%20Area%2C%20France",
+    "Singapore": "https://jobs.lever.co/contentsquare?location=Singapore",
+    "Spain": "https://jobs.lever.co/contentsquare?location=Spain"
+   }
+  },
+  "basis": {
+   "stellen": 18,
+   "praktika": 0,
+   "laender_alle": {
+    "fremd": 7,
+    "GB": 3,
+    "FR": 3,
+    "JP": 2,
+    "ES": 2,
+    "SG": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 20
+ },
+ {
+  "name": "Logitech",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.logitech.com/en-us/about/careers",
+     "status": 404,
+     "titel": "Error: 404",
+     "url": "https://www.logitech.com/en-us/about/careers.html"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.logitech.com": 78,
+    "www.logitechg.com": 7,
+    "support.logi.com": 2,
+    "instagram.com": 2,
+    "www.twitter.com": 2,
+    "www.facebook.com": 2,
+    "support.logitech.com": 2,
+    "ir.logitech.com": 1,
+    "ctrltomorrow.logitech.com": 1,
+    "blog.logitech.com": 1,
+    "news.logitech.com": 1,
+    "prosupport.logi.com": 1,
+    "logitech.demdex.net": 1,
+    "8227232.fls.doubleclick.net": 1
+   },
+   "laenderlinks": {
+    "HL x-default": "https://www.logitech.com/en-us/about/careers"
+   }
+  },
+  "basis": {
+   "stellen": 102,
+   "praktika": 24,
+   "laender_alle": {
+    "fremd": 47,
+    "unbekannt": 15,
+    "IE": 10,
+    "CH": 8,
+    "PL": 6,
+    "CN": 6,
+    "TW": 2,
+    "NL": 2,
+    "SG": 1,
+    "SE": 1,
+    "DE": 1,
+    "HK": 1,
+    "AT": 1,
+    "IT": 1
+   },
+   "laender_praktika": {
+    "fremd": 11,
+    "PL": 4,
+    "IE": 3,
+    "TW": 2,
+    "SG": 1,
+    "CH": 1,
+    "NL": 1,
+    "SE": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Logitech",
+   "sites": {
+    "LOGITECH": {
+     "treffer": {
+      "intern": 92,
+      "praktikum": 0
+     },
+     "praktika": 24,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "logitech": {
+     "treffer": {
+      "intern": 92,
+      "praktikum": 0
+     },
+     "praktika": 24,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 165,
+   "laender_facette": [
+    "Argentina=1",
+    "Austria=1",
+    "Brazil=1",
+    "Canada=3",
+    "China=35",
+    "Germany=1",
+    "Hong Kong=3",
+    "India=11",
+    "Ireland=14",
+    "Italy=1",
+    "Japan=1",
+    "Mexico=3",
+    "Netherlands=7",
+    "Poland=6",
+    "Singapore=1",
+    "Sweden=2",
+    "Switzerland=13",
+    "Taiwan=36",
+    "Thailand=1",
+    "United Kingdom=3",
+    "United States of America=29",
+    "Vietnam=1"
+   ]
+  },
+  "sek": 73
+ },
+ {
+  "name": "Sonos",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.sonos.com/en-us/careers",
+     "status": 404,
+     "url": "https://www.sonos.com/en-us/careers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.sonos.com": 71,
+    "support.sonos.com": 2,
+    "newsroom.sonos.com": 2,
+    "sonos.com": 1,
+    "beta.sonos.com": 1,
+    "www.studentbeans.com": 1,
+    "investors.sonos.com": 1,
+    "sustainability.sonos.com": 1,
+    "developer.sonos.com": 1,
+    "partner.sonos.com": 1,
+    "www.facebook.com": 1,
+    "instagram.com": 1,
+    "twitter.com": 1,
+    "youtube.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 21,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 7,
+    "CN": 6,
+    "fremd": 4,
+    "GB": 2,
+    "FR": 1,
+    "DE": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Sonos",
+   "sites": {
+    "SONOS": {
+     "treffer": {
+      "intern": 21,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "sonos": {
+     "treffer": {
+      "intern": 21,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 53,
+   "laender_facette": []
+  },
+  "sek": 49
+ },
+ {
+  "name": "Europcar",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.europcar-mobility-group.com/careers",
+     "status": 404,
+     "titel": "Page not found - Europcar Mobility Group",
+     "url": "https://www.europcar-mobility-group.com/careers"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "europcar/wd103/EuropcarCareerPage"
+    ]
+   },
+   "hosts": {
+    "www.europcar-mobility-group.com": 15,
+    "www.europcar.com": 2,
+    "www.foxrentacar.com": 2,
+    "europcar.wd103.myworkdayjobs.com": 1,
+    "www.goldcar.com": 1,
+    "www.goldcar.es": 1,
+    "www.linkedin.com": 1,
+    "consentcdn.cookiebot.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 89,
+   "praktika": 3,
+   "laender_alle": {
+    "unbekannt": 89
+   },
+   "laender_praktika": {
+    "unbekannt": 3
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "EuropcarCareerPage",
+   "sites": {},
+   "gesamt": 625,
+   "laender_facette": [
+    "Australia=151",
+    "Belgium=3",
+    "Denmark=8",
+    "France=80",
+    "Germany=87",
+    "Ireland=9",
+    "Luxembourg=1",
+    "New Zealand=16",
+    "Portugal=9",
+    "Spain=130",
+    "United Kingdom=23",
+    "United States of America=109"
+   ]
+  },
+  "sek": 56
+ },
+ {
+  "name": "CNH",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://join.cnh.com/",
+     "status": 200,
+     "titel": "CNH Careers",
+     "url": "https://join.cnh.com/"
+    },
+    {
+     "final": "https://join.cnh.com/",
+     "status": 200,
+     "titel": "CNH Careers",
+     "url": "https://join.cnh.com"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "join.cnh.com": 132,
+    "www.linkedin.com": 10,
+    "www.youtube.com": 6,
+    "policies.google.com": 6,
+    "www.cnh.com": 4,
+    "www.cnhindustrial.com": 2,
+    "www.facebook.com": 2,
+    "www.instagram.com": 2,
+    "twitter.com": 2
+   },
+   "laenderlinks": {
+    "Deutsch (Deutschland)": "https://join.cnh.com/?locale=de_DE",
+    "Español (España)": "https://join.cnh.com/?locale=es_ES",
+    "Français (France)": "https://join.cnh.com/?locale=fr_FR",
+    "Italiano (Italia)": "https://join.cnh.com/?locale=it_IT",
+    "Português (Brasil)": "https://join.cnh.com/?locale=pt_BR",
+    "CNH Global Careers Logo": "https://join.cnh.com/"
+   }
+  },
+  "basis": {
+   "stellen": 287,
+   "praktika": 74,
+   "laender_alle": {
+    "fremd": 220,
+    "IT": 16,
+    "GB": 14,
+    "BE": 14,
+    "SK": 9,
+    "unbekannt": 8,
+    "AU": 6,
+    "AT": 3,
+    "FR": 2,
+    "CN": 1,
+    "NZ": 1,
+    "NL": 1
+   },
+   "laender_praktika": {
+    "fremd": 67,
+    "GB": 6,
+    "unbekannt": 1
+   }
+  },
+  "spezial": {
+   "aktiv": [
+    "en_US",
+    "de_DE"
+   ],
+   "sprachen": [
+    "de_DE",
+    "en_US",
+    "es_ES",
+    "fr_FR",
+    "it_IT",
+    "pt_BR"
+   ],
+   "weitere": {
+    "es_ES": {
+     "stellen": 4,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr_FR": {
+     "stellen": 5,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "it_IT": {
+     "stellen": 123,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt_BR": {
+     "stellen": 4,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": []
+  },
+  "sek": 100
+ },
+ {
+  "name": "Back Market",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.backmarket.com/en-us/careers/home",
+     "status": 200,
+     "titel": "Careers | Back Market",
+     "url": "https://jobs.backmarket.com/"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/backmarket",
+     "status": 200,
+     "titel": "Back Market Jobs",
+     "block": "captcha",
+     "url": "https://jobs.ashbyhq.com/backmarket"
+    },
+    {
+     "final": "https://www.backmarket.com/en-us/careers/home/why-join-us",
+     "status": 200,
+     "titel": "Why join us | Back Market",
+     "url": "https://www.backmarket.com/en-us/careers/home/why-join-us"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "backmarket"
+    ]
+   },
+   "hosts": {
+    "www.backmarket.com": 257,
+    "jobs.ashbyhq.com": 58,
+    "pro.backmarket.com": 8,
+    "help.backmarket.com": 8,
+    "app.backmarket.com": 4,
+    "www.ashbyhq.com": 4,
+    "www.backmarket.at": 2,
+    "www.backmarket.com.au": 2,
+    "www.backmarket.be": 2,
+    "www.backmarket.de": 2,
+    "www.backmarket.es": 2,
+    "www.backmarket.fi": 2,
+    "www.backmarket.fr": 2,
+    "www.backmarket.co.uk": 2,
+    "www.backmarket.gr": 2,
+    "www.backmarket.ie": 2,
+    "www.backmarket.it": 2,
+    "www.backmarket.co.jp": 2,
+    "www.backmarket.nl": 2,
+    "www.backmarket.pt": 2,
+    "www.backmarket.se": 2,
+    "www.backmarket.sk": 2,
+    "www.trustpilot.com": 2,
+    "www.instagram.com": 2,
+    "www.tiktok.com": 2
+   },
+   "laenderlinks": {
+    "HL en-us": "https://www.backmarket.com/en-us/careers/home"
+   }
+  },
+  "basis": {
+   "stellen": 24,
+   "praktika": 3,
+   "laender_alle": {
+    "FR": 18,
+    "ES": 5,
+    "JP": 2,
+    "GB": 1
+   },
+   "laender_praktika": {
+    "FR": 3
+   }
+  },
+  "sek": 13
+ },
+ {
+  "name": "Leonardo",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.leonardo.com/en/careers",
+     "status": 200,
+     "titel": "Work with us: careers at Leonardo",
+     "url": "https://www.leonardo.com/en/careers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.leonardo.com": 354,
+    "cybersecurity.leonardo.com": 3,
+    "leonardo.canto.global": 2,
+    "aeronautics.leonardo.com": 2,
+    "automation.leonardocompany.com": 2,
+    "electronics.leonardo.com": 2,
+    "helicopters.leonardo.com": 2,
+    "hpc.leonardo.com": 2,
+    "space.leonardo.com": 2,
+    "techtransfer.leonardocompany.com": 2,
+    "www.idx.inc": 1,
+    "twitter.com": 1,
+    "www.linkedin.com": 1,
+    "www.youtube.com": 1,
+    "www.flickr.com": 1,
+    "www.instagram.com": 1,
+    "www.emarketstorage.com": 1,
+    "land-defence.leonardo.com": 1
+   },
+   "laenderlinks": {
+    "HL it": "https://www.leonardo.com/it/careers",
+    "HL en": "https://www.leonardo.com/en/careers",
+    "HL x-default": "https://www.leonardo.com/en/careers",
+    "GLOBAL": "https://www.leonardo.com/en/global",
+    "Global Combat Air Programme (GCAP)": "https://www.leonardo.com/en/business/gcap",
+    "Leonardo Global Solutions": "https://www.leonardo.com/en/suppliers/supplier-portal/leonardo-global-solutions",
+    "Global": "https://www.leonardo.com/en/global"
+   }
+  },
+  "basis": {
+   "stellen": 123,
+   "praktika": 2,
+   "laender_alle": {
+    "GB": 49,
+    "IT": 43,
+    "unbekannt": 20,
+    "DE": 8,
+    "fremd": 2,
+    "PL": 1
+   },
+   "laender_praktika": {
+    "GB": 2
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "LeonardoCareerSite",
+   "sites": {},
+   "gesamt": 860,
+   "laender_facette": [
+    "Brazil=15",
+    "Colombia=2",
+    "Czechia=1",
+    "Germany=27",
+    "Italy=373",
+    "Netherlands=1",
+    "Poland=10",
+    "Spain=2",
+    "United Kingdom=399",
+    "United States of America=32"
+   ]
+  },
+  "sek": 66
+ },
+ {
+  "name": "Menarini",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.menarini.com/en-us/careers.html",
+     "status": 200,
+     "titel": "Careers",
+     "url": "https://www.menarini.com/en-us/careers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.menarini.com": 269,
+    "www.linkedin.com": 4,
+    "www.facebook.com": 2,
+    "twitter.com": 2,
+    "www.youtube.com": 2,
+    "servicesplatform.partneringplace.com": 1,
+    "cookiepedia.co.uk": 1,
+    "www.onetrust.com": 1
+   },
+   "laenderlinks": {
+    "HL en-US": "https://www.menarini.com/en-us/careers.html",
+    "HL it-IT": "https://www.menarini.com/it-it/carriere.html",
+    "HL x-default": "https://www.menarini.com/en-us/careers.html",
+    "China": "https://www.menarini.com/en-us/countries.html?filterCountry=CN",
+    "Hong Kong": "https://www.menarini.com/en-us/countries.html?filterCountry=HK",
+    "Indonesia": "https://www.menarini.com/en-us/countries.html?filterCountry=IN",
+    "Japan": "https://www.menarini.com/en-us/countries.html?filterCountry=JP",
+    "Singapore": "https://www.menarini.com/en-us/countries.html?filterCountry=SG",
+    "South Korea": "https://www.menarini.com/en-us/countries.html?filterCountry=KR",
+    "Taiwan": "https://www.menarini.com/en-us/countries.html?filterCountry=TW",
+    "Austria": "https://www.menarini.com/en-us/countries.html?filterCountry=AT",
+    "Belgium": "https://www.menarini.com/en-us/countries.html?filterCountry=BE",
+    "Bulgaria": "https://www.menarini.com/en-us/countries.html?filterCountry=BG",
+    "Croatia": "https://www.menarini.com/en-us/countries.html?filterCountry=HR",
+    "Czech Republic": "https://www.menarini.com/en-us/countries.html?filterCountry=CZ",
+    "Denmark": "https://www.menarini.com/en-us/countries.html?filterCountry=DE",
+    "Estonia": "https://www.menarini.com/en-us/countries.html?filterCountry=EE",
+    "Finland": "https://www.menarini.com/en-us/countries.html?filterCountry=FI",
+    "France": "https://www.menarini.com/en-us/countries.html?filterCountry=FR",
+    "Germany": "https://www.menarini.com/en-us/countries.html?filterCountry=DE",
+    "Greece": "https://www.menarini.com/en-us/countries.html?filterCountry=GR",
+    "Hungary": "https://www.menarini.com/en-us/countries.html?filterCountry=HU",
+    "Ireland": "https://www.menarini.com/en-us/countries.html?filterCountry=IE",
+    "Italy": "https://www.menarini.com/en-us/countries.html?filterCountry=IT",
+    "Latvia": "https://www.menarini.com/en-us/countries.html?filterCountry=LV",
+    "Lithuania": "https://www.menarini.com/en-us/countries.html?filterCountry=LT",
+    "Malta": "https://www.menarini.com/en-us/countries.html?filterCountry=MT",
+    "Netherlands": "https://www.menarini.com/en-us/countries.html?filterCountry=NL",
+    "Northern Ireland": "https://www.menarini.com/en-us/countries.html?filterCountry=GB",
+    "Poland": "https://www.menarini.com/en-us/countries.html?filterCountry=PL",
+    "Portugal": "https://www.menarini.com/en-us/countries.html?filterCountry=PT",
+    "Romania": "https://www.menarini.com/en-us/countries.html?filterCountry=RO",
+    "Slovakia": "https://www.menarini.com/en-us/countries.html?filterCountry=SK",
+    "Slovenia": "https://www.menarini.com/en-us/countries.html?filterCountry=SI",
+    "Spain": "https://www.menarini.com/en-us/countries.html?filterCountry=ES",
+    "Sweden": "https://www.menarini.com/en-us/countries.html?filterCountry=SE",
+    "Switzerland": "https://www.menarini.com/en-us/countries.html?filterCountry=CH",
+    "United Kingdom": "https://www.menarini.com/en-us/countries.html?filterCountry=GB",
+    "Australia": "https://www.menarini.com/en-us/countries.html?filterCountry=AU",
+    "New Zealand": "https://www.menarini.com/en-us/countries.html?filterCountry=NZ",
+    "Argentina": "https://www.menarini.com/en-us/countries.html?filterCountry=AR",
+    "Brazil": "https://www.menarini.com/en-us/countries.html?filterCountry=BR",
+    "Chile": "https://www.menarini.com/en-us/countries.html?filterCountry=CL",
+    "Colombia": "https://www.menarini.com/en-us/countries.html?filterCountry=CO",
+    "Peru": "https://www.menarini.com/en-us/countries.html?filterCountry=PE",
+    "Global Policy on Human Rights >": "https://www.menarini.com/content/dam/menarini-com/assets/careers/Global-Policy-Human-Rights.pdf",
+    "Global Policy on Diversity and Inclusion": "https://www.menarini.com/content/dam/menarini-com/assets/careers/Global-Policy-on-Diversity-and-Inclusion.pdf"
+   }
+  },
+  "basis": {
+   "stellen": 89,
+   "praktika": 1,
+   "laender_alle": {
+    "fremd": 37,
+    "IT": 30,
+    "ES": 11,
+    "GB": 4,
+    "BE": 3,
+    "DE": 1,
+    "unbekannt": 1,
+    "SG": 1,
+    "teils fremd": 1
+   },
+   "laender_praktika": {
+    "IT": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Menarini_Global_Careers",
+   "sites": {},
+   "gesamt": 118,
+   "laender_facette": []
+  },
+  "sek": 53
+ },
+ {
+  "name": "Boston Scientific",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.bostonscientific.com/en-US/careers.html",
+     "status": 200,
+     "titel": "Medical Technology Careers - Boston Scientific",
+     "url": "https://www.bostonscientific.com/en-US/careers.html"
+    },
+    {
+     "final": "https://bostonscientific.eightfold.ai/careers?query=intern&start=0&pid=563602813927174&sort_by=timestamp",
+     "status": 200,
+     "titel": "Careers at Boston Scientific | Boston Scientific",
+     "url": "https://bostonscientific.eightfold.ai/careers?query=intern&sort_by=timestamp"
+    },
+    {
+     "final": "https://bostonscientific.eightfold.ai/careers?start=0&pid=563602813769096&sort_by=hot",
+     "status": 200,
+     "titel": "Careers at Boston Scientific | Boston Scientific",
+     "url": "https://bostonscientific.eightfold.ai/careers"
+    }
+   ],
+   "sigs": {
+    "eightfold": [
+     "app.eightfold.ai",
+     "bostonscientific.eightfold.ai",
+     "bostonscientific.eightfold.ai%2Fapi%2Fpcsx%2Fnotifications_boot_data",
+     "bostonscientific.eightfold.ai%2Fcareers",
+     "bostonscientific.eightfold.ai%2Fcareers%22%7D,%7B%22label_id%22:162843,%22label_name%22:%",
+     "bostonscientific.eightfold.ai%2Fcareers&source=2&conversation_id=0&widget_apply_type=0&in",
+     "bostonscientific.eightfold.ai%2Fcareers?query=intern%26sort_by=timestamp",
+     "bostonscientific.eightfold.ai%2Fcareers?query=intern%26sort_by=timestamp%22%7D,%7B%22labe",
+     "bostonscientific.eightfold.ai%2Fcareers?query=intern%26sort_by=timestamp&source=2&convers",
+     "bostonscientific.eightfold.ai/api/pcsx/job_cart?domain=bostonscientific.com",
+     "bostonscientific.eightfold.ai/api/pcsx/match_details?position_id=563602813769096&domain=b",
+     "bostonscientific.eightfold.ai/api/pcsx/match_details?position_id=563602813927174&domain=b",
+     "bostonscientific.eightfold.ai/api/pcsx/notifications_boot_data",
+     "bostonscientific.eightfold.ai/api/pcsx/position_details?position_id=563602813769096&domai",
+     "bostonscientific.eightfold.ai/api/pcsx/position_details?position_id=563602813927174&domai"
+    ]
+   },
+   "hosts": {
+    "www.bostonscientific.com": 197,
+    "bostonscientific.eightfold.ai": 61,
+    "player.vimeo.com": 3,
+    "news.bostonscientific.com": 2,
+    "investors.bostonscientific.com": 2,
+    "ecommerce.bostonscientific.com": 2,
+    "www.linkedin.com": 2,
+    "eightfold.ai": 2,
+    "www.recaptcha.net": 2,
+    "educare.bostonscientific.com": 1,
+    "www.facebook.com": 1,
+    "www.instagram.com": 1,
+    "www.onetrust.com": 1,
+    "c212.net": 1
+   },
+   "laenderlinks": {
+    "HL en-us": "https://www.bostonscientific.com/en-US/careers.html",
+    "HL x-default": "https://www.bostonscientific.com/en-US/careers.html",
+    "HL ko-kr": "https://www.bostonscientific.com/kr-KR/careers.html",
+    "HL ja-jp": "https://www.bostonscientific.com/jp-JP/careers.html",
+    "HL en-in": "https://www.bostonscientific.com/en-IN/careers.html",
+    "HL en-my": "https://www.bostonscientific.com/en-MY/careers.html",
+    "HL en-gb": "https://www.bostonscientific.com/en-EU/careers.html"
+   }
+  },
+  "basis": {
+   "stellen": 41,
+   "praktika": 17,
+   "laender_alle": {
+    "teils fremd": 14,
+    "unbekannt": 13,
+    "DE": 10,
+    "NL": 5,
+    "IT": 2,
+    "ES": 2,
+    "PL": 1
+   },
+   "laender_praktika": {
+    "DE": 8,
+    "teils fremd": 7,
+    "NL": 5,
+    "IT": 2
+   }
+  },
+  "sek": 29
+ },
+ {
+  "name": "Sia Partners",
+  "ats": "smartrecruiters",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.sia-partners.com/en/opportunities",
+     "status": 200,
+     "titel": "Job Offers",
+     "url": "https://www.sia-partners.com/en/careers"
+    },
+    {
+     "final": "https://careers.smartrecruiters.com/Sia",
+     "status": 200,
+     "titel": "Careers at Sia",
+     "url": "https://jobs.smartrecruiters.com/Sia"
+    }
+   ],
+   "sigs": {
+    "smartrecruiters": [
+     "Sia",
+     "cdn-cgi"
+    ]
+   },
+   "hosts": {
+    "www.sia-partners.com": 244,
+    "jobs.smartrecruiters.com": 49,
+    "careers.smartrecruiters.com": 6,
+    "business.safety.google": 4,
+    "www.linkedin.com": 4,
+    "admin.typeform.com": 4,
+    "www.cookiebot.com": 3,
+    "legal.hubspot.com": 3,
+    "stripe.com": 3,
+    "support.scribd.com": 3,
+    "twitter.com": 3,
+    "www.spotify.com": 2,
+    "www.facebook.com": 2,
+    "www.spreaker.com": 1,
+    "www.acast.com": 1,
+    "www.hotjar.com": 1,
+    "www.rudderstack.com": 1,
+    "www.youtube.com": 1,
+    "www.instagram.com": 1,
+    "consentcdn.cookiebot.com": 1,
+    "help.smartrecruiters.com": 1,
+    "www.smartrecruiters.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.sia-partners.com/en/opportunities",
+    "HL fr": "https://www.sia-partners.com/fr/opportunities",
+    "OPT Australia": "au",
+    "OPT Belgium": "be",
+    "OPT China": "cn",
+    "OPT France": "fr",
+    "OPT Germany": "de",
+    "OPT Hong Kong SAR China": "hk",
+    "OPT Ireland": "ie",
+    "OPT Italy": "it",
+    "OPT Japan": "jp",
+    "OPT Luxembourg": "lu",
+    "OPT Netherlands": "nl",
+    "OPT Singapore": "sg",
+    "OPT United Kingdom": "gb"
+   }
+  },
+  "basis": {
+   "stellen": 339,
+   "praktika": 27,
+   "laender_alle": {
+    "FR": 121,
+    "fremd": 68,
+    "BE": 59,
+    "NL": 52,
+    "SG": 13,
+    "LU": 11,
+    "HK": 7,
+    "IT": 3,
+    "JP": 3,
+    "AU": 1,
+    "DE": 1
+   },
+   "laender_praktika": {
+    "FR": 23,
+    "BE": 2,
+    "NL": 1,
+    "IT": 1
+   }
+  },
+  "sek": 10
+ },
+ {
+  "name": "Gerresheimer",
+  "ats": "smartrecruiters",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.gerresheimer.com/karriere",
+     "status": 200,
+     "titel": "Karriere bei Gerresheimer | Jobs & Einstiegsmöglichkeiten",
+     "url": "https://www.gerresheimer.com/karriere"
+    },
+    {
+     "final": "https://careers.smartrecruiters.com/Gerresheimer",
+     "status": 200,
+     "titel": "Careers at Gerresheimer",
+     "url": "https://jobs.smartrecruiters.com/Gerresheimer"
+    }
+   ],
+   "sigs": {
+    "smartrecruiters": [
+     "Gerresheimer",
+     "cdn-cgi",
+     "oneclick-ui"
+    ]
+   },
+   "hosts": {
+    "www.gerresheimer.com": 115,
+    "jobs.smartrecruiters.com": 31,
+    "careers.smartrecruiters.com": 8,
+    "www.gxshare.net": 1,
+    "de.linkedin.com": 1,
+    "de-de.facebook.com": 1,
+    "www.youtube.com": 1,
+    "help.smartrecruiters.com": 1,
+    "www.smartrecruiters.com": 1
+   },
+   "laenderlinks": {
+    "HL en-US": "https://www.gerresheimer.com/en/careers",
+    "HL de-DE": "https://www.gerresheimer.com/karriere",
+    "HL zh-CN": "https://www.gerresheimer.com/cn/%E5%B7%A5%E4%BD%9C%E6%9C%BA%E4%BC%9A",
+    "HL x-default": "https://www.gerresheimer.com/en/careers"
+   }
+  },
+  "basis": {
+   "stellen": 32,
+   "praktika": 10,
+   "laender_alle": {
+    "DE": 19,
+    "fremd": 10,
+    "IT": 2,
+    "BE": 1
+   },
+   "laender_praktika": {
+    "DE": 9,
+    "fremd": 1
+   }
+  },
+  "sek": 8
+ },
+ {
+  "name": "1KOMMA5°",
+  "ats": "personio",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://1komma5.com/de/karriere/",
+     "status": 404,
+     "titel": "Seite nicht gefunden!",
+     "url": "https://1komma5.com/de/karriere/"
+    },
+    {
+     "final": "https://1komma5grad.jobs.personio.de/",
+     "status": 200,
+     "titel": "Jobs bei 1KOMMA5°",
+     "url": "https://1komma5grad.jobs.personio.de"
+    }
+   ],
+   "sigs": {
+    "personio": [
+     "1komma5grad"
+    ]
+   },
+   "hosts": {
+    "1komma5grad.jobs.personio.de": 342,
+    "1komma5.com": 75,
+    "support.1komma5.com": 1,
+    "storyblok-assets.1komma5.com": 1,
+    "www.instagram.com": 1,
+    "de-de.facebook.com": 1,
+    "www.linkedin.com": 1,
+    "www.youtube.com": 1,
+    "cdn.consentmanager.net": 1,
+    "www.personio.com": 1,
+    "www.1komma5grad.com": 1
+   },
+   "laenderlinks": {
+    "Germany": "https://1komma5.com/choose-country-region/",
+    "HL de": "https://1komma5grad.jobs.personio.de/?language=de",
+    "HL en": "https://1komma5grad.jobs.personio.de/?language=en"
+   }
+  },
+  "basis": {
+   "stellen": 337,
+   "praktika": 23,
+   "laender_alle": {
+    "DE": 247,
+    "unbekannt": 87,
+    "SE": 6,
+    "ES": 5,
+    "BE": 3,
+    "DK": 2,
+    "AU": 2,
+    "CN": 1
+   },
+   "laender_praktika": {
+    "DE": 21,
+    "unbekannt": 2
+   }
+  },
+  "spezial": {
+   "aktiv": "en",
+   "weitere": {
+    "de": {
+     "stellen": 337,
+     "praktika": 23,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es": {
+     "stellen": 337,
+     "praktika": 23,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr": {
+     "stellen": 337,
+     "praktika": 23,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "it": {
+     "stellen": 337,
+     "praktika": 23,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "nl": {
+     "stellen": 337,
+     "praktika": 23,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   }
+  },
+  "sek": 16
+ },
+ {
+  "name": "DPD Deutschland",
+  "ats": "recruitee",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.dpd.com/de/de/karriere/",
+     "status": 200,
+     "titel": "Karrieremöglichkeiten bei DPD entdecken | Karriere » DPD",
+     "url": "https://www.dpd.com/de/de/karriere/"
+    },
+    {
+     "final": "https://werkenbijdpd.nl/",
+     "status": 200,
+     "titel": "Werken bij DPD Nederland",
+     "url": "https://dpd.recruitee.com"
+    }
+   ],
+   "sigs": {
+    "recruitee": [
+     "careers-analytics",
+     "dpd"
+    ]
+   },
+   "hosts": {
+    "www.dpd.com": 210,
+    "werkenbijdpd.nl": 17,
+    "my.dpd.de": 9,
+    "www.facebook.com": 4,
+    "www.instagram.com": 4,
+    "www.linkedin.com": 3,
+    "de.linkedin.com": 2,
+    "apps.apple.com": 2,
+    "play.google.com": 2,
+    "www.geopost.com": 2,
+    "policies.google.com": 2,
+    "www.tiktok.com": 2,
+    "cdn.consentmanager.net": 1,
+    "www.indeed.com": 1,
+    "recruitee.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.dpd.com/de/en/karriere/",
+    "HL en-de": "https://www.dpd.com/de/en/karriere/",
+    "HL de": "https://www.dpd.com/de/de/karriere/",
+    "HL de-de": "https://www.dpd.com/de/de/karriere/",
+    "HL nl": "https://werkenbijdpd.nl/"
+   }
+  },
+  "basis": {
+   "stellen": 22,
+   "praktika": 1,
+   "laender_alle": {
+    "NL": 22
+   },
+   "laender_praktika": {
+    "NL": 1
+   }
+  },
+  "sek": 9
+ },
+ {
+  "name": "Zürcher Kantonalbank",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.zkb.ch/go/Offene-Stellen-bei-der-Z%C3%BCrcher-Kantonalbank/511074/",
+     "status": 200,
+     "url": "https://jobs.zkb.ch/"
+    },
+    {
+     "final": "https://jobs.zkb.ch/go/Offene-Stellen-bei-der-Z%C3%BCrcher-Kantonalbank/511074/",
+     "status": 200,
+     "url": "https://jobs.zkb.ch"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "jobs2web",
+     "rmkcdn.successfactors.com"
+    ],
+    "phenom": [
+     "/widgets"
+    ]
+   },
+   "hosts": {
+    "jobs.zkb.ch": 28,
+    "www.zkb.ch": 8
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 2,
+   "praktika": 0,
+   "laender_alle": {
+    "CH": 2
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "aktiv": [
+    "en_US",
+    "de_DE"
+   ],
+   "sprachen": [
+    "de_DE"
+   ],
+   "weitere": {},
+   "links": [
+    "https://www.zkb.ch/de/ueber-uns/jobs-karriere/stellenboerse.html"
+   ]
+  },
+  "sek": 18
+ },
+ {
+  "name": "Wallapop",
+  "ats": "greenhouse",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://about.wallapop.com/en/careers",
+     "status": 403,
+     "titel": "Checking your browser...",
+     "url": "https://about.wallapop.com/en/careers"
+    },
+    {
+     "final": "https://job-boards.greenhouse.io/wallapop",
+     "status": 200,
+     "titel": "Jobs at Wallapop",
+     "block": "CAPTCHA",
+     "url": "https://boards.greenhouse.io/wallapop"
+    }
+   ],
+   "sigs": {
+    "greenhouse": [
+     "wallapop"
+    ]
+   },
+   "hosts": {
+    "job-boards.eu.greenhouse.io": 7,
+    "es.wallapop.com": 2,
+    "about.wallapop.com": 1,
+    "www.linkedin.com": 1,
+    "medium.com": 1,
+    "www.glassdoor.com": 1,
+    "my.greenhouse.io": 1,
+    "www.greenhouse.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 7,
+   "praktika": 0,
+   "laender_alle": {
+    "ES": 7
+   },
+   "laender_praktika": {}
+  },
+  "sek": 6
+ },
+ {
+  "name": "Severn Trent",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.severntrent.com/careers/",
+     "status": 200,
+     "titel": "Careers | Severn Trent Plc",
+     "url": "https://www.severntrent.com/careers/"
+    },
+    {
+     "final": "https://www.careers.severntrent.com/",
+     "status": 200,
+     "titel": "Jobs at Severn Trent",
+     "url": "https://www.careers.severntrent.com"
+    },
+    {
+     "final": "https://www.careers.severntrent.com/search/?createNewAlert=false&q=&optionsFacetsDD_title=&optionsFacetsDD_customfield3=&optionsFacetsDD_city=&optionsFacetsDD_department=&locationsearch=",
+     "status": 200,
+     "titel": "SEVERN TRENT Jobs",
+     "url": "https://www.careers.severntrent.com/search/?createNewAlert=false&q=&optionsFacetsDD_title=&optionsFacetsDD_customfield3=&optionsFacetsDD_city=&optionsFacetsDD_department=&locationsearch="
+    },
+    {
+     "final": "https://www.severntrent.com/careers/",
+     "status": 200,
+     "titel": "Careers | Severn Trent Plc",
+     "url": "https://www.severntrent.com/careers/overview/"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "career2.successfactors.eu",
+     "career2.successfactors.eu/career?career_company=severntrent&amp;lang=en_GB&amp;company=severntrent&amp;site=&amp;loginFlowRequired=true&amp;_s.crb=***%3d",
+     "career2.successfactors.eu/career?career_company=severntrent&lang=en_GB&company=severntrent&site=&loginFlowRequired=true&_s.crb=***%3d",
+     "career2.successfactors.eu/career?site=&amp;company=severntrent&amp;lang=en%5FGB&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE",
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "www.severntrent.com": 198,
+    "www.careers.severntrent.com": 162,
+    "www.facebook.com": 4,
+    "www.hdcymru.co.uk": 4,
+    "www.stservices.co.uk": 4,
+    "www.stgreenpower.co.uk": 4,
+    "twitter.com": 4,
+    "instagram.com": 4,
+    "www.linkedin.com": 4,
+    "career2.successfactors.eu": 2,
+    "www.instagram.com": 2,
+    "www.tiktok.com": 2,
+    "eur02.safelinks.protection.outlook.com": 2,
+    "www.st-connect.co.uk": 2,
+    "www.google.com": 2,
+    "en-gb.facebook.com": 2,
+    "www.stwater.co.uk": 2
+   },
+   "laenderlinks": {
+    "English (United Kingdom)": "https://www.careers.severntrent.com/?locale=en_GB"
+   }
+  },
+  "basis": {
+   "stellen": 23,
+   "praktika": 15,
+   "laender_alle": {
+    "GB": 23
+   },
+   "laender_praktika": {
+    "GB": 15
+   }
+  },
+  "spezial": {
+   "aktiv": [
+    "en_GB",
+    "en_US"
+   ],
+   "sprachen": [
+    "cy_GB",
+    "en_GB"
+   ],
+   "weitere": {
+    "cy_GB": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": [
+    "https://www.severntrent.com/careers/early-careers/",
+    "https://www.severntrent.com/careers/inclusion/",
+    "https://www.severntrent.com/careers/life-at-st/",
+    "https://www.severntrent.com/careers/our-teams/",
+    "https://www.severntrent.com/careers/overview/"
+   ]
+  },
+  "sek": 19
+ },
+ {
+  "name": "Eli Lilly",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.lilly.com/us/en",
+     "status": 200,
+     "titel": "Find Your Career with Eli Lilly | Lilly Careers",
+     "url": "https://careers.lilly.com/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "lilly/wd115/LLY"
+    ],
+    "phenom": [
+     "/widgets",
+     "cdn.phenompeople",
+     "phApp.",
+     "phenompeople.com"
+    ]
+   },
+   "hosts": {
+    "careers.lilly.com": 116,
+    "www.lilly.com": 7,
+    "lilly.wd115.myworkdayjobs.com": 2,
+    "privacynotice.lilly.com": 1,
+    "www.facebook.com": 1,
+    "www.linkedin.com": 1,
+    "x.com": 1,
+    "www.instagram.com": 1
+   },
+   "laenderlinks": {
+    "HL en-us": "https://careers.lilly.com/us/en/"
+   }
+  },
+  "basis": {
+   "stellen": 140,
+   "praktika": 6,
+   "laender_alle": {
+    "fremd": 98,
+    "unbekannt": 24,
+    "DE": 7,
+    "TW": 3,
+    "CZ": 2,
+    "NL": 2,
+    "FR": 1,
+    "PT": 1,
+    "KR": 1,
+    "AU": 1
+   },
+   "laender_praktika": {
+    "fremd": 4,
+    "CZ": 1,
+    "DE": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "robots"
+   ],
+   "aktiv": "LLY",
+   "sites": {
+    "CMP": {
+     "treffer": {
+      "intern": 49,
+      "praktikum": 0
+     },
+     "praktika": 19,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "MAA": {
+     "treffer": {
+      "intern": 3,
+      "praktikum": 0
+     },
+     "praktika": 2,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 796,
+   "laender_facette": [
+    "Australia=4",
+    "Austria=2",
+    "Brazil=7",
+    "Canada=11",
+    "China=72",
+    "Colombia=1",
+    "Czechia=2",
+    "France=9",
+    "Germany=29",
+    "Hungary=1",
+    "India=19",
+    "Ireland=13",
+    "Israel=1",
+    "Italy=1",
+    "Japan=27",
+    "Korea, Republic of=2",
+    "Malaysia=1",
+    "Mexico=4",
+    "Netherlands=22",
+    "Poland=1",
+    "Portugal=1",
+    "Puerto Rico=10",
+    "Singapore=1",
+    "Slovenia=1",
+    "Spain=22",
+    "Taiwan=9",
+    "Türkiye=4",
+    "United Kingdom=9",
+    "United States of America=529"
+   ]
+  },
+  "sek": 37
+ },
+ {
+  "name": "Adecco Group",
+  "ats": "radancy",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.adeccogroup.com/en",
+     "status": 200,
+     "titel": "Working at The Adecco Group",
+     "url": "https://careers.adeccogroup.com/en"
+    },
+    {
+     "final": "https://careers.adeccogroup.com/en/search-jobs",
+     "status": 200,
+     "titel": "Search our Job Opportunities at The Adecco Group",
+     "url": "https://careers.adeccogroup.com/en/search-jobs"
+    }
+   ],
+   "sigs": {
+    "radancy": [
+     "radancy",
+     "tbcdn.talentbrew.com"
+    ]
+   },
+   "hosts": {
+    "careers.adeccogroup.com": 165,
+    "www.adeccogroup.com": 6,
+    "www.facebook.com": 2,
+    "x.com": 2,
+    "www.instagram.com": 2,
+    "www.linkedin.com": 2,
+    "www.youtube.com": 2,
+    "sidebar.bugherd.com": 2,
+    "www.onetrust.com": 2,
+    "adeccogst.runmytests.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://careers.adeccogroup.com/en",
+    "HL nl": "https://careers.adeccogroup.com/nl",
+    "HL fr": "https://careers.adeccogroup.com/fr",
+    "HL de": "https://careers.adeccogroup.com/de",
+    "HL it": "https://careers.adeccogroup.com/it",
+    "HL ja": "https://careers.adeccogroup.com/ja",
+    "HL pt-pt": "https://careers.adeccogroup.com/pt-pt",
+    "HL es": "https://careers.adeccogroup.com/es",
+    "OPT Australia": "2077456",
+    "OPT Austria": "2782113",
+    "OPT Belgium": "2802361",
+    "OPT Brazil": "3469034",
+    "OPT Bulgaria": "732800",
+    "OPT Czechia": "3077311",
+    "OPT France": "3017382",
+    "OPT Germany": "2921044",
+    "OPT Hong Kong SAR": "1819730",
+    "OPT Italy": "3175395",
+    "OPT Luxembourg": "2960313",
+    "OPT Netherlands": "2750405",
+    "OPT New Zealand": "2186224",
+    "OPT Norway": "3144096",
+    "OPT Poland": "798544",
+    "OPT Portugal": "2264397",
+    "OPT Singapore": "1880251",
+    "OPT South Korea": "1835841",
+    "OPT Spain": "2510769",
+    "OPT Sweden": "2661886",
+    "OPT Switzerland": "2658434",
+    "OPT Taiwan": "1668284",
+    "OPT United Kingdom": "2635167"
+   }
+  },
+  "basis": {
+   "stellen": 108,
+   "praktika": 9,
+   "laender_alle": {
+    "FR": 53,
+    "DE": 25,
+    "BE": 8,
+    "fremd": 5,
+    "IT": 5,
+    "unbekannt": 4,
+    "NL": 4,
+    "SG": 1,
+    "CH": 1,
+    "AT": 1,
+    "GB": 1
+   },
+   "laender_praktika": {
+    "fremd": 4,
+    "FR": 4,
+    "SG": 1
+   }
+  },
+  "spezial": {
+   "aktiv": "/en/search-jobs",
+   "pfade": {
+    "en": 411,
+    "nl": 1,
+    "fr": 1,
+    "ja": 1,
+    "pt-pt": 1,
+    "es": 1,
+    "de": 1,
+    "it": 1
+   },
+   "weitere": {
+    "nl": {
+     "stellen": 108,
+     "praktika": 9,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr": {
+     "stellen": 108,
+     "praktika": 9,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "ja": {
+     "stellen": 108,
+     "praktika": 9,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt-pt": {
+     "stellen": 108,
+     "praktika": 9,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es": {
+     "stellen": 108,
+     "praktika": 9,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "de": {
+     "stellen": 108,
+     "praktika": 9,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "it": {
+     "stellen": 108,
+     "praktika": 9,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   }
+  },
+  "sek": 24
+ },
+ {
+  "name": "Statista",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.statista.com/careers/",
+     "status": 404,
+     "titel": "Page not found | Statista",
+     "url": "https://www.statista.com/careers/"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/statista",
+     "status": 200,
+     "titel": "Statista Jobs",
+     "block": "captcha",
+     "url": "https://jobs.ashbyhq.com/statista"
+    },
+    {
+     "final": "https://career.statista.com/",
+     "status": 200,
+     "titel": "And create a new world of data with us | Statista",
+     "url": "https://career.statista.com/"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "statista"
+    ]
+   },
+   "hosts": {
+    "www.statista.com": 129,
+    "career.statista.com": 6,
+    "jobs.ashbyhq.com": 6,
+    "www.ashbyhq.com": 4,
+    "cookiepedia.co.uk": 3,
+    "www.onetrust.com": 3,
+    "www.instagram.com": 2,
+    "ecdb.com": 1,
+    "platform.statista.ai": 1,
+    "docs.platform.statista.ai": 1,
+    "rankings.statista.com": 1,
+    "healthcare.statista.com": 1,
+    "strategy.statista.com": 1,
+    "de.statista.com": 1,
+    "www.facebook.com": 1,
+    "twitter.com": 1,
+    "www.linkedin.com": 1,
+    "www.xing.com": 1,
+    "www.tiktok.com": 1,
+    "www.youtube.com": 1,
+    "de.linkedin.com": 1
+   },
+   "laenderlinks": {
+    "Global Indicators": "https://www.statista.com/outlook/country-outlook/",
+    "Data centers worldwide by territory": "https://www.statista.com/statistics/1228433/data-centers-worldwide-by-country/",
+    "Average inflation rate worldwide": "https://www.statista.com/statistics/256598/global-inflation-rate-compared-to-previous-year/",
+    "Global Internet & Social Media Users": "https://www.statista.com/statistics/617136/digital-population-worldwide/",
+    "Global: e-commerce revenue by segment": "https://www.statista.com/forecasts/1223973/e-commerce-revenue-worldwide-by-segment/",
+    "Data growth worldwide": "https://www.statista.com/statistics/871513/worldwide-data-created/",
+    "Apparel market worldwide": "https://www.statista.com/topics/5091/apparel-market-worldwide/",
+    "Coffee market worldwide": "https://www.statista.com/topics/5945/coffee-market-worldwide/",
+    "E-commerce worldwide": "https://www.statista.com/topics/871/online-shopping/",
+    "Electric vehicles: A global overview": "https://www.statista.com/study/134904/electric-vehicles-a-global-overview/",
+    "Nike Has Fewer Global Strongholds": "https://www.statista.com/chart/36407/higher-share-of-consumers-purchased-nike-or-adidas-products/",
+    "China Leads Humanoid Robot Investment": "https://www.statista.com/chart/35780/countries-with-the-most-ai-startups-listed-in-the-field-of-humanoid-robotics/",
+    "HL x-default": "https://career.statista.com/",
+    "HL en": "https://career.statista.com/",
+    "OPT Singapore": "#facts-item-pane-24"
+   }
+  },
+  "basis": {
+   "stellen": 6,
+   "praktika": 0,
+   "laender_alle": {
+    "DE": 5,
+    "teils fremd": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 17
+ },
+ {
+  "name": "Berner Group",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.berner-group.com/karriere/willkommen",
+     "status": 200,
+     "titel": "Willkommen | Berner Group",
+     "url": "https://www.berner-group.com/karriere"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "bernergroup/wd3/Careers_Berner_Group"
+    ]
+   },
+   "hosts": {
+    "www.berner-group.com": 34,
+    "bernergroup.wd3.myworkdayjobs.com": 4,
+    "shop.berner.eu": 1,
+    "www.bti.de": 1,
+    "www.ccs-group.de": 1,
+    "www.linkedin.com": 1,
+    "prod.osapiens.cloud": 1
+   },
+   "laenderlinks": {
+    "HL de-DE": "https://www.berner-group.com/karriere/willkommen",
+    "HL en-US": "https://www.berner-group.com/en/career/welcome",
+    "HL x-default": "https://www.berner-group.com/karriere/willkommen"
+   }
+  },
+  "basis": {
+   "stellen": 65,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 22,
+    "DE": 21,
+    "CH": 7,
+    "NL": 6,
+    "AT": 3,
+    "FR": 2,
+    "ES": 2,
+    "PL": 1,
+    "BE": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Careers_Berner_Group",
+   "sites": {},
+   "gesamt": 199,
+   "laender_facette": [
+    "Austria=15",
+    "Belgium=7",
+    "Croatia=1",
+    "Denmark=1",
+    "France=48",
+    "Germany=65",
+    "Hungary=2",
+    "Italy=21",
+    "Latvia=1",
+    "Luxembourg=1",
+    "Netherlands=9",
+    "Norway=3",
+    "Poland=5",
+    "Portugal=2",
+    "Slovakia=1",
+    "Spain=8",
+    "Switzerland=9"
+   ]
+  },
+  "sek": 57
+ }
+]
