@@ -1,0 +1,20 @@
+limit=20&offset=20 400 {
+    "status": "ERROR",
+    "type": "UNSPECIFIC",
+    "context": {}
+}
+limit=50&offset=0 400 {
+    "status": "ERROR",
+    "type": "UNSPECIFIC",
+    "context": {}
+}
+limit=100 400 {
+    "status": "ERROR",
+    "type": "UNSPECIFIC",
+    "context": {}
+}
+limit=20&page=2 400 {
+    "status": "ERROR",
+    "type": "UNSPECIFIC",
+    "context": {}
+}
