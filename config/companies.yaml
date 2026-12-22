@@ -1601,10 +1601,12 @@
   url: https://careers.siemens-healthineers.com/global/en/search-results
   career_url: https://careers.siemens-healthineers.com/
 - name: Beiersdorf
-  ats: browser
-  career_url: https://www.beiersdorf.de/karriere/deine-bewerbung/jobsuche
-  list_url: https://www.beiersdorf.de/karriere/deine-bewerbung/jobsuche
-  job_link: /karriere/jobs/[0-9a-f]{32}
+  ats: browser   # die internationale Suche enthält alle Länder, die deutsche nur Deutschland
+  career_url: https://www.beiersdorf.com/career/your-application/job-search
+  list_url: https://www.beiersdorf.com/career/your-application/job-search
+  job_link: /(karriere|career)/jobs/[0-9a-f]{32}
+  extra_urls:
+    - https://www.beiersdorf.de/karriere/deine-bewerbung/jobsuche
 - name: Fresenius
   # ?search= wirkt nicht: Filter "Karrierelevel: Studierende" (verschlüsselt in der Adresse, 20 Stellen je Seite)
   ats: browser
@@ -1652,6 +1654,8 @@
     - https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site
     - https://heidelbergmaterials.wd3.myworkdayjobs.com/hm_career_introduce_yourself
   career_url: https://karriere.heidelbergmaterials.com/
+  weitere_quellen:
+    - {land: Deutschland, ats: browser, list_url: "https://karriere.heidelbergmaterials.com/search", extra_urls: ["https://karriere.heidelbergmaterials.com/berufseinstieg/praktikum"], job_link: '(karriere|career)\.heidelbergmaterials\.com/jobs/[^/?#]+/[0-9a-f-]{36}', default_land: DE}
 - name: TUI
   ats: radancy
   urls:
@@ -1695,9 +1699,13 @@
   url: https://kiongroup.wd3.myworkdayjobs.com/KIONGroup
   career_url: https://www.kiongroup.com/de/Karriere/
 - name: Jungheinrich
-  ats: greenhouse
-  url: https://boards.greenhouse.io/jungheinrich
+  ats: browser   # greenhouse/jungheinrich zeigt nur Großbritannien
   career_url: https://www.jungheinrich.de/karriere
+  list_url: https://www.jungheinrich.de/karriere/jobs
+  job_link: jungheinrich\.de/karriere/job-details/[^/?#]+/[^/?#]+/[^/?#]+
+  default_land: DE
+  weitere_quellen:
+    - {land: Großbritannien, ats: greenhouse, url: "https://boards.greenhouse.io/jungheinrich"}
 - name: MAHLE
   ats: successfactors
   url: https://careers.mahle.com
@@ -2135,9 +2143,9 @@
   url: https://boards.greenhouse.io/commercetools
   career_url: https://commercetools.com/careers
 - name: Flink
-  ats: ashby
-  url: https://jobs.ashbyhq.com/flink
-  career_url: https://www.goflink.com/careers/
+  enabled: false
+  hinweis: Karriereseite sperrt automatische Abrufe
+  career_url: https://www.goflink.com/careers/   # ashby/flink gehört Flink Robotics (Zürich)
 - name: Upvest
   ats: ashby
   url: https://jobs.ashbyhq.com/upvest
@@ -2159,9 +2167,9 @@
   url: https://ottonova.jobs.personio.de
   career_url: https://www.ottonova.de/jobs
 - name: CLARK
-  ats: ashby
-  url: https://jobs.ashbyhq.com/clark
-  career_url: https://www.clark.de/karriere/
+  ats: personio   # ashby/clark gehört einer gleichnamigen US-Firma
+  url: https://clark.jobs.personio.de
+  career_url: https://www.clark.de/ueber-uns/karriere/
 - name: adesso
   ats: successfactors   # Konzernportal; das bisherige Portal zeigte nur die Niederlande
   url: https://jobs.adesso-group.com
@@ -2322,9 +2330,13 @@
   url: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
   career_url: https://www.valeo.com/en/careers/
 - name: Hubert Burda Media
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/hubertburdamedia
+  ats: browser   # gemeinsame Stellensuche aller Burda-Gesellschaften
   career_url: https://www.burda.com/de/karriere/
+  list_url: https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche
+  job_link: burda\.com/de/karriere/jobs-bewerbung/jobsuche/detail/[^/?#]+
+  default_land: DE
+  weitere_quellen:
+    - {land: SmartRecruiters, ats: smartrecruiters, url: "https://jobs.smartrecruiters.com/hubertburdamedia"}
 
 # ################################################################ Neu im Dezember 2026, Teil 2 (21.12.2026, Prüflauf und Testlauf je Firma)
 - name: Lindt & Sprüngli
@@ -2988,9 +3000,13 @@
   url: https://thomann.jobs.personio.de
   career_url: https://www.thomann.de/de/jobs.html
 - name: DPD Deutschland
-  ats: recruitee
-  url: https://dpd.recruitee.com
+  ats: browser   # recruitee/dpd zeigt nur die Niederlande
   career_url: https://www.dpd.com/de/de/karriere/
+  list_url: https://www.dpd.com/de/de/karriere/aktuelle-stellenangebote-und-jobs/
+  job_link: /karriere/aktuelle-stellenangebote-und-jobs/stellenanzeige/_job/[^/?#]+
+  default_land: DE
+  weitere_quellen:
+    - {land: Niederlande, ats: recruitee, url: "https://dpd.recruitee.com", default_land: NL}
 - name: Julius Bär
   ats: workday
   url: https://juliusbaer.wd3.myworkdayjobs.com/External
