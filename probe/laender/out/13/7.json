@@ -1,0 +1,617 @@
+[
+ {
+  "name": "Hilton",
+  "ats": "oracle",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.hilton.com/",
+     "status": 200,
+     "titel": "Careers at Hilton | Home",
+     "url": "https://jobs.hilton.com/"
+    },
+    {
+     "final": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009",
+     "status": 200,
+     "titel": "Hilton Careers",
+     "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
+    },
+    {
+     "final": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/jobs",
+     "status": 200,
+     "titel": "Search Jobs - Hilton Careers",
+     "zahl": [
+      "4311 Job"
+     ],
+     "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
+    }
+   ],
+   "sigs": {
+    "oracle": [
+     "efet.fa.us2.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1009&dt=Hilton&en=page_view&_fv",
+     "efet.fa.us2.oraclecloud.com/",
+     "efet.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+     "efet.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&amp;action=ICE_JOB_SEARCH_RESP",
+     "efet.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING\\u0026action=ICE_JOB_SEARCH_RESP",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/CandidateExperience/en/siteSettings/CX_1009",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/CandidateExperience/en/sites/CX_1009/page/1001?statusCode=ORA_ACTIVE",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/CandidateExperience/en/sites/CX_1009/page/3002?statusCode=ORA_ACTIVE",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/CandidateExperience/globalSettings",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/CandidateExperience/translations?language=en",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEEvents?onlyData=true&finder=findEvents;",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=fl",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=re",
+     "efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCESites/CX_1009/child/jobCategoryLinks",
+     "efet.fa.us2.oraclecloud.com/hcmUI/CandExpStatic/css/ce-custom.css?themeNumber=default_minimal_theme_CX_1009"
+    ]
+   },
+   "hosts": {
+    "jobs.hilton.com": 113,
+    "efet.fa.us2.oraclecloud.com": 74,
+    "www.dol.gov": 9,
+    "www.hilton.com": 7,
+    "www.eeoc.gov": 6,
+    "www.glassdoor.com": 3,
+    "www.facebook.com": 3,
+    "www.linkedin.com": 3,
+    "www.youtube.com": 3,
+    "www.instagram.com": 3,
+    "hilton.com": 2,
+    "jobs-editor.hilton.com": 1,
+    "cdn.clarip.com": 1,
+    "hilton.zhiye.com": 1
+   },
+   "laenderlinks": {
+    "Hilton Changzhou, China\nAsia Pacific": "https://jobs.hilton.com/asia-pacific/",
+    "Global Privacy Statement": "https://www.hilton.com/en/p/global-privacy-statement/",
+    "Search China jobs": "https://hilton.zhiye.com/"
+   }
+  },
+  "basis": {
+   "stellen": 505,
+   "praktika": 18,
+   "laender_alle": {
+    "fremd": 394,
+    "SG": 28,
+    "DE": 17,
+    "NL": 15,
+    "GB": 14,
+    "JP": 12,
+    "AU": 7,
+    "PT": 3,
+    "HR": 3,
+    "IT": 2,
+    "ES": 2,
+    "IE": 2,
+    "AT": 2,
+    "FR": 1,
+    "UY": 1,
+    "BR": 1,
+    "CY": 1
+   },
+   "laender_praktika": {
+    "fremd": 11,
+    "PT": 2,
+    "IT": 1,
+    "FR": 1,
+    "NL": 1,
+    "ES": 1,
+    "AT": 1
+   }
+  },
+  "spezial": {
+   "aktiv": "CX_1",
+   "weitere": {
+    "CX_2": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_3": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_4": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_5": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_6": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_7": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_8": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_9": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_10": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_11": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_12": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1001": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1002": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1003": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1004": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1005": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1006": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1007": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1008": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1009": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_1010": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_2001": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_2002": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_3001": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_3002": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_4001": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_5001": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX_6001": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "CX": {
+     "treffer": 759,
+     "praktika": 15,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   }
+  },
+  "sek": 58
+ },
+ {
+  "name": "ABB",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.abb/us/en",
+     "status": 200,
+     "titel": "Job and Career opportunities at ABB | ABB Career",
+     "url": "https://careers.abb/"
+    }
+   ],
+   "sigs": {
+    "phenom": [
+     "/widgets",
+     "cdn.phenompeople",
+     "phApp.",
+     "phenompeople.com"
+    ]
+   },
+   "hosts": {
+    "careers.abb": 87,
+    "new.abb.com": 20,
+    "policies.google.com": 6,
+    "www.microsoft.com": 4,
+    "global.abb": 4,
+    "www.adobe.com": 3,
+    "www.linkedin.com": 3,
+    "www.facebook.com": 3,
+    "blueadvantagearkansas.com": 3,
+    "syrenis.com": 2,
+    "library.abb.com": 2,
+    "www.instagram.com": 2,
+    "www.youtube.com": 2,
+    "twitter.com": 2,
+    "www.akamai.com": 1,
+    "www.cloudflare.com": 1,
+    "www.progress.com": 1,
+    "www.liveagent.com": 1,
+    "www.crazyegg.com": 1,
+    "www.acquia.com": 1,
+    "www.hotjar.com": 1,
+    "www.stackadapt.com": 1,
+    "www.demandbase.com": 1,
+    "6sense.com": 1,
+    "www.salesforce.com": 1
+   },
+   "laenderlinks": {
+    "HL en-us": "https://careers.abb/us/en/",
+    "global.abb": "https://global.abb/"
+   }
+  },
+  "basis": {
+   "stellen": 288,
+   "praktika": 82,
+   "laender_alle": {
+    "fremd": 134,
+    "unbekannt": 45,
+    "PL": 20,
+    "CN": 12,
+    "CZ": 12,
+    "IT": 10,
+    "CH": 8,
+    "BG": 7,
+    "DE": 6,
+    "SG": 4,
+    "ES": 4,
+    "NO": 4,
+    "NL": 4,
+    "GB": 3,
+    "EE": 2,
+    "SE": 2,
+    "CL": 2,
+    "FR": 2,
+    "DK": 2,
+    "HU": 1,
+    "ID": 1,
+    "BR": 1,
+    "AR": 1,
+    "HR": 1
+   },
+   "laender_praktika": {
+    "fremd": 42,
+    "PL": 9,
+    "unbekannt": 7,
+    "CN": 5,
+    "IT": 5,
+    "SG": 4,
+    "ES": 4,
+    "CH": 3,
+    "EE": 1,
+    "ID": 1,
+    "NL": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "External_Career_Page",
+   "sites": {},
+   "gesamt": 2000,
+   "laender_facette": [
+    "Argentina=4",
+    "Australia=4",
+    "Austria=27",
+    "Bangladesh=1",
+    "Belgium=12",
+    "Bosnia and Herzegovina=1",
+    "Brazil=25",
+    "Bulgaria=57",
+    "Canada=75",
+    "Chile=11",
+    "China=364",
+    "Colombia=4",
+    "Croatia=2",
+    "Czechia=75",
+    "Denmark=13",
+    "Egypt=13",
+    "Estonia=12",
+    "Finland=24",
+    "France=15",
+    "Germany=147",
+    "Greece=4",
+    "Hungary=12",
+    "India=149",
+    "Indonesia=13",
+    "Ireland=13",
+    "Israel=1",
+    "Italy=86",
+    "Japan=23",
+    "Kazakhstan=2",
+    "Korea, Republic of=22",
+    "Latvia=1",
+    "Lithuania=5",
+    "Malaysia=18",
+    "Mexico=84",
+    "Netherlands=38",
+    "New Zealand=4",
+    "Norway=17",
+    "Oman=1",
+    "Panama=2",
+    "Peru=4",
+    "Philippines=3",
+    "Poland=95",
+    "Portugal=2",
+    "Puerto Rico=7",
+    "Qatar=2",
+    "Romania=1",
+    "Saudi Arabia=3",
+    "Serbia=1",
+    "Singapore=8",
+    "Slovakia=2",
+    "South Africa=10",
+    "Spain=43",
+    "Sweden=39",
+    "Switzerland=65",
+    "Taiwan/Chinese Taipei=13",
+    "Thailand=9",
+    "Türkiye=28",
+    "United Arab Emirates=7",
+    "United Kingdom=51",
+    "United States of America=614",
+    "Vietnam=17"
+   ]
+  },
+  "sek": 88
+ },
+ {
+  "name": "Euronext",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.euronext.com/en/about/careers",
+     "status": 200,
+     "titel": "Careers: Jobs in financial markets | Euronext",
+     "url": "https://www.euronext.com/en/about/careers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.euronext.com": 1348,
+    "live.euronext.com": 17,
+    "athens.euronext.com": 2,
+    "connect2.euronext.com": 1,
+    "www.linkedin.com": 1,
+    "x.com": 1,
+    "www.instagram.com": 1,
+    "example.com": 1,
+    "www.onetrust.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.euronext.com/en/about/careers",
+    "List on Global Exchange Market (GEM)": "https://www.euronext.com/en/listing/bonds/listing-process/how-list-global-exchange-market-gem",
+    "Global Professional Segment (GPS)": "https://www.euronext.com/en/listing/bonds/listing-process/list-global-exchange-market-gem/global-professional-segment-gps"
+   }
+  },
+  "basis": {
+   "stellen": 88,
+   "praktika": 17,
+   "laender_alle": {
+    "FR": 26,
+    "unbekannt": 23,
+    "NL": 10,
+    "IT": 6,
+    "NO": 6,
+    "GR": 5,
+    "GB": 3,
+    "IE": 3,
+    "DK": 2,
+    "BE": 2,
+    "SE": 1,
+    "CZ": 1
+   },
+   "laender_praktika": {
+    "FR": 11,
+    "NL": 2,
+    "BE": 2,
+    "IE": 2
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Euronext_Career_Page",
+   "sites": {},
+   "gesamt": 108,
+   "laender_facette": []
+  },
+  "sek": 58
+ },
+ {
+  "name": "Thought Machine",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.thoughtmachine.net/careers",
+     "status": 200,
+     "titel": "About Us | Careers",
+     "zahl": [
+      "all 40+ open"
+     ],
+     "url": "https://www.thoughtmachine.net/careers"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/thought-machine",
+     "status": 200,
+     "titel": "Thought Machine Jobs",
+     "block": "captcha",
+     "url": "https://jobs.ashbyhq.com/thought-machine"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "thought-machine"
+    ]
+   },
+   "hosts": {
+    "www.thoughtmachine.net": 147,
+    "jobs.ashbyhq.com": 33,
+    "www.ashbyhq.com": 4,
+    "www.cookiebot.com": 3,
+    "business.safety.google": 3,
+    "legal.hubspot.com": 2,
+    "www.linkedin.com": 2,
+    "linkedin.com": 2,
+    "x.com": 2,
+    "www.instagram.com": 2,
+    "www.youtube.com": 2,
+    "www.adobe.com": 1,
+    "www.cloudflare.com": 1,
+    "webflow.com": 1,
+    "embed.ly": 1,
+    "consentcdn.cookiebot.com": 1
+   },
+   "laenderlinks": {
+    "HL x-default": "https://www.thoughtmachine.net/careers",
+    "HL en": "https://www.thoughtmachine.net/careers",
+    "HL de": "https://www.thoughtmachine.net/de/careers",
+    "HL ja": "https://www.thoughtmachine.net/jp/careers",
+    "HL es": "https://www.thoughtmachine.net/es/careers",
+    "Global & National Banks": "https://www.thoughtmachine.net/global-and-national-banks",
+    "Global and national banks": "https://www.thoughtmachine.net/global-and-national-banks",
+    "OPT Portugal, Lisbon (15)": "973edae8-0ebe-4543-8b15-df5ce04267c0",
+    "OPT Singapore (3)": "f3bf659c-cd4c-46db-add3-29bf04099a40",
+    "OPT United Kingdom, London (9)": "203d3cb2-2bc5-48a8-b02d-2b5596874f64"
+   }
+  },
+  "basis": {
+   "stellen": 28,
+   "praktika": 0,
+   "laender_alle": {
+    "PT": 15,
+    "GB": 9,
+    "SG": 3,
+    "fremd": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 7
+ }
+]
