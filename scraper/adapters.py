@@ -17,7 +17,7 @@ import re
 import time
 import xml.etree.ElementTree as ET
 from datetime import date
-from urllib.parse import urlencode, urljoin, urlparse
+from urllib.parse import parse_qs, urlencode, urljoin, urlparse
 
 from .common import clean, html_to_text, parse_date
 
@@ -1425,24 +1425,68 @@ def jsonld_locations(jp: dict) -> tuple[list[str], list[str]]:
     return [l for l in locs if l], hints
 
 
-class Spotify:
-    """lifeatspotify.com: alle Stellen in einer JSON-Antwort."""
+class BrassRing:
+    """Stellenbörsen auf Basis von BrassRing (…/TGnewUI/Search/Home/Home?partnerid=…&siteid=…), z. B. UBS."""
 
     def list(self, http, comp, settings):
-        d = http.json("https://api.lifeatspotify.com/wp-json/animal/v1/job/search")
-        rows = d.get("result") if isinstance(d, dict) else d
+        u = urlparse(comp["url"])
+        base = f"{u.scheme}://{u.netloc}"
+        ids = {k.lower(): v[0] for k, v in parse_qs(u.query).items()}
+        raw = http.get(comp["url"], headers={"Accept": "text/html"}).text
+        tok = re.search(r'__RequestVerificationToken[^>]+value="([^"]+)', raw)
+        ses = re.search(r'CookieValue"[^>]*value="([^"]+)', raw)
+        kopf = {"RFT": tok.group(1) if tok else "", "Content-Type": "application/json;charset=UTF-8"}
+        body = {"PartnerId": ids["partnerid"], "SiteId": ids["siteid"], "Keyword": "", "Location": "", "KeywordCustomSolrFields": "",
+                "LocationCustomSolrFields": "", "TurnOffHttps": False, "Latitude": 0, "Longitude": 0,
+                "EncryptedSessionValue": ses.group(1) if ses else "", "FacetFilterFields": {"Facet": []},
+                "PowerSearchOptions": {"PowerSearchOption": []}, "SortType": "LastUpdated"}
         out = []
-        for r in rows or []:
-            orte = r.get("locations") or r.get("location") or []
-            orte = orte if isinstance(orte, list) else [orte]
-            if r.get("id") and (r.get("text") or r.get("title")):
-                out.append({"url": f"https://www.lifeatspotify.com/jobs/{r['id']}",
-                            "title": clean(r.get("text") or r.get("title")),
-                            "locations": [clean(o.get("location") or o.get("name") or "") if isinstance(o, dict) else clean(str(o)) for o in orte]})
-        return _uniq(out)
+        for term in comp.get("suchbegriffe") or [""]:  # "" = alle Stellen
+            for seite in range(1, comp.get("max_pages", 20) + 1):
+                pfad = "MatchedJobs" if seite == 1 else "ProcessSortAndShowMoreJobs"
+                d = http.json(f"{base}/TgNewUI/Search/Ajax/{pfad}", method="POST", headers=kopf,
+                              json={**body, "Keyword": term, "keyword": term, "pageNumber": seite})
+                jobs = (d.get("Jobs") or {}).get("Job") or []
+                neu = 0
+                for j in jobs:
+                    f = {q.get("QuestionName", "").lower(): clean(html_to_text(q.get("Value"))) for q in j.get("Questions") or []}
+                    jid = f.get("reqid")
+                    if not jid or any(o["key"] == jid for o in out):
+                        continue
+                    neu += 1
+                    out.append({"url": f"{base}/TGnewUI/Search/home/HomeWithPreLoad?partnerid={ids['partnerid']}&siteid={ids['siteid']}"
+                                       f"&PageType=JobDetails&jobid={jid}", "key": jid, "title": f.get("jobtitle") or "",
+                                "locations": [f[k] for k in comp.get("ortsfelder") or [] if f.get(k)],
+                                "posted": parse_date(f.get("lastupdated")), "text": f.get("jobdescription") or ""})
+                    if len(out) == 1:
+                        print("    [brassring] Felder: " + "; ".join(f"{k}={v[:40]}" for k, v in f.items() if v))
+                if not neu or len(out) >= (d.get("JobsCount") or 0):
+                    break
+        return out
 
     def detail(self, http, comp, job):
         return fetch_html_detail(http, job["url"])
+
+
+class Tencent:
+    """careers.tencent.com: Suche über /tencentcareer/api/post/Query (die Suchseite übergeht den Suchbegriff)."""
+
+    def list(self, http, comp, settings):
+        out = []
+        for term in ("intern", "internship"):
+            for seite in range(1, 6):
+                q = urlencode({"timestamp": int(time.time() * 1000), "keyword": term, "pageIndex": seite, "pageSize": 100,
+                               "language": "en-us", "area": "us"})
+                d = (http.json(f"https://careers.tencent.com/tencentcareer/api/post/Query?{q}").get("Data") or {})
+                posts = d.get("Posts") or []
+                for j in posts:
+                    out.append({"url": f"https://careers.tencent.com/en-us/jobdesc.html?postId={j['PostId']}",
+                                "title": clean(j.get("RecruitPostName")),
+                                "locations": [", ".join(x for x in (j.get("LocationName"), j.get("CountryName")) if x)],
+                                "posted": parse_date(j.get("LastUpdateTime")), "text": clean(j.get("Responsibility"))})
+                if len(posts) < 100:
+                    break
+        return _uniq(out)
 
 
 def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
@@ -1464,7 +1508,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "spotify": Spotify(),
+    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),

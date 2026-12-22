@@ -340,11 +340,11 @@
 - name: Google
   ats: browser
   career_url: https://www.google.com/about/careers/applications/jobs/results/
-  list_url: https://www.google.com/about/careers/applications/jobs/results/?q=intern
+  list_url: https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE
   job_link: jobs/results/\d+
   pages:
-    template: https://www.google.com/about/careers/applications/jobs/results/?q=intern&page={page}
-    max_pages: 10
+    template: https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE&page={page}
+    max_pages: 15
 
 - name: Apple
   ats: browser
@@ -392,13 +392,9 @@
   career_url: https://jobs.lenovo.com/
 
 - name: Tencent
-  ats: browser
+  ats: tencent
+  url: https://careers.tencent.com/en-us/search.html
   career_url: https://careers.tencent.com/en-us/
-  list_url: https://careers.tencent.com/en-us/search.html?query=intern
-  job_link: careers\.tencent\.com/.*jobdesc
-  pages:
-    template: https://careers.tencent.com/en-us/search.html?query=intern&index={page}
-    max_pages: 8
 
 - name: BYD
   ats: greenhouse   # nur die Stellenbörse von BYD Nordamerika ist öffentlich abrufbar
@@ -585,8 +581,14 @@
 - name: Heineken
   ats: browser
   career_url: https://careers.theheinekencompany.com/
-  list_url: https://careers.theheinekencompany.com/Job-Listing
+  list_url: https://careers.theheinekencompany.com/Job-Listing?combine=intern
   job_link: theheinekencompany\.com/job/[^/]+/[^/]+/[^/?#]+
+  pages:
+    template: https://careers.theheinekencompany.com/Job-Listing?combine=intern&page=0%2C0%2C{page}
+    max_pages: 10
+  extra_urls:
+    - https://careers.theheinekencompany.com/Job-Listing?combine=praktik
+    - https://careers.theheinekencompany.com/Job-Listing?combine=stage
 
 - name: ASML
   ats: browser
@@ -614,8 +616,9 @@
   career_url: https://career.hm.com/
 
 - name: Spotify
-  ats: spotify   # eigene Stellensuche; das frühere Lever-Portal ist leer
-  url: https://www.lifeatspotify.com/jobs
+  ats: lever
+  url: https://jobs.lever.co/spotify
+  may_be_empty: true
   career_url: https://www.lifeatspotify.com/jobs
 
 - name: Roche
@@ -625,10 +628,11 @@
   career_url: https://careers.roche.com/
 
 - name: UBS
-  ats: browser
+  ats: brassring   # Nachwuchs (5176) und Berufserfahrene (5155), alle Länder
+  urls:
+    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5176
+    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5155
   career_url: https://www.ubs.com/global/en/careers.html
-  list_url: https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012
-  job_link: PageType=JobDetails&jobid=\d+
 
 - name: Shell
   ats: workday
