@@ -157,6 +157,8 @@ class Geo:
         for p, raw in reversed(list(zip(parts, raw_parts))):
             if len(raw) == 2 and raw.isupper():
                 code = raw if raw != "UK" else "GB"
+                if code == "HR" and (len(parts) < 2 or len(" ".join(parts)) > 30):
+                    continue  # "HR" meint hier die Personalabteilung, nicht Kroatien
                 if code == "US":
                     return "XX"
                 if code in self.laender and not has_us:
