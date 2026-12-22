@@ -307,6 +307,12 @@ def harvest(page: Page, company: dict, debug: dict | None = None) -> list[dict]:
     _settle(page)
     dismiss_cookies(page)
     _settle(page, 1500)
+    if company.get("vorher_klick"):  # CSS-Auswahl, z. B. "Alle Stellen je Seite anzeigen"
+        try:
+            page.locator(company["vorher_klick"]).first.evaluate("e => e.click()", timeout=8000)
+            _settle(page)
+        except Exception as e:  # noqa: BLE001
+            print(f"    [vorher_klick] {e.__class__.__name__}")
     stats = {"start": grab(), "extra": [], "auto_next": 0, "auto_next_neu": 0}
     LAST_STATS.clear()
     LAST_STATS.update(stats)

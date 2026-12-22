@@ -12,6 +12,7 @@ Konfiguration je Firma in companies.yaml, z. B.:
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import time
@@ -1458,12 +1459,30 @@ class BrassRing:
                 out.append({"url": f"{base}/TGnewUI/Search/home/HomeWithPreLoad?partnerid={ids['partnerid']}&siteid={ids['siteid']}"
                                    f"&PageType=JobDetails&jobid={jid}", "key": jid, "title": f.get("jobtitle") or "",
                             "locations": [f[k] for k in comp.get("ortsfelder") or [] if f.get(k)],
-                            "posted": parse_date(f.get("lastupdated")), "text": f.get("jobdescription") or ""})
+                            "posted": parse_date(f.get("lastupdated"))})
             print(f"    [brassring] {term or 'alle'}: {len(jobs)} von {d.get('JobsCount')} Stellen gelesen")
         return out
 
     def detail(self, http, comp, job):
-        return fetch_html_detail(http, job["url"])
+        raw = http.get(job["url"], headers={"Accept": "text/html"}).text
+        m = re.search(r'id="preLoadJSON"[^>]*value="([^"]*)"', raw) or re.search(r'value="([^"]*)"[^>]*id="preLoadJSON"', raw)
+        if not m:
+            raise RuntimeError("keine Stellendaten in der Seite")
+        felder, stapel = [], [json.loads(html.unescape(m.group(1)))]
+        while stapel:  # alle Frage/Antwort-Paare der Anzeige einsammeln
+            d = stapel.pop()
+            if isinstance(d, dict):
+                if d.get("AnswerValue"):
+                    felder.append((clean(html_to_text(str(d.get("QuestionName") or ""))), html_to_text(str(d["AnswerValue"]))))
+                stapel.extend(reversed(list(d.values())))
+            elif isinstance(d, list):
+                stapel.extend(reversed(d))
+        felder = list(dict.fromkeys(felder))
+        ort = {n.lower(): clean(v) for n, v in felder if re.search(r"^(city|location|country)", n, re.I) and len(v) < 80}
+        stadt = next((v for n, v in ort.items() if n.startswith("city")), "")
+        land = next((v for n, v in ort.items() if n.startswith("country")), "")
+        orte = [", ".join(x for x in (stadt, re.split(r"\s*[-/]\s*", land)[0]) if x)] if stadt or land else list(ort.values())[:1]
+        return {"text": "\n".join(f"{n}: {v}" if len(v) < 80 else v for n, v in felder), "locations": orte}
 
 
 class Jungheinrich:
@@ -1509,25 +1528,6 @@ class Softgarden:
         return _uniq(out)
 
 
-class HtmlListe:
-    """Stellenliste, die eine Seite per POST als HTML nachlädt. Konfiguration: url, daten (Formularinhalt), job_link."""
-
-    def list(self, http, comp, settings):
-        raw = http.request("POST", comp["url"], data=comp["daten"],
-                           headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8", "X-Requested-With": "XMLHttpRequest"}).text
-        raw = raw.replace("\\/", "/").replace('\\"', '"')
-        rx, out = re.compile(comp["job_link"]), {}
-        for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', raw, re.S):
-            titel = clean(html_to_text(m.group(2)))
-            u = urljoin(comp.get("career_url") or comp["url"], m.group(1))
-            if rx.search(u) and titel and not re.match(r"(details|mehr|more|apply|bewerben)", titel, re.I):
-                out.setdefault(u, {"url": u, "title": titel, "locations": []})
-        return list(out.values())
-
-    def detail(self, http, comp, job):
-        return fetch_html_detail(http, job["url"])
-
-
 class Tencent:
     """careers.tencent.com: Suche über /tencentcareer/api/post/Query (die Suchseite übergeht den Suchbegriff)."""
 
@@ -1568,7 +1568,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(), "softgarden": Softgarden(), "htmlliste": HtmlListe(), "jungheinrich": Jungheinrich(),
+    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(), "softgarden": Softgarden(), "jungheinrich": Jungheinrich(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),

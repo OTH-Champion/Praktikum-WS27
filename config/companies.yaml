@@ -3000,11 +3000,11 @@
   url: https://thomann.jobs.personio.de
   career_url: https://www.thomann.de/de/jobs.html
 - name: DPD Deutschland
-  ats: htmlliste   # recruitee/dpd zeigt nur die Niederlande
-  url: https://www.dpd.com/de/wp-admin/admin-ajax.php
-  daten: action=dpd_job_finder_filter&job_show=All&job_page_number=1&job_page_number_mobile=1&keyword=&keyword_location=&radius=10&profession_level=&field_of_work=&employment_type=&job_location=&pre_filter_title=&show_filter_mobile=1&sort_by=&language=de_DE&extraJobs=
-  job_link: /karriere/aktuelle-stellenangebote-und-jobs/stellenanzeige/_job/[^/?#]+
+  ats: browser   # recruitee/dpd zeigt nur die Niederlande
   career_url: https://www.dpd.com/de/de/karriere/
+  list_url: https://www.dpd.com/de/de/karriere/aktuelle-stellenangebote-und-jobs/
+  vorher_klick: a.page-numbers[href*="'All'"]
+  job_link: /karriere/aktuelle-stellenangebote-und-jobs/stellenanzeige/_job/[^/?#]+
   default_land: DE
   weitere_quellen:
     - {land: Niederlande, ats: recruitee, url: "https://dpd.recruitee.com", default_land: NL}
