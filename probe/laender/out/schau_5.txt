@@ -1,107 +1,106 @@
 
-## Audi | https://careers.audi.com/
-  -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE/ 200 Audi Job Portal
+## KPMG FR | https://kpmg.com/fr/fr/carrieres.html
+  -> https://kpmg.com/fr/fr/carrieres.html 200 Espace carrières et recrutements | KPMG en France
   FRAME about:blank
-  FRAME about:blank
-  L Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
-  L Job Portal -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
-  P 5x careers.audi.com/desktop.html | Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
-  P 3x www.audi.com/careers | Audi Careers -> https://www.audi.com/careers
-  J 3 POST https://prod3-live-chat.sprinklr.com/api/livechat/handshake/v2/appHandshake BODY p=%7B%22appId%22%3A%2265eac51a4aeff56c86ee54f1_app_300186998%22%2C%22page%22%3A%22https%3A%2F%2Fcareers.audi.com%2Fdesktop.html%23%2FSEARCH%2FSIMPLE%2F%22%2C%22pageTitle%22%3A%22Audi%20Job%20Portal%22%2C%22referralPage%22%3A%22https%3A%2F%2Fcareers.audi.com%2Findex.html%22%2C%22timezone%22%3A%22UTC% REC {"name": "AudiType-WideNormal", "default": true, "src": {"regular": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')", "bold": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')"}}
+  P 9x kpmg.com/fr/fr/carrieres/profils/~ | Alternant / Stagiaire -> https://kpmg.com/fr/fr/carrieres/profils/profil-etudiant-stage-alternance.html
+  P 5x kpmg.com/fr/fr/misc/contactez-nous.html | contact_mail Contactez-nous -> https://kpmg.com/fr/fr/misc/contactez-nous.html
+  P 4x kpmg.com/fr/fr.html |  -> https://kpmg.com/fr/fr.html
+  P 4x kpmg.com/fr/fr/insights/~ | Tech, Data, IA -> https://kpmg.com/fr/fr/insights/tech-data-ia.html
+  P 4x emplois.kpmg.fr/ | Postulez dès maintenant -> https://emplois.kpmg.fr/
+  P 3x kpmg.com/fr/fr/carrieres.html | Aller à la navigation -> https://kpmg.com/fr/fr/carrieres.html#teaser-09bde00b8a
 
-## KPMG AU | https://kpmg.com/au/en/careers.html
-  -> https://kpmg.com/au/en/careers.html 200 Careers | KPMG Australia
+## Deloitte IE | https://www.deloitte.com/ie/en/careers.html
+  -> https://www.deloitte.com/ie/en/careers.html 200 Careers | Deloitte Ireland
   FRAME about:blank
-  FRAME https://subscriptions.prod-syd.smartrecruiters.com/job-alert/en-us/button?bg=1e49e2&configId=1e68e830-9153-42e5-9fbc-4b7a005acd61&buttonType=WITH_ICON&radius=32
-  FRAME about:blank
-  FRAME about:blank
-  SIG smartrecruiters: ['ni']
-  L Job search -> https://kpmg.com/au/en/careers/job-search.html
-  L Vacation program -> https://kpmg.com/au/en/careers/graduates/vacation-program.html
-  L Search for jobs -> https://kpmg.com/au/en/careers/job-search.html
-  L All locations | KPMG Graduate Program applications now open -> https://jobs.smartrecruiters.com/ni/KPMGAustralia1/aaef69fa-96af-4485-82a8-288dc81122a4-2027-kpmg-graduate-program
-  L All locations | KPMG Vacationer Program applications now open -> https://jobs.smartrecruiters.com/ni/KPMGAustralia1/a7c3bc9c-9004-4a1c-8559-37ba1b49de0f-2026-27-kpmg-vacationer-intern-program
-  P 6x kpmg.com/au/en/misc/rfp.html | format_indent_increase Submit RFP -> https://kpmg.com/au/en/misc/rfp.html
-  P 6x kpmg.com/au/en/industries/~ | More about Asia & International Markets -> https://kpmg.com/au/en/industries/asia-international-markets.html
-  P 4x kpmg.com/au/en/careers.html | Skip to main content -> https://kpmg.com/au/en/careers.html#teaser-69191fde00
-  P 4x kpmg.com/au/en/careers/graduates.html | More about Graduates & students -> https://kpmg.com/au/en/careers/graduates.html
-  P 4x kpmg.com/au/en/careers/graduates/grad-insights.html | Hear from our grads -> https://kpmg.com/au/en/careers/graduates/grad-insights.html
-  P 4x kpmg.com/au/en/careers/~ | More about Life at KPMG -> https://kpmg.com/au/en/careers/life-at-kpmg.html
-  J 2 GET https://636c37c9470b320103594cad.config.smooch.io/sdk/apps/636c37c9470b320103594cad/config BODY  REC {"type": "text", "name": "name", "label": "Your name", "minSize": 1, "maxSize": 128}
+  SIG workday: ['deloitteie/wd3/Early_Careers', 'deloitteie/wd3/Experienced_Professionals']
+  L Job search -> https://www.deloitte.com/ie/en/careers/job-search.html?icid=top_job-search
+  L Early Career roles -> https://deloitteie.wd3.myworkdayjobs.com/Early_Careers
+  L Experienced Professional roles -> https://deloitteie.wd3.myworkdayjobs.com/Experienced_Professionals?icid=top_
+  L Search Jobs -> https://deloitteie.wd3.myworkdayjobs.com/Experienced_Professionals?icid=top_?icid=top_https://deloitteie.wd3.myworkdayjobs.com/Experienced_Professionals?icid=top_
+  L Search Jobs Ready to make an impact that matters? Check out our opport -> https://deloitteie.wd3.myworkdayjobs.com/en-US/Experienced_Professionals/jobs
+  P 89x www.deloitte.com/ie/en/careers.html | Who we are -> https://www.deloitte.com/ie/en/careers.html#
+  P 25x www.deloitte.com/ie/en/services/consulting/services/~?icid | Engineering, AI & Data -> https://www.deloitte.com/ie/en/services/consulting/services/engineering-ai-data.html?icid=top_core-business-operations
+  P 14x www.deloitte.com/ie/en/about/governance/impact-report.html |  -> https://www.deloitte.com/ie/en/about/governance/impact-report.html
+  P 10x www.deloitte.com/ie/en/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/ie/en/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
+  P 9x www.deloitte.com/ie/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/ie/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview
+  P 7x www.deloitte.com/ie/en/Industries/~/about.html?icid | Life Sciences & Health Care -> https://www.deloitte.com/ie/en/Industries/life-sciences-health-care/about.html?icid=top_about
 
-## Deloitte ES | https://www.deloitte.com/es/es/careers.html
-  -> https://www.deloitte.com/es/es/careers.html 200 Carreras profesionales | Deloitte Global
+## PwC AT | https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant
+  -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant 200 Ergebnisse der Stellensuche
   FRAME about:blank
-  L Búsqueda de empleo -> https://empleo.es.deloitte.com/
-  L Buscar empleos en Deloitte -> https://empleo.es.deloitte.com/
-  L Ver empleos en Deloitte -> https://empleo.es.deloitte.com/
-  L Estudiantes y primer empleo ¿Estás buscando un lugar donde crecer y fo -> https://www.deloitte.com/es/es/careers/explore-your-fit/estudiantes-y-primer-empleo.html
-  P 125x www.deloitte.com/es/es/careers.html | Quiénes somos -> https://www.deloitte.com/es/es/careers.html#
-  P 13x www.deloitte.com/es/es/services/consulting/services/~?icid | Ingeniería, IA y datos -> https://www.deloitte.com/es/es/services/consulting/services/engineering-ai-data.html?icid=top_engineering-ai-data
-  P 10x www.deloitte.com/es/es/Industries/~?icid | Energía, servicios públicos y energías renovables -> https://www.deloitte.com/es/es/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
-  P 7x www.deloitte.com/es/es/about/story/~ | Together makes progress Sobre nosotros -> https://www.deloitte.com/es/es/about/story/together-makes-progress.html
-  P 7x www.deloitte.com/es/es/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/es/es/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions
-  P 7x www.deloitte.com/es/es/Industries/~/about.html?icid | Sanidad -> https://www.deloitte.com/es/es/Industries/life-sciences-health-care/about.html?icid=top_about
+  SIG workday: ['pwc/wd3/Global_Campus_Careers']
+  L Skip to content -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#title
+  L Skip to footer -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#pgFooter
+  L German -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L English -> https://www.pwc.at/en/careers/job-search.html
+  L Aktuelle Jobs -> https://www.pwc.at/de/karriere/jobsuche.html
+  L Ergebnisse der Stellensuche -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html
+  L Expertise -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L Branchen -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L Insights -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L Über uns -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L Veranstaltungen -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L Karriere -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L Mit deinem Profil anmelden -> https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/userHome?source=PwC_Global_Job_Board
+  L Praktikant (w/m/d) im Bereich Cybersecurity & Privacy ab August 2027 -> https://www.pwc.at/at/de/karriere/jobsuche/stellenbeschreibung.html?wdjobreqid=774052WD&wdcountry=AUT&jobtitle=Praktikant+%28w%2Fm%2Fd%29+im+Bereich+Cybersecurity+%26+Pri
+  L Bewerben -> https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Wien---Donau-City-Strae-7/***/apply
+  L 10 -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L All -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#
+  L Alle Jobs -> https://www.pwc.at/de/karriere/jobsuche.html
+  P 58x www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry&wdjobtitle | Skip to content -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant#title
+  P 15x www.pwc.at/de/branchen/~ | Gesundheitswesen und Pharma -> https://www.pwc.at/de/branchen/gesundheitswesen-und-pharma.html
+  P 14x www.pwc.com/m1/en.html | Bahrain -> https://www.pwc.com/m1/en.html
+  P 7x www.pwc.at/de/ueber-uns/~ | PwC Legal * -> https://www.pwc.at/de/ueber-uns/pwc-legal-overview.html
+  P 5x www.pwc.com/us/en.html | America -> https://www.pwc.com/us/en.html
+  P 5x www.pwc.at/de/karriere.html | Karriere bei PwC Österreich -> https://www.pwc.at/de/karriere.html
+  J 192 GET https://www.pwc.at/de/karriere/jobsuche/suchergebnisse/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 192 GET https://www.pwc.at/de/karriere/jobsuche/suchergebnisse/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 2 GET https://c.go-mpulse.net/api/config.json?key=***&d=www.pwc.at&t=5993216&v=1.815.70&sl=0&si=ca54aada-2cbc-4677-93a4-06cc4459ffc3-tqgmg1&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
 
-## Telekom | https://careers.telekom.com/en/jobs
-  -> https://careers.telekom.com/en/jobs 200 Global job search | Deutsche Telekom Group | Global Career Website
-  SIG eightfold: ['telekom-deu.eightfold.ai/careers/join?hl=en\\']
-  L Skip to main content -> https://careers.telekom.com/en/jobs#main-content
-  L Skip to footer -> https://careers.telekom.com/en/jobs#footer
-  L Job search -> https://careers.telekom.com/jobs
-  L View job -> https://careers.telekom.com/en/jobs/senior-project-manager-m-f-d-744000167402784
-  L View job -> https://careers.telekom.com/en/jobs/career-orientation-internship-it-system-electronics-engineer-m-f-d-321329
-  L View job -> https://careers.telekom.com/en/jobs/sales-graduate-program-sales-trainee-m-f-d-x-946489
-  L View job -> https://careers.telekom.com/en/jobs/career-orientation-internship-m-f-d-at-deutsche-telekom-321621
-  L View job -> https://careers.telekom.com/en/jobs/people-development-hr-product-manager-m-f-d-744000168199739
-  L View job -> https://careers.telekom.com/en/jobs/apprenticeship-retail-management-assistant-m-f-d-312334
-  L View job -> https://careers.telekom.com/en/jobs/apprenticeship-it-system-electronics-engineer-m-f-d-312847
-  L View job -> https://careers.telekom.com/en/jobs/career-orientation-internship-m-f-d-retail-management-assistant-321293
-  L View job -> https://careers.telekom.com/en/jobs/career-orientation-internship-m-f-d-commercial-specialist-for-it-system-management-322258
-  L View job -> https://careers.telekom.com/en/jobs/qa-automation-engineer-sdet-m-f-d-ai-parity-focus-563465374941481
-  L View job -> https://careers.telekom.com/en/jobs/apprenticeship-retail-management-assistant-m-f-d-312435
-  L View job -> https://careers.telekom.com/en/jobs/career-orientation-internship-it-system-electronics-engineer-m-f-d-321421
-  L View job -> https://careers.telekom.com/en/jobs/career-orientation-internship-m-f-d-at-deutsche-telekom-321544
-  L View job -> https://careers.telekom.com/en/jobs/apprenticeship-it-system-electronics-engineer-m-f-d-312834
-  L View job -> https://careers.telekom.com/en/jobs/product-manager-m-f-d-t-cloud-public-with-german-language-744000153714729
-  L View job -> https://careers.telekom.com/en/jobs/apprenticeship-it-system-electronics-engineer-m-f-d-312841
-  L View job -> https://careers.telekom.com/en/jobs/career-orientation-internship-dual-study-program-business-informatics-m-f-d-321408
-  L View job -> https://careers.telekom.com/en/jobs/project-coordinator-trainee-563465375048272
-  L View job -> https://careers.telekom.com/en/jobs/apprenticeship-retail-management-assistant-m-f-d-312400
-  L View job -> https://careers.telekom.com/en/jobs/apprenticeship-commercial-specialist-for-it-system-management-m-f-d-312671
-  L Cookie Settings -> https://careers.telekom.com/en/jobs#
-  P 20x careers.telekom.com/en/jobs/~ | View job -> https://careers.telekom.com/en/jobs/senior-project-manager-m-f-d-744000167402784
-  P 3x careers.telekom.com/en/jobs | Skip to main content -> https://careers.telekom.com/en/jobs#main-content
-  P 3x careers.telekom.com/~/ | What we work on -> https://careers.telekom.com/what-we-work-on/
-  J 352 POST https://careers.telekom.com/api/jobs-proxy/search?job_source=apprenticeship BODY {"user_query":"","locale":"en"} REC {"requisition_id": "744000167402784", "title": "Senior Project Manager (m/f/d)", "job_title": "Senior Project Manager (m/f/d)", "city": "Barcelona", "experience_level": "Professional", "category": "Corporate & General Functions", "apply_url": "https://jobs.smartrecruiters.com/T-SystemsIberia/744000167402784-jefe-a-de-proyecto-senior-m-f-d-?oga=true", "job_source": "tsi_iberia"}
+## Forvis Mazars CH | https://www.forvismazars.com/ch/en/careers
+  -> https://www.forvismazars.com/ch/en/careers 404 404 Not Found - Forvis Mazars
+  P 21x www.forvismazars.com/ch/en/~/~/~ | Forvis Mazars Environmental Policy -> https://www.forvismazars.com/ch/en/who-we-are/corporate-social-responsibility/forvis-mazars-environmental-policy
+  P 19x www.forvismazars.com/ch/en/insights/~/~ | C-suite barometer: 2026 mid-year insights -> https://www.forvismazars.com/ch/en/insights/c-suite-barometer/c-suite-barometer-2026-mid-year-insights
+  P 13x www.forvismazars.com/ch/en/insights/news/~ | Top tax experts and fiduciaries 2027 -> https://www.forvismazars.com/ch/en/insights/news/top-tax-experts-and-fiduciaries-2027
+  P 12x www.forvismazars.com/ch/en/~/~ | Forvis Mazars in Switzerland -> https://www.forvismazars.com/ch/en/who-we-are/forvis-mazars-in-switzerland
+  P 11x www.forvismazars.com/ch/en/insights/deals/~ | Columna Capital sells Ardentis Group -> https://www.forvismazars.com/ch/en/insights/deals/columna-capital-sells-ardentis-group
+  P 9x www.forvismazars.com/ch/en/insights/~ | C-suite barometer -> https://www.forvismazars.com/ch/en/insights/c-suite-barometer
 
-## Deutsche Bahn | https://db.jobs/en-en/Search?query=intern
-  -> https://db.jobs/en-en/Search?query=intern 200 Search
-  FRAME https://web.cmp.usercentrics.eu/cdcs/v/1.1.0/index.html
-  SIG avature: ['dbgroup.avature.net', 'trainingdbgroup.avature.net']
-  L Skip to Content -> https://db.jobs/en-en/Search?query=intern#maincontent
-  L Career opportunities at DB in the US Home page -> https://db.jobs/en-en
-  L  -> https://db.jobs/en-en/global-railway-hub
-  L Open page: Global Railway Hub for Engineers -> https://db.jobs/en-en/global-railway-hub
-  L  -> https://db.jobs/en-en/global-railway-hub/apac
-  L  -> https://db.jobs/en-en/global-railway-hub/europe
-  L  -> https://db.jobs/en-en/global-railway-hub/near-middle-east
-  L  -> https://db.jobs/en-en/global-railway-hub/design-center-india
-  L  -> https://db.jobs/en-en/global-railway-hub/design-center-romania
-  L Job board -> https://db.jobs/service/search/en-en/5379744?qli=true&query=&location=&targetGroup=&sort=pubExternalDate_tdt&country=&pageNum=0
-  L Your bookmark list -> https://db.jobs/en-en/bookmark-list
-  L Privacy (DB E&C) -> https://db.jobs/en-en/privacy-policies
-  L Privacy (DB AG, valid only for applications in Germany.) -> https://db.jobs/de-de/privacy-policy-db-de-en-10637340
-  L Legal -> https://db.jobs/en-en/legal-9707688
-  L Go -> https://db.jobs/en-en/Search?query=intern
-  P 3x db.jobs/en-en/~/~ |  -> https://db.jobs/en-en/global-railway-hub/near-middle-east
-  T Search Skip to Content Global Railway Hub for Engineers Job board Find the job best suited to you Privacy / Legal Privacy (DB E&C) Privacy (DB AG, valid only for applications in Germany.) Legal Manage analytics Follow us Close Would you like to be forwarded to ? Abort Go
-
-## Baker Tilly AT | https://www.bakertilly.at/karriere
-  -> https://www.bakertilly.at/karriere 404 Page not found - www.bakertilly.at
+## Beiersdorf | https://www.beiersdorf.com/career/your-application/job-search?search=intern
+  -> https://www.beiersdorf.com/career/your-application/job-search?search=intern 200 Job Search | Your Application - Beiersdorf
   FRAME about:blank
-  FRAME https://consentcdn.cookiebot.com/sdk/bc-v5.min.html
-  SIG phenom: ['/widgets']
-  P 11x www.bakertilly.at/karriere | Zustimmung -> https://www.bakertilly.at/karriere#
-  P 5x www.bakertilly.at/ |  -> https://www.bakertilly.at/
-  P 3x www.bakertilly.at/datenschutzerklaerung/ | Datenschutzrichtlinie -> https://www.bakertilly.at/datenschutzerklaerung/
+  FRAME about:blank
+  FRAME about:blank
+  FRAME about:blank
+  FRAME https://cdn.consentmanager.net/delivery/crossdomain.html
+  L vendors -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L SETTINGS -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L ACCEPT ALL -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L Save + Exit -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L Customize your choice -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L Cookies -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L Close -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L  -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  L  -> https://www.beiersdorf.com/about-us/our-history/international-development
+  L  -> https://www.beiersdorf.com/career/students/internships-and-working-students
+  L  -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#offcanvas-nav
+  L Ausbildung Mechatroniker (w/m/d) 2027 Production & Technology | Appren -> https://www.beiersdorf.de/karriere/jobs/d21a398b57fb315af2b7ca90679b4a39
+  L Ausbildung Chemielaborant (w/m/d) 2027 Research & Development | Appren -> https://www.beiersdorf.de/karriere/jobs/9b975da3f7d0eaf167e28d893d7a5a47
+  L Ausbildung Chemikant (w/m/d) 2027 Production & Technology | Apprentice -> https://www.beiersdorf.de/karriere/jobs/f63cbe5483928e6493f1fd8bce67bd3e
+  L Ausbildung Fachkraft für Lagerlogistik (w/m/d) 2027 Logistics | Appren -> https://www.beiersdorf.de/karriere/jobs/69adbc03896236fba11e059a5ed5ac99
+  L Ausbildung Elektroniker für Betriebstechnik (w/m/d) 2027 Production &  -> https://www.beiersdorf.de/karriere/jobs/5941ea321eeb4970062113a8e69833a2
+  L Brand Manager Assistant Internship Marketing / Market Research | Inter -> https://www.beiersdorf.com/career/jobs/0c1671d7228cc4cbcceb7cc0e1d32a73
+  L Ausbildung Fachkraft für Lagerlogistik (w/m/d) 2027 Logistics | Appren -> https://www.beiersdorf.de/karriere/jobs/0f2f8adeacfc03227703f352cd4a7be5
+  L Ausbildung Maschinen- und Anlagenführer (w/m/d) 2027 Production & Tech -> https://www.beiersdorf.de/karriere/jobs/1c7e42406f48fbcaa66fed71728f1b74
+  L Visitador/a Médico/a (Valencia) Marketing / Market Research | Professi -> https://www.beiersdorf.com/career/jobs/679db17f52c505e88fdac91e7dc9b1e7
+  L MRP Planner Production & Technology | Manager | Tres Cantos, Spain -> https://www.beiersdorf.com/career/jobs/df33a9f98a931d87163346813d462263
+  L Previous slide -> https://www.beiersdorf.com/career/your-application/job-search?search=intern
+  L Next slide -> https://www.beiersdorf.com/career/your-application/job-search?search=intern
+  L Slide 1 -> https://www.beiersdorf.com/career/your-application/job-search?search=intern
+  L Slide 2 -> https://www.beiersdorf.com/career/your-application/job-search?search=intern
+  P 27x www.beiersdorf.com/career/your-application/job-search?search | vendors -> https://www.beiersdorf.com/career/your-application/job-search?search=intern#
+  P 10x www.beiersdorf.com/career/locations |  -> https://www.beiersdorf.com/career/locations
+  P 8x www.beiersdorf.com/career/teams/~ |  -> https://www.beiersdorf.com/career/teams/sales-and-ecommerce
+  P 7x www.beiersdorf.com/meta-pages/~ | Conditions of Use -> https://www.beiersdorf.com/meta-pages/conditions-of-use
+  P 7x www.beiersdorf.de/karriere/jobs/# | Ausbildung Mechatroniker (w/m/d) 2027 Production & -> https://www.beiersdorf.de/karriere/jobs/d21a398b57fb315af2b7ca90679b4a39
+  P 6x www.beiersdorf.com/investor-relations/compliance/~ | Incident Reporting -> https://www.beiersdorf.com/investor-relations/compliance/incident-reporting-platform
