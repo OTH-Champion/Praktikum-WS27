@@ -1,0 +1,31 @@
+ANZAHL 97
+Counter({'': 89, 'Variable Arbeitszeit': 8}) Counter({'Praktikum': 87, 'Abschlussarbeiten': 4, 'Berufserfahrene': 2, 'Berufseinsteiger': 2, 'Rechtsreferendariat / Volontariat': 2}) Counter({'AUDI AG': 95, 'Audi Sport GmbH': 2})
+{"__metadata": {"id": "https://apr:443/sap/opu/odata/sap/zaudi_ui_open_srv/JobSet('8EE99640D9021FE1B68B6F68D9D6CCDA')", "uri": "https://apr:443/sap/opu/odata/sap/zaudi_ui_open_srv/JobSet('8EE99640D9021FE1B68B6F68D9D6CCDA')", "type": "ZAUDI_UI_OPEN_SRV.Job", "content_type": "application/octet-stream"
+DETAIL {"d": {"__metadata": {"id": "https://apr:443/sap/opu/odata/sap/zaudi_ui_open_srv/JobSet('8EE99640D9021FE1B68B6F68D9D6CCDA')", "uri": "https://apr:443/sap/opu/odata/sap/zaudi_ui_open_srv/JobSet('8EE99640D9021FE1B68B6F68D9D6CCDA')", "type": "ZAUDI_UI_OPEN_SRV.Job", "content_type": "application/
+  XHR GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/JobSet?sap-client=200&sap-language=en&$select=JobID,Posting,Title,PostingAge,Location,HierarchyLevel,ContractType,FunctionalArea,Company,TravelRatio,JobDetailsUrl,ZLanguage,RefCode,ApplicationUrl&$expand=Loc
+Locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for get_by_text(re.compile(r"Praktikum|Internship")).nth(3)
+    - locator resolved to <div class="title">Praktikum - Produktionsplanung Mo
+URL https://careers.audi.com/desktop.html#/SEARCH/SIMPLE Audi Careers
+Audi
+Job Portal
+My Search 
+DE | EN
+My Profile 
+Career Status
+Functional Area
+Posted date
+Location
+Language
+Favorites
+Reset Search
+Audi as an employer
+
+We create and promote an environment in which you can contribute and develop yo
+Audi Careers https://www.audi.com/careers
+Audi https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
+Job Portal https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
+ https://careers.audi.com/desktop.html
+Register now https://careers.audi.com/desktop.html#/REGISTER/
+Learning at Audi https://volkswagen
