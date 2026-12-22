@@ -1,82 +1,79 @@
-# Testlauf 22.12.2026: Länderportale vorhandener Firmen
-- name: UniCredit
-  ats: avature
-  urls: [https://careers.unicredit.eu/en_GB/jobsearch, https://careers.unicredit.eu/de_DE/jobsearch]
-  unterfirmen: {Bank Austria: '\bUCBA\b|Bank Austria'}
-- name: Siemens
-  ats: avature
-  urls: [https://jobs.siemens.com/en_US/externaljobs, https://jobs.siemens.com/de_DE/externaljobs]
-- name: Lenovo
-  ats: avature
-  url: https://jobs.lenovo.com/en_US/careers
-- name: TotalEnergies
-  ats: avature
-  url: https://jobs.totalenergies.com/en_US/careers
-- name: Macquarie Group
-  ats: avature
-  url: https://recruitment.macquarie.com/en_US/careers
-- name: Woolworths
-  ats: avature
-  url: https://careers.woolworthsgroup.com.au/en_GB/apply
-  suchpfad: search-jobs
-- name: Fonterra
-  ats: avature
-  url: https://careers.fonterra.com/careers
-- name: Fletcher Building
-  ats: avature
-  url: https://careers.fbcareers.com/careers
-- name: Enel
-  ats: avature
-  url: https://jobs.enel.com/en_US/careers
-- name: KPMG
-  ats: successfactors
-  url: https://bewerbung.kpmg.at
-  locales: [de_DE, en_US]
-  default_land: AT
+# Testlauf
+- name: Deloitte
+  ats: successfactors   # Stellen Deutschland; job.deloitte.com ist nur die JavaScript-Oberfläche davor
+  url: https://jobs.deloitte.de
+  career_url: https://job.deloitte.com/
+  unterfirmen:   # Strategieberatung von Deloitte
+    Monitor Deloitte: Monitor Deloitte
   weitere_quellen:
+    - {land: Österreich, ats: smartrecruiters, url: "https://jobs.smartrecruiters.com/DeloitteAT"}
+    - {land: Schweiz, ats: avature, url: "https://apply.deloitte.ch/CHCareers", default_land: CH}
+    - {land: Großbritannien, ats: avature, url: "https://apply.deloitte.co.uk/UKEarlyCareers", default_land: GB}
+    - {land: Irland, ats: workday, url: "https://deloitteie.wd3.myworkdayjobs.com/Early_Careers", default_land: IE}
+    - {land: Luxemburg, ats: successfactors, url: "https://jobs.deloitte.lu", locales: [en_US, en_GB], default_land: LU}
+    - {land: Belgien, ats: avature, url: "https://deloittebe.avature.net/en_US/careers", default_land: BE}
+    - {land: Niederlande, ats: browser, list_url: "https://werkenbijdeloitte.nl/vacatures/", job_link: 'werkenbijdeloitte\.nl/vacature/[^/?#]+', default_land: NL}
+    - {land: Spanien, ats: successfactors, url: "https://empleo.es.deloitte.com", locales: [es_ES, en_US], default_land: ES}
+    - {land: Italien und Griechenland, ats: avature, url: "https://deloittecm.avature.net/en_US/careers"}
+    - {land: Mittel- und Osteuropa, ats: avature, url: "https://apply.deloittece.com/en_US/careers"}
+    - {land: Südostasien, ats: successfactors, url: "https://jobs.sea.deloitte.com"}
+- name: KPMG
+  ats: browser
+  career_url: https://jobs.kpmg.de/
+  list_url: https://jobs.kpmg.de/?currentPage=1&pageSize=100
+  job_link: /job-invite/\d+
+  pages:
+    template: https://jobs.kpmg.de/?currentPage={page}&pageSize=100
+    max_pages: 8
+  weitere_quellen:
+    - {land: Österreich, ats: successfactors, url: "https://bewerbung.kpmg.at", locales: [de_DE, en_US], default_land: AT}
+    - {land: Schweiz, ats: browser, list_url: "https://jobs-ch.kpmg.com/?lang=en", job_link: 'jobs-ch\.kpmg\.com/(offene-stellen|job-vacancies)/[^/]+/[0-9a-f-]{36}', default_land: CH}
     - {land: Spanien, ats: successfactors, url: "https://carreras.kpmg.es", locales: [es_ES, en_US], default_land: ES}
     - {land: Luxemburg, ats: successfactors, url: "https://careers.kpmg.lu", locales: [en_US, en_GB], default_land: LU}
+    - {land: Italien, ats: successfactors, url: "https://careers.kpmg.it", locales: [it_IT, en_US], default_land: IT}
+    - {land: Niederlande, ats: browser, list_url: "https://www.werkenbijkpmg.nl/vacatures/stages-scripties", job_link: 'werkenbijkpmg\.nl/vacature/[^/?#]+', default_land: NL}
     - {land: Australien, ats: smartrecruiters, url: "https://jobs.smartrecruiters.com/KPMGAustralia1"}
 - name: PwC
-  ats: workday
-  urls:
-    - https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers
-    - https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers
+  ats: phenom
+  url: https://jobs.pwc.de/de/de/search-results
+  career_url: https://jobs.pwc.de/
   weitere_quellen:
+    # weltweite Stellenbörse der PwC-Landesgesellschaften (u. a. Österreich, Spanien, Irland, Belgien, Luxemburg, Singapur)
+    - {land: Global (Studierende), ats: workday, url: "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers"}
+    - {land: Global (Berufserfahrene), ats: workday, url: "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"}
+    - {land: Schweiz, ats: browser, list_url: "https://jobs.pwc.ch/?lang=en", job_link: 'jobs\.pwc\.ch/(offene-stellen|job-vacancies)/[^/]+/[0-9a-f-]{36}', default_land: CH}
     - {land: Großbritannien, ats: phenom, url: "https://jobs.pwc.co.uk/uk/en/search-results", default_land: GB}
-- name: Deloitte
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/DeloitteAT
-  weitere_quellen:
-    - {land: Luxemburg, ats: successfactors, url: "https://jobs.deloitte.lu", locales: [en_US, en_GB], default_land: LU}
-    - {land: Großbritannien, ats: avature, url: "https://apply.deloitte.co.uk/UKEarlyCareers", default_land: GB}
-    - {land: Schweiz, ats: avature, url: "https://apply.deloitte.ch/en_US/careers", default_land: CH}
-- name: BAWAG
+    - {land: Italien, ats: phenom, url: "https://jobs-it.pwc.com/it/it/search-results", default_land: IT}
+- name: Siemens
+  ats: avature
+  urls:
+    - https://jobs.siemens.com/en_US/externaljobs
+    - https://jobs.siemens.com/de_DE/externaljobs
+  career_url: https://jobs.siemens.com/
+  unterfirmen:
+    Siemens Advanta: Siemens Advanta
+- name: Volkswagen
   ats: successfactors
-  url: https://jobs.bawaggroup.at
+  url: https://jobs.volkswagen-group.com   # alle Konzerngesellschaften auf dem Portal, nicht nur die VW AG
+  # Deutsche Stellen erscheinen nur mit locale de_DE (mit en_US nur USA/Kanada/Mexiko)
   locales: [de_DE, en_US]
-  default_land: AT
-- name: Forvis Mazars
-  ats: browser
-  list_url: https://karriere-de.forvismazars.com/stellensuche
-  job_link: karriere-de\.forvismazars\.com/(job|stelle)[^?#]*/[^/?#]+
-  default_land: DE
-  weitere_quellen:
-    - {land: Österreich, ats: browser, list_url: "https://karriere-at.forvismazars.com/unsere-jobs/", job_link: 'karriere-at\.forvismazars\.com/job-offer/[^/?#]+', default_land: AT}
+  career_url: https://jobs.volkswagen-group.com/
 - name: Baker Tilly
-  ats: browser
+  ats: browser   # Deutschland
+  career_url: https://karriere.bakertilly.de/
   list_url: https://karriere.bakertilly.de/jobs
   job_link: karriere\.bakertilly\.de/job/[^/?#]+
   default_land: DE
-- name: Volkswagen
-  ats: successfactors
-  url: https://jobs.volkswagen-group.com
-  locales: [de_DE, en_US]
-- name: Worldline
-  ats: successfactors
-  url: https://jobs.worldline.com
-  unterfirmen: {PAYONE: 'PAYONE'}
-- name: OMV Petrom
-  ats: successfactors
-  url: https://careers.omv.com/Petrom
-  locales: [en_GB, ro_RO]
+  weitere_quellen:
+    - {land: Weitere Länder, ats: recruitee, url: "https://bakertilly.recruitee.com"}
+- name: Deutsche Bahn
+  ats: browser
+  career_url: https://db.jobs/
+  list_url: https://db.jobs/service/search/de-de/5441588?query=praktikum&itemsPerPage=100&pageNum=0
+  job_link: db\.jobs/de-de/Suche/.*jobId=\d+
+  auto_next: 0
+  pages:
+    template: https://db.jobs/service/search/de-de/5441588?query=praktikum&itemsPerPage=100&pageNum={offset}
+    step: 1
+    max_pages: 15
+  default_land: DE

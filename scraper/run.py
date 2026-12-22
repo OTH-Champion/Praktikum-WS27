@@ -100,6 +100,22 @@ def all_companies(company_status: list[dict], jobs_out: list[dict], prev: dict) 
 
 
 # --------------------------------------------------------------------------- Bewertung einer Stelle
+def karten_orte(orte: list[dict], comp: dict, geo: Geo) -> list[dict]:
+    """Bei Browser-Quellen ist der "Ort" der Kartentext. Steht das Land durch die Quelle fest (default_land), würde sonst
+    jedes Wort der Karte als Stadt gelten ("Recht AT"). Deshalb zählen nur bekannte Städte dieses Landes."""
+    from .ortsuche import _f, welt
+    w, out = welt(), []
+    for o in orte:
+        s = o.get("stadt")
+        k = _f(s or "")
+        echt = s in ("Remote",) or geo.city_country.get(s) == o["land"] or (k in w and w[k][0] == o["land"])
+        neu = {**o, "stadt": s if echt else (comp.get("default_stadt") if o["land"] == comp.get("default_land") else None) or KA}
+        if neu not in out:
+            out.append(neu)
+    echte = {o["land"] for o in out if o["stadt"] != KA}
+    return [o for o in out if o["stadt"] != KA or o["land"] not in echte]
+
+
 def evaluate(job: dict, comp: dict, geo: Geo, settings: dict) -> tuple[dict | None, str]:
     """Prüft Ort, Sprache und BWL-Bezug und liest die Eckdaten. -> (Eintrag, Grund)"""
     hints = job.get("country_hints") or ([comp["default_land"]] if comp.get("default_land") else None)
@@ -115,6 +131,8 @@ def evaluate(job: dict, comp: dict, geo: Geo, settings: dict) -> tuple[dict | No
             o2, s2 = geo.resolve(labels, hints)
             if o2 or s2 == "fremd":
                 orte, status = o2, s2
+    if job.get("_ats") == "browser" and orte and (comp.get("default_land") or comp.get("orte_pruefen")):
+        orte = karten_orte(orte, comp, geo)
     if not orte and status != "unbekannt":  # nur eindeutig fremde Orte schließen aus
         return None, f"Ort {status}: {'; '.join(job.get('locations') or [])[:80]}"
     # Ort nicht erkennbar: Stelle bleibt drin (orte = []), die Website zeigt "Ort unbekannt"
@@ -151,8 +169,9 @@ def collect_http(comp: dict, http: Http, settings: dict) -> tuple[list[dict], ob
     out, seen = [], set()
     for u in urls:  # mehrere Stellenbörsen derselben Firma (z. B. Berufserfahrene + Nachwuchs)
         for j in adapter.list(http, {**comp, "url": u}, settings):
-            if j["url"] not in seen:
-                seen.add(j["url"])
+            k = j.get("key") or j["url"]  # key: Stellen-Nummer, gleiche Stelle in zwei Sprachen zählt einmal
+            if k not in seen:
+                seen.add(k)
                 j["_src"] = u
                 out.append(j)
     return out, adapter
@@ -404,6 +423,10 @@ def main() -> int:
                         teil = harvest(page, q, dbg if args.debug else None)
                         for r in teil:
                             r["locations"] = [x for x in (r.get("location"), r.get("card", "")[:300]) if x]
+                            if q.get("land_url"):  # Land steht in der Stellenadresse, z. B. oaklins.com/at/en/career/…
+                                m = re.search(q["land_url"], r["url"])
+                                if m:
+                                    r["country_hints"] = [m.group(1).upper()]
                         q_adapter = None
                         if qi == 0:
                             hstats = dict(LAST_STATS)

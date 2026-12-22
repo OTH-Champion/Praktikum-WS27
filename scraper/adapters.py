@@ -973,7 +973,8 @@ class Avature:
                 if key in seen:
                     break
                 seen.add(key)
-                karte = clean(html_to_text(t[:t.find("</article>")] if "</article>" in t else t[:4000]))
+                karte = t[:t.find("</article>")] if "</article>" in t else t[:4000]
+                karte = clean(html_to_text(re.sub(r"^[^<]*?>", "", karte)))
                 out.append({"url": url, "title": title, "locations": [karte.replace(title, " ", 1)[:250]],
                             "posted": parse_date(karte), "key": key})
                 break
@@ -1007,7 +1008,47 @@ class Avature:
         return _uniq(out)
 
     def detail(self, http, comp, job):
-        return fetch_html_detail(http, job["url"], raw=self._html(http, comp, job["url"]))
+        d = fetch_html_detail(http, job["url"], raw=self._html(http, comp, job["url"]))
+        i = d["text"].find(job["title"][:40], 150)  # Menü davor weglassen: Anzeige beginnt mit der zweiten Nennung des Titels
+        if i > 0:
+            d["text"] = d["text"][i:]
+        d["locations"] = d.get("locations") or self.felder_ort(d["text"])
+        return d
+
+    STADT = re.compile(r"(?:primary |all |job |work |workplace |office |additional |additional office )?(?:locations?|location\(s\)|standorte?|"
+                       r"city|cities|stadt|ort|arbeitsort|sede|città|ciudad|ubicación|lieu)\s*:?$", re.I)
+    LAND = re.compile(r"(?:country|country\s*/\s*region|region\s*/\s*country|land|paese|país|pays|any .{2,20} location in)\s*:?$", re.I)
+
+    @classmethod
+    def felder_ort(cls, text: str) -> list[str]:
+        """Ort aus dem Kopf der Anzeige: Feldname und Wert stehen in getrennten Zeilen ("City", "Bukarest")."""
+        roh = text[:3000].split("\n")
+        staedte, laender = [], []
+        for i, z in enumerate(roh[:120]):
+            z = z.strip("• ").strip()
+            ziel = staedte if cls.STADT.fullmatch(z) else laender if cls.LAND.fullmatch(z) else None
+            if ziel is None:
+                continue
+            punkt, k = False, i + 1
+            while k < len(roh) and len(ziel) < 12:
+                w = roh[k].strip()
+                k += 1
+                if w in ("•", "*"):
+                    punkt = True
+                    continue
+                wert = w.lstrip("•* ").strip()
+                if not wert or len(wert) > 120 or cls.STADT.fullmatch(wert) or cls.LAND.fullmatch(wert):
+                    break
+                ziel.append(wert)
+                if not (punkt or w[:1] in "•*"):  # nur Aufzählungen haben mehrere Werte
+                    break
+                punkt = False
+                if k < len(roh) and roh[k].strip()[:1] not in ("•", "*"):
+                    break
+        if len(laender) == 1:
+            einzeln = [t.strip() for s_ in staedte for t in re.split(r"[,;/]", s_) if t.strip()]
+            return [f"{t.title() if t.isupper() else t}, {laender[0]}" for t in einzeln[:12]] or laender
+        return [s_.title() if s_.isupper() else s_ for s_ in staedte] or laender
 
 
 # --------------------------------------------------------------------------- BMW Group

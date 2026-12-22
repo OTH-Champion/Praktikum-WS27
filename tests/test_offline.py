@@ -207,6 +207,15 @@ def main() -> int:
     assert geo.resolve(["Italy-Milan"])[0] == [{"stadt": "Mailand", "land": "IT"}]
     assert geo.resolve(["United States-Austin"])[1] == "fremd"
 
+    fo = adapters.Avature.felder_ort
+    assert fo("Law 2027\nCity\nBucharest\nCountry\nRomania\nDepartment\nLegal") == ["Bucharest, Romania"]
+    assert fo("X\nCountry\nItaly\nCity\nBOLOGNA, MILANO\nJob Type\nIntern") == ["Bologna, Italy", "Milano, Italy"]
+    assert fo("X\nJob type\nFull-time\nAny Siemens location in\n•\nUnited States of America\nText") == ["United States of America"]
+    assert fo("X\nLocation\n•\nMunich - Bavaria - Germany\n•\nWien - - Austria\nJob") == ["Munich - Bavaria - Germany", "Wien - - Austria"]
+    ko = run.karten_orte([{"stadt": "Recht", "land": "AT"}, {"stadt": "Graz", "land": "AT"}], {"default_land": "AT"}, geo)
+    assert ko == [{"stadt": "Graz", "land": "AT"}], ko
+    assert run.karten_orte([{"stadt": "Recht", "land": "AT"}], {"default_land": "AT", "default_stadt": "Wien"}, geo)[0]["stadt"] == "Wien"
+
     # Mehrere Quellen je Firma (Länderportale)
     q = run.quellen({"name": "F", "ats": "greenhouse", "url": "https://boards.greenhouse.io/f", "default_land": "DE",
                      "weitere_quellen": [{"land": "Österreich", "ats": "recruitee", "url": "https://f.recruitee.com"}]})
