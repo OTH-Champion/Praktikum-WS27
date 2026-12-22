@@ -1203,6 +1203,11 @@ class Radancy:
         base = f"{u.scheme}://{u.netloc}"
         path = u.path.rstrip("/")
         lang = (re.match(r"^/([a-z]{2}(?:-[a-z]{2})?)(?:/|$)", path) or [None, ""])[1]
+        if lang and not lang.startswith("en"):  # Sprache wird in der Sitzung gemerkt: Seite einmal öffnen
+            try:
+                http.get(comp["url"], headers={"Accept": "text/html"})
+            except Exception:  # noqa: BLE001
+                pass
         cands = [path] if path.endswith("search-jobs") else []
         cands += [f"/{lang}/search-jobs" if lang else "", "/search-jobs", path]
         out = []
@@ -1468,6 +1473,30 @@ class BrassRing:
         return fetch_html_detail(http, job["url"])
 
 
+class Jungheinrich:
+    """jungheinrich.com: weltweite Stellensuche über POST /jh-api/jobs/search/…"""
+
+    def list(self, http, comp, settings):
+        base, out = "https://www.jungheinrich.com", []
+        for ab in range(0, 2000, 100):
+            d = http.json(f"{base}/jh-api/jobs/search/2058400/2058400", method="POST", json={
+                "filter": {"query": None, "businessArea": None, "targetGroup": None, "distance": 50, "city": None, "country": None,
+                           "lat": None, "lng": None, "company": None},
+                "order": {"orderBy": "publishedAt", "dir": "desc"}, "paging": {"offset": ab, "perPage": 100}, "locale": ""})
+            rows = d if isinstance(d, list) else next((v for v in d.values() if isinstance(v, list)), [])
+            for j in rows:
+                o = j.get("location") or {}
+                out.append({"url": urljoin(base, j.get("detailUrl") or ""), "title": clean(j.get("name")),
+                            "locations": [", ".join(x for x in (o.get("city"), o.get("country")) if x)],
+                            "posted": parse_date(j.get("createdAt"))})
+            if len(rows) < 100:
+                break
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        return fetch_html_detail(http, job["url"])
+
+
 class Tencent:
     """careers.tencent.com: Suche über /tencentcareer/api/post/Query (die Suchseite übergeht den Suchbegriff)."""
 
@@ -1508,7 +1537,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(),
+    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(), "jungheinrich": Jungheinrich(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),

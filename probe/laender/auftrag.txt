@@ -1,1 +1,11 @@
-api
+pager
+DPD|https://www.dpd.com/de/de/karriere/aktuelle-stellenangebote-und-jobs/|_job/
+Burda|https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche|jobsuche/detail/
+Beiersdorf|https://www.beiersdorf.com/career/your-application/job-search|/jobs/[0-9a-f]{32}
+Sea|https://career.sea.com/jobs?keyword=intern|/position/J
+Mitsubishi|https://www.mitsubishielectric-jobs.de/jobs/|-j\d+\.html
+Skoda|https://www.skoda-career.com/work-at-skoda|job-detail/
+Wavestone|https://germany-career.wavestone.com/|/jobs/\d+
+Raiffeisen gesamt|https://jobs.raiffeisen.at/|job
+Heidelberg|https://karriere.heidelbergmaterials.com/search|/jobs/
+Honda|https://www.honda.de/useful-links/arbeiten-bei-honda/offene-stellen.html|offene-stellen/

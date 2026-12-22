@@ -1,77 +1,4 @@
 # Testlauf
-- name: adesso
-  ats: successfactors   # Konzernportal; das bisherige Portal zeigte nur die Niederlande
-  url: https://jobs.adesso-group.com
-  locales: [de_DE, en_US]
-  career_url: https://jobs.adesso-group.com/
-  weitere_quellen:
-    - {land: Niederlande, ats: recruitee, url: "https://adesso.recruitee.com", default_land: NL}
-- name: Webasto
-  ats: successfactors
-  url: https://jobs.webasto.com
-  locales: [de_DE, en_US]
-  career_url: https://jobs.webasto.com/
-- name: Reckitt (Durex)
-  ats: successfactors
-  url: https://careers.reckitt.com
-  locales: [en_US, en_GB, de_DE]
-  career_url: https://careers.reckitt.com/
-  may_be_empty: true
-- name: Hyundai
-  ats: successfactors
-  url: https://jobs.hyundai-europe.com
-  locales: [en_US, en_GB, de_DE]
-  career_url: https://jobs.hyundai-europe.com/
-- name: BASF
-  ats: successfactors
-  url: https://basf.jobs
-  career_url: https://basf.jobs/
-  locales: [en_US, de_DE, fr_FR, es_ES]
-- name: Colgate-Palmolive
-  ats: successfactors
-  url: https://jobs.colgate.com
-  locales: [en_US, en_GB, de_DE]
-  career_url: https://jobs.colgate.com/
-- name: Danfoss
-  ats: successfactors
-  url: https://jobs.danfoss.com
-  career_url: https://www.danfoss.com/en/about-danfoss/careers/
-  locales: [en_US, en_GB, de_DE]
-- name: Engie
-  ats: successfactors
-  url: https://jobs.engie.com
-  career_url: https://jobs.engie.com/
-  locales: [en_US, fr_FR]
-- name: Ferrari
-  ats: successfactors   # Stellen liegen auf jobs.ferrari.com, nicht auf der Konzernseite
-  url: https://jobs.ferrari.com
-  career_url: https://jobs.ferrari.com/
-  locales: [en_US, it_IT]
-- name: Standard Chartered
-  ats: successfactors
-  url: https://jobs.standardchartered.com
-  career_url: https://jobs.standardchartered.com/
-  locales: [en_GB, en_US]
-- name: Telefónica
-  ats: successfactors
-  url: https://jobs.telefonica.com
-  career_url: https://jobs.telefonica.com/
-  locales: [en_US, en_GB, es_ES]
-- name: Carlsberg
-  ats: successfactors
-  url: https://careers.carlsberg.com
-  career_url: https://careers.carlsberg.com/
-  locales: [en_US, de_DE, sv_SE]
-- name: STADA
-  ats: successfactors
-  url: https://jobs.stada.com
-  locales: [en_US, de_DE, fr_FR]
-  career_url: https://jobs.stada.com/
-- name: FUCHS
-  ats: successfactors
-  url: https://jobs.fuchs.com
-  locales: [en_US, de_DE, fr_FR]
-  career_url: https://jobs.fuchs.com/
 - name: ING
   ats: radancy
   urls:
@@ -96,82 +23,87 @@
     - https://careers.tuigroup.com/en/search-jobs
     - https://careers.tuigroup.com/de/search-jobs
   career_url: https://careers.tuigroup.com/
-- name: Noerr
-  ats: workday
-  urls:
-    - https://noerr.wd3.myworkdayjobs.com/Careers_Business_Professionals
-    - https://noerr.wd3.myworkdayjobs.com/Careers_Legal_Tax_Advisory
-  career_url: https://www.noerr.com/de/karriere
-- name: FTI Consulting
-  ats: workday
-  urls:
-    - https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers
-    - https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers
-  career_url: https://www.fticonsulting.com/careers
-- name: CrowdStrike
-  ats: workday
-  url: https://crowdstrike.wd5.myworkdayjobs.com/CrowdstrikeCareers
-  career_url: https://www.crowdstrike.com/careers/
-- name: Heidelberg Materials
-  ats: workday
-  urls:
-    - https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site
-    - https://heidelbergmaterials.wd3.myworkdayjobs.com/hm_career_introduce_yourself
-  career_url: https://karriere.heidelbergmaterials.com/
-  weitere_quellen:
-    - {land: Deutschland, ats: browser, list_url: "https://karriere.heidelbergmaterials.com/search", extra_urls: ["https://karriere.heidelbergmaterials.com/berufseinstieg/praktikum"], job_link: '(karriere|career)\.heidelbergmaterials\.com/jobs/[^/?#]+/[0-9a-f-]{36}', default_land: DE}
-- name: Cleo
-  ats: ashby   # greenhouse/cleo gehört einer gleichnamigen US-Softwarefirma
-  url: https://jobs.ashbyhq.com/cleo-2
-  career_url: https://web.meetcleo.com/careers
-- name: Miro
-  ats: ashby
-  url: https://jobs.ashbyhq.com/miro
-  career_url: https://miro.com/careers/
-  weitere_quellen:
-    - {land: Zweites Portal, ats: greenhouse, url: "https://boards.greenhouse.io/realtimeboardglobal"}
-- name: Wavestone (ehem. Q_PERIOR)
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Wavestone1
-  career_url: https://www.wavestone.com/en/careers/our-offers/
-  weitere_quellen:
-    - {land: Deutschland, ats: browser, list_url: "https://germany-career.wavestone.com/", job_link: 'germany-career\.wavestone\.com/jobs/\d+/', default_land: DE}
-    - {land: Österreich, ats: browser, list_url: "https://austria-career.wavestone.com/", job_link: 'austria-career\.wavestone\.com/jobs/\d+/', default_land: AT}
-    - {land: Schweiz, ats: browser, list_url: "https://switzerland-career.wavestone.com/", job_link: 'switzerland-career\.wavestone\.com/jobs/\d+/', default_land: CH}
-    - {land: Polen, ats: browser, list_url: "https://poland-career.wavestone.com/", job_link: 'poland-career\.wavestone\.com/jobs/\d+/', default_land: PL}
-    - {land: Rumänien, ats: browser, list_url: "https://romania-career.wavestone.com/", job_link: 'romania-career\.wavestone\.com/jobs/\d+/', default_land: RO}
-- name: CLARK
-  ats: personio   # ashby/clark gehört einer gleichnamigen US-Firma
-  url: https://clark.jobs.personio.de
-  career_url: https://www.clark.de/ueber-uns/karriere/
-- name: DPD Deutschland
-  ats: browser   # recruitee/dpd zeigt nur die Niederlande
-  career_url: https://www.dpd.com/de/de/karriere/
-  list_url: https://www.dpd.com/de/de/karriere/aktuelle-stellenangebote-und-jobs/
-  job_link: /karriere/aktuelle-stellenangebote-und-jobs/stellenanzeige/_job/[^/?#]+
-  default_land: DE
-  weitere_quellen:
-    - {land: Niederlande, ats: recruitee, url: "https://dpd.recruitee.com", default_land: NL}
 - name: Jungheinrich
-  ats: browser   # greenhouse/jungheinrich zeigt nur Großbritannien
-  career_url: https://www.jungheinrich.de/karriere
-  list_url: https://www.jungheinrich.de/karriere/jobs
-  job_link: jungheinrich\.de/karriere/job-details/[^/?#]+/[^/?#]+/[^/?#]+
-  default_land: DE
+  ats: jungheinrich   # weltweite Stellensuche des Konzerns (greenhouse/jungheinrich zeigt nur Großbritannien)
+  url: https://www.jungheinrich.com/en/career
+  career_url: https://www.jungheinrich.com/en/career
   weitere_quellen:
     - {land: Großbritannien, ats: greenhouse, url: "https://boards.greenhouse.io/jungheinrich"}
-- name: Hubert Burda Media
-  ats: browser   # gemeinsame Stellensuche aller Burda-Gesellschaften
-  career_url: https://www.burda.com/de/karriere/
-  list_url: https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche
-  job_link: burda\.com/de/karriere/jobs-bewerbung/jobsuche/detail/[^/?#]+
-  default_land: DE
-  weitere_quellen:
-    - {land: SmartRecruiters, ats: smartrecruiters, url: "https://jobs.smartrecruiters.com/hubertburdamedia"}
-- name: Beiersdorf
-  ats: browser   # die internationale Suche enthält alle Länder, die deutsche nur Deutschland
-  career_url: https://www.beiersdorf.com/career/your-application/job-search
-  list_url: https://www.beiersdorf.com/career/your-application/job-search
-  job_link: /(karriere|career)/jobs/[0-9a-f]{32}
+- name: UBS
+  ats: brassring   # Nachwuchs (5176) und Berufserfahrene (5155), alle Länder
+  urls:
+    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5176
+    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5155
+  career_url: https://www.ubs.com/global/en/careers.html
+- name: Tencent
+  ats: tencent
+  url: https://careers.tencent.com/en-us/search.html
+  career_url: https://careers.tencent.com/en-us/
+- name: Heineken
+  ats: browser
+  career_url: https://careers.theheinekencompany.com/
+  list_url: https://careers.theheinekencompany.com/Job-Listing?combine=intern
+  job_link: theheinekencompany\.com/job/[^/]+/[^/]+/[^/?#]+
+  pages:
+    template: https://careers.theheinekencompany.com/Job-Listing?combine=intern&page=0%2C0%2C{page}
+    max_pages: 10
   extra_urls:
-    - https://www.beiersdorf.de/karriere/deine-bewerbung/jobsuche
+    - https://careers.theheinekencompany.com/Job-Listing?combine=praktik
+    - https://careers.theheinekencompany.com/Job-Listing?combine=stage
+- name: Google
+  ats: browser
+  career_url: https://www.google.com/about/careers/applications/jobs/results/
+  list_url: https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE
+  job_link: jobs/results/\d+
+  pages:
+    template: https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE&page={page}
+    max_pages: 15
+- name: Quantum Systems
+  ats: recruitee   # ashby/quantum gehört einer gleichnamigen Firma aus London
+  url: https://career.quantum-systems.com
+  career_url: https://career.quantum-systems.com/
+- name: JCDecaux
+  ats: greenhouse
+  url: https://boards.greenhouse.io/jcdecaux
+  career_url: https://www.jcdecaux.com/careers
+  weitere_quellen:
+    - {land: Deutschland (Wall), ats: browser, list_url: "https://jobs.wall.de/", job_link: 'jobs\.wall\.de/jobs/\d+/', default_land: DE}
+- name: Sodexo
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Sodexo
+  career_url: https://careers.sodexo.com/
+  weitere_quellen:
+    - {land: Deutschland, ats: browser, list_url: "https://sodexo.helixjobs.com/services/joblist", job_link: 'sodexo\.helixjobs\.com/services/jobad\?prj=\w+', default_land: DE}
+- name: Mitsubishi Electric
+  ats: successfactors   # nur Spanien: empleo.mitsubishielectric.es (andere Länder haben eigene Portale)
+  url: https://empleo.mitsubishielectric.es
+  locale: es_ES
+  may_be_empty: true
+  career_url: https://empleo.mitsubishielectric.es/
+  weitere_quellen:
+    - {land: Deutschland, ats: browser, list_url: "https://www.mitsubishielectric-jobs.de/jobs/", job_link: 'mitsubishielectric-jobs\.de/jobs/[^/?#]+-j\d+\.html', default_land: DE}
+- name: Škoda
+  ats: successfactors
+  url: https://jobs.volkswagen-group.com/Skoda
+  career_url: https://jobs.volkswagen-group.com/Skoda
+  weitere_quellen:
+    - {land: Karriereseite, ats: browser, list_url: "https://www.skoda-career.com/work-at-skoda", job_link: 'skoda-career\.com/work-at-skoda/job-detail/\d+', default_land: CZ}
+- name: MP Corporate Finance
+  ats: personio
+  url: https://mp-corporate-finance.jobs.personio.com
+  career_url: https://www.mp-corporatefinance.com/careers
+- name: BAWAG
+  ats: successfactors
+  url: https://jobs.bawaggroup.at
+  locales: [de_DE, en_US]
+  career_url: https://www.bawag.at/bawag/ueber-uns/karriere
+  default_land: AT
+- name: Woolworths
+  ats: avature
+  url: https://careers.woolworthsgroup.com.au/en_GB/apply
+  suchpfad: search-jobs
+  career_url: https://careers.woolworthsgroup.com.au/
+- name: Fletcher Building
+  ats: avature
+  url: https://careers.fbcareers.com/careers
+  career_url: https://fletcherbuilding.com/careers

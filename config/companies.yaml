@@ -1706,12 +1706,10 @@
   url: https://kiongroup.wd3.myworkdayjobs.com/KIONGroup
   career_url: https://www.kiongroup.com/de/Karriere/
 - name: Jungheinrich
-  ats: browser   # weltweite Stellensuche des Konzerns, dazu die deutsche Seite; greenhouse/jungheinrich nur Großbritannien
+  ats: jungheinrich   # weltweite Stellensuche des Konzerns (greenhouse/jungheinrich zeigt nur Großbritannien)
+  url: https://www.jungheinrich.com/en/career
   career_url: https://www.jungheinrich.com/en/career
-  list_url: https://www.jungheinrich.com/en/career
-  job_link: jungheinrich\.com/en/career/job-details/[^/?#]+/[^/?#]+/[^/?#]+
   weitere_quellen:
-    - {land: Deutschland, ats: browser, list_url: "https://www.jungheinrich.de/karriere/jobs", job_link: 'jungheinrich\.de/karriere/job-details/[^/?#]+/[^/?#]+/[^/?#]+', default_land: DE}
     - {land: Großbritannien, ats: greenhouse, url: "https://boards.greenhouse.io/jungheinrich"}
 - name: MAHLE
   ats: successfactors
