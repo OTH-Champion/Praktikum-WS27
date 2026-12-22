@@ -1425,6 +1425,26 @@ def jsonld_locations(jp: dict) -> tuple[list[str], list[str]]:
     return [l for l in locs if l], hints
 
 
+class Spotify:
+    """lifeatspotify.com: alle Stellen in einer JSON-Antwort."""
+
+    def list(self, http, comp, settings):
+        d = http.json("https://api.lifeatspotify.com/wp-json/animal/v1/job/search")
+        rows = d.get("result") if isinstance(d, dict) else d
+        out = []
+        for r in rows or []:
+            orte = r.get("locations") or r.get("location") or []
+            orte = orte if isinstance(orte, list) else [orte]
+            if r.get("id") and (r.get("text") or r.get("title")):
+                out.append({"url": f"https://www.lifeatspotify.com/jobs/{r['id']}",
+                            "title": clean(r.get("text") or r.get("title")),
+                            "locations": [clean(o.get("location") or o.get("name") or "") if isinstance(o, dict) else clean(str(o)) for o in orte]})
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        return fetch_html_detail(http, job["url"])
+
+
 def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
     raw = raw if raw is not None else http.get(url, headers={"Accept": "text/html"}).text
     jp = _jsonld(raw)
@@ -1444,7 +1464,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(),
+    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "spotify": Spotify(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),

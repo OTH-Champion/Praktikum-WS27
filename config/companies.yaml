@@ -452,6 +452,8 @@
   ats: successfactors
   url: https://jobs.volkswagen-group.com/Skoda
   career_url: https://jobs.volkswagen-group.com/Skoda
+  weitere_quellen:
+    - {land: Karriereseite, ats: browser, list_url: "https://www.skoda-career.com/work-at-skoda", job_link: 'skoda-career\.com/work-at-skoda/job-detail/\d+', default_land: CZ}
 
 - name: Novo Nordisk
   ats: successfactors
@@ -612,9 +614,8 @@
   career_url: https://career.hm.com/
 
 - name: Spotify
-  ats: lever
-  url: https://jobs.lever.co/spotify
-  may_be_empty: true   # Dez. 2026: lifeatspotify.com zeigt 0 offene Stellen, Lever-Schnittstelle ebenfalls leer
+  ats: spotify   # eigene Stellensuche; das frühere Lever-Portal ist leer
+  url: https://www.lifeatspotify.com/jobs
   career_url: https://www.lifeatspotify.com/jobs
 
 - name: Roche
@@ -732,6 +733,8 @@
   locale: es_ES
   may_be_empty: true
   career_url: https://empleo.mitsubishielectric.es/
+  weitere_quellen:
+    - {land: Deutschland, ats: browser, list_url: "https://www.mitsubishielectric-jobs.de/jobs/", job_link: 'mitsubishielectric-jobs\.de/jobs/[^/?#]+-j\d+\.html', default_land: DE}
 
 - name: Sony
   ats: workday
@@ -1699,12 +1702,12 @@
   url: https://kiongroup.wd3.myworkdayjobs.com/KIONGroup
   career_url: https://www.kiongroup.com/de/Karriere/
 - name: Jungheinrich
-  ats: browser   # greenhouse/jungheinrich zeigt nur Großbritannien
-  career_url: https://www.jungheinrich.de/karriere
-  list_url: https://www.jungheinrich.de/karriere/jobs
-  job_link: jungheinrich\.de/karriere/job-details/[^/?#]+/[^/?#]+/[^/?#]+
-  default_land: DE
+  ats: browser   # weltweite Stellensuche des Konzerns, dazu die deutsche Seite; greenhouse/jungheinrich nur Großbritannien
+  career_url: https://www.jungheinrich.com/en/career
+  list_url: https://www.jungheinrich.com/en/career
+  job_link: jungheinrich\.com/en/career/job-details/[^/?#]+/[^/?#]+/[^/?#]+
   weitere_quellen:
+    - {land: Deutschland, ats: browser, list_url: "https://www.jungheinrich.de/karriere/jobs", job_link: 'jungheinrich\.de/karriere/job-details/[^/?#]+/[^/?#]+/[^/?#]+', default_land: DE}
     - {land: Großbritannien, ats: greenhouse, url: "https://boards.greenhouse.io/jungheinrich"}
 - name: MAHLE
   ats: successfactors
@@ -2918,9 +2921,9 @@
   url: https://jobs.ashbyhq.com/ledger
   career_url: https://www.ledger.com/careers
 - name: Quantum Systems
-  ats: ashby
-  url: https://jobs.ashbyhq.com/quantum
-  career_url: https://quantum-systems.com/careers/
+  ats: recruitee   # ashby/quantum gehört einer gleichnamigen Firma aus London
+  url: https://career.quantum-systems.com
+  career_url: https://career.quantum-systems.com/
 - name: Babbel
   ats: ashby
   url: https://jobs.ashbyhq.com/babbel
@@ -2990,7 +2993,7 @@
 - name: CMS Hasche Sigle
   ats: recruitee
   url: https://cms.recruitee.com
-  career_url: https://cms.law/de/deu/karriere
+  career_url: https://cms.law/de/deu/stellenausschreibungen
 - name: Taylor Wessing
   ats: recruitee
   url: https://taylorwessing.recruitee.com
@@ -3121,6 +3124,8 @@
   ats: smartrecruiters
   url: https://jobs.smartrecruiters.com/Sodexo
   career_url: https://careers.sodexo.com/
+  weitere_quellen:
+    - {land: Deutschland, ats: browser, list_url: "https://sodexo.helixjobs.com/services/joblist", job_link: 'sodexo\.helixjobs\.com/services/jobad\?prj=\w+', default_land: DE}
 - name: bol.
   ats: greenhouse
   url: https://boards.greenhouse.io/bolcom
@@ -3503,6 +3508,8 @@
   ats: greenhouse
   url: https://boards.greenhouse.io/jcdecaux
   career_url: https://www.jcdecaux.com/careers
+  weitere_quellen:
+    - {land: Deutschland (Wall), ats: browser, list_url: "https://jobs.wall.de/", job_link: 'jobs\.wall\.de/jobs/\d+/', default_land: DE}
 - name: Oerlikon
   ats: successfactors
   url: https://careers.oerlikon.com
