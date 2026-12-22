@@ -1,0 +1,27 @@
+  P 10x www.dpd.com/de/de/versenden/~/ | E-Commerce -> https://www.dpd.com/de/de/versenden/e-commerce-versand/
+  P 10x www.dpd.com/de/de/retoure/ | Retournieren -> https://www.dpd.com/de/de/retoure/
+  P 10x ; | Abmelden -> javascript:;
+  L Machine-readable job feed (JSON) -> https://europe-wavestone.career.softgarden.de/jobs.feed.json
+  P 12x europe-wavestone.career.softgarden.de/jobs/#/~/ | Deutschland + 7 12/22/2026 New Senior Consultant E -> https://europe-wavestone.career.softgarden.de/jobs/31646715/Senior-Consultant-Energy-Business-Development-all-genders-%7C-80-100-all-genders-/
+  J 31 POST https://pcw-api.softgarden.de/widgets/job-list/job-ads BODY {"userId":"2c2a4ca7-b744-48bb-a201-898565e05b60","projectId":"13baa9ce-aa55-4129-b462-321ae3cad806","pageId":"40bbe884-5e1a-4352-b3da-843e779f15f4","locale":"en","listState":{"search":"","disableSearchInDescription":false,"location":{"osmLocation":"","range":25,"coords":[]},"filters":{"careerLevel": REC {"jobPostingId": 31646715, "originalJobPostingId": null, "imageSrc": "https://pcw-cdn.softgarden.de/presets/job-category-manager/general/general-07.jpg", "layoutId": "561de46a-e522-4f5f-9888-6f10c6295300", "title": "Senior Consultant Energy &amp; Business Development (all genders) | 80-100% (all genders)", "coords": {"lat": "51.165691", "lng": "10.451526"}, "link": "/jobs/31646715/Senior-Consultant-Energy-Business-Development-all-genders-%7C-80-100-all-genders-/", "date": 1797951548820, "workTime": "Full or Part Time", "careerLevel": "Experienced Professional", "partnership": null, "additionalLocations": ["Frankfurt am Main, Deutschland", "Berlin, Deutschland", "Stuttgart, Deutschland", "Ham
+  P 11x www.jungheinrich.de/services/~ |  -> https://www.jungheinrich.de/services/service-fuer-fahrzeuge-in-lager-und-logistik-798462
+  P 9x www.jungheinrich.de/ueber-uns/location-finder | Standort finden -> https://www.jungheinrich.de/ueber-uns/location-finder
+  P 9x www.jungheinrich.de/services/# |  -> https://www.jungheinrich.de/services/regalinspektion-102490
+  L Talent Community -> https://jobs.ashbyhq.com/quantum/form/quantum-talent-community-sign-up
+  P 18x jobs.ashbyhq.com/quantum/~ | Accounts Payable Specialist (Interim) Finance • Lo -> https://jobs.ashbyhq.com/quantum/6f5e37ae-afd5-4025-83a6-ed32289f8aa2
+  J 26 POST https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiJobBoardWithTeams BODY {"operationName":"ApiJobBoardWithTeams","variables":{"organizationHostedJobsPageName":"quantum"},"query":"query ApiJobBoardWithTeams($organizationHostedJobsPageName: String!) {\n  jobBoard: jobBoardWithTeams(\n    organizationHostedJobsPageName: $organizationHostedJobsPageName\n  ) {\n    stealthAcc REC {"id": "e75a75d2-8a77-42fa-b34a-9f59c91073b0", "name": "Finance", "externalName": null, "parentTeamId": null, "__typename": "Team"}
+  P 6x jobs.thyssenkrupp.com/de/job/~/# | Intern Strategy, Transformation & Portfolio (all g -> https://jobs.thyssenkrupp.com/de/job/Intern-Strategy-Transformation-Portfolio-all-genders-welcome-Dortmund/978912
+  J 82 GET https://aggregator.service.usercentrics.eu/aggregate/en?templates=1XvFW-Y2k@1.1.5,9Q2qrmB3@7.4.12,9V8bg4D63@9.6.17,BJ59EidsWQ@25.7.31,BJ_ocNjds-X@8.1.7,BJz7qNsdj-7@15.8.22,F-REmjGq7@3.2.3,H1Vl5NidjWX@40.18.48,HkPBYFofN@1 BODY  REC {"identifier": "", "name": "_fbp, fr", "maxAgeSeconds": 7889400, "domain": "facebook.com", "description": "This is used to display advertising products.", "type": "cookie"}
+  J 26 GET https://api.usercentrics.eu/settings/Ih_sP6F4d0Yghb/latest/en.json BODY  REC {"name": "Usercentrics Consent Management Platform"}
+  L Englisch -> https://honda-portal.rexx-systems.com/job-offers.html
+  L Stellenangebote -> https://honda-portal.rexx-systems.com/stellenangebote.html
+  T Deutsch Englisch Stellenangebote Bewerbungstipps Aktuelle Stellenangebote Wir bevorzugen Online-Bewerbungen - das geht ganz einfach und ist für Sie und uns der schnellste Weg zum Erfolg. Ihre Anlagen, wie Lebenslauf und Anschreiben, laden Sie bequem in allen gängigen Formaten hoch. Wir freuen uns auf Ihre Bewerbung! 10 km Erweiterte Suche Werkstudententätigkeit - Benchmarking Database im Bereich F
+  P 20x industry.panasonic.eu/products/~/laser-marking/~ | CO2 laser technology -> https://industry.panasonic.eu/products/automation-devices-solutions/laser-marking/co2-laser-marking-system
+  P 18x industry.panasonic.eu/products/~/~/measurement-sensors/~ | HG-C measurement sensor -> https://industry.panasonic.eu/products/automation-devices-solutions/sensors-factory-automation/measurement-sensors/hg-c-measurement-sensor
+  P 18x industry.panasonic.eu/products/~/industrial-motors/servo-drives/minasa6/~ | MINAS A6 400V servo motors -> https://industry.panasonic.eu/products/automation-devices-solutions/industrial-motors/servo-drives/minasa6/minas-a6-400v-servo-motors
+  P 18x industry.panasonic.eu/products/~/industrial-motors/servo-drives/minasa6/~ | MINAS A6 400V servo motors -> https://industry.panasonic.eu/products/automation-devices-solutions/industrial-motors/servo-drives/minasa6/minas-a6-400v-servo-motors
+
+## KraussMaffei | https://jobs.kraussmaffei.com/search/?q=&locale=en_US
+  FEHLER Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://jobs.kraussmaffei.com/search/?q=&locale=en_US", waiting until "domcontentloa
