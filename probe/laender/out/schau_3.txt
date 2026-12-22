@@ -1,138 +1,162 @@
 
-## BMW AT | https://www.bmwgroup.jobs/at/de/jobs.html
-  -> https://www.bmwgroup.jobs/at/de/jobs.html 404 error404
+## KPMG IE | https://kpmg.com/ie/en/careers/student.html
+  -> https://kpmg.com/ie/en/careers/student.html 200 Student programmes 2027 - Placements and internships
+  FRAME https://www.youtube.com/embed/cXV1mTUt7Ec?rel=0
+  FRAME https://www.youtube.com/embed/RY-Zzc2I3UA?rel=0
+  FRAME https://www.youtube.com/embed/GlDkSeWoL0g?rel=0
+  FRAME https://www.youtube.com/embed/AE7zLdk6H1o?rel=0
+  FRAME https://www.youtube.com/embed/pg-iUCgnXok?rel=0
+  FRAME https://www.youtube.com/embed/8Tt1XzwcHtI?rel=0
+  FRAME https://www.youtube.com/embed/2SeCZMbjaFk?rel=0
+  FRAME https://www.youtube.com/embed/Vz0MOKoR7Lc?rel=0
+  FRAME https://www.youtube.com/embed/DlhEzye8aMA?rel=0
+  FRAME https://www.youtube.com/embed/9HR4wrEFqHM?rel=0
+  FRAME https://www.youtube.com/embed/JQp805MR9t8?rel=0
+  FRAME https://www.youtube.com/embed/Nh1b3B1I7ec?rel=0
+  FRAME about:blank
+  FRAME https://www.google.com/recaptcha/api2/anchor?ar=1&k=***&co=aHR0cHM6Ly9rcG1nLmNvbTo0NDM.&hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&si
   FRAME about:blank
   FRAME about:blank
-  P 4x www.bmwgroup.jobs/en.html |  -> https://www.bmwgroup.jobs/en.html
-  P 3x www.bmwgroup.jobs/en/locations-worldwide.html | Our Locations Worldwide -> https://www.bmwgroup.jobs/en/locations-worldwide.html
-  P 3x www.bmwgroup.jobs/en/~ | Our Trainee Programme -> https://www.bmwgroup.jobs/en/trainee-programme-acceleration.html
-  P 3x www.bmwgroup.jobs/en/application-tips.html | Application Tips -> https://www.bmwgroup.jobs/en/application-tips.html
-  P 3x www.bmwgroup.jobs/en/benefits.html | Benefits -> https://www.bmwgroup.jobs/en/benefits.html
-  P 3x www.bmwgroup.jobs/en/our-culture.html | Our Corporate Culture -> https://www.bmwgroup.jobs/en/our-culture.html
-  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:20:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}
+  SIG avature: ['kpmgireland.avature.net']
+  L Apply now opens in a new tab -> https://kpmgireland.avature.net/careers
+  L Apply for summer internships opens in a new tab -> https://kpmgireland.avature.net/careers
+  L Apply for placements opens in a new tab -> https://kpmgireland.avature.net/WorkPlacementApplications
+  L Career progression at KPMG - From intern to manager -> https://www.youtube.com/watch?v=Nh1b3B1I7ec
+  P 24x www.youtube.com/watch?v | Graduate & Student Programmes 2027 -> https://www.youtube.com/watch?v=cXV1mTUt7Ec
+  P 12x kpmg.com/ie/en/careers/student.html | Skip to main content -> https://kpmg.com/ie/en/careers/student.html#kpmg-accessibility-main
+  P 12x www.youtube.com/channel/UCWjQMOF0HgkARwSAqHUwDfA | KPMG Ireland -> https://www.youtube.com/channel/UCWjQMOF0HgkARwSAqHUwDfA
+  P 10x kpmg.com/ie/en/careers/graduate/~ | KPMG life -> https://kpmg.com/ie/en/careers/graduate/thrive-with-us.html
+  P 5x kpmg.com/ie/en/miscellaneous/rfp.html | send Submit RFP -> https://kpmg.com/ie/en/miscellaneous/rfp.html
+  P 5x kpmgireland.avature.net/careers | Apply now opens in a new tab -> https://kpmgireland.avature.net/careers
 
-## KPMG LU | https://kpmg.com/lu/en/careers.html
-  -> https://kpmg.com/lu/en/careers.html 200 Careers | KPMG Luxembourg
-  FRAME https://e.infogram.com/5e339150-b57f-40ae-9abc-63ae800501ef?parent_url=https%3A%2F%2Fkpmg.com%2Flu%2Fen%2Fcareers.html&src=embed#async_embed
+## Deloitte UK | https://apply.deloitte.co.uk/UKEarlyCareers
+  -> https://apply.deloitte.co.uk/UKEarlyCareers 200 Job Search | Deloitte
   FRAME about:blank
-  L Apply now opens in a new tab -> https://careers.kpmg.lu/search/?q=Deutschsprachige&pageNumber=0&facetFilters=%7B%7D&sortBy=&markerViewed=&carouselIndex=
-  P 9x kpmg.com/lu/en/careers/~ | How to join us -> https://kpmg.com/lu/en/careers/how-to-join-us.html
-  P 5x kpmg.com/lu/en/careers.html | Skip to main content -> https://kpmg.com/lu/en/careers.html#teaser-12b513137d
-  P 5x kpmg.com/lu/en/misc/~ | contact_mail Contact us -> https://kpmg.com/lu/en/misc/generic-contact-page.html
-  P 5x kpmg.com/lu/en/careers/alumni.html | Alumni -> https://kpmg.com/lu/en/careers/alumni.html
-  P 5x kpmg.com/content/kpmgpublic/lu/en/careers/~ | Find out more chevron_right opens in a new tab -> https://kpmg.com/content/kpmgpublic/lu/en/careers/meet-our-teams#tax
-  P 4x kpmg.com/lu/en/misc/rfp.html | connect_without_contact Submit RFP -> https://kpmg.com/lu/en/misc/rfp.html
-  J 162 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/lu/en BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Global", "linkURL": "https://kpmg.com/xx/en.html"}
+  L 2 -> https://apply.deloitte.co.uk/UKEarlyCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=20
+  L 3 -> https://apply.deloitte.co.uk/UKEarlyCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=40
+  L Next >> -> https://apply.deloitte.co.uk/UKEarlyCareers/SearchJobs/?jobRecordsPerPage=20&jobOffset=20
+  L Audit -> https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Audit/22102
+  L Apply now -> https://apply.deloitte.co.uk/UKEarlyCareers/Login?jobId=22102
+  L Share with LinkedIn this job:'Audit' -> https://apply.deloitte.co.uk/_linkedinApiv2?portalUrl=https%3A%2F%2Fapply.deloitte.co.uk%2F&portalUrlPath=UKEarlyCareers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fapply.de
+  L Share with Facebook this job:'Audit' -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%2FAudit%2F22102&display=popup
+  L Share with Twitter this job:'Audit' -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%2FAudit%2F22102&text=Audit
+  L Share via e-mail this job:'Audit' -> mailto:?body=https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Audit/22102
+  L Audit -> https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Audit/23746
+  L Apply now -> https://apply.deloitte.co.uk/UKEarlyCareers/Login?jobId=23746
+  L Share with LinkedIn this job:'Audit' -> https://apply.deloitte.co.uk/_linkedinApiv2?portalUrl=https%3A%2F%2Fapply.deloitte.co.uk%2F&portalUrlPath=UKEarlyCareers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fapply.de
+  L Share with Facebook this job:'Audit' -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%2FAudit%2F23746&display=popup
+  L Share with Twitter this job:'Audit' -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%2FAudit%2F23746&text=Audit
+  L Share via e-mail this job:'Audit' -> mailto:?body=https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Audit/23746
+  L Enterprise Applications Consulting - Sales & Service -> https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Sales-Service/24859
+  L Apply now -> https://apply.deloitte.co.uk/UKEarlyCareers/Login?jobId=24859
+  L Share with LinkedIn this job:'Enterprise Applications Consulting - Sal -> https://apply.deloitte.co.uk/_linkedinApiv2?portalUrl=https%3A%2F%2Fapply.deloitte.co.uk%2F&portalUrlPath=UKEarlyCareers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fapply.de
+  L Share with Facebook this job:'Enterprise Applications Consulting - Sal -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%***%2F24859&di
+  L Share with Twitter this job:'Enterprise Applications Consulting - Sale -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%***%2F24859&text=Enterp
+  L Share via e-mail this job:'Enterprise Applications Consulting - Sales  -> mailto:?body=https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Sales-Service/24859
+  L Enterprise Applications Consulting - (Business Technology) - Sales & S -> https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Business-Technology-Sales-Service/25188
+  L Apply now -> https://apply.deloitte.co.uk/UKEarlyCareers/Login?jobId=25188
+  L Share with LinkedIn this job:'Enterprise Applications Consulting - (Bu -> https://apply.deloitte.co.uk/_linkedinApiv2?portalUrl=https%3A%2F%2Fapply.deloitte.co.uk%2F&portalUrlPath=UKEarlyCareers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fapply.de
+  L Share with Facebook this job:'Enterprise Applications Consulting - (Bu -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%***
+  P 20x apply.deloitte.co.uk/UKEarlyCareers/Login?jobId | Apply now -> https://apply.deloitte.co.uk/UKEarlyCareers/Login?jobId=22102
+  P 20x apply.deloitte.co.uk/_linkedinApiv2?portalUrl&portalUrlPath&action&shareUrl | Share with LinkedIn this job:'Audit' -> https://apply.deloitte.co.uk/_linkedinApiv2?portalUrl=https%3A%2F%2Fapply.deloitte.co.uk%2F&portalUrlPath=UKEarlyCareers&action=INIT_SHARE&shareUrl=ht
+  P 20x www.facebook.com/sharer/sharer.php?u&display | Share with Facebook this job:'Audit' -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%2FAudit%2F22102&display=popup
+  P 20x twitter.com/intent/tweet?url&text | Share with Twitter this job:'Audit' -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fapply.deloitte.co.uk%2FUKEarlyCareers%2FJobDetail%2FAudit%2F22102&text=Audit
+  P 20x ?body | Share via e-mail this job:'Audit' -> mailto:?body=https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Audit/22102
+  P 9x apply.deloitte.co.uk/UKEarlyCareers/JobDetail/~/# | Enterprise Applications Consulting - Sales & Servi -> https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/Enterprise-Applications-Consulting-Sales-Service/24859
+  J 3 GET https://apply.deloitte.co.uk/127/_portalCookieUserConsent?method=getAll BODY  REC {"id": 1, "name": "Essential", "languageId": 14, "description": "Cookies that are essential for the portal to function properly. They can't be switched off.", "variableName": "essential", "isBuiltin": 1, "sortOrder": 1, "canBeDisabled": false, "isEnabled": true}
 
-## Deloitte CH | https://www.deloitte.com/ch/en/careers.html
-  -> https://www.deloitte.com/ch/en/careers/deloitte-life.html 200 Making an impact together | Working at Deloitte | Deloitte Switzerland
-  L Job search -> https://apply.deloitte.ch/
-  L Jobs in Zurich -> https://www.deloitte.com/ch/en/careers/deloitte-life/jobs-in-zurich.html?icid=top_jobs-in-zurich
-  L Jobs in Geneva -> https://www.deloitte.com/ch/en/careers/deloitte-life/jobs-in-geneva.html?icid=top_jobs-in-geneva
-  L Audit jobs -> https://www.deloitte.com/ch/en/careers/explore-your-fit/opportunities/audit.html?icid=top_audit
-  L Technology & Transformation jobs -> https://www.deloitte.com/ch/en/careers/explore-your-fit/opportunities/consulting.html?icid=top_consulting
-  L Tax jobs -> https://www.deloitte.com/ch/en/careers/explore-your-fit/opportunities/tax.html?icid=top_tax
-  L Strategy Risk & Transactions Advisory jobs -> https://www.deloitte.com/ch/en/careers/explore-your-fit/opportunities/strategy-risk-transactions-advisory.html?icid=top_strategy-risk-transactions-advisory
-  L Jobs in Zurich Working for Deloitte in Zurich means being part of a di -> https://www.deloitte.com/ch/en/careers/deloitte-life/jobs-in-zurich.html
-  L Jobs In Geneva Geneva offers a wide range of exciting job opportunitie -> https://www.deloitte.com/ch/en/careers/deloitte-life/jobs-in-geneva.html
-  L Jobs at Deloitte Search our open positions and apply for a job today. -> https://apply.deloitte.ch/
-  P 100x www.deloitte.com/ch/en/careers/deloitte-life.html | Who we are -> https://www.deloitte.com/ch/en/careers/deloitte-life.html#
-  P 21x www.deloitte.com/ch/en/services/consulting/services/~?icid | Engineering, AI & Data -> https://www.deloitte.com/ch/en/services/consulting/services/engineering-ai-data.html?icid=top_core-business-operations
-  P 8x www.deloitte.com/ch/en/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/ch/en/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
-  P 8x www.deloitte.com/ch/en/careers/~ | Take off into a career without limits Careers -> https://www.deloitte.com/ch/en/careers/take-off-into-a-career-without-limits.html
-  P 7x www.deloitte.com/ch/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/ch/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview
-  P 6x www.deloitte.com/ch/en/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/ch/en/Industries/life-sciences-health-care/about.html?icid=top_about
+## PwC AU | https://www.pwc.com.au/careers.html
+  -> https://jobs-au.pwc.com/au/en/home 200 Careers at PwC Australia | PwC Australia Jobs
+  FRAME https://pwcglsc.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fjobs-au.pwc.com
+  FRAME about:blank
+  SIG phenom: ['/widgets', 'cdn.phenompeople', 'phApp.', 'phenompeople.com']
+  L Search results -> https://jobs-au.pwc.com/au/en/search-results
+  L Skip to main content -> https://jobs-au.pwc.com/au/en/home#skipToMainContent
+  L Home -> https://jobs-au.pwc.com/au/en/home
+  L Early Careers Programs -> https://jobs-au.pwc.com/au/en/student-and-early-careers-landing-page
+  L Graduate Program -> https://jobs-au.pwc.com/au/en/graduate-program
+  L Vacation Program -> https://jobs-au.pwc.com/au/en/vacation-program
+  L Trainee Program -> https://jobs-au.pwc.com/au/en/trainee-program
+  L Elite Athlete Program -> https://jobs-au.pwc.com/au/en/elite-athlete-employment-program
+  L Application Tips -> https://jobs-au.pwc.com/au/en/applicationtips
+  L Join the Early Careers Talent Community -> https://jobs-au.pwc.com/au/en/jointalentcommunity
+  L Experienced careers home -> https://jobs-au.pwc.com/experiencedhires/au/en/home
+  L Search jobs -> https://jobs-au.pwc.com/experiencedhires/au/en/search-results
+  L Join the experienced careers talent community -> https://jobs-au.pwc.com/experiencedhires/au/en/eh_jointalentcommunity
+  L Our purpose, values and behaviours -> https://jobs-au.pwc.com/au/en/our-purpose-values-and-behaviours
+  L Our culture -> https://jobs-au.pwc.com/au/en/culture-and-benefits
+  L Our benefits -> https://jobs-au.pwc.com/au/en/benefits-at-pwc
+  L What we look for -> https://jobs-au.pwc.com/au/en/what-we-look-for
+  L Hear our stories -> https://jobs-au.pwc.com/au/en/people-of-pwc
+  L AI and our recruitment process -> https://jobs-au.pwc.com/au/en/ai-and-our-recruitment-process
+  L Advisory -> https://jobs-au.pwc.com/experiencedhires/au/en/our-business-advisory
+  L Assurance -> https://jobs-au.pwc.com/experiencedhires/au/en/our-business-assurance
+  L Enabling Functions -> https://jobs-au.pwc.com/experiencedhires/au/en/our-business-enabling-functions
+  L Tax and Legal -> https://jobs-au.pwc.com/experiencedhires/au/en/our-business-tax-and-legal
+  L Experienced careers talent community -> https://jobs-au.pwc.com/experiencedhires/au/en/eh_jointalentcommunity
+  L Early careers talent community -> https://jobs-au.pwc.com/au/en/jointalentcommunity
+  P 14x jobs-au.pwc.com/au/en/~ | Early Careers Programs -> https://jobs-au.pwc.com/au/en/student-and-early-careers-landing-page
+  P 12x jobs-au.pwc.com/experiencedhires/au/en/~ | Advisory -> https://jobs-au.pwc.com/experiencedhires/au/en/our-business-advisory
+  P 7x jobs-au.pwc.com/au/en/home | Skip to main content -> https://jobs-au.pwc.com/au/en/home#skipToMainContent
+  P 3x jobs-au.pwc.com/au/en/jointalentcommunity | Join the Early Careers Talent Community -> https://jobs-au.pwc.com/au/en/jointalentcommunity
+  P 3x jobs-au.pwc.com/experiencedhires/au/en/home | Experienced careers home -> https://jobs-au.pwc.com/experiencedhires/au/en/home
+  P 3x jobs-au.pwc.com/experiencedhires/au/en/eh_jointalentcommunity | Join the experienced careers talent community -> https://jobs-au.pwc.com/experiencedhires/au/en/eh_jointalentcommunity
+  J 35 POST https://jobs-au.pwc.com/widgets BODY {"data":{"hf-header-default-v2":"KZFVv6","hf-header-default-v2$$z4HDz3vS":"gbobHe","hf-header-default-v2$$Aq1abxJ":"q1abxJ","hf-header-default-v2$$Ahl5Fa2":"hl5Fa2","W8A6xR":"ph-cookie-popup-v2-default","Ir6FtF":"ph-media-cc-view1-option14-theme1","MW5Emj":"ph-content-cc-view4-option5-theme1","Ykebq REC {"_cid": "sCwvat2F", "link": {"linkType": "weburl", "href": "https://www.pwc.com.au/contact-us/cookies-info.html", "text": "Cookies info", "title": "", "pageId": "", "ariaLabel": "Cookies info", "innerPageLocale": "", "innerPagePersona": "", "target": "_blank"}, "position": 1, "title": "Cookies info"}
+  J 1 GET https://content-ir.phenompeople.com/api/PWAUAU/getRegionLocales?locale=en_au&siteType=external&deviceType=desktop&payload=%7B%22ddoKey%22%3A%22getRegionLocales%22%7D BODY  REC {"isAvailableInMenu": true, "siteUrl": "https://jobs-au.pwc.com/au/en", "primaryDisplayName'": "English(Australia)", "displayName": "English(Australia)", "locationPrimaryDisplayName": "Australia", "language": "en", "locale": "en_au", "parentId": null, "locationDisplayName": "Australia", "languagePrimaryDisplayName": "English", "sortType": "id", "id": "1", "languageDisplayName": "English", "isGroup": false, "isSiteAvailable": false}
 
-## Siemens2 | https://jobs.siemens.com/en_US/externaljobs/SearchJobs/intern
-  -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/intern 200 Job Search | Careers Marketplace - Siemens
-  L Business Intern (12 months) -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/530574
-  L Email -> mailto:?subject=Business%20Intern%20(12%20months)%20-%20Siemens%20Careers%20Marketplace%20Global&body=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F
-  L WeChat -> https://jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574
-  L WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574
-  L X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574&text=Business+Intern+%2812+months%29
-  L Facebook -> https://www.facebook.com/dialog/share?app_id=27075739128726325&href=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574&display=popup
-  L LinkedIn -> https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574
-  L Learn more -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/530574
-  L Cybersecurity Intern -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/532559
-  L Email -> mailto:?subject=Cybersecurity%20Intern%20-%20Siemens%20Careers%20Marketplace%20Global&body=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532559
-  L WeChat -> https://jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532559
-  L WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532559
-  L X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532559&text=Cybersecurity+Intern
-  L Facebook -> https://www.facebook.com/dialog/share?app_id=27075739128726325&href=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532559&display=popup
-  L LinkedIn -> https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532559
-  L Learn more -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/532559
-  L Strategic Student Program: Infrastructure & Security Software Engineer -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871
-  L Email -> mailto:?subject=Strategic%20Student%20Program%3A%20Infrastructure%20%26%20Security%20Software%20Engineering%20Intern%20(Summer%202027%2C%20EBS)%20-%20Siemens%20Careers%20
-  L WeChat -> https://jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532871
-  L WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532871
-  L X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532871&text=Strategic+Student+Program%3A+Infrastructure+%26+Securi
-  L Facebook -> https://www.facebook.com/dialog/share?app_id=27075739128726325&href=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532871&display=popup
-  L LinkedIn -> https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F532871
-  L Learn more -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/532871
-  L Strategic Student Program: AI Software Development Intern (T&I, Summer -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/531443
-  P 12x jobs.siemens.com/en_US/externaljobs/JobDetail/# | Business Intern (12 months) -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/530574
-  P 6x jobs.siemens.com/en_US/externaljobs/SearchJobs/intern | Skip to content -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/intern#main
-  P 6x ?subject&body | Email -> mailto:?subject=Business%20Intern%20(12%20months)%20-%20Siemens%20Careers%20Marketplace%20Global&body=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexterna
-  P 6x jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url | WeChat -> https://jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574
-  P 6x wa.me/?text | WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574
-  P 6x twitter.com/intent/tweet?url&text | X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F530574&text=Business+Intern+%2812+months%29
-  J 158 GET https://api.usercentrics.eu/settings/GXj83XOdm/latest/en.json BODY  REC {"name": "Usercentrics Consent Management Platform + Bridge"}
+## Porsche Holding | https://www.porsche-holding.com/de/karriere
+  -> https://www.porsche-holding.com/de/karriere 200 Jobs & Karriere | Porsche Holding
+  FRAME about:blank
+  L JOBS FINDEN -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche
+  L STELLENPORTAL -> https://www.porsche-holding.com/de/karriere/jobs#Jobsuche
+  L Praktikant Trainingsorganisation bzw. Medienerstellung (w/m/d) Porsche -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/34083-praktikant-trainingsorganisation-bzw-medienerstellung-wmd
+  L LEHRLING: KFZ-Techniker Porsche Oberpullendorf (m/w/d) Porsche Inter A -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/29266-lehrling-kfz-techniker-porsche-oberpullendorf-mwd
+  L Serviceberater für Sportwagenmarke PORSCHE (w/m/d) | Porsche Zentrum W -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/25653-serviceberater-fur-sportwagenmarke-porsche-wmd-or-porsche-zentrum-wien-liesing
+  L KFZ-Techniker (w/m/d) | Porsche Kapfenberg Porsche Inter Auto GmbH & C -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/21624-kfz-techniker-wmd-or-porsche-kapfenberg
+  L Work & Study Vertriebscontrolling (w/m/d) Porsche Konstruktionen GmbH  -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/34038-work-and-study-vertriebscontrolling-wmd
+  L KFZ-Techniker (w/m/d) | Porsche Salzburg Sterneckstraße Porsche Inter  -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/25454-kfz-techniker-wmd-or-porsche-salzburg-sterneckstrasse
+  L Retail Trainer (w/m/d) Porsche Inter Auto GmbH & Co. KG Salzburg -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/28880-retail-trainer-wmd
+  L Praktikant Recruiting (w/m/d) Porsche Holding Gesellschaft m.b.H. Salz -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/33659-praktikant-recruiting-wmd
+  L Vertriebsinnendienst Großabnehmer und Flotten (w/m/d) Porsche Austria  -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/31723-vertriebsinnendienst-grossabnehmer-und-flotten-wmd
+  L Senior Controller - Investment & Financial Analysis (w/m/d) Porsche In -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/34282-senior-controller-investment-and-financial-analysis-wmd
+  L ALLE JOBS ANZEIGEN -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche
+  L JETZT BEWERBEN -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche?offset=0&paging=1&regions=&departments=&occupationTypes=&search=Initiativbewerbung
+  L ZU DEN TIPPS -> https://www.porsche-holding.com/de/karriere/jobs/rund-um-deine-bewerbung
+  P 13x www.porsche-holding.com/de/karriere | SKIP TO MAIN CONTENT -> https://www.porsche-holding.com/de/karriere#mainContent
+  P 10x www.porsche-holding.com/de/karriere/jobs/jobsuche/~ | Praktikant Trainingsorganisation bzw. Medienerstel -> https://www.porsche-holding.com/de/karriere/jobs/jobsuche/34083-praktikant-trainingsorganisation-bzw-medienerstellung-wmd
+  P 5x www.porsche-holding.com/de/unternehmen | Unternehmen -> https://www.porsche-holding.com/de/unternehmen
+  P 4x www.porsche-holding.com/de |  -> https://www.porsche-holding.com/de
+  P 4x www.porsche-holding.com/de/verantwortung | Verantwortung -> https://www.porsche-holding.com/de/verantwortung
+  P 4x www.porscheholding-newsroom.at/ | News -> https://www.porscheholding-newsroom.at/
+  J 52 GET https://www.porsche-holding.com/api/menu?domain=porsche-holding.com&language=de BODY  REC {"id": "4da87889-5162-4864-a96f-83e44ba83432", "name": "Unternehmen", "document": {"__typename": "Page", "config": {"image": {"attachedBlocks": [], "block": {"type": "pixelImage", "props": {"damFile": {"id": "444756c8-9476-48ba-abca-489e820fe94d", "name": "Porsche-Holding_Gebaude-(3).png", "size": 512800, "mimetype": "image/png", "contentHash": "1e6994073f8435140a3b9c19db7fbebf", "title": null, "altText": null, "aiContentType": null, "archived": false, "scope": {"domain": "porsche-holding.com", "language": "de"}, "importSourceId": null, "importSourceType": null, "image": {"width": 1920, "height": 1282, "cropArea": {"focalPoint": "SMART", "width": null, "height": null, "x": null, "y": null}, 
+  J 10 GET https://www.porsche-holding.com/api/job-search?language=de&limit=10&offset=0& BODY  REC {"id": "0013d900-8b78-4b34-a1c1-7e8f004af735", "originalId": "34083", "title": "Praktikant Trainingsorganisation bzw. Medienerstellung (w/m/d)", "region": "Salzburg", "company": "Porsche Austria GmbH & Co. OG", "occupationType": "Praktikum"}
 
-## Hyundai | https://jobs.hyundai-europe.com/
-  -> https://jobs.hyundai-europe.com/ 200 Careers in Hyundai
-  FRAME https://rmk-map-55.jobs2web.com/map/?esid=sreiBQKvBFwhD2%2Bq1uBJ3w%3D%3D&locale=en_GB&uselcl=true&jobdomain=jobs.hyundai-europe.com&maplbljob=Job&maplbljobs=job
-  FRAME https://rmk-map-55.jobs2web.com/map/?esid=sreiBQKvBFwhD2%2Bq1uBJ3w%3D%3D&locale=en_GB&uselcl=true&jobdomain=jobs.hyundai-europe.com&maplbljob=Job&maplbljobs=job
-  SIG successfactors: ['jobs2web', 'rmkcdn.successfactors.com']
-  L  -> https://jobs.hyundai-europe.com/#content
-  L  -> https://jobs.hyundai-europe.com/
-  L Menu -> https://jobs.hyundai-europe.com/#
-  L Locations -> https://jobs.hyundai-europe.com/#
-  L About Hyundai -> https://jobs.hyundai-europe.com/content/About-Hyundai/?locale=en_GB
-  L Life at Hyundai -> https://jobs.hyundai-europe.com/content/Life-at-Hyundai/?locale=en_GB
-  L Join Hyundai -> https://jobs.hyundai-europe.com/content/Join-Hyundai/?locale=en_GB
-  L Login / View Profile -> https://jobs.hyundai-europe.com/#
-  L Life @Hyundai -> https://jobs.hyundai-europe.com/content/Life-at-Hyundai/?locale=en_US
-  L Join Hyundai -> https://jobs.hyundai-europe.com/content/Join-Hyundai/?locale=en_US
-  L About Hyundai -> https://jobs.hyundai-europe.com/content/About-Hyundai/?locale=en_US
-  L Follow this link to reach our Job Search page to search for available  -> https://jobs.hyundai-europe.com/search/
-  L Privacy Policy -> https://jobs.hyundai-europe.com/content/Privacy-Policy/?locale=en_GB
-  P 12x jobs.hyundai-europe.com/ |  -> https://jobs.hyundai-europe.com/#content
-  P 4x jobs.hyundai-europe.com/content/About-Hyundai/?locale | About Hyundai -> https://jobs.hyundai-europe.com/content/About-Hyundai/?locale=en_GB
-  P 4x jobs.hyundai-europe.com/content/~/?locale | Life at Hyundai -> https://jobs.hyundai-europe.com/content/Life-at-Hyundai/?locale=en_GB
-  P 4x jobs.hyundai-europe.com/content/Join-Hyundai/?locale | Join Hyundai -> https://jobs.hyundai-europe.com/content/Join-Hyundai/?locale=en_GB
-  T Careers in Hyundai Locations About Hyundai Life at Hyundai Join Hyundai Login / View Profile What moves you, drives us. What moves you, drives us. Search Jobs Join our team of innovators, challengers and gamechangers. We are Hyundai, and we are future mobility. A community of smart, like-minded people, we are driven by the desire to challenge convention and do the right thing for - and by - humani
-
-## Fonterra | https://careers.fonterra.com/careers/SearchJobs/intern
-  -> https://careers.fonterra.com/careers/SearchJobs/intern 200 Job Search | Fonterra
-  SIG avature: ['fonterrakf.avature.net']
-  L Apprentice Mechanical - Clandeboye -> https://careers.fonterra.com/careers/JobDetail/Apprentice-Mechanical-Clandeboye/17320
-  L APPLY -> https://careers.fonterra.com/careers/JobDetail/Apprentice-Mechanical-Clandeboye/17320
-  L Email -> mailto:?subject=I%20thought%20this%20role%20might%20interest%20you%20-%20Apprentice%20Mechanical%20-%20Clandeboye%20at%20Fonterra&body=Hi%20There%2C%0A%0AI%20came%20acros
-  L Facebook -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FApprentice-Mechanical-Clandeboye%2F17320&display=popup
-  L X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FApprentice-Mechanical-Clandeboye%2F17320&text=Apprentice+Mechanical+-+Cland
-  L WhatsApp -> https://wa.me/?text=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FApprentice-Mechanical-Clandeboye%2F17320
-  L WeChat -> https://careers.fonterra.com/careers/wechat/ShareJob?url=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FApprentice-Mechanical-Clandeboye%2F17320
-  L Control Systems Projects Manager -> https://careers.fonterra.com/careers/JobDetail/Control-Systems-Projects-Manager/17899
-  L APPLY -> https://careers.fonterra.com/careers/JobDetail/Control-Systems-Projects-Manager/17899
-  L Email -> mailto:?subject=I%20thought%20this%20role%20might%20interest%20you%20-%20Control%20Systems%20Projects%20Manager%20at%20Fonterra&body=Hi%20There%2C%0A%0AI%20came%20across%
-  L Facebook -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FControl-Systems-Projects-Manager%2F17899&display=popup
-  L X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FControl-Systems-Projects-Manager%2F17899&text=Control+Systems+Projects+Mana
-  L WhatsApp -> https://wa.me/?text=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FControl-Systems-Projects-Manager%2F17899
-  L WeChat -> https://careers.fonterra.com/careers/wechat/ShareJob?url=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FControl-Systems-Projects-Manager%2F17899
-  L Deployment Lead - Base Automation -> https://careers.fonterra.com/careers/JobDetail/Deployment-Lead-Base-Automation/17418
-  L APPLY -> https://careers.fonterra.com/careers/JobDetail/Deployment-Lead-Base-Automation/17418
-  L Email -> mailto:?subject=I%20thought%20this%20role%20might%20interest%20you%20-%20Deployment%20Lead%20-%20Base%20Automation%20at%20Fonterra&body=Hi%20There%2C%0A%0AI%20came%20acro
-  L Facebook -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FDeployment-Lead-Base-Automation%2F17418&display=popup
-  L X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FDeployment-Lead-Base-Automation%2F17418&text=Deployment+Lead+-+Base+Automat
-  L WhatsApp -> https://wa.me/?text=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FDeployment-Lead-Base-Automation%2F17418
-  L WeChat -> https://careers.fonterra.com/careers/wechat/ShareJob?url=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FDeployment-Lead-Base-Automation%2F17418
-  L Deployment Manager - Base Automation -> https://careers.fonterra.com/careers/JobDetail/Deployment-Manager-Base-Automation/17421
-  L APPLY -> https://careers.fonterra.com/careers/JobDetail/Deployment-Manager-Base-Automation/17421
-  L Email -> mailto:?subject=I%20thought%20this%20role%20might%20interest%20you%20-%20Deployment%20Manager%20-%20Base%20Automation%20at%20Fonterra&body=Hi%20There%2C%0A%0AI%20came%20a
-  L Facebook -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FDeployment-Manager-Base-Automation%2F17421&display=popup
-  P 25x careers.fonterra.com/careers/~ | Life at Fonterra -> https://careers.fonterra.com/careers/Life-at-Fonterra
-  P 10x careers.fonterra.com/careers/JobDetail/~/# | Apprentice Mechanical - Clandeboye -> https://careers.fonterra.com/careers/JobDetail/Apprentice-Mechanical-Clandeboye/17320
-  P 9x careers.fonterra.com/careers/SearchJobs/intern | Skip to content -> https://careers.fonterra.com/careers/SearchJobs/intern#main
-  P 7x www.fonterra.com/sea/en/careers.html?utm_source&utm_medium&utm_campaign&utm_t | South East Asia (English) -> https://www.fonterra.com/sea/en/careers.html?utm_source=fonterra+careers+site&utm_medium=website&utm_campaign=imagine+tomorrow&utm_term=&utm_content=l
-  P 6x ?subject&body | Email -> mailto:?subject=I%20thought%20this%20role%20might%20interest%20you%20-%20Apprentice%20Mechanical%20-%20Clandeboye%20at%20Fonterra&body=Hi%20There%2C%0
-  P 6x www.facebook.com/sharer/sharer.php?u&display | Facebook -> https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcareers.fonterra.com%2Fcareers%2FJobDetail%2FApprentice-Mechanical-Clandeboye%2F17320&displ
+## Hilti | https://careers.hilti.group/en/jobs/?search=intern&page=2
+  -> https://careers.hilti.group/en/jobs/?search=intern&page=2 200 Jobs | Hilti Careers - Page 2
+  FRAME about:blank
+  L Fulfillment Management Intern -> https://careers.hilti.group/en/jobs/22418-en/fulfillment-management-intern/
+  L Intern - IT Controlling (m/f/x) -> https://careers.hilti.group/en/jobs/19175-en/intern-it-controlling-m-f-x/
+  L Internship - Data Science -> https://careers.hilti.group/en/jobs/13631-en/internship-data-science/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/20458-en/account-manager-trainee/
+  L Global Trainee Program - Outperformer Technical Track (m/f/x) -> https://careers.hilti.group/en/jobs/23620-en/global-trainee-program-outperformer-technical-track-m-f-x/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/20562-en/account-manager-trainee/
+  L Sales Trainee -> https://careers.hilti.group/en/jobs/23132-sk/sales-trainee/
+  L Internship - Video Content Creator -> https://careers.hilti.group/en/jobs/22562-en/internship-video-content-creator/
+  L Intern – Mechanical Engineer – Finite Element Analysis (m/f/x) -> https://careers.hilti.group/en/jobs/21964-en/intern-mechanical-engineer-finite-element-analysis-m-f-x/
+  L Tool Service Center Operations Intern - Summer 2027 -> https://careers.hilti.group/en/jobs/21145-en/tool-service-center-operations-intern-summer-2027/
+  L Sales Intern - Dallas, TX - Summer 2027 -> https://careers.hilti.group/en/jobs/21398-en/sales-intern-dallas-tx-summer-2027/
+  L Operations - Warehouse Intern - Summer 2027 -> https://careers.hilti.group/en/jobs/21150-en/operations-warehouse-intern-summer-2027/
+  L Intern - Market & Competitive Insights (m/f/x) -> https://careers.hilti.group/en/jobs/22503-en/intern-market-competitive-insights-m-f-x/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/23383-en/account-manager-trainee/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/21711-en/account-manager-trainee/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/21403-en/account-manager-trainee/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/22481-en/account-manager-trainee/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/22149-en/account-manager-trainee/
+  L People Operations apprentice -> https://careers.hilti.group/en/jobs/22971-en/people-operations-apprentice/
+  L Account Manager Trainee -> https://careers.hilti.group/en/jobs/21420-en/account-manager-trainee/
+  P 19x careers.hilti.group/en/jobs/#/~/ | Fulfillment Management Intern -> https://careers.hilti.group/en/jobs/22418-en/fulfillment-management-intern/
+  P 13x careers.hilti.group/en/~/~/ | Culture and Values -> https://careers.hilti.group/en/who-we-are/culture-and-values/
+  P 10x careers.hilti.group/en/jobs/?search&page | Skip to main content -> https://careers.hilti.group/en/jobs/?search=intern&page=2#content
+  P 10x careers.hilti.group/en/~/ | WHO WE ARE -> https://careers.hilti.group/en/who-we-are/
+  P 10x careers.hilti.group/en/jobs/?page&search | 2 -> https://careers.hilti.group/en/jobs/?page=2&search=intern#results
+  P 3x careers.hilti.group/en/jobs/ | Go to jobs page -> https://careers.hilti.group/en/jobs/
