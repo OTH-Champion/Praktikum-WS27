@@ -1,19 +1,12 @@
-  P 8x www.fma.gv.at/~/ | Investmentfonds und deren Verwalter -> https://www.fma.gv.at/investmentfonds-und-verwaltungsgesellschaften/
-  P 7x www.fma.gv.at/banken/fma-bewilligung/~/ | Freistellung / Solvenzbestimmungen auf Einzelbasis -> https://www.fma.gv.at/banken/fma-bewilligung/freistellung-solvenzbestimmungen-auf-einzelbasis/
-  P 6x www.fma.gv.at/~/~/ | AIF & Alternative Investmentfonds -> https://www.fma.gv.at/investmentfonds-und-verwaltungsgesellschaften/aif-verwalter-alternativer-investmentfonds/
-  P 11x talents.bdo.de/search?utm_source&utm_medium&utm_campaign&depar | Advisory -> https://talents.bdo.de/search?utm_source=karriere.bdo.de&utm_medium=weiterleitung&utm_campaign=jobshop&department=Advisory
-  P 4x talents.bdo.de/search?utm_source&utm_medium&utm_campaign | ALLE JOBS -> https://talents.bdo.de/search?utm_source=karriere.bdo.de&utm_medium=weiterleitung&utm_campaign=jobshop
-  P 3x talents.bdo.de/?utm_source&utm_medium&utm_campaign | Zum Hauptinhalt springen -> https://talents.bdo.de/?utm_source=karriere.bdo.de&utm_medium=weiterleitung&utm_campaign=jobshop#cr-main-content
-
-## BDO PL | https://www.bdo.pl/en-gb/careers
-  -> https://www.bdo.pl/en-gb/careers 404 
-  T 
-  -> https://www.oaklins.com/dk/en/careers/ 200 Careers | Oaklins Denmark: Mid-market M&A and financial advice globall
+  P 19x stellenangebote.raiffeisenbank.jobs/de/Job/#/~ | Technical Consultant AI (w/m/d) -> https://stellenangebote.raiffeisenbank.jobs/de/Job/112778/Technical-Consultant-AI-(w-m-d)
+  P 6x stellenangebote.raiffeisenbank.jobs/jobs | Aktuelle Stellenangebote -> https://stellenangebote.raiffeisenbank.jobs/jobs
+  P 4x www.raiffeisenbank.jobs/de/~/~ | Wir als Arbeitgeber -> https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/raiffeisen-als-arbeitgeber.html
+  P 3x www.csas.cz/cs/~ | Podmínky používání -> https://www.csas.cz/cs/podminky-pouzivani-webu
+  J 38 POST https://api.capybara.lmc.cz/api/graphql/widget BODY {"query":"query LISTING_QUERY(\n\t\t$widgetId: ID!\n\t\t$referer: String\n\t\t$version: String\n\t\t$pageReferer: String\n\t\t$page: Int\n\t\t$gaId: String\n\t\t$lmcVisitorId: String\n\t\t$filters: [JobAdFilter!]!\n\t\t$useExampleData: Boolean!\n\t\t$host: String\n\t\t$isNotLoggableToSessionLog: Boo REC {"id": "2001568243", "uuid": "9bc9c963-9c5f-4c13-9cb7-c869d46eb7ad", "title": "CDC Specialist Senior", "validFrom": "2026-12-22T09:34:47+00:00", "suitableForGraduate": false, "suitableForStudent": false, "suitableForDisabled": false, "suitableForPensioner": false, "fieldsObjects": [{"id": "200900011", "label": "IS/IT: Konzultace, analýzy a projektové řízení"}, {"id": "200900012", "label": "IS/IT: Správa systémů a HW"}, {"id": "200900013", "label": "IS/IT: Vývoj aplikací a systémů"}], "professionsObjects": [{"id": "201100513", "label": "IT Security Specialist"}], "locations": [{"territory": "Evropa", "country": "Česká republika", "region": "Hlavní město Praha", "district": "Praha", "city": "P
+  J 38 POST https://api.capybara.lmc.cz/api/graphql/widget BODY {"query":"query LISTING_QUERY(\n\t\t$widgetId: ID!\n\t\t$referer: String\n\t\t$version: String\n\t\t$pageReferer: String\n\t\t$page: Int\n\t\t$gaId: String\n\t\t$lmcVisitorId: String\n\t\t$filters: [JobAdFilter!]!\n\t\t$useExampleData: Boolean!\n\t\t$host: String\n\t\t$isNotLoggableToSessionLog: Boo REC {"id": "2001568243", "uuid": "9bc9c963-9c5f-4c13-9cb7-c869d46eb7ad", "title": "CDC Specialist Senior", "validFrom": "2026-12-22T09:34:47+00:00", "suitableForGraduate": false, "suitableForStudent": false, "suitableForDisabled": false, "suitableForPensioner": false, "fieldsObjects": [{"id": "200900011", "label": "IS/IT: Konzultace, analýzy a projektové řízení"}, {"id": "200900012", "label": "IS/IT: Správa systémů a HW"}, {"id": "200900013", "label": "IS/IT: Vývoj aplikací a systémů"}], "professionsObjects": [{"id": "201100513", "label": "IT Security Specialist"}], "locations": [{"territory": "Evropa", "country": "Česká republika", "region": "Hlavní město Praha", "district": "Praha", "city": "P
+  P 4x www.grantthornton.com.au/careers/~/ |  -> https://www.grantthornton.com.au/careers/working-at-grant-thornton/
+  P 4x www.grantthornton.com.au/careers/student-opportunities/~/ |  -> https://www.grantthornton.com.au/careers/student-opportunities/the-application-process/
+  J 10 GET https://snrtp1.marketo.com/gw1/rtp/api/v1_1/visitor?sid=grantthorntonaustralia-1797962546182-6f1e37ea&aid=grantthorntonaustralia&1797962547001 BODY  REC {"code": 9296, "name": "Known Person [Exclude]", "lastMatchTimestamp": 1797962546634}
   P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
+  P 3x www.oaklins.com/pl/en/careers/ | Careers -> https://www.oaklins.com/pl/en/careers/
   P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
-  P 3x www.grantthornton.ch/dienstleistungen/Tax/ |  -> https://www.grantthornton.ch/dienstleistungen/Tax/
-  P 3x www.grantthornton.ch/dienstleistungen/adv/ |  -> https://www.grantthornton.ch/dienstleistungen/adv/
-  P 3x www.grantthornton.ch/dienstleistungen/outsourcing/ |  -> https://www.grantthornton.ch/dienstleistungen/outsourcing/
-  L Datenschutzerklärung -> https://mp-corporate-finance.jobs.personio.com/privacy-policy
-  P 4x mp-corporate-finance.jobs.personio.com/job/# | AI & Automation Engineer (f/m/x) Wien, Österreich  -> https://mp-corporate-finance.jobs.personio.com/job/2857956
-  T Zum Hauptinhalt springen Deutsch Auf der Suche nach einer neuen Herausforderung? Offene Stellen Wien, Österreich - 4 Positionen 4 AI & Automation Engineer (f/m/x) Wien, Österreich Full or part-time Intern / Student M&A Associate (m/f/x) Vienna Wien, Österreich Full-time Permanent employee M&A Vice President (f/m/x) Wien, Österreich Full-time Permanent employee Talent Pool Wien, Österreich Full-tim
