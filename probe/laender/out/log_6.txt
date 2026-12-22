@@ -1,21 +1,15 @@
-  P 3x www.audi.com/de/warenkorb |  -> https://www.audi.com/de/warenkorb
-  P 3x www.audi.com/de/de/career.html?set_locale | DE -> https://www.audi.com/de/de/career.html?set_locale=true
-  P 3x www.audi.com/en/de/career.html?set_locale | EN -> https://www.audi.com/en/de/career.html?set_locale=true
-  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  J 2 GET https://c.go-mpulse.net/api/config.json?key=GZCM9-CJ7UJ-QXSTX-ZGJFD-8QHDY&d=www.pwc.at&t=5993213&v=1.815.70&sl=0&si=e4579b98-d9dc-4df2-84a3-4f09bc23e9d6-tqglxf&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
-  P 10x www.deloitte.com/lu/en/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/lu/en/Industries/life-sciences-health-care/about.html?icid=top_about
-  P 10x www.deloitte.com/lu/en/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/lu/en/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
-  P 9x www.deloitte.com/lu/en/careers/deloitte-life/benefits/~ | Your life in Luxembourg Careers -> https://www.deloitte.com/lu/en/careers/deloitte-life/benefits/your-life-in-luxembourg.html
-  P 9x www.deloitte.com/lu/en/careers/deloitte-life/benefits/~ | Your life in Luxembourg Careers -> https://www.deloitte.com/lu/en/careers/deloitte-life/benefits/your-life-in-luxembourg.html
-
-## Magenta | https://karriere.magenta.at/
-  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://karriere.magenta.at/
-Call log:
-  - navigating to "https://karriere.magenta.at/", waiting until "domco
-  P 18x www.bearingpoint.com/en/services/~/~/ |  -> https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
-  P 16x www.bearingpoint.com/en/services/spotlight/~/ |  -> https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
-  P 14x www.bearingpoint.com/en/industries/telecommunications/~/ |  -> https://www.bearingpoint.com/en/industries/telecommunications/marketing-and-customer-experience/
-  P 7x karriere-de.forvismazars.com/~ | Diversity & Inclusion -> https://karriere-de.forvismazars.com/diversity-and-inclusion
-  P 5x karriere-de.forvismazars.com/service-lines/rechtsberatung | Rechtsberatung -> https://karriere-de.forvismazars.com/service-lines/rechtsberatung
-  P 5x karriere-de.forvismazars.com/senioritaetslevel/studenten | Übersicht -> https://karriere-de.forvismazars.com/senioritaetslevel/studenten
+  P 4x kpmg.com/be/en/careers/internships.html | Interns -> https://kpmg.com/be/en/careers/internships.html
+  P 4x kpmg.com/be/en/careers/graduates.html | Graduates -> https://kpmg.com/be/en/careers/graduates.html
+  J 165 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/be/en BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Belgium", "linkURL": "/be/nl.html"}
+  P 10x www.deloitte.com/it/it/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/it/it/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
+  P 8x www.deloitte.com/it/it/services/deloitte-private/about/~ | Best Managed Companies I nostri servizi -> https://www.deloitte.com/it/it/services/deloitte-private/about/best-managed-companies.html
+  P 7x www.deloitte.com/it/it/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/it/it/Industries/life-sciences-health-care/about.html?icid=top_about
+  P 5x careers.audi.com/desktop.html | Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
+  P 3x www.audi.com/careers | Audi Careers -> https://www.audi.com/careers
+  J 3 POST https://prod3-live-chat.sprinklr.com/api/livechat/handshake/v2/appHandshake BODY p=%7B%22appId%22%3A%2265eac51a4aeff56c86ee54f1_app_300186998%22%2C%22page%22%3A%22https%3A%2F%2Fcareers.audi.com%2Fdesktop.html%23%2FSEARCH%2FRESULTS%2F%22%2C%22pageTitle%22%3A%22Audi%20Job%20Portal%22%2C%22referralPage%22%3A%22%22%2C%22timezone%22%3A%22UTC%22%2C%22userAgent%22%3A%22Mozilla%2F5.0%20 REC {"name": "AudiType-WideNormal", "default": true, "src": {"regular": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')", "bold": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')"}}
+  P 24x www.bearingpoint.com/de-at/branchen/~/~/ |  -> https://www.bearingpoint.com/de-at/branchen/banking-and-capital-markets/modern-banking-platforms/
+  P 20x www.bearingpoint.com/de-at/dienstleistungen/technology/~/ |  -> https://www.bearingpoint.com/de-at/dienstleistungen/technology/agile-transformation-at/
+  P 16x www.bearingpoint.com/de-at/branchen/~/ |  -> https://www.bearingpoint.com/de-at/branchen/banking-and-capital-markets/
+  P 3x about.puma.com/en/sustainability/~ |  -> https://about.puma.com/en/sustainability/our-targets-0
+  P 3x about.puma.com/en/careers/teams |  -> https://about.puma.com/en/careers/teams
+  J 10 POST https://about.puma.com/dd_job_search BODY {"q":"","area":"all","location":[],"from":0} REC {"type": "node", "bundle": "dd_job", "entity_id": "29440", "language": "en", "id": "node_29440_en", "created": "1797962401", "changed": 1797962401, "title": "Lead Marketing, Key Accounts", "body": "Home Marketing, Somerville, United States of America Lead Marketing, Key Accounts SPEED & SPIRIT is what we look for in our candidates, defined by some simple values that inspire us to BE DRIVEN in our performance, BE VIBRANT in our sporting legacy, BE TOGETHER in our team spirit, and BE YOU to let our individual talent and experience shine. Applying for a job at PUMA is easy. Simply click APPLY ONLINE and follow the steps to upload your application. Apply now Your mission The Lead Marketing, Key 

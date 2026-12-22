@@ -1,99 +1,91 @@
 
-## Audi2 | https://www.audi.com/de/career.html
-  -> https://www.audi.com/de/career.html 404 Seite nicht gefunden | audi.com
-  P 26x www.audi.com/de/# | Unternehmen -> https://www.audi.com/de/unternehmen-17125
-  P 22x www.audi.com/de/~ | Karriere -> https://www.audi.com/de/karriere-bei-audidriven-by-tech-driven-by-people-17124
-  P 3x www.audi.com/de |  -> https://www.audi.com/de
-  P 3x www.audi.com/de/warenkorb |  -> https://www.audi.com/de/warenkorb
-  P 3x www.audi.com/de/de/career.html?set_locale | DE -> https://www.audi.com/de/de/career.html?set_locale=true
-  P 3x www.audi.com/en/de/career.html?set_locale | EN -> https://www.audi.com/en/de/career.html?set_locale=true
-
-## PwC AT | https://www.pwc.at/de/karriere.html
-  -> https://www.pwc.at/de/karriere.html 200 Karriere bei PwC Österreich
+## KPMG BE | https://kpmg.com/be/en/careers.html
+  -> https://kpmg.com/be/en/careers.html 200 Careers
   FRAME about:blank
-  L Aktuelle Jobs -> https://www.pwc.at/de/karriere/jobsuche.html
-  L Jetzt bewerben -> https://www.pwc.at/de/karriere/jobsuche.html
-  L  -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant
-  L Praktikum -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant
-  L  -> https://link.pwc.at/entry-level-jobs
-  L Berufseinstieg -> https://link.pwc.at/entry-level-jobs
-  L  -> https://link.pwc.at/experienced-jobs
-  L Berufserfahrene -> https://link.pwc.at/experienced-jobs
-  L Wachsen mit PwC -> https://www.pwc.at/de/karriere/jobsuche.html
-  P 71x www.pwc.at/de/karriere.html | Skip to content -> https://www.pwc.at/de/karriere.html#title
-  P 15x www.pwc.at/de/branchen/~ | Gesundheitswesen und Pharma -> https://www.pwc.at/de/branchen/gesundheitswesen-und-pharma.html
-  P 14x www.pwc.com/m1/en.html | Bahrain -> https://www.pwc.com/m1/en.html
-  P 7x www.pwc.at/de/ueber-uns/~ | PwC Legal * -> https://www.pwc.at/de/ueber-uns/pwc-legal-overview.html
-  P 6x www.pwc.at/de/karriere/jobsuche.html | Aktuelle Jobs -> https://www.pwc.at/de/karriere/jobsuche.html
-  P 5x www.pwc.com/us/en.html | America -> https://www.pwc.com/us/en.html
-  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  J 2 GET https://c.go-mpulse.net/api/config.json?key=***&d=www.pwc.at&t=5993213&v=1.815.70&sl=0&si=e4579b98-d9dc-4df2-84a3-4f09bc23e9d6-tqglxf&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
+  P 11x kpmg.com/be/en/careers/~ | People & culture -> https://kpmg.com/be/en/careers/people-and-culture.html
+  P 6x kpmg.com/be/en/careers.html | Skip to main content -> https://kpmg.com/be/en/careers.html#teaser-fb6d405179
+  P 5x kpmg.com/be/en/misc/~ | contact_mail Contact Us -> https://kpmg.com/be/en/misc/generic-contact-page.html
+  P 4x kpmg.com/be/en.html |  -> https://kpmg.com/be/en.html
+  P 4x kpmg.com/be/en/careers/internships.html | Interns -> https://kpmg.com/be/en/careers/internships.html
+  P 4x kpmg.com/be/en/careers/graduates.html | Graduates -> https://kpmg.com/be/en/careers/graduates.html
+  J 165 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/be/en BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Belgium", "linkURL": "/be/nl.html"}
 
-## Deloitte LU | https://www.deloitte.com/lu/en/careers.html
-  -> https://www.deloitte.com/lu/en/careers.html 200 Careers | Deloitte Luxembourg
-  L Job search -> https://jobs.deloitte.lu/go/View-all-Jobs/9826901/
-  L Search Deloitte jobs -> https://jobs.deloitte.lu/go/View-all-Jobs/9826901/
-  L Trainees Discover our programs -> https://jobs.deloitte.lu/go/Trainees/3746701
-  L Entry-levels Start making an impact -> https://jobs.deloitte.lu/go/Juniors/3746301
-  L Experienced Where will you take your experience? -> https://jobs.deloitte.lu/go/Experienced/3745901
-  L Explore Tech jobs -> https://jobs.deloitte.lu/go/Technology-&-Cyber-Security/3746601/
-  L Job Search -> https://jobs.deloitte.lu/
-  P 87x www.deloitte.com/lu/en/careers.html | Who we are -> https://www.deloitte.com/lu/en/careers.html#
-  P 24x www.deloitte.com/lu/en/services/consulting/services/~?icid | Engineering, AI & Data -> https://www.deloitte.com/lu/en/services/consulting/services/engineering-ai-data.html?icid=top_core-business-operations
-  P 12x www.deloitte.com/lu/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/lu/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview
-  P 10x www.deloitte.com/lu/en/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/lu/en/Industries/life-sciences-health-care/about.html?icid=top_about
-  P 10x www.deloitte.com/lu/en/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/lu/en/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
-  P 9x www.deloitte.com/lu/en/careers/deloitte-life/benefits/~ | Your life in Luxembourg Careers -> https://www.deloitte.com/lu/en/careers/deloitte-life/benefits/your-life-in-luxembourg.html
+## Deloitte IT | https://www.deloitte.com/it/it/careers.html
+  -> https://www.deloitte.com/it/it/careers.html 200 Careers | Deloitte Italy
+  FRAME https://cdns.eu1.gigya.com/js/Api.htm?apiKey=***&version=latest&build=2491&flavor=base&serviceNam
+  SIG avature: ['deloittecm.avature.net']
+  L Lavora con noi -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&
+  L Candidati qui -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&?icid=top_https://deloittecm.avature.net/en_US/care
+  L Vedi le Offerte di lavoro in Deloitte -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&
+  L Unisciti a noi -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&?icid=top_https://deloittecm.avature.net/en_US/care
+  P 63x www.deloitte.com/it/it/careers.html | Chi siamo -> https://www.deloitte.com/it/it/careers.html#
+  P 15x www.deloitte.com/it/it/services/consulting/services/~?icid | Customer -> https://www.deloitte.com/it/it/services/consulting/services/customer-and-marketing.html?icid=top_customer-and-marketing
+  P 10x www.deloitte.com/it/it/about/people/social-responsibility/fondazione-deloitte.html | Fondazione Deloitte | Deloitte Italy -> https://www.deloitte.com/it/it/about/people/social-responsibility/fondazione-deloitte.html
+  P 10x www.deloitte.com/it/it/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/it/it/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
+  P 8x www.deloitte.com/it/it/services/deloitte-private/about/~ | Best Managed Companies I nostri servizi -> https://www.deloitte.com/it/it/services/deloitte-private/about/best-managed-companies.html
+  P 7x www.deloitte.com/it/it/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/it/it/Industries/life-sciences-health-care/about.html?icid=top_about
 
-## Magenta | https://karriere.magenta.at/
-  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://karriere.magenta.at/
-Call log:
-  - navigating to "https://karriere.magenta.at/", waiting until "domco
-
-## BearingPoint | https://www.bearingpoint.com/en/careers/open-roles/
-  -> https://www.bearingpoint.com/en/careers/open-roles/ 200 Career Opportunities | BearingPoint
+## Audi | https://careers.audi.com/desktop.html#/SEARCH/RESULTS/
+  -> https://careers.audi.com/desktop.html#/SEARCH/RESULTS/ 200 Audi Job Portal
   FRAME about:blank
-  L  -> https://www.bearingpoint.com/en/careers/open-roles/
-  L Toggle location -> https://www.bearingpoint.com/en/careers/open-roles/#
-  L Toggle mobile navigation -> https://www.bearingpoint.com/en/careers/open-roles/#
-  L back -> https://www.bearingpoint.com/en/careers/open-roles/#
-  L Open Roles -> https://www.bearingpoint.com/en/careers/open-roles/
-  L Africa - Middle East -> https://www.bearingpoint.com/en-africa/careers/open-roles/
-  L Belgium -> https://www.bearingpoint.com/en-be/careers/open-roles/
-  L China -> https://www.bearingpoint.com/zh-cn/careers/open-roles/
-  L Czech Republic -> https://www.bearingpoint.com/en-cz/careers/open-roles/
-  L Denmark -> https://www.bearingpoint.com/en-dk/careers/open-roles/
-  L Finland -> https://www.bearingpoint.com/en-fi/careers/open-roles/
-  L India -> https://www.bearingpoint.com/en-in/careers/open-roles/
-  L Ireland -> https://www.bearingpoint.com/en-ie/careers/open-roles/
-  L Luxembourg -> https://www.bearingpoint.com/en-lu/careers/open-roles/
-  L Netherlands -> https://www.bearingpoint.com/en-nl/careers/open-roles/
-  L Norway -> https://www.bearingpoint.com/en-no/careers/open-roles/
-  L Poland -> https://www.bearingpoint.com/en-pl/careers/open-roles/
-  L Portugal -> https://www.bearingpoint.com/en-pt/careers/open-roles/
-  L Romania -> https://www.bearingpoint.com/en-ro/careers/open-roles/
-  L Singapore -> https://www.bearingpoint.com/en-sg/careers/open-roles/
-  L Sweden -> https://www.bearingpoint.com/en-se/careers/open-roles/
-  L Turkey -> https://www.bearingpoint.com/en-tr/careers/open-roles/
-  L United Arab Emirates -> https://www.bearingpoint.com/en-ae/careers/open-roles/
-  L United Kingdom -> https://www.bearingpoint.com/en-gb/careers/open-roles/
-  L USA -> https://www.bearingpoint.com/en-us/careers/open-roles/
-  P 39x www.bearingpoint.com/en/careers/open-roles/ |  -> https://www.bearingpoint.com/en/careers/open-roles/
-  P 30x www.bearingpoint.com/en/industries/~/~/ |  -> https://www.bearingpoint.com/en/industries/banking-and-capital-markets/modern-banking-platforms/
-  P 20x www.bearingpoint.com/en/industries/~/ |  -> https://www.bearingpoint.com/en/industries/banking-and-capital-markets/
-  P 18x www.bearingpoint.com/en/services/~/~/ |  -> https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
-  P 16x www.bearingpoint.com/en/services/spotlight/~/ |  -> https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
-  P 14x www.bearingpoint.com/en/industries/telecommunications/~/ |  -> https://www.bearingpoint.com/en/industries/telecommunications/marketing-and-customer-experience/
+  FRAME about:blank
+  L Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
+  L Job Portal -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
+  P 5x careers.audi.com/desktop.html | Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
+  P 3x www.audi.com/careers | Audi Careers -> https://www.audi.com/careers
+  J 3 POST https://prod3-live-chat.sprinklr.com/api/livechat/handshake/v2/appHandshake BODY p=%7B%22appId%22%3A%2265eac51a4aeff56c86ee54f1_app_300186998%22%2C%22page%22%3A%22https%3A%2F%2Fcareers.audi.com%2Fdesktop.html%23%2FSEARCH%2FRESULTS%2F%22%2C%22pageTitle%22%3A%22Audi%20Job%20Portal%22%2C%22referralPage%22%3A%22%22%2C%22timezone%22%3A%22UTC%22%2C%22userAgent%22%3A%22Mozilla%2F5.0%20 REC {"name": "AudiType-WideNormal", "default": true, "src": {"regular": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')", "bold": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')"}}
 
-## Forvis Mazars | https://www.forvismazars.com/de/de/karriere
-  -> https://karriere-de.forvismazars.com/ 200 Karriere im Audit, Tax & Advisory | Forvis Mazars
-  L Jobs bei Forvis Mazars -> https://karriere-de.forvismazars.com/stellensuche
-  L Komm zu uns -> https://karriere-de.forvismazars.com/stellensuche
-  L Zu allen Stellen -> https://karriere-de.forvismazars.com/stellensuche
-  P 10x # |  -> tel:+49 341 60 03 2430
-  P 10x www.linkedin.com/in/~/ |  -> https://www.linkedin.com/in/annett-kwias-934957ba/
-  P 8x karriere-de.forvismazars.com/stellensuche | Jobs bei Forvis Mazars -> https://karriere-de.forvismazars.com/stellensuche
-  P 7x karriere-de.forvismazars.com/~ | Diversity & Inclusion -> https://karriere-de.forvismazars.com/diversity-and-inclusion
-  P 5x karriere-de.forvismazars.com/service-lines/rechtsberatung | Rechtsberatung -> https://karriere-de.forvismazars.com/service-lines/rechtsberatung
-  P 5x karriere-de.forvismazars.com/senioritaetslevel/studenten | Übersicht -> https://karriere-de.forvismazars.com/senioritaetslevel/studenten
+## BearingPoint AT | https://www.bearingpoint.com/de-at/karriere/stellenangebote/
+  -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT 200 Stellenangebote | BearingPoint Österreich
+  FRAME about:blank
+  L Toggle location -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
+  L Mobile Navigation -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
+  L zurück -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
+  L (Senior) IT Network Security Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7555726
+  L Teamlead - Sales Development Representative (SDR) (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8900976
+  L (Junior) OT Network Security Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7579404
+  L Ferialpraktikum Office Management/Finance/People & Culture (m/w/x) Gra -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T5289076
+  L Sales Development Representative (SDR) (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8872585
+  L Linux Infrastructure Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8800135
+  L ServiceNow Architect (m/w/x) Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8752808
+  L Delivery & Team Coach (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8690367
+  L AI Infrastructure Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8690225
+  L Cyber Security Lead – AI & Security Services (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8672832
+  L BSI Architekt / Solution & Integration (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8672622
+  L Product & Service Owner (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8667590
+  L Atlassian Support (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8548843
+  L Senior Manager Energy & Technology Transformation (m/w/x) Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8544356
+  L Web Frontend Software Engineer (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T5101038
+  L Consultant Business Process Management (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T4430871
+  L Business Architect (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3783818
+  L Ferialpraktikum Software Engineering (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3374412
+  L Berufspraktikum Software Engineering (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3371225
+  L Initiativbewerbung (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T2421517
+  L Solution Architect (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T2421301
+  L Teamlead Atlassian (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8511593
+  P 38x www.bearingpoint.com/de-at/karriere/stellenangebote/?country | Toggle location -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
+  P 25x www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id | (Senior) IT Network Security Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7555726
+  P 24x www.bearingpoint.com/de-at/dienstleistungen/spotlight/~/ |  -> https://www.bearingpoint.com/de-at/dienstleistungen/spotlight/the-journey-towards-greater-business-agility-and-long-term-success/
+  P 24x www.bearingpoint.com/de-at/branchen/~/~/ |  -> https://www.bearingpoint.com/de-at/branchen/banking-and-capital-markets/modern-banking-platforms/
+  P 20x www.bearingpoint.com/de-at/dienstleistungen/technology/~/ |  -> https://www.bearingpoint.com/de-at/dienstleistungen/technology/agile-transformation-at/
+  P 16x www.bearingpoint.com/de-at/branchen/~/ |  -> https://www.bearingpoint.com/de-at/branchen/banking-and-capital-markets/
+
+## PUMA | https://about.puma.com/en/careers/job-openings?search=intern
+  -> https://about.puma.com/en/careers/job-openings?search=intern 200 Job Openings | PUMA®
+  FRAME about:blank
+  L Somerville, United States of America Lead Marketing, Key Accounts Mark -> https://about.puma.com/node/29440
+  L Estado de Mexico, Mexico Retail Sales Supervisor - Plaza Jardín Neza R -> https://about.puma.com/node/29439
+  L Herzogenaurach, Germany Human Resources Partner Human Resources -> https://about.puma.com/node/29438
+  L Lima, Peru Retail IT Infrastructure Analyst Information Systems / IT / -> https://about.puma.com/node/29437
+  L Calexico, United States of America Retail Supervisor - Part Time (Cale -> https://about.puma.com/node/29436
+  L Bengaluru, India Lead- Run Train Marketing Marketing -> https://about.puma.com/node/29435
+  L Herzogenaurach, Germany Junior Legal Counsel Data Protection Legal -> https://about.puma.com/node/29434
+  L Herzogenaurach, Germany Designer Color & Materials Sportstyle Footwear -> https://about.puma.com/node/29432
+  L Ho Chi Minh City, Vietnam Intern Fabric Development Apparel Product De -> https://about.puma.com/node/29431
+  L Mumbai, India Senior Associate Merchandising and Allocation (Third Par -> https://about.puma.com/node/29430
+  P 10x about.puma.com/node/# | Somerville, United States of America Lead Marketin -> https://about.puma.com/node/29440
+  P 6x about.puma.com/en/careers/job-openings/~ |  -> https://about.puma.com/en/careers/job-openings/puma-application-tips#faq
+  P 5x about.puma.com/en/~ |  -> https://about.puma.com/en/share-buyback-2024-2025
+  P 3x about.puma.com/en/sustainability/~ |  -> https://about.puma.com/en/sustainability/our-targets-0
+  P 3x about.puma.com/en/careers/teams |  -> https://about.puma.com/en/careers/teams
+  J 10 POST https://about.puma.com/dd_job_search BODY {"q":"","area":"all","location":[],"from":0} REC {"type": "node", "bundle": "dd_job", "entity_id": "29440", "language": "en", "id": "node_29440_en", "created": "1797962401", "changed": 1797962401, "title": "Lead Marketing, Key Accounts", "body": "Home Marketing, Somerville, United States of America Lead Marketing, Key Accounts SPEED & SPIRIT is what we look for in our candidates, defined by some simple values that inspire us to BE DRIVEN in our performance, BE VIBRANT in our sporting legacy, BE TOGETHER in our team spirit, and BE YOU to let our individual talent and experience shine. Applying for a job at PUMA is easy. Simply click APPLY ONLINE and follow the steps to upload your application. Apply now Your mission The Lead Marketing, Key 
