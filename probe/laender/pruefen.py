@@ -256,7 +256,7 @@ def lese_seite(br, url, tief=True):
         page.close()
 
 
-ZAHL = re.compile(r"(?:\\b(?:of|von|de|total|all)\\s+)?\\b\\d{1,3}(?:[.,' ]?\\d{3})*\\+?\\s*(?:offene|open|current|results?|jobs?|stellen\\w*|ergebnisse?|treffer|positions?|vacanc\\w+|roles?|openings|opportunit\\w+|resultados|empleos|ofertas|offres)\\b", re.I)
+ZAHL = re.compile(r"(?:\b(?:of|von|de|total|all)\s+)?\b\d{1,3}(?:[.,' ]?\d{3})*\+?\s*(?:offene|open|current|results?|jobs?|stellen\w*|ergebnisse?|treffer|positions?|vacanc\w+|roles?|openings|opportunit\w+|resultados|empleos|ofertas|offres)\b", re.I)
 LANDWORT = re.compile(r"\b(" + "|".join(re.escape(n) for c in GEO.laender.values() for n in (c.get("namen") or []) + [c["name"]] if len(n) > 3) + r"|worldwide|weltweit|country|countries|länder|global)\b", re.I)
 
 
