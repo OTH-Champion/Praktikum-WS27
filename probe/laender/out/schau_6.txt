@@ -1,91 +1,17 @@
 
-## KPMG BE | https://kpmg.com/be/en/careers.html
-  -> https://kpmg.com/be/en/careers.html 200 Careers
-  FRAME about:blank
-  P 11x kpmg.com/be/en/careers/~ | People & culture -> https://kpmg.com/be/en/careers/people-and-culture.html
-  P 6x kpmg.com/be/en/careers.html | Skip to main content -> https://kpmg.com/be/en/careers.html#teaser-fb6d405179
-  P 5x kpmg.com/be/en/misc/~ | contact_mail Contact Us -> https://kpmg.com/be/en/misc/generic-contact-page.html
-  P 4x kpmg.com/be/en.html |  -> https://kpmg.com/be/en.html
-  P 4x kpmg.com/be/en/careers/internships.html | Interns -> https://kpmg.com/be/en/careers/internships.html
-  P 4x kpmg.com/be/en/careers/graduates.html | Graduates -> https://kpmg.com/be/en/careers/graduates.html
-  J 165 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/be/en BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Belgium", "linkURL": "/be/nl.html"}
-
-## Deloitte IT | https://www.deloitte.com/it/it/careers.html
-  -> https://www.deloitte.com/it/it/careers.html 200 Careers | Deloitte Italy
-  FRAME https://cdns.eu1.gigya.com/js/Api.htm?apiKey=***&version=latest&build=2491&flavor=base&serviceNam
-  SIG avature: ['deloittecm.avature.net']
-  L Lavora con noi -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&
-  L Candidati qui -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&?icid=top_https://deloittecm.avature.net/en_US/care
-  L Vedi le Offerte di lavoro in Deloitte -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&
-  L Unisciti a noi -> https://deloittecm.avature.net/en_US/careers/SearchJobs/?729=5946&729_format=1565&listFilterMode=1&jobRecordsPerPage=6&?icid=top_https://deloittecm.avature.net/en_US/care
-  P 63x www.deloitte.com/it/it/careers.html | Chi siamo -> https://www.deloitte.com/it/it/careers.html#
-  P 15x www.deloitte.com/it/it/services/consulting/services/~?icid | Customer -> https://www.deloitte.com/it/it/services/consulting/services/customer-and-marketing.html?icid=top_customer-and-marketing
-  P 10x www.deloitte.com/it/it/about/people/social-responsibility/fondazione-deloitte.html | Fondazione Deloitte | Deloitte Italy -> https://www.deloitte.com/it/it/about/people/social-responsibility/fondazione-deloitte.html
-  P 10x www.deloitte.com/it/it/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/it/it/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
-  P 8x www.deloitte.com/it/it/services/deloitte-private/about/~ | Best Managed Companies I nostri servizi -> https://www.deloitte.com/it/it/services/deloitte-private/about/best-managed-companies.html
-  P 7x www.deloitte.com/it/it/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/it/it/Industries/life-sciences-health-care/about.html?icid=top_about
-
-## Audi | https://careers.audi.com/desktop.html#/SEARCH/RESULTS/
-  -> https://careers.audi.com/desktop.html#/SEARCH/RESULTS/ 200 Audi Job Portal
+## Beiersdorf | https://www.beiersdorf.com/career/your-application/job-search
+  -> https://www.beiersdorf.com/career/your-application/job-search 200 Job Search | Your Application - Beiersdorf
   FRAME about:blank
   FRAME about:blank
-  L Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
-  L Job Portal -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
-  P 5x careers.audi.com/desktop.html | Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
-  P 3x www.audi.com/careers | Audi Careers -> https://www.audi.com/careers
-  J 3 POST https://prod3-live-chat.sprinklr.com/api/livechat/handshake/v2/appHandshake BODY p=%7B%22appId%22%3A%2265eac51a4aeff56c86ee54f1_app_300186998%22%2C%22page%22%3A%22https%3A%2F%2Fcareers.audi.com%2Fdesktop.html%23%2FSEARCH%2FRESULTS%2F%22%2C%22pageTitle%22%3A%22Audi%20Job%20Portal%22%2C%22referralPage%22%3A%22%22%2C%22timezone%22%3A%22UTC%22%2C%22userAgent%22%3A%22Mozilla%2F5.0%20 REC {"name": "AudiType-WideNormal", "default": true, "src": {"regular": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')", "bold": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')"}}
-
-## BearingPoint AT | https://www.bearingpoint.com/de-at/karriere/stellenangebote/
-  -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT 200 Stellenangebote | BearingPoint Österreich
   FRAME about:blank
-  L Toggle location -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
-  L Mobile Navigation -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
-  L zurück -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
-  L (Senior) IT Network Security Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7555726
-  L Teamlead - Sales Development Representative (SDR) (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8900976
-  L (Junior) OT Network Security Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7579404
-  L Ferialpraktikum Office Management/Finance/People & Culture (m/w/x) Gra -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T5289076
-  L Sales Development Representative (SDR) (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8872585
-  L Linux Infrastructure Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8800135
-  L ServiceNow Architect (m/w/x) Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8752808
-  L Delivery & Team Coach (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8690367
-  L AI Infrastructure Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8690225
-  L Cyber Security Lead – AI & Security Services (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8672832
-  L BSI Architekt / Solution & Integration (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8672622
-  L Product & Service Owner (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8667590
-  L Atlassian Support (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8548843
-  L Senior Manager Energy & Technology Transformation (m/w/x) Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8544356
-  L Web Frontend Software Engineer (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T5101038
-  L Consultant Business Process Management (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T4430871
-  L Business Architect (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3783818
-  L Ferialpraktikum Software Engineering (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3374412
-  L Berufspraktikum Software Engineering (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T3371225
-  L Initiativbewerbung (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T2421517
-  L Solution Architect (m/w/x) Graz, Wien -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T2421301
-  L Teamlead Atlassian (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T8511593
-  P 38x www.bearingpoint.com/de-at/karriere/stellenangebote/?country | Toggle location -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/?country=AT#
-  P 25x www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id | (Senior) IT Network Security Engineer (m/w/x) Graz -> https://www.bearingpoint.com/de-at/karriere/stellenangebote/angebot/?id=T7555726
-  P 24x www.bearingpoint.com/de-at/dienstleistungen/spotlight/~/ |  -> https://www.bearingpoint.com/de-at/dienstleistungen/spotlight/the-journey-towards-greater-business-agility-and-long-term-success/
-  P 24x www.bearingpoint.com/de-at/branchen/~/~/ |  -> https://www.bearingpoint.com/de-at/branchen/banking-and-capital-markets/modern-banking-platforms/
-  P 20x www.bearingpoint.com/de-at/dienstleistungen/technology/~/ |  -> https://www.bearingpoint.com/de-at/dienstleistungen/technology/agile-transformation-at/
-  P 16x www.bearingpoint.com/de-at/branchen/~/ |  -> https://www.bearingpoint.com/de-at/branchen/banking-and-capital-markets/
-
-## PUMA | https://about.puma.com/en/careers/job-openings?search=intern
-  -> https://about.puma.com/en/careers/job-openings?search=intern 200 Job Openings | PUMA®
   FRAME about:blank
-  L Somerville, United States of America Lead Marketing, Key Accounts Mark -> https://about.puma.com/node/29440
-  L Estado de Mexico, Mexico Retail Sales Supervisor - Plaza Jardín Neza R -> https://about.puma.com/node/29439
-  L Herzogenaurach, Germany Human Resources Partner Human Resources -> https://about.puma.com/node/29438
-  L Lima, Peru Retail IT Infrastructure Analyst Information Systems / IT / -> https://about.puma.com/node/29437
-  L Calexico, United States of America Retail Supervisor - Part Time (Cale -> https://about.puma.com/node/29436
-  L Bengaluru, India Lead- Run Train Marketing Marketing -> https://about.puma.com/node/29435
-  L Herzogenaurach, Germany Junior Legal Counsel Data Protection Legal -> https://about.puma.com/node/29434
-  L Herzogenaurach, Germany Designer Color & Materials Sportstyle Footwear -> https://about.puma.com/node/29432
-  L Ho Chi Minh City, Vietnam Intern Fabric Development Apparel Product De -> https://about.puma.com/node/29431
-  L Mumbai, India Senior Associate Merchandising and Allocation (Third Par -> https://about.puma.com/node/29430
-  P 10x about.puma.com/node/# | Somerville, United States of America Lead Marketin -> https://about.puma.com/node/29440
-  P 6x about.puma.com/en/careers/job-openings/~ |  -> https://about.puma.com/en/careers/job-openings/puma-application-tips#faq
-  P 5x about.puma.com/en/~ |  -> https://about.puma.com/en/share-buyback-2024-2025
-  P 3x about.puma.com/en/sustainability/~ |  -> https://about.puma.com/en/sustainability/our-targets-0
-  P 3x about.puma.com/en/careers/teams |  -> https://about.puma.com/en/careers/teams
-  J 10 POST https://about.puma.com/dd_job_search BODY {"q":"","area":"all","location":[],"from":0} REC {"type": "node", "bundle": "dd_job", "entity_id": "29440", "language": "en", "id": "node_29440_en", "created": "1797962401", "changed": 1797962401, "title": "Lead Marketing, Key Accounts", "body": "Home Marketing, Somerville, United States of America Lead Marketing, Key Accounts SPEED & SPIRIT is what we look for in our candidates, defined by some simple values that inspire us to BE DRIVEN in our performance, BE VIBRANT in our sporting legacy, BE TOGETHER in our team spirit, and BE YOU to let our individual talent and experience shine. Applying for a job at PUMA is easy. Simply click APPLY ONLINE and follow the steps to upload your application. Apply now Your mission The Lead Marketing, Key 
+  FRAME https://cdn.consentmanager.net/delivery/crossdomain.html
+  X GET https://tm-eu.beiersdorf.com/g/collect?v=2&tid=G-XMDQK5RRHH&gtm=45he6cg1v879481285za20szb6638156zd6638156xf3xg4&_p=1797965286050&gcs=G100&gcd=13p3p3p2p5l1&npa=1&dma_cps=-&dma=0&gdid=dMzk4MW&ecid=1963700583&_eu=AAAAAGA&_fplc=0&cid=296672834.1797965287&frm=0&psc 
+  X POST https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g H4sIAAAAAAAAA1WQQWvcMBCF/***/XrwpKb3NY5hv3nvPsHqXQH+RqlGN6L8ySDb6NT9QTH4JoCshhGgFg+***/r0uLkSiWT8sWOa7r5C1mv4Ty+2J4Ioz2Agx+kUk+08k/Bpw+0c+***+hl2cecx5Fcx+2RBP8OazCljJtC8edkp9z78IDeE47q+YXY/Z58nAg0fFlOcrkGL38XnZYvF8V8NBS/ev/UFDC40gw7bNDFI1zLOT+sO+Xi8u/n2MJyG89+0Q0gZg6Wr17qm+tC0incVHbg1TvJaYcX7SnW1FW6UlYCXP+aS
+  T INFORMATION AND CONSENT ON COOKIES & SIMILAR TOOLS We are using cookies/tools to deliver and maintain the service, including protection against fraud or abuse and for audience measurement. You can object to the latter in the settings. By clicking additionally “accept all”, we use cookies/tools to improve the quality and performance of our services, for functional and personalized performance and design improvements, to measure effectiveness of ads or campaigns, for personalize content and to present you individualized information for marketing purposes, including outside our website via vendors. These enable personalized advertisements and extended analysis and evaluation options regarding t
+  P 29x www.beiersdorf.com/career/your-application/job-search | vendors -> https://www.beiersdorf.com/career/your-application/job-search#
+  P 10x www.beiersdorf.com/career/locations |  -> https://www.beiersdorf.com/career/locations
+  P 8x www.beiersdorf.com/career/teams/~ |  -> https://www.beiersdorf.com/career/teams/sales-and-ecommerce
+  P 7x www.beiersdorf.com/meta-pages/~ | Conditions of Use -> https://www.beiersdorf.com/meta-pages/conditions-of-use
+  P 7x www.beiersdorf.de/karriere/jobs/# | Ausbildung Mechatroniker (w/m/d) 2027 Production & -> https://www.beiersdorf.de/karriere/jobs/d21a398b57fb315af2b7ca90679b4a39
+  P 6x www.beiersdorf.com/investor-relations/compliance/~ | Incident Reporting -> https://www.beiersdorf.com/investor-relations/compliance/incident-reporting-platform
