@@ -1,0 +1,16 @@
+  P 3x www.clark.de/hausratversicherung/ | Hausratversicherung -> https://www.clark.de/hausratversicherung/
+  P 3x www.clark.de/private-krankenversicherung/ | Private Kranken­­versicherung -> https://www.clark.de/private-krankenversicherung/
+  P 3x www.clark.de/rechtsschutzversicherung/ | Rechtsschutzversicherung -> https://www.clark.de/rechtsschutzversicherung/
+  P 9x www.jungheinrich.de/ueber-uns/location-finder | Standort finden -> https://www.jungheinrich.de/ueber-uns/location-finder
+  P 9x www.jungheinrich.de/services/# |  -> https://www.jungheinrich.de/services/regalinspektion-102490
+  J 5 POST https://www.jungheinrich.de/jh-api/jobs/search/2155230/2155230 BODY {"filter":{"query":null,"businessArea":null,"targetGroup":null,"distance":50,"city":null,"country":null,"lat":null,"lng":null,"company":null},"order":{"orderBy":"publishedAt","dir":"desc"},"paging":{"offset":0,"perPage":5},"locale":"de_DE"} REC {"id": "cgltuiaw", "name": "Entwicklungsingenieur (m/w/d) Konstruktion CUST - Kleinserie", "type": "Vollzeit", "createdAt": "2026-12-22T00:00:00Z", "detailUrl": "/karriere/job-details/prescr/entwicklungsingenieur-m-w-d-konstruktion-cust-kleinserie/cgltuiaw", "location": {"city": "Landsberg", "country": "DE", "lat": 51.54190319781691, "lng": 12.165290398934713}, "jobSite": "Landsberg"}
+
+## Kia Italy | https://kia-italy.hirehive.com/tv
+  -> https://kia-italy.hirehive.com/tv 200 tv
+  T 
+  P 7x www.beiersdorf.com/meta-pages/~ | Conditions of Use -> https://www.beiersdorf.com/meta-pages/conditions-of-use
+  P 7x www.beiersdorf.de/karriere/jobs/# | Ausbildung Mechatroniker (w/m/d) 2027 Production & -> https://www.beiersdorf.de/karriere/jobs/d21a398b57fb315af2b7ca90679b4a39
+  P 6x www.beiersdorf.com/investor-relations/compliance/~ | Incident Reporting -> https://www.beiersdorf.com/investor-relations/compliance/incident-reporting-platform
+  P 3x www.thoughtworks.com/clients | Who we work with -> https://www.thoughtworks.com/clients
+  J 48 GET https://www.thoughtworks.com/rest/careersv2/jobs BODY  REC {"location": "Melbourne", "country": "Australia", "role": "Technology Advisor", "jobFunctions": ["Business Transformation"], "locationType": "Hybrid", "name": "Lead Technology Advisory Analyst", "sourceSystemId": "160763e5-5036-404e-9e79-f5c38b466168", "updatedAt": "16-12-2026"}
+  J 10 GET https://www.thoughtworks.com/rest/navigation/en-global BODY  REC {"showRightBorder": true, "title": "", "navigations": [{"description": "Research for reliable AI in critical systems at scale", "label": "AI Labs", "url": "https://research.thoughtworks.com"}, {"description": "The technology ecosystems we build on", "label": "Partnerships", "url": "https://www.thoughtworks.com/about-us/partnerships"}]}
