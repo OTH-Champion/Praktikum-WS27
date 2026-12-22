@@ -1,0 +1,244 @@
+[
+ {
+  "name": "UNICEF",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.unicef.org/careers/",
+     "status": 200,
+     "titel": "UNICEF Careers | UNICEF Careers",
+     "url": "https://www.unicef.org/careers/"
+    },
+    {
+     "final": "https://jobs.unicef.org/jobs/search?search=intern",
+     "status": 200,
+     "titel": "Search Page | unicef Careers",
+     "zahl": [
+      "1 Position"
+     ],
+     "url": "https://jobs.unicef.org/jobs/search?search=intern"
+    },
+    {
+     "final": "https://jobs.unicef.org/jobs/search",
+     "status": 200,
+     "titel": "Search Page | unicef Careers",
+     "zahl": [
+      "1 Position"
+     ],
+     "url": "http://jobs.unicef.org/"
+    },
+    {
+     "final": "https://www.unicef.org/careers/beware-fraudulent-job-offers",
+     "status": 200,
+     "titel": "Beware of fraudulent job offers | UNICEF Careers",
+     "url": "https://www.unicef.org/careers/beware-fraudulent-job-offers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.unicef.org": 154,
+    "jobs.unicef.org": 66,
+    "www.linkedin.com": 5,
+    "www.facebook.com": 4,
+    "twitter.com": 4,
+    "www.youtube.com": 4,
+    "t.sharethis.com": 2,
+    "donate.unicef.org": 2,
+    "secure.dc7.pageuppeople.com": 2,
+    "ws.sharethis.com": 2,
+    "www.pageuppeople.com": 2,
+    "www.youtube-nocookie.com": 1,
+    "www.unv.org": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.unicef.org/careers/unicef-careers",
+    "HL fr": "https://www.unicef.org/careers/fr/unicef-carri%C3%A8res",
+    "HL ar": "https://www.unicef.org/careers/ar/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D9%81",
+    "HL es": "https://www.unicef.org/careers/es/carreras-en-unicef",
+    "HL zh-hans": "https://www.unicef.org/careers/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%9F%BA%E9%87%91%E4%BC%9A%E6%B1%82%E8%81%8C%E4%B8%BB%E9%A1%",
+    "Visit UNICEF Global": "https://www.unicef.org/",
+    "HL en-us": "https://jobs.unicef.org/jobs/search",
+    "global Careers website": "https://www.unicef.org/careers/"
+   }
+  },
+  "basis": {
+   "stellen": 133,
+   "praktika": 3,
+   "laender_alle": {
+    "unbekannt": 72,
+    "teils fremd": 26,
+    "fremd": 16,
+    "DK": 6,
+    "IT": 5,
+    "BE": 2,
+    "ID": 1,
+    "CN": 1,
+    "GR": 1,
+    "HU": 1,
+    "JP": 1,
+    "ES": 1
+   },
+   "laender_praktika": {
+    "unbekannt": 2,
+    "ES": 1
+   }
+  },
+  "sek": 130
+ },
+ {
+  "name": "Parloa",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.parloa.com/company/careers/",
+     "status": 200,
+     "titel": "Careers at Parloa | Join Our Team",
+     "url": "https://www.parloa.com/careers"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/parloa",
+     "status": 200,
+     "titel": "Parloa Jobs",
+     "block": "captcha",
+     "url": "https://jobs.ashbyhq.com/parloa"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "parloa"
+    ]
+   },
+   "hosts": {
+    "www.parloa.com": 57,
+    "jobs.ashbyhq.com": 54,
+    "www.ashbyhq.com": 4,
+    "app.parloa.com": 1,
+    "parloa.notion.site": 1,
+    "www.iubenda.com": 1,
+    "trust.parloa.com": 1,
+    "www.linkedin.com": 1,
+    "x.com": 1,
+    "youtube.com": 1,
+    "app.usercentrics.eu": 1
+   },
+   "laenderlinks": {
+    "OPT Germany Remote": "Germany Remote",
+    "OPT Germany Remote (5)": "7c203ed0-5888-4cf3-a4ca-8e8117650add"
+   }
+  },
+  "basis": {
+   "stellen": 27,
+   "praktika": 1,
+   "laender_alle": {
+    "DE": 17,
+    "fremd": 7,
+    "GB": 2,
+    "teils fremd": 2,
+    "FR": 1
+   },
+   "laender_praktika": {
+    "DE": 1
+   }
+  },
+  "sek": 8
+ },
+ {
+  "name": "QIAGEN",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.qiagen.com/us/about-us/careers",
+     "status": 403,
+     "titel": "Azure WAF",
+     "url": "https://www.qiagen.com/us/about-us/careers"
+    }
+   ],
+   "sigs": {},
+   "hosts": {},
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 93,
+   "praktika": 2,
+   "laender_alle": {
+    "unbekannt": 70,
+    "PL": 9,
+    "fremd": 8,
+    "DE": 2,
+    "GB": 1,
+    "AU": 1,
+    "SG": 1,
+    "BR": 1
+   },
+   "laender_praktika": {
+    "unbekannt": 2
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "robots"
+   ],
+   "aktiv": "QIAGEN",
+   "sites": {},
+   "gesamt": 120,
+   "laender_facette": []
+  },
+  "sek": 19
+ },
+ {
+  "name": "TOM TAILOR",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://company.tom-tailor.com/karriere/unsere-kultur",
+     "status": 200,
+     "titel": "Unsere Kultur: TOM TAILOR",
+     "url": "https://company.tom-tailor.com/karriere/"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "company.tom-tailor.com": 67,
+    "www.tom-tailor.de": 1,
+    "b2b.tom-tailor.com": 1,
+    "de-de.facebook.com": 1,
+    "www.instagram.com": 1,
+    "www.pinterest.de": 1,
+    "www.youtube.com": 1,
+    "de.linkedin.com": 1,
+    "dp-wired.de": 1
+   },
+   "laenderlinks": {
+    "HL en-US": "https://company.tom-tailor.com/en/career/our-culture",
+    "HL de-DE": "https://company.tom-tailor.com/karriere/unsere-kultur",
+    "HL x-default": "https://company.tom-tailor.com/en/career/our-culture"
+   }
+  },
+  "basis": {
+   "stellen": 10,
+   "praktika": 1,
+   "laender_alle": {
+    "DE": 9,
+    "unbekannt": 1
+   },
+   "laender_praktika": {
+    "DE": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "robots"
+   ],
+   "aktiv": "TomTailor",
+   "sites": {},
+   "gesamt": 76,
+   "laender_facette": []
+  },
+  "sek": 14
+ }
+]
