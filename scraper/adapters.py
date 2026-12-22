@@ -12,11 +12,13 @@ Konfiguration je Firma in companies.yaml, z. B.:
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import time
 import xml.etree.ElementTree as ET
-from urllib.parse import urlencode, urljoin, urlparse
+from datetime import date
+from urllib.parse import parse_qs, urlencode, urljoin, urlparse
 
 from .common import clean, html_to_text, parse_date
 
@@ -553,6 +555,7 @@ class SuccessFactors:
                     locs = [locs]
                 out.append({
                     "url": f"{base}/job/{slug}/{jid}-{locale}/",
+                    "key": str(jid),  # gleiche Stelle in mehreren Sprachen nur einmal
                     "title": clean(html_to_text(r.get("unifiedStandardTitle") or r.get("title") or "")),
                     "locations": [clean(html_to_text(l)) for l in locs if l],
                     "posted": parse_date(r.get("unifiedStandardStart") or ""),
@@ -928,6 +931,236 @@ class MercedesBenz:
         return d
 
 
+# --------------------------------------------------------------------------- Avature
+class Avature:
+    """Karriereseiten von Avature, erkennbar an …/SearchJobs und …/JobDetail/<titel>/<nr>.
+    Konfiguration: url = Portal ohne /SearchJobs, z. B. https://jobs.siemens.com/en_US/externaljobs
+    (mehrere Sprachen oder Portale über urls). Optional: suchpfad (Standard SearchJobs), max_pages.
+
+    Der Suchbegriff gehört in den Pfad (/SearchJobs/praktikum). ?search= und ?keyword= ignorieren die meisten
+    Portale und liefern dann nur die neuesten Stellen aller Bereiche.
+    """
+
+    LINK = re.compile(r'<a[^>]+href="([^"]*/JobDetail[/?][^"]*)"[^>]*>(.*?)</a>', re.S | re.I)
+    SEITE = re.compile(r"[?&;](\w*?)RecordsPerPage=(\d+)(?:&|&amp;)\1Offset=(\d+)")
+
+    def __init__(self):
+        self._pages = {}  # Server -> Browser-Seite, wenn der einfache Abruf abgelehnt wird
+
+    def _html(self, http, comp, url):
+        host = urlparse(url).netloc
+        page = self._pages.get(host)
+        if page is None or page.is_closed() or comp.get("_browser") is None:
+            try:
+                return http.get(url, headers={"Accept": "text/html"}, tries=2).text
+            except Exception:  # noqa: BLE001
+                if comp.get("_browser") is None:
+                    raise
+                page = self._pages[host] = comp["_browser"].page()  # im Browser lesen
+        page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        page.wait_for_timeout(1500)
+        return page.content()
+
+    def _treffer(self, raw, base):
+        out, seen = [], set()
+        teile = re.split(r"<article[\s>]", raw)
+        teile = teile[1:] if len(teile) > 1 else re.split(r"<(?:li|tr)[\s>]", raw)[1:]
+        for t in teile:
+            for m in self.LINK.finditer(t):
+                url = urljoin(base, m.group(1).replace("&amp;", "&")).split("#")[0]
+                title = clean(html_to_text(m.group(2)))
+                if len(title) < 4 or re.fullmatch(r"(view|learn|read|mehr|details|apply|ver|leer).{0,20}", title, re.I):
+                    continue
+                key = (re.findall(r"\d{3,}", url) or [url])[-1]
+                if key in seen:
+                    break
+                seen.add(key)
+                karte = t[:t.find("</article>")] if "</article>" in t else t[:4000]
+                karte = clean(html_to_text(re.sub(r"^[^<]*?>", "", karte)))
+                out.append({"url": url, "title": title, "locations": [karte.replace(title, " ", 1)[:250]],
+                            "posted": parse_date(karte), "key": key})
+                break
+        return out
+
+    def list(self, http, comp, settings):
+        from urllib.parse import quote
+        from .common import title_is_internship
+        base = comp["url"].rstrip("/")
+        pfad = comp.get("suchpfad", "SearchJobs")
+        out, seen = [], set()
+        for ti, term in enumerate(_search_terms(comp, settings)):
+            offset, dry, param, step = 0, 0, "job", 50
+            for page in range(comp.get("max_pages", 40)):
+                url = f"{base}/{pfad}/{quote(term)}/?{param}RecordsPerPage={step}" + (f"&{param}Offset={offset}" if offset else "")
+                raw = self._html(http, comp, url)
+                if page == 0:  # Blätter-Parameter und Seitengröße nennt das Portal selbst
+                    m = self.SEITE.search(raw)
+                    if m:
+                        param, step = m.group(1), int(m.group(2))
+                rows = self._treffer(raw, base)
+                neu = [r for r in rows if r["key"] not in seen]
+                if ti == 0 and page == 0:
+                    print(f"    [avature] {base}: {len(rows)} Stellen auf Seite 1, {step} je Seite")
+                seen |= {r["key"] for r in neu}
+                out += neu
+                dry = 0 if any(title_is_internship(r["title"], settings) for r in rows) else dry + 1
+                offset += step
+                if not rows or dry >= 6 or not re.search(rf"{param}Offset=(?:{offset}|{offset + step})(?!\d)", raw):
+                    break
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        d = fetch_html_detail(http, job["url"], raw=self._html(http, comp, job["url"]))
+        i = d["text"].find(job["title"][:40], 150)  # Menü davor weglassen: Anzeige beginnt mit der zweiten Nennung des Titels
+        if i > 0:
+            d["text"] = d["text"][i:]
+        d["locations"] = d.get("locations") or self.felder_ort(d["text"])
+        return d
+
+    STADT = re.compile(r"(?:primary |all |job |work |workplace |office |additional |additional office )?(?:locations?|location\(s\)|standorte?|"
+                       r"city|cities|stadt|ort|arbeitsort|sede|città|ciudad|ubicación|lieu)\s*:?$", re.I)
+    LAND = re.compile(r"(?:country|country\s*/\s*region|region\s*/\s*country|land|paese|país|pays|any .{2,20} location in)\s*:?$", re.I)
+
+    @classmethod
+    def felder_ort(cls, text: str) -> list[str]:
+        """Ort aus dem Kopf der Anzeige: Feldname und Wert stehen in getrennten Zeilen ("City", "Bukarest")."""
+        roh = text[:3000].split("\n")
+        staedte, laender = [], []
+        for i, z in enumerate(roh[:120]):
+            z = z.strip("• ").strip()
+            ziel = staedte if cls.STADT.fullmatch(z) else laender if cls.LAND.fullmatch(z) else None
+            if ziel is None:
+                continue
+            punkt, k = False, i + 1
+            while k < len(roh) and len(ziel) < 12:
+                w = roh[k].strip()
+                k += 1
+                if w in ("•", "*"):
+                    punkt = True
+                    continue
+                wert = w.lstrip("•* ").strip()
+                if not wert or len(wert) > 120 or cls.STADT.fullmatch(wert) or cls.LAND.fullmatch(wert):
+                    break
+                ziel.append(wert)
+                if not (punkt or w[:1] in "•*"):  # nur Aufzählungen haben mehrere Werte
+                    break
+                punkt = False
+                if k < len(roh) and roh[k].strip()[:1] not in ("•", "*"):
+                    break
+        if len(laender) == 1:
+            einzeln = [t.strip() for s_ in staedte for t in re.split(r"[,;/]", s_) if t.strip()]
+            return [f"{t.title() if t.isupper() else t}, {laender[0]}" for t in einzeln[:12]] or laender
+        return [s_.title() if s_.isupper() else s_ for s_ in staedte] or laender
+
+
+# --------------------------------------------------------------------------- BMW Group
+class BMW:
+    """bmwgroup.jobs: Die weltweite Stellentabelle (alle Länder) kommt als HTML-Baustein der Startseite.
+    ?textSearch= und die Länderseiten zeigen nur die fünf neuesten Stellen. Der Server antwortet nur echten
+    Browsern, deshalb läuft der Abruf über den Browser."""
+
+    TABELLE = ("https://www.bmwgroup.jobs/en/_jcr_content/main/layoutcontainer_5337/"
+               "jobfinder30.jobfinder_table.content.html?rowIndex={ab}&blockCount=200")
+    ZEILE = re.compile(r'<div class="grp-jobfinder__wrapper" data-job-id="(\d+)">(.*?)(?=<div class="grp-jobfinder__wrapper"|$)', re.S)
+
+    @staticmethod
+    def _seite(comp):
+        if comp.get("_browser") is None:
+            raise RuntimeError("Abruf nur im Browser möglich")
+        return comp["_browser"].page()
+
+    def list(self, http, comp, settings):
+        page = self._seite(comp)
+        page.goto("https://www.bmwgroup.jobs/en.html", wait_until="domcontentloaded", timeout=60_000)
+        page.wait_for_timeout(2500)
+        out, ab, gesamt = [], 0, None
+        attr = lambda t, n: clean(html_to_text((re.search(n + r'="([^"]*)"', t) or [None, ""])[1]))  # noqa: E731
+        while gesamt is None or ab < min(gesamt, 5000):
+            raw = page.evaluate("async (u) => { const r = await fetch(u); return await r.text(); }", self.TABELLE.format(ab=ab))
+            gesamt = int((re.search(r'data-counter="(\d+)"', raw) or [None, 0])[1])
+            rows = self.ZEILE.findall(raw)
+            for jid, t in rows:
+                href = (re.search(r'href="([^"]+)"', t) or [None, ""])[1]
+                d = attr(t, "data-posting-date")
+                out.append({
+                    "url": urljoin("https://www.bmwgroup.jobs/", href), "title": attr(t, "data-job-title"),
+                    "locations": [attr(t, "data-job-location")], "department": attr(t, "data-job-field"),
+                    "posted": f"{d[:4]}-{d[4:6]}-{d[6:]}" if re.fullmatch(r"\d{8}", d) else None,
+                    "intern": bool(re.search(r"intern(ship)?\b|praktik", attr(t, "data-job-type"), re.I)),
+                })
+            if not rows:
+                break
+            ab += len(rows)
+        print(f"    [bmw] {gesamt} Stellen weltweit, {len(out)} gelesen")
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        from .detail import fetch_detail
+        page = getattr(self, "_page", None)
+        if page is None or page.is_closed():
+            page = self._page = self._seite(comp)
+        d = fetch_detail(page, job["url"])
+        d["locations"] = [d["location"]] if d.get("location") else []
+        return d
+
+
+# --------------------------------------------------------------------------- Audi
+class Audi:
+    """careers.audi.com (SAP E-Recruiting): alle offenen Stellen der AUDI AG über die Schnittstelle der Seite."""
+
+    API = "https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/"
+    Q = "sap-client=200&sap-language=de&$format=json"
+
+    def list(self, http, comp, settings):
+        felder = "Location,ContractType,Company,HierarchyLevel,FunctionalArea"
+        d = http.json(f"{self.API}JobSet?{self.Q}&$select=JobID,Title,Posting,PostingAge,RefCode,{felder}&$expand={felder}")
+        out = []
+        for j in (d.get("d") or {}).get("results") or []:
+            tx = lambda k: clean((j.get(k) or {}).get("Text"))  # noqa: E731
+            alter = j.get("PostingAge")
+            out.append({
+                "url": f"https://careers.audi.com/desktop.html#/DETAILS/{j['JobID']}",
+                "title": clean(j.get("Title")), "locations": [tx("Location")] if tx("Location") else [],
+                "country_hints": ["DE"], "department": tx("FunctionalArea"), "intern": tx("HierarchyLevel") == "Praktikum",
+                "posted": date.fromordinal(date.today().toordinal() - alter).isoformat() if isinstance(alter, int) else None,
+                "ref": j["JobID"],
+            })
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        d = http.json(f"{self.API}JobSet('{job['ref']}')?{self.Q}").get("d") or {}
+        text = "\n".join(html_to_text(d.get(k)) for k in ("CompanyDesc", "DepartmentDesc", "TaskDesc", "ProjectDesc", "AdditionalInfo")
+                         if d.get(k))
+        m = re.search(r"\((\d{12,13})\)", d.get("ZEmploymentStartDate") or "")
+        if m:
+            text += "\nStart: " + (parse_date(int(m.group(1))) or "")
+        return {"text": text}
+
+
+# --------------------------------------------------------------------------- PUMA
+class Puma:
+    """about.puma.com: Stellensuche über POST /dd_job_search (10 Treffer je Abruf)."""
+
+    def list(self, http, comp, settings):
+        out = []
+        for term in _search_terms(comp, settings):
+            for ab in range(0, 200, 10):
+                d = http.json("https://about.puma.com/dd_job_search", method="POST",
+                              json={"q": term, "area": "all", "location": [], "from": ab})
+                hits = (d.get("hits") or {}).get("hits") or []
+                for h in hits:
+                    q = h.get("_source") or {}
+                    kopf = re.match(r"Home\s+(.*?)\s+" + re.escape(clean(q.get("title"))), clean(q.get("body")))
+                    ort = ", ".join(x.strip() for x in kopf.group(1).split(",")[-2:]) if kopf else ""
+                    out.append({"url": urljoin("https://about.puma.com/", q.get("url") or f"/node/{q.get('entity_id')}"),
+                                "title": clean(q.get("title")), "locations": [ort] if ort else [],
+                                "posted": parse_date(int(q["created"])) if str(q.get("created") or "").isdigit() else None,
+                                "text": clean(q.get("body"))[:15000]})
+                if len(hits) < 10:
+                    break
+        return _uniq(out)
+
+
 # --------------------------------------------------------------------------- Pinpoint
 class Pinpoint:
     """Karriereseiten von Pinpoint (…/postings.json)"""
@@ -1001,6 +1234,7 @@ class Radancy:
                         loc, dt = self.LOC.search(li), self.DATE.search(li)
                         out.append({
                             "url": urljoin(base, m.group(1)),
+                            "key": m.group(1).rstrip("/").rsplit("/", 1)[-1],  # Stellen-Nummer: gleiche Stelle in zwei Sprachen einmal
                             "title": clean(html_to_text(title.group(1) if title else m.group(2))),
                             "locations": [clean(html_to_text(loc.group(1)))] if loc else [],
                             "posted": parse_date(html_to_text(dt.group(1))) if dt else None,
@@ -1011,7 +1245,7 @@ class Radancy:
         print(f"    [radancy] Suchpfad {path}")
         seen = set()
         for ti, term in enumerate(_search_terms(comp, settings)):
-            term_new = 0
+            term_new, neu_urls = 0, set()
             for page in range(1, comp.get("max_pages", 60) + 1):
                 q = urlencode({"ActiveFacetID": 0, "CurrentPage": page, "RecordsPerPage": 100, "Distance": 50,
                                "RadiusUnitType": 0, "Keywords": term, "Location": "", "ShowRadius": "False",
@@ -1030,6 +1264,8 @@ class Radancy:
                     if not m:
                         continue
                     found += 1
+                    if page == 1:
+                        neu_urls.add(m.group(1))
                     if urljoin(base, m.group(1)) not in seen:
                         seen.add(urljoin(base, m.group(1)))
                         new += 1
@@ -1038,6 +1274,7 @@ class Radancy:
                     dt = self.DATE.search(li)
                     out.append({
                         "url": urljoin(base, m.group(1)),
+                        "key": m.group(1).rstrip("/").rsplit("/", 1)[-1],  # Stellen-Nummer: gleiche Stelle in zwei Sprachen einmal
                         "title": clean(html_to_text(title.group(1) if title else m.group(2))),
                         "locations": [clean(html_to_text(loc.group(1)))] if loc else [],
                         "posted": parse_date(html_to_text(dt.group(1))) if dt else None,
@@ -1048,7 +1285,9 @@ class Radancy:
                 # manche Seiten ignorieren RecordsPerPage (z. B. 15 je Seite): weiterblättern, bis nichts Neues kommt
                 if not found or not new:
                     break
-            if ti > 0 and not term_new:  # Suchbegriff wird ignoriert: weitere Begriffe bringen nichts
+            if ti == 0:
+                erste = neu_urls
+            elif term != "internship" and neu_urls == erste:  # Suchbegriff wird ignoriert: weitere Begriffe bringen nichts
                 break
         return _uniq(out)
 
@@ -1191,6 +1430,125 @@ def jsonld_locations(jp: dict) -> tuple[list[str], list[str]]:
     return [l for l in locs if l], hints
 
 
+class BrassRing:
+    """Stellenbörsen auf Basis von BrassRing (…/TGnewUI/Search/Home/Home?partnerid=…&siteid=…), z. B. UBS."""
+
+    def list(self, http, comp, settings):
+        u = urlparse(comp["url"])
+        base = f"{u.scheme}://{u.netloc}"
+        ids = {k.lower(): v[0] for k, v in parse_qs(u.query).items()}
+        raw = http.get(comp["url"], headers={"Accept": "text/html"}).text
+        tok = re.search(r'__RequestVerificationToken[^>]+value="([^"]+)', raw)
+        ses = re.search(r'CookieValue"[^>]*value="([^"]+)', raw)
+        kopf = {"RFT": tok.group(1) if tok else "", "Content-Type": "application/json;charset=UTF-8"}
+        body = {"PartnerId": ids["partnerid"], "SiteId": ids["siteid"], "Keyword": "", "Location": "", "KeywordCustomSolrFields": "",
+                "LocationCustomSolrFields": "", "TurnOffHttps": False, "Latitude": 0, "Longitude": 0,
+                "EncryptedSessionValue": ses.group(1) if ses else "", "FacetFilterFields": {"Facet": []},
+                "PowerSearchOptions": {"PowerSearchOption": []}, "SortType": "LastUpdated"}
+        out = []
+        for term in comp.get("suchbegriffe") or [""]:  # "" = alle Stellen (höchstens 50 je Abruf)
+            d = http.json(f"{base}/TgNewUI/Search/Ajax/MatchedJobs", method="POST", headers=kopf, json={**body, "Keyword": term})
+            jobs = (d.get("Jobs") or {}).get("Job") or []
+            for j in jobs:
+                f = {(q.get("QuestionName") or "").lower(): clean(html_to_text(q.get("Value") or "")) for q in j.get("Questions") or []}
+                jid = f.get("reqid")
+                if not jid or any(o["key"] == jid for o in out):
+                    continue
+                if not out:
+                    print("    [brassring] Felder: " + "; ".join(f"{k}={v[:40]}" for k, v in f.items() if v))
+                out.append({"url": f"{base}/TGnewUI/Search/home/HomeWithPreLoad?partnerid={ids['partnerid']}&siteid={ids['siteid']}"
+                                   f"&PageType=JobDetails&jobid={jid}", "key": jid, "title": f.get("jobtitle") or "",
+                            "locations": [f[k] for k in comp.get("ortsfelder") or [] if f.get(k)],
+                            "posted": parse_date(f.get("lastupdated"))})
+            print(f"    [brassring] {term or 'alle'}: {len(jobs)} von {d.get('JobsCount')} Stellen gelesen")
+        return out
+
+    def detail(self, http, comp, job):
+        raw = http.get(job["url"], headers={"Accept": "text/html"}).text
+        m = re.search(r'id="preLoadJSON"[^>]*?value="([^"]*)"', raw) or re.search(r'value="([^"]*)"[^>]*id="preLoadJSON"', raw)
+        if not m:
+            raise RuntimeError("keine Stellendaten in der Seite")
+        felder, stapel = [], [json.loads(html.unescape(m.group(1)))]
+        while stapel:  # alle Frage/Antwort-Paare der Anzeige einsammeln
+            d = stapel.pop()
+            if isinstance(d, dict):
+                if d.get("AnswerValue"):
+                    felder.append((clean(html_to_text(str(d.get("QuestionName") or ""))), html_to_text(str(d["AnswerValue"]))))
+                stapel.extend(reversed(list(d.values())))
+            elif isinstance(d, list):
+                stapel.extend(reversed(d))
+        felder = list(dict.fromkeys(felder))
+        ort = {n.lower(): clean(v) for n, v in felder if re.search(r"^(city|location|country)", n, re.I) and len(v) < 80}
+        stadt = next((v for n, v in ort.items() if n.startswith("city")), "")
+        land = next((v for n, v in ort.items() if n.startswith("country")), "")
+        orte = [", ".join(x for x in (stadt, re.split(r"\s*[-/]\s*", land)[0]) if x)] if stadt or land else list(ort.values())[:1]
+        return {"text": "\n".join(f"{n}: {v}" if len(v) < 80 else v for n, v in felder), "locations": orte}
+
+
+class Jungheinrich:
+    """jungheinrich.com: weltweite Stellensuche über POST /jh-api/jobs/search/…"""
+
+    def list(self, http, comp, settings):
+        base, out = "https://www.jungheinrich.com", []
+        for ab in range(0, 2000, 100):
+            d = http.json(f"{base}/jh-api/jobs/search/2058400/2058400", method="POST", json={
+                "filter": {"query": None, "businessArea": None, "targetGroup": None, "distance": 50, "city": None, "country": None,
+                           "lat": None, "lng": None, "company": None},
+                "order": {"orderBy": "publishedAt", "dir": "desc"}, "paging": {"offset": ab, "perPage": 100}, "locale": ""})
+            rows = d if isinstance(d, list) else next((v for v in d.values() if isinstance(v, list)), [])
+            for j in rows:
+                o = j.get("location") or {}
+                out.append({"url": urljoin(base, j.get("detailUrl") or ""), "title": clean(j.get("name")),
+                            "locations": [", ".join(x for x in (o.get("city"), o.get("country")) if x)],
+                            "posted": parse_date(j.get("createdAt"))})
+            if len(rows) < 100:
+                break
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        return fetch_html_detail(http, job["url"])
+
+
+class Softgarden:
+    """Karriereseiten von Softgarden (<firma>.career.softgarden.de oder eigene Adresse): vollständige Stellenliste
+    in /jobs.feed.json (die Seite selbst zeigt nur die ersten Stellen)."""
+
+    def list(self, http, comp, settings):
+        u = urlparse(comp["url"])
+        base = f"{u.scheme}://{u.netloc}"
+        out = []
+        for e in http.json(f"{base}/jobs.feed.json").get("dataFeedElement") or []:
+            jp = e.get("item") or {}
+            jid = jp.get("identifier")
+            jid = jid.get("value") if isinstance(jid, dict) else jid
+            locs, hints = jsonld_locations(jp)
+            out.append({"url": jp.get("url") or f"{base}/jobs/{jid}/", "key": str(jid), "title": clean(html_to_text(jp.get("title"))),
+                        "locations": locs, "country_hints": hints, "posted": parse_date(jp.get("datePosted")),
+                        "text": html_to_text(jp.get("description"))})
+        return _uniq(out)
+
+
+class Tencent:
+    """careers.tencent.com: Suche über /tencentcareer/api/post/Query (die Suchseite übergeht den Suchbegriff)."""
+
+    def list(self, http, comp, settings):
+        out = []
+        for term in ("intern", "internship"):
+            for seite in range(1, 6):
+                q = urlencode({"timestamp": int(time.time() * 1000), "keyword": term, "pageIndex": seite, "pageSize": 100,
+                               "language": "en-us", "area": "us"})
+                d = (http.json(f"https://careers.tencent.com/tencentcareer/api/post/Query?{q}").get("Data") or {})
+                posts = d.get("Posts") or []
+                for j in posts:
+                    out.append({"url": f"https://careers.tencent.com/en-us/jobdesc.html?postId={j['PostId']}",
+                                "title": clean(j.get("RecruitPostName")),
+                                "locations": [", ".join(x for x in (j.get("LocationName"), j.get("CountryName")) if x)],
+                                "posted": parse_date(j.get("LastUpdateTime")), "text": clean(j.get("Responsibility"))})
+                if len(posts) < 100:
+                    break
+        return _uniq(out)
+
+
 def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
     raw = raw if raw is not None else http.get(url, headers={"Accept": "text/html"}).text
     jp = _jsonld(raw)
@@ -1210,7 +1568,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(),
+    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(), "softgarden": Softgarden(), "jungheinrich": Jungheinrich(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),
@@ -1234,4 +1592,6 @@ def detect_ats(url: str) -> str | None:
         return "personio"
     if "recruitee.com" in h:
         return "recruitee"
+    if "avature.net" in h:
+        return "avature"
     return None

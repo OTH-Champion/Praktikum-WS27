@@ -1,3 +1,38 @@
+# Update 22.12.2026: Wunschfirmen und Länderportale aller Firmen
+
+## Wunschfirmen
+
+Neun der 19 genannten Firmen standen schon in der Liste (Raiffeisen Bank International, UniCredit, zeb, McKinsey, Horváth, Grant
+Thornton, OMV, Johnson & Johnson, Bitpanda). Neu sind Erste Group, Raiffeisen Österreich (Landesbanken), BDO, MP Corporate Finance,
+bank99, Oaklins, Oesterreichische Nationalbank, Finanzmarktaufsicht, Volksbank Wien, BAWAG und Worldline (mit PAYONE).
+Bank Austria und PAYONE haben keine eigene Stellenbörse, sie werden als Tochterfirmen aus dem Konzernportal herausgelesen.
+
+## Prüfung aller Länderportale
+
+Der Hilfslauf „Länderprüfung“ (`probe/laender/pruefen.py`) hat bei allen aktiven Firmen gesucht: weitere Workday- und Oracle-Portale
+derselben Firma, Sprachfassungen bei SuccessFactors und Personio, Länderpfade bei Phenom und Radancy, Links zu anderen
+Stellenbörsen auf der Karriereseite sowie Listen, die nur aus einem Land stammen. Gefundene Lücken und ihre Ursachen:
+
+- **Suchbegriff in der Adresse wirkungslos**, es kamen nur die neuesten Stellen: BMW, Siemens, UniCredit, Lenovo, TotalEnergies,
+  Macquarie, Woolworths, Fonterra, Fletcher Building, Fresenius, Tencent, Deutsche Bahn, Hilti. Jetzt eigene Abrufe (u. a. Avature).
+- **Nur ein Land gelesen:** KPMG, PwC, Deloitte, Grant Thornton, Forvis Mazars, Baker Tilly, adesso, Jungheinrich, DPD, Wavestone,
+  Sodexo, JCDecaux, Mitsubishi Electric, Heidelberg Materials, Beiersdorf, Teleperformance, Audi, Volkswagen-Konzern.
+  Jetzt mit Länderportalen (`weitere_quellen`) oder dem weltweiten Portal.
+- **Sprachfassung fehlte:** BASF, Carlsberg, Colgate-Palmolive, Danfoss, Engie, Ferrari, FUCHS, STADA, Standard Chartered,
+  Telefónica (SuccessFactors zeigt je Sprache andere Stellen).
+- **Zweites Portal derselben Firma:** Noerr (Jura/Steuern), FTI Consulting (Compass Lexecon), CrowdStrike, Miro, UBS (Nachwuchs).
+- **Deutsche Suchbegriffe nie abgefragt** (alle Radancy-Seiten): brachte nur keinen neuen Treffer der zweite Begriff „internship“,
+  endete die Suche. Betraf vor allem ING, A&O Shearman und TUI.
+- **Nur die erste Seite gelesen:** Beiersdorf, Sea Group, Heineken, L'Osteria, Siltronic, INTERSPORT. Der Browser blättert jetzt auch
+  über Seitenzahlen, Softgarden-Seiten werden über ihre vollständige Stellenliste gelesen.
+- **Falsche Firma mit gleichem Namen:** CLARK, Cleo, Quantum Systems, Flink. Korrigiert; Flink sperrt automatische Abrufe.
+
+Nicht lösbar ohne Umgehung von Sperren (bleibt so): McKinsey, Horváth-Website, Flink, KPMG Frankreich, BDO Belgien,
+Grant Thornton Schweiz, Tatra banka. zeb und Hubert Burda Media sperren die Such- bzw. Folgeseiten, dort ist nur die erste Seite lesbar.
+Ohne lesbare Länderliste: BDO Spanien, Australien, Neuseeland, Singapur.
+
+---
+
 # Update 21.12.2026: 254 weitere Firmen, abgeleitete Angaben und Ortserkennung
 
 ## Neue Firmen (Teil 2)

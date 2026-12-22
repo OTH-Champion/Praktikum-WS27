@@ -30,7 +30,7 @@ STADT_LAND = {
     "Lissabon": "PT", "Brüssel": "BE", "Antwerpen": "BE", "Kopenhagen": "DK", "Athen": "GR",
     "Bukarest": "RO", "Sofia": "BG", "Budapest": "HU", "Den Haag": "NL", "Göteborg": "SE",
     "Luxemburg": "LU", "Barcelona": "ES", "Madrid": "ES", "Sevilla": "ES", "Valencia": "ES",
-    "Paris": "FR", "Lyon": "FR", "Marseille": "FR", "London": "GB", "Edinburgh": "GB",
+    "Paris": "FR", "Lyon": "FR", "Marseille": "FR", "London": "GB", "Edinburgh": "GB", "Belfast": "GB",
     "Dublin": "IE", "Stockholm": "SE", "Helsinki": "FI", "Oslo": "NO", "Amsterdam": "NL",
     "Rotterdam": "NL", "Tallinn": "EE", "Riga": "LV", "Vilnius": "LT", "Sydney": "AU",
     "Melbourne": "AU", "Auckland": "NZ",
@@ -94,7 +94,7 @@ def plausibel(stadt: str | None) -> str | None:
 MEHRERE = re.compile(r"\b(multiple|various|several|mehrere|verschiedene|varias|diversas|v[áa]rias)\b", re.I)
 REMOTE = re.compile(r"\b(remote|home ?office|work from home|fully remote|teletrabajo|remoto)\b", re.I)
 NOISE = re.compile(r"\b(hybrid|on-?site|office|headquarters|hq|campus|metropolitan area|area|region|"
-                   r"greater|city of|stadt|provincia de|province|state|county|district)\b", re.I)
+                   r"greater|payone|city of|stadt|provincia de|province|state|county|district)\b", re.I)
 
 
 class Geo:
@@ -157,6 +157,8 @@ class Geo:
         for p, raw in reversed(list(zip(parts, raw_parts))):
             if len(raw) == 2 and raw.isupper():
                 code = raw if raw != "UK" else "GB"
+                if code == "HR" and (len(parts) < 2 or len(" ".join(parts)) > 30):
+                    continue  # "HR" meint hier die Personalabteilung, nicht Kroatien
                 if code == "US":
                     return "XX"
                 if code in self.laender and not has_us:
@@ -216,6 +218,9 @@ class Geo:
             s = f"{m3.group(2)}, {self.iso3[fold(m3.group(1))]}{s[m3.end():]}"
         m = re.match(r"^\s*([A-Z]{2})\s*-\s*(.+)$", s)              # "DE-Munich"
         if m:
+            s = f"{m.group(2)}, {m.group(1)}"
+        m = re.match(r"^\s*([^\W\d_][^\d,;()-]{3,30}?)\s*-\s*([^,;()]+)$", s)  # "Italy-Milan", "Germany - Frankfurt"
+        if m and (fold(m.group(1)) in self.country_alias or fold(m.group(1)) in self.fremd):
             s = f"{m.group(2)}, {m.group(1)}"
         raw_parts = [clean(p).strip(" .") for p in re.split(r",|\s[-–|/]\s|\(|\)|;", s)]
         raw_parts = [p for p in raw_parts if p]

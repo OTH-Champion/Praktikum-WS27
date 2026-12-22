@@ -5,7 +5,7 @@ Praktika für BWLer weltweit, mit Visa- und Förder-Infos. Die Seite sammelt Pra
 ## So funktioniert es
 
 1. Der GitHub-Workflow (`.github/workflows/update.yml`) startet täglich um 5:00 und 17:00 Uhr (Europe/Berlin) und zusätzlich, sobald sich etwas in `config/` oder `scraper/` ändert.
-2. Für jede Firma aus `config/companies.yaml` wird die Stellenliste abgerufen. Bei bekannten Bewerbermanagement-Systemen (Workday, SuccessFactors, SmartRecruiters, Greenhouse, Lever, Ashby, Personio, Recruitee, Eightfold, Phenom, RSS-/Atom-Feeds) läuft das über deren Schnittstelle: schnell und mit sauberen Orts- und Datumsangaben. Alle anderen Seiten öffnet ein echter Browser (`ats: browser`). Workday-Stellenbörsen werden über `wdN.myworkdaysite.com` abgefragt, weil `myworkdayjobs.com` Abrufe vom GitHub-Server seit November 2026 sperrt (HTTP 429 bzw. Sicherheitsprüfung).
+2. Für jede Firma aus `config/companies.yaml` wird die Stellenliste abgerufen. Bei bekannten Bewerbermanagement-Systemen (Workday, SuccessFactors, SmartRecruiters, Greenhouse, Lever, Ashby, Personio, Recruitee, Eightfold, Phenom, Avature, Softgarden, BrassRing, RSS-/Atom-Feeds, dazu eigene Lösungen von BMW, Audi, PUMA, Jungheinrich, Tencent) läuft das über deren Schnittstelle: schnell und mit sauberen Orts- und Datumsangaben. Diese Listen werden zu Beginn gleichzeitig gelesen (höchstens zwei Abrufe je Server), das spart Laufzeit. Alle anderen Seiten öffnet ein echter Browser (`ats: browser`). Workday-Stellenbörsen werden über `wdN.myworkdaysite.com` abgefragt, weil `myworkdayjobs.com` Abrufe vom GitHub-Server seit November 2026 sperrt (HTTP 429 bzw. Sicherheitsprüfung).
 3. Es bleiben nur Praktika übrig (Werkstudent, Trainee, Einstiegsstellen und Abschlussarbeiten fliegen raus).
 4. Ortsfilter: Länder und Städte aus `config/laender.yaml`. In Asien und Südamerika zählen nur die dort eingetragenen Städte.
 5. Sprachfilter: nur Anzeigen auf Deutsch, Englisch oder Spanisch (`config/settings.yaml`).
@@ -28,6 +28,10 @@ Bereits bewertete Stellen werden nicht erneut bewertet. Ausnahme: Werden die Les
 ## Häufige Aufgaben
 
 **Firma hinzufügen:** `config/companies.yaml` öffnen, Stift-Symbol, Eintrag ergänzen (Name, `ats`, `url`), „Commit changes“. Der Abruf startet danach automatisch.
+
+**Länderportal ergänzen:** Hat eine Firma für ein Land eine eigene Stellenbörse, bekommt ihr Eintrag eine Liste `weitere_quellen` (je Portal `land`, `ats`, `url`, wahlweise `default_land`; Erklärung oben in `companies.yaml`). Ist eines der Portale gestört, bleiben dessen Stellen stehen und die Firmenliste nennt „x von y Länderportalen derzeit nicht erreichbar“.
+
+**Länderabdeckung prüfen:** `python -m probe.laender.pruefen` (Hilfslauf „Länderprüfung“) sucht je Firma nach weiteren Länder- und Sprachportalen, die noch nicht gelesen werden. Firmennamen in `probe/laender/auftrag.txt` eintragen, Ergebnis in `probe/laender/out/`.
 
 **Visa- oder Förderinfos ändern:** `config/laender.yaml`. Dort stehen auch die Hub-Städte und deutsche Städtenamen.
 
