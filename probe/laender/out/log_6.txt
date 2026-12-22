@@ -1,12 +1,21 @@
-  P 4x www.grantthornton.co.uk/careers/experienced-professionals/~/ |  -> https://www.grantthornton.co.uk/careers/experienced-professionals/careers---advisory/
-  P 4x www.grantthornton.co.uk/careers/~/?jobPostingGrouping | Read more -> https://www.grantthornton.co.uk/careers/early-careers-job-search/?jobPostingGrouping=work+experience#career-results
-  P 3x www.grantthornton.co.uk/careers/early-careers/~/ |  -> https://www.grantthornton.co.uk/careers/early-careers/what-we-do/
-  P 3x rb.jobs.cz/koho-hledame/it | IT -> https://rb.jobs.cz/koho-hledame/it
-  J 122 POST https://api.capybara.lmc.cz/api/graphql/widget BODY {"query":"query LISTING_QUERY(\n\t\t$widgetId: ID!\n\t\t$referer: String\n\t\t$version: String\n\t\t$pageReferer: String\n\t\t$page: Int\n\t\t$gaId: String\n\t\t$lmcVisitorId: String\n\t\t$filters: [JobAdFilter!]!\n\t\t$useExampleData: Boolean!\n\t\t$host: String\n\t\t$isNotLoggableToSessionLog: Boo REC {"id": "2001597755", "uuid": "99906906-67dc-4ff4-b459-50a13f6c284c", "title": "Osobní bankéř*ka - Investice", "validFrom": "2026-12-18T12:26:10+00:00", "suitableForGraduate": false, "suitableForStudent": false, "suitableForDisabled": false, "suitableForPensioner": false, "fieldsObjects": [{"id": "200900002", "label": "Bankovnictví a finanční služby"}, {"id": "200900022", "label": "Pojišťovnictví"}], "professionsObjects": [{"id": "201100470", "label": "Bankovní poradce"}, {"id": "201100473", "label": "Bankovní specialista"}, {"id": "201100065", "label": "Finanční poradce"}, {"id": "201100469", "label": "Osobní bankéř"}, {"id": "201100217", "label": "Pojišťovací poradce"}], "locations": [{"ter
-  J 122 POST https://api.capybara.lmc.cz/api/graphql/widget BODY {"query":"query LISTING_QUERY(\n\t\t$widgetId: ID!\n\t\t$referer: String\n\t\t$version: String\n\t\t$pageReferer: String\n\t\t$page: Int\n\t\t$gaId: String\n\t\t$lmcVisitorId: String\n\t\t$filters: [JobAdFilter!]!\n\t\t$useExampleData: Boolean!\n\t\t$host: String\n\t\t$isNotLoggableToSessionLog: Boo REC {"id": "2001597755", "uuid": "99906906-67dc-4ff4-b459-50a13f6c284c", "title": "Osobní bankéř*ka - Investice", "validFrom": "2026-12-18T12:26:10+00:00", "suitableForGraduate": false, "suitableForStudent": false, "suitableForDisabled": false, "suitableForPensioner": false, "fieldsObjects": [{"id": "200900002", "label": "Bankovnictví a finanční služby"}, {"id": "200900022", "label": "Pojišťovnictví"}], "professionsObjects": [{"id": "201100470", "label": "Bankovní poradce"}, {"id": "201100473", "label": "Bankovní specialista"}, {"id": "201100065", "label": "Finanční poradce"}, {"id": "201100469", "label": "Osobní bankéř"}, {"id": "201100217", "label": "Pojišťovací poradce"}], "locations": [{"ter
-  P 3x www.vr.de/karriere/stellenangebote.html | Stellenangebote -> https://www.vr.de/karriere/stellenangebote.html
-  P 3x www.vr.de/impressum.html | Impressum -> https://www.vr.de/impressum.html
-  P 3x www.vr.de/datenschutz.html | Datenschutz -> https://www.vr.de/datenschutz.html
-  P 6x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/legal/ | Impressum -> https://www.oaklins.com/legal/
-  T Manage cookie consent To provide the best experience, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent may adversely affect certain features and functions. Accept all cookies Deny View preferences 404 404 404: Page not
+  P 3x www.audi.com/de/warenkorb |  -> https://www.audi.com/de/warenkorb
+  P 3x www.audi.com/de/de/career.html?set_locale | DE -> https://www.audi.com/de/de/career.html?set_locale=true
+  P 3x www.audi.com/en/de/career.html?set_locale | EN -> https://www.audi.com/en/de/career.html?set_locale=true
+  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 2 GET https://c.go-mpulse.net/api/config.json?key=GZCM9-CJ7UJ-QXSTX-ZGJFD-8QHDY&d=www.pwc.at&t=5993213&v=1.815.70&sl=0&si=e4579b98-d9dc-4df2-84a3-4f09bc23e9d6-tqglxf&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
+  P 10x www.deloitte.com/lu/en/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/lu/en/Industries/life-sciences-health-care/about.html?icid=top_about
+  P 10x www.deloitte.com/lu/en/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/lu/en/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
+  P 9x www.deloitte.com/lu/en/careers/deloitte-life/benefits/~ | Your life in Luxembourg Careers -> https://www.deloitte.com/lu/en/careers/deloitte-life/benefits/your-life-in-luxembourg.html
+  P 9x www.deloitte.com/lu/en/careers/deloitte-life/benefits/~ | Your life in Luxembourg Careers -> https://www.deloitte.com/lu/en/careers/deloitte-life/benefits/your-life-in-luxembourg.html
+
+## Magenta | https://karriere.magenta.at/
+  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://karriere.magenta.at/
+Call log:
+  - navigating to "https://karriere.magenta.at/", waiting until "domco
+  P 18x www.bearingpoint.com/en/services/~/~/ |  -> https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
+  P 16x www.bearingpoint.com/en/services/spotlight/~/ |  -> https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
+  P 14x www.bearingpoint.com/en/industries/telecommunications/~/ |  -> https://www.bearingpoint.com/en/industries/telecommunications/marketing-and-customer-experience/
+  P 7x karriere-de.forvismazars.com/~ | Diversity & Inclusion -> https://karriere-de.forvismazars.com/diversity-and-inclusion
+  P 5x karriere-de.forvismazars.com/service-lines/rechtsberatung | Rechtsberatung -> https://karriere-de.forvismazars.com/service-lines/rechtsberatung
+  P 5x karriere-de.forvismazars.com/senioritaetslevel/studenten | Übersicht -> https://karriere-de.forvismazars.com/senioritaetslevel/studenten

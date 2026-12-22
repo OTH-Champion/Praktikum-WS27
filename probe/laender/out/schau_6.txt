@@ -1,63 +1,99 @@
 
-## GT UK early | https://www.grantthornton.co.uk/careers/early-careers-job-search/
-  -> https://www.grantthornton.co.uk/careers/early-careers-job-search/ 200 Early careers job search | Grant Thornton
+## Audi2 | https://www.audi.com/de/career.html
+  -> https://www.audi.com/de/career.html 404 Seite nicht gefunden | audi.com
+  P 26x www.audi.com/de/# | Unternehmen -> https://www.audi.com/de/unternehmen-17125
+  P 22x www.audi.com/de/~ | Karriere -> https://www.audi.com/de/karriere-bei-audidriven-by-tech-driven-by-people-17124
+  P 3x www.audi.com/de |  -> https://www.audi.com/de
+  P 3x www.audi.com/de/warenkorb |  -> https://www.audi.com/de/warenkorb
+  P 3x www.audi.com/de/de/career.html?set_locale | DE -> https://www.audi.com/de/de/career.html?set_locale=true
+  P 3x www.audi.com/en/de/career.html?set_locale | EN -> https://www.audi.com/en/de/career.html?set_locale=true
+
+## PwC AT | https://www.pwc.at/de/karriere.html
+  -> https://www.pwc.at/de/karriere.html 200 Karriere bei PwC Österreich
   FRAME about:blank
-  L Apply now -> https://flows.beamery.eu/grantthornton/trainee-ryi
-  P 12x www.grantthornton.co.uk/careers/~/~/ |  -> https://www.grantthornton.co.uk/careers/life-at-grant-thornton/how-we-work/
-  P 6x www.grantthornton.co.uk/careers/~/ | Skip to content -> https://www.grantthornton.co.uk/careers/early-careers-job-search/#skip-content
-  P 6x www.grantthornton.co.uk/services/~/ |  -> https://www.grantthornton.co.uk/services/audit-and-assurance/
-  P 4x www.grantthornton.co.uk/careers/experienced-professionals/~/ |  -> https://www.grantthornton.co.uk/careers/experienced-professionals/careers---advisory/
-  P 4x www.grantthornton.co.uk/careers/~/?jobPostingGrouping | Read more -> https://www.grantthornton.co.uk/careers/early-careers-job-search/?jobPostingGrouping=work+experience#career-results
-  P 3x www.grantthornton.co.uk/careers/early-careers/~/ |  -> https://www.grantthornton.co.uk/careers/early-careers/what-we-do/
+  L Aktuelle Jobs -> https://www.pwc.at/de/karriere/jobsuche.html
+  L Jetzt bewerben -> https://www.pwc.at/de/karriere/jobsuche.html
+  L  -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant
+  L Praktikum -> https://www.pwc.at/de/karriere/jobsuche/suchergebnisse.html?wdcountry=AUT&wdjobtitle=praktikant
+  L  -> https://link.pwc.at/entry-level-jobs
+  L Berufseinstieg -> https://link.pwc.at/entry-level-jobs
+  L  -> https://link.pwc.at/experienced-jobs
+  L Berufserfahrene -> https://link.pwc.at/experienced-jobs
+  L Wachsen mit PwC -> https://www.pwc.at/de/karriere/jobsuche.html
+  P 71x www.pwc.at/de/karriere.html | Skip to content -> https://www.pwc.at/de/karriere.html#title
+  P 15x www.pwc.at/de/branchen/~ | Gesundheitswesen und Pharma -> https://www.pwc.at/de/branchen/gesundheitswesen-und-pharma.html
+  P 14x www.pwc.com/m1/en.html | Bahrain -> https://www.pwc.com/m1/en.html
+  P 7x www.pwc.at/de/ueber-uns/~ | PwC Legal * -> https://www.pwc.at/de/ueber-uns/pwc-legal-overview.html
+  P 6x www.pwc.at/de/karriere/jobsuche.html | Aktuelle Jobs -> https://www.pwc.at/de/karriere/jobsuche.html
+  P 5x www.pwc.com/us/en.html | America -> https://www.pwc.com/us/en.html
+  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 192 GET https://www.pwc.at/de/karriere/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
+  J 2 GET https://c.go-mpulse.net/api/config.json?key=***&d=www.pwc.at&t=5993213&v=1.815.70&sl=0&si=e4579b98-d9dc-4df2-84a3-4f09bc23e9d6-tqglxf&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
 
-## RB CZ | https://rb.jobs.cz/
-  -> https://rb.jobs.cz/ 200 Najdi si své místo | Raiffeisenbank
-  P 11x rb.jobs.cz/volna-mista | Volná místa 32 -> https://rb.jobs.cz/volna-mista
-  P 7x rb.jobs.cz/ | Přeskočit na hlavní obsah -> https://rb.jobs.cz/#main-content
-  P 5x rb.jobs.cz/koho-hledame/obchod | Koho hledáme -> https://rb.jobs.cz/koho-hledame/obchod
-  P 5x rb.jobs.cz/~ | Studenti*ky -> https://rb.jobs.cz/studenti-a-trainee
-  P 3x rb.jobs.cz/koho-hledame/centrala | Centrála -> https://rb.jobs.cz/koho-hledame/centrala
-  P 3x rb.jobs.cz/koho-hledame/it | IT -> https://rb.jobs.cz/koho-hledame/it
-  J 122 POST https://api.capybara.lmc.cz/api/graphql/widget BODY {"query":"query LISTING_QUERY(\n\t\t$widgetId: ID!\n\t\t$referer: String\n\t\t$version: String\n\t\t$pageReferer: String\n\t\t$page: Int\n\t\t$gaId: String\n\t\t$lmcVisitorId: String\n\t\t$filters: [JobAdFilter!]!\n\t\t$useExampleData: Boolean!\n\t\t$host: String\n\t\t$isNotLoggableToSessionLog: Boo REC {"id": "2001597755", "uuid": "99906906-67dc-4ff4-b459-50a13f6c284c", "title": "Osobní bankéř*ka - Investice", "validFrom": "2026-12-18T12:26:10+00:00", "suitableForGraduate": false, "suitableForStudent": false, "suitableForDisabled": false, "suitableForPensioner": false, "fieldsObjects": [{"id": "200900002", "label": "Bankovnictví a finanční služby"}, {"id": "200900022", "label": "Pojišťovnictví"}], "professionsObjects": [{"id": "201100470", "label": "Bankovní poradce"}, {"id": "201100473", "label": "Bankovní specialista"}, {"id": "201100065", "label": "Finanční poradce"}, {"id": "201100469", "label": "Osobní bankéř"}, {"id": "201100217", "label": "Pojišťovací poradce"}], "locations": [{"ter
-  J 122 POST https://api.capybara.lmc.cz/api/graphql/widget BODY {"query":"query LISTING_QUERY(\n\t\t$widgetId: ID!\n\t\t$referer: String\n\t\t$version: String\n\t\t$pageReferer: String\n\t\t$page: Int\n\t\t$gaId: String\n\t\t$lmcVisitorId: String\n\t\t$filters: [JobAdFilter!]!\n\t\t$useExampleData: Boolean!\n\t\t$host: String\n\t\t$isNotLoggableToSessionLog: Boo REC {"id": "2001597755", "uuid": "99906906-67dc-4ff4-b459-50a13f6c284c", "title": "Osobní bankéř*ka - Investice", "validFrom": "2026-12-18T12:26:10+00:00", "suitableForGraduate": false, "suitableForStudent": false, "suitableForDisabled": false, "suitableForPensioner": false, "fieldsObjects": [{"id": "200900002", "label": "Bankovnictví a finanční služby"}, {"id": "200900022", "label": "Pojišťovnictví"}], "professionsObjects": [{"id": "201100470", "label": "Bankovní poradce"}, {"id": "201100473", "label": "Bankovní specialista"}, {"id": "201100065", "label": "Finanční poradce"}, {"id": "201100469", "label": "Osobní bankéř"}, {"id": "201100217", "label": "Pojišťovací poradce"}], "locations": [{"ter
+## Deloitte LU | https://www.deloitte.com/lu/en/careers.html
+  -> https://www.deloitte.com/lu/en/careers.html 200 Careers | Deloitte Luxembourg
+  L Job search -> https://jobs.deloitte.lu/go/View-all-Jobs/9826901/
+  L Search Deloitte jobs -> https://jobs.deloitte.lu/go/View-all-Jobs/9826901/
+  L Trainees Discover our programs -> https://jobs.deloitte.lu/go/Trainees/3746701
+  L Entry-levels Start making an impact -> https://jobs.deloitte.lu/go/Juniors/3746301
+  L Experienced Where will you take your experience? -> https://jobs.deloitte.lu/go/Experienced/3745901
+  L Explore Tech jobs -> https://jobs.deloitte.lu/go/Technology-&-Cyber-Security/3746601/
+  L Job Search -> https://jobs.deloitte.lu/
+  P 87x www.deloitte.com/lu/en/careers.html | Who we are -> https://www.deloitte.com/lu/en/careers.html#
+  P 24x www.deloitte.com/lu/en/services/consulting/services/~?icid | Engineering, AI & Data -> https://www.deloitte.com/lu/en/services/consulting/services/engineering-ai-data.html?icid=top_core-business-operations
+  P 12x www.deloitte.com/lu/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/lu/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview
+  P 10x www.deloitte.com/lu/en/Industries/~/about.html?icid | Life Sciences & Healthcare -> https://www.deloitte.com/lu/en/Industries/life-sciences-health-care/about.html?icid=top_about
+  P 10x www.deloitte.com/lu/en/Industries/~?icid | Power, Utilities & Renewables -> https://www.deloitte.com/lu/en/Industries/power-utilities-renewables.html?icid=top_power-utilities-renewables
+  P 9x www.deloitte.com/lu/en/careers/deloitte-life/benefits/~ | Your life in Luxembourg Careers -> https://www.deloitte.com/lu/en/careers/deloitte-life/benefits/your-life-in-luxembourg.html
 
-## VR Karriere | https://www.vr.de/karriere/stellenangebote.html?search=praktikum
-  -> https://www.vr.de/karriere/stellenangebote.html?search=praktikum 200 Stellenangebote - Volksbanken Raiffeisenbanken
+## Magenta | https://karriere.magenta.at/
+  FEHLER Page.goto: net::ERR_NAME_NOT_RESOLVED at https://karriere.magenta.at/
+Call log:
+  - navigating to "https://karriere.magenta.at/", waiting until "domco
+
+## BearingPoint | https://www.bearingpoint.com/en/careers/open-roles/
+  -> https://www.bearingpoint.com/en/careers/open-roles/ 200 Career Opportunities | BearingPoint
   FRAME about:blank
-  L Highlight Bereichsleitung Vertriebsmanagement (m/w/d) Volksbank im Elb -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Bereichsleitung Digitalbank (m/w/d) Volksbank im Elbe-Weser- -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Bereichsleitung Firmenkunden (m/w/d) Volksbank Westerstede e -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Mitarbeiter Kreditsachbearbeitung (m/w/d) Spar- und Darlehns -> https://www.vr.de/karriere/jobs/mitarbeiter-kreditsachbearbeitung-m-w-d-spar-und-darlehnskasse-bockum-hoevel-eg-mhQCqu.html
-  L Highlight Kundenberater DigitalesBeratungsCenter (m/w/d) -in Vollzeit- -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Mitarbeiter Kundenservice für die Region Altensteig und Pfal -> https://www.vr.de/karriere/jobs/***
-  L Highlight Leitung Rechnungswesen (m/w/d) Volksbank Ascheberg-Senden eG -> https://www.vr.de/karriere/jobs/leitung-rechnungswesen-m-w-d-volksbank-ascheberg-senden-eg-tg7znd.html
-  L Highlight Privatkundenberater /in (m/w/d) Volksbank Schermbeck eG Sche -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Spezialist (m/w/d) für den Bereich Gesamtbanksteuerung im Au -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Interner Revisor (m/w/d) im Außendienst mit Schwerpunkt Allg -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Auslagerungsmanager (m/w/d) für Genossenschaftsbanken VR-Die -> https://www.vr.de/karriere/jobs/auslagerungsmanager-m-w-d-fuer-genossenschaftsbanken-vr-dienstleistungsgenossenschaft-eg-hXGFNf.html
-  L Highlight Trainee (m/w/d) für den Bereich Interne Revision im Außendie -> https://www.vr.de/karriere/jobs/***
-  L Highlight Leitung Unternehmensentwicklung BANK IM BISTUM ESSEN eG Esse -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Referent Grundsatz (m/w/d) mit Fokus Kreditgeschäft / Banken -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Referent Grundsatz (m/w/d) mit Fokus Gesamtbanksteuerung / B -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Referent Grundsatz (m/w/d) Säule I / Säule III (Bankenaufsic -> https://www.vr.de/karriere/jobs/referent-grundsatz-m-w-d-saeule-i-saeule-iii-bankenaufsichtsrecht-pruefung-genoverband-ev-uZxKOW.html
-  L Highlight (Senior) Consultant Kreditmanagement (m/w/d) mit Fokus Kredi -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Senior Consultant Kreditmanagement (m/w/d) mit Fokus Problem -> https://www.vr.de/karriere/jobs/senior-consultant-kreditmanagement-m-w-d-mit-fokus-problemkreditmanagement-awado-gmbh-wirtschaftspruefungsgesellschaft-l0bb7t.html
-  L Highlight (Senior) Consultant Kreditmanagement (m/w/d) mit Fokus Kredi -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight (Senior) Consultant Kreditmanagement (m/w/d) mit Fokus Kredi -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Vorstandsmitglied Gesamtvertrieb Volksbank Viersen eG Vierse -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Vorstands-Assistenz (m/w/d) Volksbank Köln Bonn eG Bonn Fach -> https://www.vr.de/karriere/jobs/vorstands-assistenz-m-w-d-volksbank-koeln-bonn-eg-BmdeXQ.html
-  L Highlight stellv. Leitung Volksbank Krefeld Immobilien GmbH Volksbank  -> https://www.vr.de/karriere/jobs/***.html
-  L Highlight Leiter Geschäftsstelle Dionysiusplatz Krefeld (m/w/d) | Fili -> https://www.vr.de/karriere/jobs/leiter-geschaeftsstelle-dionysiusplatz-krefeld-m-w-d-filial-und-kundenberatung-volksbank-duesseldorf-krefeld-neuss-eg-OXxUdi.html
-  L Highlight Teamleiter Problemkreditbearbeitung (m/w/d) Volksbank Düssel -> https://www.vr.de/karriere/jobs/***.html
-  P 40x www.vr.de/karriere/jobs/~ | Highlight Bereichsleitung Vertriebsmanagement (m/w -> https://www.vr.de/karriere/jobs/***.html
-  P 6x www.vr.de/karriere/~ | Wir als Arbeitgeber -> https://www.vr.de/karriere/wir-als-arbeitgeber.html
-  P 3x www.vr.de/privatkunden.html | Privatkunden -> https://www.vr.de/privatkunden.html
-  P 3x www.vr.de/karriere/stellenangebote.html | Stellenangebote -> https://www.vr.de/karriere/stellenangebote.html
-  P 3x www.vr.de/impressum.html | Impressum -> https://www.vr.de/impressum.html
-  P 3x www.vr.de/datenschutz.html | Datenschutz -> https://www.vr.de/datenschutz.html
+  L  -> https://www.bearingpoint.com/en/careers/open-roles/
+  L Toggle location -> https://www.bearingpoint.com/en/careers/open-roles/#
+  L Toggle mobile navigation -> https://www.bearingpoint.com/en/careers/open-roles/#
+  L back -> https://www.bearingpoint.com/en/careers/open-roles/#
+  L Open Roles -> https://www.bearingpoint.com/en/careers/open-roles/
+  L Africa - Middle East -> https://www.bearingpoint.com/en-africa/careers/open-roles/
+  L Belgium -> https://www.bearingpoint.com/en-be/careers/open-roles/
+  L China -> https://www.bearingpoint.com/zh-cn/careers/open-roles/
+  L Czech Republic -> https://www.bearingpoint.com/en-cz/careers/open-roles/
+  L Denmark -> https://www.bearingpoint.com/en-dk/careers/open-roles/
+  L Finland -> https://www.bearingpoint.com/en-fi/careers/open-roles/
+  L India -> https://www.bearingpoint.com/en-in/careers/open-roles/
+  L Ireland -> https://www.bearingpoint.com/en-ie/careers/open-roles/
+  L Luxembourg -> https://www.bearingpoint.com/en-lu/careers/open-roles/
+  L Netherlands -> https://www.bearingpoint.com/en-nl/careers/open-roles/
+  L Norway -> https://www.bearingpoint.com/en-no/careers/open-roles/
+  L Poland -> https://www.bearingpoint.com/en-pl/careers/open-roles/
+  L Portugal -> https://www.bearingpoint.com/en-pt/careers/open-roles/
+  L Romania -> https://www.bearingpoint.com/en-ro/careers/open-roles/
+  L Singapore -> https://www.bearingpoint.com/en-sg/careers/open-roles/
+  L Sweden -> https://www.bearingpoint.com/en-se/careers/open-roles/
+  L Turkey -> https://www.bearingpoint.com/en-tr/careers/open-roles/
+  L United Arab Emirates -> https://www.bearingpoint.com/en-ae/careers/open-roles/
+  L United Kingdom -> https://www.bearingpoint.com/en-gb/careers/open-roles/
+  L USA -> https://www.bearingpoint.com/en-us/careers/open-roles/
+  P 39x www.bearingpoint.com/en/careers/open-roles/ |  -> https://www.bearingpoint.com/en/careers/open-roles/
+  P 30x www.bearingpoint.com/en/industries/~/~/ |  -> https://www.bearingpoint.com/en/industries/banking-and-capital-markets/modern-banking-platforms/
+  P 20x www.bearingpoint.com/en/industries/~/ |  -> https://www.bearingpoint.com/en/industries/banking-and-capital-markets/
+  P 18x www.bearingpoint.com/en/services/~/~/ |  -> https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
+  P 16x www.bearingpoint.com/en/services/spotlight/~/ |  -> https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
+  P 14x www.bearingpoint.com/en/industries/telecommunications/~/ |  -> https://www.bearingpoint.com/en/industries/telecommunications/marketing-and-customer-experience/
 
-## Oaklins CZ | https://www.oaklins.com/cz/en/careers/
-  -> https://www.oaklins.com/cz/en/careers/ 404 Page not found - Oaklins
-  P 6x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/legal/ | Impressum -> https://www.oaklins.com/legal/
-  T Manage cookie consent To provide the best experience, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent may adversely affect certain features and functions. Accept all cookies Deny View preferences 404 404 404: Page not
+## Forvis Mazars | https://www.forvismazars.com/de/de/karriere
+  -> https://karriere-de.forvismazars.com/ 200 Karriere im Audit, Tax & Advisory | Forvis Mazars
+  L Jobs bei Forvis Mazars -> https://karriere-de.forvismazars.com/stellensuche
+  L Komm zu uns -> https://karriere-de.forvismazars.com/stellensuche
+  L Zu allen Stellen -> https://karriere-de.forvismazars.com/stellensuche
+  P 10x # |  -> tel:+49 341 60 03 2430
+  P 10x www.linkedin.com/in/~/ |  -> https://www.linkedin.com/in/annett-kwias-934957ba/
+  P 8x karriere-de.forvismazars.com/stellensuche | Jobs bei Forvis Mazars -> https://karriere-de.forvismazars.com/stellensuche
+  P 7x karriere-de.forvismazars.com/~ | Diversity & Inclusion -> https://karriere-de.forvismazars.com/diversity-and-inclusion
+  P 5x karriere-de.forvismazars.com/service-lines/rechtsberatung | Rechtsberatung -> https://karriere-de.forvismazars.com/service-lines/rechtsberatung
+  P 5x karriere-de.forvismazars.com/senioritaetslevel/studenten | Übersicht -> https://karriere-de.forvismazars.com/senioritaetslevel/studenten
