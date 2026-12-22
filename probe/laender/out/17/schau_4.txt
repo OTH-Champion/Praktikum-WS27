@@ -1,0 +1,16 @@
+
+## Sea | https://career.sea.com/jobs?keyword=intern
+  -> https://career.sea.com/jobs?keyword=intern 200 Sea Careers | Search
+  X GET https://career.sea.com/api/user/job/category?search_channel=3 
+  X GET https://career.sea.com/api/user/job/list?external_entity_id=3&limit=10&offset=0&post_type=1&search_content=intern 
+  X GET https://career.sea.com/?_rsc=QsxRzy58luoz_qpw 
+  X GET https://career.sea.com/early-careers-internships?_rsc=QsxRzy58luoz_qpw 
+  X GET https://career.sea.com/position/J00291233?_rsc=QsxRzy58luoz_qpw 
+  X GET https://career.sea.com/position/J02224910?_rsc=QsxRzy58luoz_qpw 
+  X GET https://career.sea.com/position/J02178663?_rsc=QsxRzy58luoz_qpw 
+  T Careers Home Jobs Early Careers & Internships Filter by Job Category Engineering and Technology People Product Management Compliance Strategy Intern Project Management Digitalent Programme Corporate Real Estate Finance Location São Paulo Shanghai Shenzhen Bandung Bekasi Jakarta Medan Solo Yogyakarta Tokyo Kuala Lumpur Sabah Sarawak Mexico City Manila Singapore Seoul Taipei Bangkok Hanoi Ho Chi Minh City Level Entry Level Experienced (Individual Contributor) Experienced (Team Lead) Internship Team Sea AI Lab (SAIL) Sea Corporate Lab Sea Labs Indonesia Sea Corporate Corporate IT Infrastructure Available positions (64) AI Solutions Engineer (Marketplace) - Sea Labs Engineering and Technology Ja
+  P 10x career.sea.com/position/# | AI Solutions Engineer (Marketplace) - Sea Labs Eng -> https://career.sea.com/position/J00291233
+  P 5x career.sea.com/ | Careers -> https://career.sea.com/
+  P 3x career.sea.com/jobs | Jobs -> https://career.sea.com/jobs
+  P 3x career.sea.com/~ | Early Careers & Internships -> https://career.sea.com/early-careers-internships
+  J 27 GET https://career.sea.com/api/user/job/category?search_channel=3 BODY  REC {"id": 107453, "name": "Sea AI Lab (SAIL)", "job_count": 1, "sub_categories": [{"id": 100008, "name": "Intern", "job_count": 1, "sub_categories": [], "external_link": ""}], "external_link": ""}
