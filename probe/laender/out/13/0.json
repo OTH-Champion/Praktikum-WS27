@@ -1,0 +1,270 @@
+[
+ {
+  "name": "Lufthansa",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.lufthansagroup.careers/de",
+     "status": 200,
+     "titel": "Lufthansa Group Careers",
+     "url": "https://www.lufthansagroup.careers/de"
+    },
+    {
+     "final": "https://apply.lufthansagroup.careers/index.php?ac=search_result&search_criterion_channel%5B%5D=12&language=2",
+     "status": 200,
+     "titel": "Job portal | Career-Portal | lufthansagroup.careers",
+     "url": "https://apply.lufthansagroup.careers/index.php?ac=search_result&language=2"
+    },
+    {
+     "fehler": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://lufthansagroup.careers/en\", waiting until \"dom",
+     "url": "https://lufthansagroup.careers/en"
+    }
+   ],
+   "sigs": {
+    "beesite": [
+     "beesite",
+     "milchundzucker"
+    ],
+    "phenom": [
+     "/widgets"
+    ]
+   },
+   "hosts": {
+    "apply.lufthansagroup.careers": 89,
+    "lufthansagroup.careers": 11,
+    "www.facebook.com": 3,
+    "www.linkedin.com": 3,
+    "www.xing.com": 2,
+    "www.openstreetmap.org": 1,
+    "twitter.com": 1,
+    "x.com": 1,
+    "wa.me": 1,
+    "www.youtube.com": 1,
+    "instagram.com": 1,
+    "www.tiktok.com": 1,
+    "blog.lufthansagroup.careers": 1
+   },
+   "laenderlinks": {
+    "OPT Lufthansa Aviation Training Germany GmbH": "5997",
+    "OPT Lufthansa Systems Poland Sp. z o.o.": "5745",
+    "OPT Lufthansa Technik Malta Ltd": "5908",
+    "OPT Lufthansa Technik Portugal S.A": "9746",
+    "OPT time:matters Netherlands B.V.": "9538"
+   }
+  },
+  "basis": {
+   "stellen": 27,
+   "praktika": 7,
+   "laender_alle": {
+    "unbekannt": 19,
+    "DE": 4,
+    "fremd": 2,
+    "MT": 1,
+    "HR": 1
+   },
+   "laender_praktika": {
+    "DE": 3,
+    "unbekannt": 2,
+    "fremd": 1,
+    "HR": 1
+   }
+  },
+  "sek": 75
+ },
+ {
+  "name": "Dr. Wieselhuber & Partner",
+  "ats": "browser",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.wieselhuber.de/karriere/",
+     "status": 200,
+     "titel": "Karriere • W&P",
+     "zahl": [
+      "15 Stellenanzeigen"
+     ],
+     "url": "https://www.wieselhuber.de/karriere/"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.wieselhuber.de": 66,
+    "www.instagram.com": 13,
+    "www.linkedin.com": 1,
+    "www.facebook.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 15,
+   "praktika": 0,
+   "laender_alle": {
+    "DE": 15
+   },
+   "laender_praktika": {}
+  },
+  "sek": 12
+ },
+ {
+  "name": "Bacardi",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.bacardilimited.com/",
+     "status": 200,
+     "titel": "Jobs | Bacardi",
+     "zahl": [
+      "20+ open"
+     ],
+     "url": "https://jobs.bacardilimited.com/"
+    },
+    {
+     "final": "https://www.bacardilimited.com/careers/",
+     "status": 200,
+     "titel": "Bacardi Careers | Bacardi Jobs - Bacardi Limited",
+     "url": "https://www.bacardilimited.com/careers/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "bacardi/wd3/Jobs_Bacardi"
+    ]
+   },
+   "hosts": {
+    "www.bacardilimited.com": 62,
+    "www.instagram.com": 57,
+    "jobs.bacardilimited.com": 40,
+    "www.linkedin.com": 7,
+    "www.youtube.com": 3,
+    "www.bacardi.com": 2,
+    "www.greygoose.com": 2,
+    "www.patrontequila.com": 2,
+    "www.martini.com": 2,
+    "www.dewars.com": 2,
+    "www.bombaysapphire.com": 2,
+    "contact.bacardilimited.com": 2,
+    "debtholder.bacardilimited.com": 2,
+    "bacardi.wd3.myworkdayjobs.com": 1,
+    "shareholder.bacardilimited.com": 1,
+    "browser-update.org": 1,
+    "media.bacardilimited.com": 1,
+    "bacardi.holderaccess.com": 1,
+    "asystem-library.s3.amazonaws.com": 1
+   },
+   "laenderlinks": {
+    "Local Country Information": "https://www.bacardilimited.com/country-info/usa/",
+    "Global Leadership": "https://www.bacardilimited.com/our-company/global-leadership-team/"
+   }
+  },
+  "basis": {
+   "stellen": 79,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 34,
+    "fremd": 16,
+    "ES": 9,
+    "IT": 5,
+    "NL": 3,
+    "PL": 3,
+    "GB": 3,
+    "FR": 2,
+    "CH": 1,
+    "BE": 1,
+    "DE": 1,
+    "BR": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Jobs_Bacardi",
+   "sites": {},
+   "gesamt": 133,
+   "laender_facette": [
+    "Australia=1",
+    "Belgium=1",
+    "Brazil=3",
+    "Costa Rica=4",
+    "France=18",
+    "Germany=3",
+    "India=14",
+    "Italy=10",
+    "Mexico=12",
+    "Netherlands=4",
+    "Philippines=4",
+    "Poland=5",
+    "Puerto Rico=4",
+    "Spain=17",
+    "Switzerland=1",
+    "Thailand=2",
+    "United Kingdom=19",
+    "United States of America=18"
+   ]
+  },
+  "sek": 62
+ },
+ {
+  "name": "Pennylane",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.pennylane.com/fr/careers",
+     "status": 404,
+     "titel": "404 - Page not found: /careers | Pennylane",
+     "url": "https://www.pennylane.com/careers"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/pennylane",
+     "status": 200,
+     "titel": "Pennylane SAS Jobs",
+     "url": "https://jobs.ashbyhq.com/pennylane"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "pennylane"
+    ]
+   },
+   "hosts": {
+    "jobs.ashbyhq.com": 209,
+    "www.ashbyhq.com": 4,
+    "www.pennylane.com": 3
+   },
+   "laenderlinks": {
+    "OPT All France (remote) (24)": "968fda04-dc2d-4845-9f8e-825afe5bc8fd",
+    "OPT France (19)": "48a73f9a-8aa4-4f82-9827-78ee6beaf116",
+    "OPT Germany (remote) (17)": "45d109b3-b6fa-4459-96c0-cbb5cd8ea2d6",
+    "OPT Ireland (remote) (4)": "78ad028b-2428-4c30-9e82-3343d08854aa",
+    "OPT Italy (3)": "4ee55e96-b6f2-4d4c-868b-69b8221e8b05",
+    "OPT Portugal (remote) (6)": "2a59f37e-a3f1-44a8-b804-920efc45ae99",
+    "OPT Spain (1)": "fc435cec-2dfd-462e-ae13-d9a059531658",
+    "OPT Spain (remote) (7)": "58fc580a-cf5c-4970-a802-f38d494e3994",
+    "OPT United Kingdom (remote) (5)": "b428fcdc-e907-47f6-84da-fdc495e0a0ac",
+    "Legal Ops\n\nG&A • France • Full time • Re": "https://jobs.ashbyhq.com/pennylane/51120f25-71d5-429c-b681-79258829f7ac"
+   }
+  },
+  "basis": {
+   "stellen": 209,
+   "praktika": 1,
+   "laender_alle": {
+    "FR": 189,
+    "DE": 27,
+    "ES": 9,
+    "PT": 6,
+    "GB": 5,
+    "IE": 4,
+    "IT": 3
+   },
+   "laender_praktika": {
+    "FR": 1
+   }
+  },
+  "sek": 15
+ }
+]
