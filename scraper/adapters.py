@@ -554,6 +554,7 @@ class SuccessFactors:
                     locs = [locs]
                 out.append({
                     "url": f"{base}/job/{slug}/{jid}-{locale}/",
+                    "key": str(jid),  # gleiche Stelle in mehreren Sprachen nur einmal
                     "title": clean(html_to_text(r.get("unifiedStandardTitle") or r.get("title") or "")),
                     "locations": [clean(html_to_text(l)) for l in locs if l],
                     "posted": parse_date(r.get("unifiedStandardStart") or ""),
