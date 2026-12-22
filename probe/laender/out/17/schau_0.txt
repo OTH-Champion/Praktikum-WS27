@@ -1,0 +1,25 @@
+
+## UBS Student | https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131
+  -> https://jobs.ubs.com/TGNewUI/Search/Home/Home?partnerid=25008&siteid=5176#home 200 Search Jobs at UBS Job Board for Graduates
+  X GET https://jobs.ubs.com/TgNewUI/CandidateZone/Ajax/AngularTgsettingLoad?partnerId=25008&siteId=5131 
+  X POST https://jobs.ubs.com/TgNewUI/Search/Ajax/HomeSearch partnerId=25008&siteId=5131
+  X POST https://jobs.ubs.com/TgNewUI/WebTracker/WebTracker/GetScript {"PartnerId":"25008","SiteId":"5131","PageId":"/TGNewUI/Home","GetBodyTag":true}
+  X GET https://jobs.ubs.com/TGNewUI/NG-Widgets/browser/assets/i18n/GlobalResources.en-US.json 
+  X GET https://jobs.ubs.com/TgNewUI/CandidateZone/Ajax/AngularTgsettingLoad?partnerId=25008&siteId=5176 
+  X POST https://jobs.ubs.com/TgNewUI/Search/Ajax/HomeSearch partnerId=25008&siteId=5176
+  X POST https://jobs.ubs.com/TgNewUI/WebTracker/WebTracker/GetScript {"PartnerId":"25008","SiteId":"5176","PageId":"/TGNewUI/Home","GetBodyTag":true}
+  X GET https://jobs.ubs.com/TGNewUI/NG-Widgets/browser/assets/i18n/GlobalResources.en-US.json 
+  T Opportunityawaits... http://jobs.ubs.com/TGNewUI/Search/Home/Home?partnerid=25008&siteid=5176 Skip to main content Job search About us Early careers Professional careers Apprentices FAQ Sign In Search from over 32 opportunities Search job opportunities that match your interests title, function category, business divisions, keywords Search location location Search Most recent jobs posted Internship in Group Risk Control - Pune India Business management, administration and support Group Functions Your role Interested in working with data to help businesses understand and manage risk, but not sure where to start? Do you want to work for a firm with a truly global footprint that consistently ran
+  P 38x jobs.ubs.com/ | Back -> https://jobs.ubs.com/#0
+  P 10x jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid&siteid&PageType&jobid | Internship in Group Risk Control - Pune -> https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5176&PageType=JobDetails&jobid=354187
+
+## Google Intern | https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE
+  -> https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE 200 Search Jobs — Google Careers
+  FRAME https://feedback-pa.clients6.google.com/static/proxy.html?usegapi=1&jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.smUXTMp7CeY.O%2Fd%3D1%2Frs%3DAHpOo
+  L Go to next page -> https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE&page=2
+  P 20x www.google.com/about/careers/applications/jobs/results/~?target_level | Learn more about Mechanical Engineer Intern, PhD,  -> https://www.google.com/about/careers/applications/jobs/results/98194553416098502-mechanical-engineer-intern-phd-summer-2027?target_level=INTERN_AND_AP
+  P 3x www.google.com/about/careers/applications/ | Careers -> https://www.google.com/about/careers/applications/
+  P 3x www.instagram.com/lifeatgoogle/ | View our Instagram feed (Opens in a new tab) -> https://www.instagram.com/lifeatgoogle/
+  P 3x twitter.com/lifeatgoogle | View our Twitter feed (Opens in a new tab) -> https://twitter.com/lifeatgoogle
+  P 3x www.youtube.com/lifeatgoogle | View our YouTube channel (Opens in a new tab) -> https://www.youtube.com/lifeatgoogle
+  P 3x www.linkedin.com/company/google/jobs/ | View LinkedIn (Opens in a new tab) -> https://www.linkedin.com/company/google/jobs/
