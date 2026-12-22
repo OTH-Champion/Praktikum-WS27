@@ -105,6 +105,21 @@ def enel():
 def zebj():
     pg = seite("https://zeb-career.com/de/jobs", r"api|jobs\?")
     p(pg.evaluate("[...new Set([...document.querySelectorAll('a[href*=\"/jobs/\"]')].map(a=>a.innerText.trim().slice(0,60)+' '+a.href))].join('\\n')")[:6000]); p(pg.evaluate("document.body.innerText")[:800])
+def karten():
+    from scraper.common import html_to_text
+    from scraper.adapters import Avature
+    for u in ("https://careers.unicredit.eu/en_GB/jobsearch", "https://careers.unicredit.eu/de_DE/jobsearch", "https://jobs.siemens.com/en_US/externaljobs", "https://jobs.totalenergies.com/en_US/careers",
+              "https://recruitment.macquarie.com/en_US/careers", "https://jobs.lenovo.com/en_US/careers", "https://apply.deloitte.ch/CHCareers", "https://deloittecm.avature.net/en_US/careers",
+              "https://deloittebe.avature.net/en_US/careers", "https://apply.deloittece.com/en_US/careers", "https://apply.deloitte.co.uk/UKEarlyCareers", "https://careers.fonterra.com/careers"):
+        try:
+            raw = h.get(f"{u}/SearchJobs/internship/").text
+            t = re.split(r"<article[\\s>]", raw)[1:3]
+            p("##", u)
+            for x in t: p("  KARTE", repr(html_to_text(x[:x.find("</article>")])[:500]))
+            r = Avature()._treffer(raw, u)
+            if r:
+                d = html_to_text(h.get(r[0]["url"]).text); i = d.find(r[0]["title"][:20]); p("  DETAIL", r[0]["url"], repr(d[max(0, i-200):i+900]))
+        except Exception as e: p(u, repr(e)[:200])
 def fresenius2():
     par = json.dumps({"language": "de-DE", "limit": 100, "offset": 0, "include_term_counts": True, "term_ids": ["fdfe488f-befc-5ac9-be80-ea59356f3a73"]}, separators=(",", ":")).encode().hex()
     pg = seite("https://karriere.fresenius.de/job-suche?encodedParameters=" + par, r"api.careers")
@@ -120,7 +135,7 @@ def bmw2():
     p("LINKS", pg.evaluate("[...new Set([...document.querySelectorAll('a[href]')].map(a=>a.innerText.trim().slice(0,30)+' '+a.href))].filter(x=>/bmwgroup.jobs|career|job/.test(x)).slice(0,80)"))
     for u in ("https://www.bmwgroup.jobs/de/de/jobs/_jcr_content/main/layoutcontainer_copy_565949652/jobfinder30_copy.jobfinder_table.content.html?rowIndex=0&blockCount=1000",):
         pg.goto(u, timeout=60000); t = pg.content(); p("BROWSER", len(t), len(set(re.findall(r"job-description[^\"]+", t)))); p(t[:3000])
-for i, f in enumerate((audi4, fres3, enel, zebj)):
+for i, f in enumerate((karten,)):
     if i % 6 == T:
         try: f()
         except Exception as e: p("FEHLER", f.__name__, repr(e)[:500])
