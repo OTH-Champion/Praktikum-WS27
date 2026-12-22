@@ -92,21 +92,11 @@
       list_url: https://cdn.jobylon.com/jobs/companies/3262/embed/v2/?show_filters=1
       job_link: emp\.jobylon\.com/jobs/\d+
       default_land: "NO"
-- name: MP Corporate Finance
-  ats: personio
-  url: https://mp-corporate-finance.jobs.personio.com
-  career_url: https://www.mp-corporatefinance.com/careers
-- name: bank99
-  ats: browser   # Stellenbörse der Österreichischen Post, Bereich bank99
-  career_url: https://bank99.at/karriere
-  list_url: https://karriere.post.at/go/bank99/4384101/
-  job_link: karriere\.post\.at/job/[^?#]+/\d+
-  default_land: AT
 - name: Oaklins
   ats: browser   # je Land eine eigene Karriereseite
   career_url: https://www.oaklins.com/
   list_url: https://www.oaklins.com/at/en/careers/
-  job_link: (oaklins\.com/[a-z]{2,8}/[a-z]{2}/career/[^/?#]+|careers-nl\.oaklins\.com/[^/?#]+(/en)?$)
+  job_link: (oaklins\.com/[a-z]{2,8}/[a-z]{2}/career/(?!keine-offene|open-application)[^/?#]+|careers-nl\.oaklins\.com/[^/?#]+(/en)?$)
   extra_urls:
     - https://www.oaklins.com/de/en/careers/
     - https://www.oaklins.com/ch/en/careers/
@@ -144,60 +134,68 @@
   list_url: https://jobs.volksbankwien.at/
   job_link: jobs\.volksbankwien\.at/jobs/\d+/
   default_land: AT
-- name: Volksbanken Raiffeisenbanken (Deutschland)
-  ats: browser
-  career_url: https://www.vr.de/karriere.html
-  list_url: https://www.vr.de/karriere/stellenangebote.html
-  job_link: vr\.de/karriere/jobs/[^/?#]+\.html
-  default_land: DE
-- name: BAWAG
-  ats: browser
-  career_url: https://www.bawag.at/bawag/ueber-uns/karriere
-  list_url: https://jobs-talent.bawag.at/
-  job_link: jobs-talent\.bawag\.at/.*\d{3,}
-  default_land: AT
-- name: PAYONE
-  ats: successfactors
-  url: https://jobs.worldline.com/payone
-  locales: [en_US, de_DE]
-  career_url: https://www.payone.com/DE-de/ueber-uns/karriere
-  default_land: DE
-- name: Worldline
-  ats: successfactors
-  url: https://jobs.worldline.com
-  career_url: https://jobs.worldline.com/
 - name: Grant Thornton
-  ats: recruitee   # Deutschland
-  url: https://grantthornton.recruitee.com
+  ats: browser   # Deutschland (Talentsoft)
   career_url: https://www.grantthornton.global/en/careers/
+  list_url: https://gtde-career.talent-soft.com/stelle/liste-aller-stellen.aspx?all=1&mode=list
+  job_link: gtde-career\.talent-soft\.com/stelle/stelle-[^/?#]+\.aspx
+  follow: liste-aller-stellen\.aspx\?.*page=\d+
+  default_land: DE
   weitere_quellen:
-    - land: Österreich
-      ats: recruitee
-      url: https://grantthorntonaustria.recruitee.com
-    - land: Großbritannien
-      ats: workday
-      url: https://ukgrantt.wd3.myworkdayjobs.com/CareersGrantThornton
-      default_land: GB
-    - land: Irland
-      ats: oracle
-      url: https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GrantThorntonIrelandExperiencedHires
-      default_land: IE
-    - land: Niederlande
-      ats: browser
-      list_url: https://www.werkenbijgrantthornton.nl/vacatures/
-      job_link: werkenbijgrantthornton\.nl/vacature/[^/?#]+
-      default_land: NL
-    - land: Australien
-      ats: workday
-      url: https://grantthorntonaus.wd105.myworkdayjobs.com/GTA
-      default_land: AU
-- name: UniCredit
-  ats: browser   # Avature
-  career_url: https://careers.unicredit.eu/
-  list_url: https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15
-  job_link: careers\.unicredit\.eu/[a-z]{2}_[A-Z]{2}/jobsearch/JobDetail/[^?#]*\d+
+    - {land: Österreich, ats: recruitee, url: "https://grantthorntonaustria.recruitee.com"}
+    - {land: Frankreich, ats: recruitee, url: "https://grantthornton.recruitee.com"}
+    - {land: Großbritannien, ats: workday, url: "https://ukgrantt.wd3.myworkdayjobs.com/CareersGrantThornton", default_land: GB}
+    - {land: Irland, ats: oracle, url: "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GrantThorntonIrelandExperiencedHires", default_land: IE}
+    - {land: Niederlande, ats: browser, list_url: "https://www.werkenbijgrantthornton.nl/vacatures/", job_link: 'werkenbijgrantthornton\.nl/vacature/[^/?#]+', default_land: NL}
+    - {land: Australien, ats: workday, url: "https://grantthorntonaus.wd105.myworkdayjobs.com/GTA", default_land: AU}
+- name: KPMG
+  ats: browser   # Deutschland
+  career_url: https://kpmg.com/xx/en/careers.html
+  list_url: https://jobs.kpmg.de/?currentPage=1&pageSize=100
+  job_link: /job-invite/\d+
+  weitere_quellen:
+    - {land: Österreich, ats: successfactors, url: "https://bewerbung.kpmg.at", locales: [de_DE, en_US], default_land: AT}
+    - {land: Schweiz, ats: browser, list_url: "https://jobs-ch.kpmg.com/?lang=en", job_link: 'jobs-ch\.kpmg\.com/(offene-stellen|job-vacancies)/[^/]+/[0-9a-f-]{36}', default_land: CH}
+    - {land: Italien, ats: successfactors, url: "https://careers.kpmg.it", locales: [it_IT, en_US], default_land: IT}
+    - {land: Frankreich, ats: successfactors, url: "https://emplois.kpmg.fr", locales: [fr_FR, en_US], default_land: FR}
+    - {land: Irland, ats: avature, url: "https://kpmgireland.avature.net/careers", default_land: IE}
+    - {land: Ungarn, ats: browser, list_url: "https://jobs.kpmg.hu/en/jobs", job_link: 'jobs\.kpmg\.hu/(en/)?jobs/\d+', default_land: HU}
+    - {land: Niederlande, ats: browser, list_url: "https://www.werkenbijkpmg.nl/vacatures/stages-scripties", job_link: 'werkenbijkpmg\.nl/vacature/[^/?#]+', default_land: NL}
+- name: PwC
+  ats: phenom
+  url: https://jobs-au.pwc.com/au/en/search-results
+  default_land: AU
+  weitere_quellen:
+    - {land: Italien, ats: phenom, url: "https://jobs-it.pwc.com/it/it/search-results", default_land: IT}
+    - {land: Schweiz, ats: browser, list_url: "https://jobs.pwc.ch/?lang=en", job_link: 'jobs\.pwc\.ch/(offene-stellen|job-vacancies)/[^/]+/[0-9a-f-]{36}', default_land: CH}
+- name: Deloitte
+  ats: avature
+  url: https://apply.deloitte.ch/CHCareers
+  default_land: CH
+  weitere_quellen:
+    - {land: Irland, ats: workday, urls: ["https://deloitteie.wd3.myworkdayjobs.com/Early_Careers", "https://deloitteie.wd3.myworkdayjobs.com/Experienced_Professionals"], default_land: IE}
+    - {land: Italien und Mittelmeerraum, ats: avature, url: "https://deloittecm.avature.net/en_US/careers"}
+    - {land: Belgien, ats: avature, url: "https://deloittebe.avature.net/en_US/careers", default_land: BE}
+    - {land: Mittel- und Osteuropa, ats: avature, url: "https://apply.deloittece.com/en_US/careers"}
+    - {land: Südostasien, ats: successfactors, url: "https://jobs.sea.deloitte.com"}
+    - {land: Niederlande, ats: browser, list_url: "https://werkenbijdeloitte.nl/vacatures/", job_link: 'werkenbijdeloitte\.nl/vacature/[^/?#]+', default_land: NL}
+- name: Deutsche Bahn
+  ats: browser
+  career_url: https://db.jobs/de-de
+  list_url: https://db.jobs/service/search/de-de/5441588?query=praktikum&itemsPerPage=100&pageNum=0
+  job_link: db\.jobs/de-de/Suche/.*jobId=\d+
   auto_next: 0
-  pages: {template: "https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset={offset}", step: 15, max_pages: 45}
-  extra_urls:
-    - https://careers.unicredit.eu/de_DE/jobsearch/SearchJobs/praktikum
-    - https://careers.unicredit.eu/de_DE/jobsearch/SearchJobs/praktikant
+  pages: {template: "https://db.jobs/service/search/de-de/5441588?query=praktikum&itemsPerPage=100&pageNum={offset}", step: 1, max_pages: 15}
+  default_land: DE
+- name: Deutsche Telekom
+  ats: browser
+  list_url: https://magenta.onlyfy.jobs/candidate/widget/y6lvdyzt
+  job_link: magenta\.onlyfy\.jobs/.*/job/\w{12,}
+  default_land: AT
+- name: Hilti
+  ats: browser
+  list_url: https://careers.hilti.group/en/jobs/?search=intern
+  job_link: careers\.hilti\.group/[a-z-]+/jobs/[\w-]*\d+[\w-]*/[^/?#]+
+  auto_next: 0
+  pages: {template: "https://careers.hilti.group/en/jobs/?search=intern&page={page}", step: 1, max_pages: 15}
+  extra_urls: ["https://careers.hilti.group/de-de/jobs/?search=praktikum", "https://careers.hilti.group/de-at/jobs/?search=praktikum"]

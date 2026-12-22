@@ -22,6 +22,8 @@ for l in z:
                     f = []; _walk_json(json.loads(b), f)
                     if f: js.append((len(f), r.request.method, r.url, (r.request.post_data or "")[:300], f[0]))
         except Exception: pass
+    xhr = []
+    page.on("request", lambda r, xhr=xhr: xhr.append(f'{r.method} {r.url[:260]} {(r.post_data or "")[:500]}') if r.resource_type in ('xhr','fetch') else None)
     page.on("response", on)
     out.append(f"\n## {n} | {u}")
     try:
@@ -38,6 +40,9 @@ for l in z:
         for k, r in SIGS.items():
             s = sorted({m if isinstance(m, str) else "/".join(m) for m in r.findall(blob)})
             if s: out.append(f"  SIG {k}: {s[:6]}")
+        if rx and rx[0] == 'XHR':
+            out += [f'  X {x}' for x in xhr if not re.search('sprinklr|usercentrics|cookie|analytics|google|sentry|adobe|demdex', x)][:25]
+            out.append('  T ' + re.sub(r'\s+', ' ', page.evaluate('document.body.innerText'))[:700])
         if rx:
             hit = [(h, t) for h, t in L if re.search(rx[0], h + " " + t, re.I)]
             for h, t in list(dict.fromkeys(hit))[:25]: out.append(f"  L {t[:70]} -> {h[:170]}")
