@@ -1203,11 +1203,6 @@ class Radancy:
         base = f"{u.scheme}://{u.netloc}"
         path = u.path.rstrip("/")
         lang = (re.match(r"^/([a-z]{2}(?:-[a-z]{2})?)(?:/|$)", path) or [None, ""])[1]
-        if lang and not lang.startswith("en"):  # Sprache wird in der Sitzung gemerkt: Seite einmal öffnen
-            try:
-                http.get(comp["url"], headers={"Accept": "text/html"})
-            except Exception:  # noqa: BLE001
-                pass
         cands = [path] if path.endswith("search-jobs") else []
         cands += [f"/{lang}/search-jobs" if lang else "", "/search-jobs", path]
         out = []
@@ -1249,7 +1244,7 @@ class Radancy:
         print(f"    [radancy] Suchpfad {path}")
         seen = set()
         for ti, term in enumerate(_search_terms(comp, settings)):
-            term_new = 0
+            term_new, neu_urls = 0, set()
             for page in range(1, comp.get("max_pages", 60) + 1):
                 q = urlencode({"ActiveFacetID": 0, "CurrentPage": page, "RecordsPerPage": 100, "Distance": 50,
                                "RadiusUnitType": 0, "Keywords": term, "Location": "", "ShowRadius": "False",
@@ -1268,6 +1263,8 @@ class Radancy:
                     if not m:
                         continue
                     found += 1
+                    if page == 1:
+                        neu_urls.add(m.group(1))
                     if urljoin(base, m.group(1)) not in seen:
                         seen.add(urljoin(base, m.group(1)))
                         new += 1
@@ -1287,7 +1284,9 @@ class Radancy:
                 # manche Seiten ignorieren RecordsPerPage (z. B. 15 je Seite): weiterblättern, bis nichts Neues kommt
                 if not found or not new:
                     break
-            if ti > 0 and not term_new:  # Suchbegriff wird ignoriert: weitere Begriffe bringen nichts
+            if ti == 0:
+                erste = neu_urls
+            elif term != "internship" and neu_urls == erste:  # Suchbegriff wird ignoriert: weitere Begriffe bringen nichts
                 break
         return _uniq(out)
 
@@ -1446,27 +1445,21 @@ class BrassRing:
                 "EncryptedSessionValue": ses.group(1) if ses else "", "FacetFilterFields": {"Facet": []},
                 "PowerSearchOptions": {"PowerSearchOption": []}, "SortType": "LastUpdated"}
         out = []
-        for term in comp.get("suchbegriffe") or [""]:  # "" = alle Stellen
-            for seite in range(1, comp.get("max_pages", 20) + 1):
-                pfad = "MatchedJobs" if seite == 1 else "ProcessSortAndShowMoreJobs"
-                d = http.json(f"{base}/TgNewUI/Search/Ajax/{pfad}", method="POST", headers=kopf,
-                              json={**body, "Keyword": term, "keyword": term, "pageNumber": seite})
-                jobs = (d.get("Jobs") or {}).get("Job") or []
-                neu = 0
-                for j in jobs:
-                    f = {q.get("QuestionName", "").lower(): clean(html_to_text(q.get("Value"))) for q in j.get("Questions") or []}
-                    jid = f.get("reqid")
-                    if not jid or any(o["key"] == jid for o in out):
-                        continue
-                    neu += 1
-                    out.append({"url": f"{base}/TGnewUI/Search/home/HomeWithPreLoad?partnerid={ids['partnerid']}&siteid={ids['siteid']}"
-                                       f"&PageType=JobDetails&jobid={jid}", "key": jid, "title": f.get("jobtitle") or "",
-                                "locations": [f[k] for k in comp.get("ortsfelder") or [] if f.get(k)],
-                                "posted": parse_date(f.get("lastupdated")), "text": f.get("jobdescription") or ""})
-                    if len(out) == 1:
-                        print("    [brassring] Felder: " + "; ".join(f"{k}={v[:40]}" for k, v in f.items() if v))
-                if not neu or len(out) >= (d.get("JobsCount") or 0):
-                    break
+        for term in comp.get("suchbegriffe") or [""]:  # "" = alle Stellen (höchstens 50 je Abruf)
+            d = http.json(f"{base}/TgNewUI/Search/Ajax/MatchedJobs", method="POST", headers=kopf, json={**body, "Keyword": term})
+            jobs = (d.get("Jobs") or {}).get("Job") or []
+            for j in jobs:
+                f = {(q.get("QuestionName") or "").lower(): clean(html_to_text(q.get("Value") or "")) for q in j.get("Questions") or []}
+                jid = f.get("reqid")
+                if not jid or any(o["key"] == jid for o in out):
+                    continue
+                if not out:
+                    print("    [brassring] Felder: " + "; ".join(f"{k}={v[:40]}" for k, v in f.items() if v))
+                out.append({"url": f"{base}/TGnewUI/Search/home/HomeWithPreLoad?partnerid={ids['partnerid']}&siteid={ids['siteid']}"
+                                   f"&PageType=JobDetails&jobid={jid}", "key": jid, "title": f.get("jobtitle") or "",
+                            "locations": [f[k] for k in comp.get("ortsfelder") or [] if f.get(k)],
+                            "posted": parse_date(f.get("lastupdated")), "text": f.get("jobdescription") or ""})
+            print(f"    [brassring] {term or 'alle'}: {len(jobs)} von {d.get('JobsCount')} Stellen gelesen")
         return out
 
     def detail(self, http, comp, job):
@@ -1492,6 +1485,44 @@ class Jungheinrich:
             if len(rows) < 100:
                 break
         return _uniq(out)
+
+    def detail(self, http, comp, job):
+        return fetch_html_detail(http, job["url"])
+
+
+class Softgarden:
+    """Karriereseiten von Softgarden (<firma>.career.softgarden.de oder eigene Adresse): vollständige Stellenliste
+    in /jobs.feed.json (die Seite selbst zeigt nur die ersten Stellen)."""
+
+    def list(self, http, comp, settings):
+        u = urlparse(comp["url"])
+        base = f"{u.scheme}://{u.netloc}"
+        out = []
+        for e in http.json(f"{base}/jobs.feed.json").get("dataFeedElement") or []:
+            jp = e.get("item") or {}
+            jid = jp.get("identifier")
+            jid = jid.get("value") if isinstance(jid, dict) else jid
+            locs, hints = jsonld_locations(jp)
+            out.append({"url": jp.get("url") or f"{base}/jobs/{jid}/", "key": str(jid), "title": clean(html_to_text(jp.get("title"))),
+                        "locations": locs, "country_hints": hints, "posted": parse_date(jp.get("datePosted")),
+                        "text": html_to_text(jp.get("description"))})
+        return _uniq(out)
+
+
+class HtmlListe:
+    """Stellenliste, die eine Seite per POST als HTML nachlädt. Konfiguration: url, daten (Formularinhalt), job_link."""
+
+    def list(self, http, comp, settings):
+        raw = http.request("POST", comp["url"], data=comp["daten"],
+                           headers={"Content-Type": "application/x-www-form-urlencoded; charset=UTF-8", "X-Requested-With": "XMLHttpRequest"}).text
+        raw = raw.replace("\\/", "/").replace('\\"', '"')
+        rx, out = re.compile(comp["job_link"]), {}
+        for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', raw, re.S):
+            titel = clean(html_to_text(m.group(2)))
+            u = urljoin(comp.get("career_url") or comp["url"], m.group(1))
+            if rx.search(u) and titel and not re.match(r"(details|mehr|more|apply|bewerben)", titel, re.I):
+                out.setdefault(u, {"url": u, "title": titel, "locations": []})
+        return list(out.values())
 
     def detail(self, http, comp, job):
         return fetch_html_detail(http, job["url"])
@@ -1537,7 +1568,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(), "jungheinrich": Jungheinrich(),
+    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(), "brassring": BrassRing(), "tencent": Tencent(), "softgarden": Softgarden(), "htmlliste": HtmlListe(), "jungheinrich": Jungheinrich(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),

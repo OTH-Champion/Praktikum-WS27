@@ -567,9 +567,7 @@
 
 - name: ING
   ats: radancy
-  urls:
-    - https://careers.ing.com/en/search-jobs
-    - https://careers.ing.com/de/search-jobs
+  url: https://careers.ing.com/en/search-jobs
   career_url: https://careers.ing.com/
 
 - name: Philips
@@ -628,11 +626,11 @@
   career_url: https://careers.roche.com/
 
 - name: UBS
-  ats: brassring   # Nachwuchs (5176) und Berufserfahrene (5155), alle Länder
-  urls:
-    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5176
-    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5155
+  ats: brassring   # Nachwuchs (alle Stellen) und Berufserfahrene (nur Suche nach Praktika), alle Länder
+  url: https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5176
   career_url: https://www.ubs.com/global/en/careers.html
+  weitere_quellen:
+    - {land: Berufserfahrene, ats: brassring, url: "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5155", suchbegriffe: [intern, praktikum]}
 
 - name: Shell
   ats: workday
@@ -803,10 +801,9 @@
   job_link: karriere\.block-gruppe\.de/(?!stellenangebote\.html)[^?#]*\d[^?#]*\.html
 
 - name: L'Osteria
-  ats: browser
+  ats: softgarden
+  url: https://losteria.career.softgarden.de
   career_url: https://losteria.net/de/karriere/
-  list_url: https://losteria.career.softgarden.de/
-  job_link: softgarden\.de/job/\d+
 
 - name: Hans im Glück
   ats: browser
@@ -1515,12 +1512,8 @@
   ats: smartrecruiters
   url: https://jobs.smartrecruiters.com/Wavestone1
   career_url: https://www.wavestone.com/en/careers/our-offers/
-  weitere_quellen:
-    - {land: Deutschland, ats: browser, list_url: "https://germany-career.wavestone.com/", job_link: 'germany-career\.wavestone\.com/jobs/\d+/', default_land: DE}
-    - {land: Österreich, ats: browser, list_url: "https://austria-career.wavestone.com/", job_link: 'austria-career\.wavestone\.com/jobs/\d+/', default_land: AT}
-    - {land: Schweiz, ats: browser, list_url: "https://switzerland-career.wavestone.com/", job_link: 'switzerland-career\.wavestone\.com/jobs/\d+/', default_land: CH}
-    - {land: Polen, ats: browser, list_url: "https://poland-career.wavestone.com/", job_link: 'poland-career\.wavestone\.com/jobs/\d+/', default_land: PL}
-    - {land: Rumänien, ats: browser, list_url: "https://romania-career.wavestone.com/", job_link: 'romania-career\.wavestone\.com/jobs/\d+/', default_land: RO}
+  weitere_quellen:   # eine Liste für Deutschland, Österreich, Schweiz, Polen, Rumänien
+    - {land: Deutschsprachige Länder und Osteuropa, ats: softgarden, url: "https://germany-career.wavestone.com"}
 
 - name: d-fine
   ats: browser   # d.vinci
@@ -1665,9 +1658,7 @@
     - {land: Deutschland, ats: browser, list_url: "https://karriere.heidelbergmaterials.com/search", extra_urls: ["https://karriere.heidelbergmaterials.com/berufseinstieg/praktikum"], job_link: '(karriere|career)\.heidelbergmaterials\.com/jobs/[^/?#]+/[0-9a-f-]{36}', default_land: DE}
 - name: TUI
   ats: radancy
-  urls:
-    - https://careers.tuigroup.com/en/search-jobs
-    - https://careers.tuigroup.com/de/search-jobs
+  url: https://careers.tuigroup.com/en/search-jobs
   career_url: https://careers.tuigroup.com/
 - name: Fraport
   ats: browser
@@ -2340,6 +2331,9 @@
   list_url: https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche
   job_link: burda\.com/de/karriere/jobs-bewerbung/jobsuche/detail/[^/?#]+
   default_land: DE
+  pages:
+    template: https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche/page-{page}
+    max_pages: 12
   weitere_quellen:
     - {land: SmartRecruiters, ats: smartrecruiters, url: "https://jobs.smartrecruiters.com/hubertburdamedia"}
 
@@ -2645,6 +2639,8 @@
   ats: workday
   url: https://onetp.wd1.myworkdayjobs.com/Teleperformance
   career_url: https://www.teleperformance.com/en-us/careers/
+  weitere_quellen:
+    - {land: Deutschland, ats: softgarden, url: "https://jobs-tp.career.softgarden.de", default_land: DE}
 - name: Danaher (Leica, Beckman Coulter, Cepheid …)
   ats: workday
   url: https://danaher.wd1.myworkdayjobs.com/DanaherJobs
@@ -2984,9 +2980,7 @@
   career_url: https://jobs.bechtle.com/
 - name: A&O Shearman
   ats: radancy
-  urls:
-    - https://careers.aoshearman.com/en/search-jobs
-    - https://careers.aoshearman.com/de/search-jobs
+  url: https://careers.aoshearman.com/en/search-jobs
   career_url: https://careers.aoshearman.com/en
 - name: Infront Consulting
   ats: greenhouse
@@ -3005,10 +2999,11 @@
   url: https://thomann.jobs.personio.de
   career_url: https://www.thomann.de/de/jobs.html
 - name: DPD Deutschland
-  ats: browser   # recruitee/dpd zeigt nur die Niederlande
-  career_url: https://www.dpd.com/de/de/karriere/
-  list_url: https://www.dpd.com/de/de/karriere/aktuelle-stellenangebote-und-jobs/
+  ats: htmlliste   # recruitee/dpd zeigt nur die Niederlande
+  url: https://www.dpd.com/de/wp-admin/admin-ajax.php
+  daten: action=dpd_job_finder_filter&job_show=All&job_page_number=1&job_page_number_mobile=1&keyword=&keyword_location=&radius=10&profession_level=&field_of_work=&employment_type=&job_location=&pre_filter_title=&show_filter_mobile=1&sort_by=&language=de_DE&extraJobs=
   job_link: /karriere/aktuelle-stellenangebote-und-jobs/stellenanzeige/_job/[^/?#]+
+  career_url: https://www.dpd.com/de/de/karriere/
   default_land: DE
   weitere_quellen:
     - {land: Niederlande, ats: recruitee, url: "https://dpd.recruitee.com", default_land: NL}
@@ -3106,9 +3101,7 @@
   career_url: https://jobs.proximus.com/
 - name: VINCI
   ats: radancy
-  urls:
-    - https://jobs.vinci.com/en/search-jobs
-    - https://jobs.vinci.com/de/search-jobs
+  url: https://jobs.vinci.com/en/search-jobs
   career_url: https://jobs.vinci.com/
 - name: Securitas
   ats: smartrecruiters
@@ -3356,14 +3349,12 @@
   - en_US
   career_url: https://www.nordex-online.com/de/karriere/
 - name: Thüga
-  ats: browser
-  list_url: https://thuegaaktiengesellschaft.career.softgarden.de/
-  job_link: /job/\d+
+  ats: softgarden
+  url: https://thuegaaktiengesellschaft.career.softgarden.de
   career_url: https://www.thuega.de/karriere/
 - name: Siltronic
-  ats: browser
-  list_url: https://siltronic.career.softgarden.de/
-  job_link: /job/\d+
+  ats: softgarden
+  url: https://siltronic.career.softgarden.de
   career_url: https://www.siltronic.com/de/karriere.html
 - name: Aircall
   ats: greenhouse
@@ -3445,10 +3436,9 @@
   extra_urls:
   - https://jobs.voestalpine.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=internship
 - name: STABILO
-  ats: browser
+  ats: softgarden
+  url: https://career.stabilo.com
   career_url: https://career.stabilo.com/
-  list_url: https://career.stabilo.com/
-  job_link: /job/\d+|/jobs/\d+
 - name: abrdn
   ats: workday
   url: https://abrdn.wd3.myworkdayjobs.com/abrdn
@@ -3482,9 +3472,8 @@
   job_link: /job/\d+
   career_url: https://www.grohe.com/de-DE/karriere
 - name: INTERSPORT Deutschland
-  ats: browser
-  list_url: https://karriere.intersport.de/
-  job_link: /job/\d+
+  ats: softgarden
+  url: https://karriere.intersport.de
   career_url: https://karriere.intersport.de/
 - name: Galderma
   ats: workday
@@ -3511,7 +3500,7 @@
   url: https://boards.greenhouse.io/jcdecaux
   career_url: https://www.jcdecaux.com/careers
   weitere_quellen:
-    - {land: Deutschland (Wall), ats: browser, list_url: "https://jobs.wall.de/", job_link: 'jobs\.wall\.de/jobs/\d+/', default_land: DE}
+    - {land: Deutschland (Wall), ats: softgarden, url: "https://jobs.wall.de", default_land: DE}
 - name: Oerlikon
   ats: successfactors
   url: https://careers.oerlikon.com

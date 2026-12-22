@@ -1,109 +1,151 @@
 # Testlauf
+- name: UBS
+  ats: brassring   # Nachwuchs (alle Stellen) und Berufserfahrene (nur Suche nach Praktika), alle Länder
+  url: https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5176
+  career_url: https://www.ubs.com/global/en/careers.html
+  weitere_quellen:
+    - {land: Berufserfahrene, ats: brassring, url: "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5155", suchbegriffe: [intern, praktikum]}
 - name: ING
   ats: radancy
-  urls:
-    - https://careers.ing.com/en/search-jobs
-    - https://careers.ing.com/de/search-jobs
+  url: https://careers.ing.com/en/search-jobs
   career_url: https://careers.ing.com/
 - name: A&O Shearman
   ats: radancy
-  urls:
-    - https://careers.aoshearman.com/en/search-jobs
-    - https://careers.aoshearman.com/de/search-jobs
+  url: https://careers.aoshearman.com/en/search-jobs
   career_url: https://careers.aoshearman.com/en
-- name: VINCI
-  ats: radancy
-  urls:
-    - https://jobs.vinci.com/en/search-jobs
-    - https://jobs.vinci.com/de/search-jobs
-  career_url: https://jobs.vinci.com/
 - name: TUI
   ats: radancy
-  urls:
-    - https://careers.tuigroup.com/en/search-jobs
-    - https://careers.tuigroup.com/de/search-jobs
+  url: https://careers.tuigroup.com/en/search-jobs
   career_url: https://careers.tuigroup.com/
-- name: Jungheinrich
-  ats: jungheinrich   # weltweite Stellensuche des Konzerns (greenhouse/jungheinrich zeigt nur Großbritannien)
-  url: https://www.jungheinrich.com/en/career
-  career_url: https://www.jungheinrich.com/en/career
+- name: DPD Deutschland
+  ats: htmlliste   # recruitee/dpd zeigt nur die Niederlande
+  url: https://www.dpd.com/de/wp-admin/admin-ajax.php
+  daten: action=dpd_job_finder_filter&job_show=All&job_page_number=1&job_page_number_mobile=1&keyword=&keyword_location=&radius=10&profession_level=&field_of_work=&employment_type=&job_location=&pre_filter_title=&show_filter_mobile=1&sort_by=&language=de_DE&extraJobs=
+  job_link: /karriere/aktuelle-stellenangebote-und-jobs/stellenanzeige/_job/[^/?#]+
+  career_url: https://www.dpd.com/de/de/karriere/
+  default_land: DE
   weitere_quellen:
-    - {land: Großbritannien, ats: greenhouse, url: "https://boards.greenhouse.io/jungheinrich"}
-- name: UBS
-  ats: brassring   # Nachwuchs (5176) und Berufserfahrene (5155), alle Länder
-  urls:
-    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5176
-    - https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5155
-  career_url: https://www.ubs.com/global/en/careers.html
-- name: Tencent
-  ats: tencent
-  url: https://careers.tencent.com/en-us/search.html
-  career_url: https://careers.tencent.com/en-us/
-- name: Heineken
-  ats: browser
-  career_url: https://careers.theheinekencompany.com/
-  list_url: https://careers.theheinekencompany.com/Job-Listing?combine=intern
-  job_link: theheinekencompany\.com/job/[^/]+/[^/]+/[^/?#]+
+    - {land: Niederlande, ats: recruitee, url: "https://dpd.recruitee.com", default_land: NL}
+- name: Hubert Burda Media
+  ats: browser   # gemeinsame Stellensuche aller Burda-Gesellschaften
+  career_url: https://www.burda.com/de/karriere/
+  list_url: https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche
+  job_link: burda\.com/de/karriere/jobs-bewerbung/jobsuche/detail/[^/?#]+
+  default_land: DE
   pages:
-    template: https://careers.theheinekencompany.com/Job-Listing?combine=intern&page=0%2C0%2C{page}
-    max_pages: 10
-  extra_urls:
-    - https://careers.theheinekencompany.com/Job-Listing?combine=praktik
-    - https://careers.theheinekencompany.com/Job-Listing?combine=stage
-- name: Google
-  ats: browser
-  career_url: https://www.google.com/about/careers/applications/jobs/results/
-  list_url: https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE
-  job_link: jobs/results/\d+
-  pages:
-    template: https://www.google.com/about/careers/applications/jobs/results/?target_level=INTERN_AND_APPRENTICE&page={page}
-    max_pages: 15
-- name: Quantum Systems
-  ats: recruitee   # ashby/quantum gehört einer gleichnamigen Firma aus London
-  url: https://career.quantum-systems.com
-  career_url: https://career.quantum-systems.com/
+    template: https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche/page-{page}
+    max_pages: 12
+  weitere_quellen:
+    - {land: SmartRecruiters, ats: smartrecruiters, url: "https://jobs.smartrecruiters.com/hubertburdamedia"}
+- name: L'Osteria
+  ats: softgarden
+  url: https://losteria.career.softgarden.de
+  career_url: https://losteria.net/de/karriere/
+- name: Thüga
+  ats: softgarden
+  url: https://thuegaaktiengesellschaft.career.softgarden.de
+  career_url: https://www.thuega.de/karriere/
+- name: Siltronic
+  ats: softgarden
+  url: https://siltronic.career.softgarden.de
+  career_url: https://www.siltronic.com/de/karriere.html
+- name: STABILO
+  ats: softgarden
+  url: https://career.stabilo.com
+  career_url: https://career.stabilo.com/
+- name: INTERSPORT Deutschland
+  ats: softgarden
+  url: https://karriere.intersport.de
+  career_url: https://karriere.intersport.de/
+- name: Wavestone (ehem. Q_PERIOR)
+  ats: smartrecruiters
+  url: https://jobs.smartrecruiters.com/Wavestone1
+  career_url: https://www.wavestone.com/en/careers/our-offers/
+  weitere_quellen:   # eine Liste für Deutschland, Österreich, Schweiz, Polen, Rumänien
+    - {land: Deutschsprachige Länder und Osteuropa, ats: softgarden, url: "https://germany-career.wavestone.com"}
 - name: JCDecaux
   ats: greenhouse
   url: https://boards.greenhouse.io/jcdecaux
   career_url: https://www.jcdecaux.com/careers
   weitere_quellen:
-    - {land: Deutschland (Wall), ats: browser, list_url: "https://jobs.wall.de/", job_link: 'jobs\.wall\.de/jobs/\d+/', default_land: DE}
-- name: Sodexo
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/Sodexo
-  career_url: https://careers.sodexo.com/
+    - {land: Deutschland (Wall), ats: softgarden, url: "https://jobs.wall.de", default_land: DE}
+- name: Teleperformance
+  ats: workday
+  url: https://onetp.wd1.myworkdayjobs.com/Teleperformance
+  career_url: https://www.teleperformance.com/en-us/careers/
   weitere_quellen:
-    - {land: Deutschland, ats: browser, list_url: "https://sodexo.helixjobs.com/services/joblist", job_link: 'sodexo\.helixjobs\.com/services/jobad\?prj=\w+', default_land: DE}
-- name: Mitsubishi Electric
-  ats: successfactors   # nur Spanien: empleo.mitsubishielectric.es (andere Länder haben eigene Portale)
-  url: https://empleo.mitsubishielectric.es
-  locale: es_ES
-  may_be_empty: true
-  career_url: https://empleo.mitsubishielectric.es/
-  weitere_quellen:
-    - {land: Deutschland, ats: browser, list_url: "https://www.mitsubishielectric-jobs.de/jobs/", job_link: 'mitsubishielectric-jobs\.de/jobs/[^/?#]+-j\d+\.html', default_land: DE}
-- name: Škoda
-  ats: successfactors
-  url: https://jobs.volkswagen-group.com/Skoda
-  career_url: https://jobs.volkswagen-group.com/Skoda
-  weitere_quellen:
-    - {land: Karriereseite, ats: browser, list_url: "https://www.skoda-career.com/work-at-skoda", job_link: 'skoda-career\.com/work-at-skoda/job-detail/\d+', default_land: CZ}
-- name: MP Corporate Finance
-  ats: personio
-  url: https://mp-corporate-finance.jobs.personio.com
-  career_url: https://www.mp-corporatefinance.com/careers
-- name: BAWAG
-  ats: successfactors
-  url: https://jobs.bawaggroup.at
-  locales: [de_DE, en_US]
-  career_url: https://www.bawag.at/bawag/ueber-uns/karriere
-  default_land: AT
-- name: Woolworths
-  ats: avature
-  url: https://careers.woolworthsgroup.com.au/en_GB/apply
-  suchpfad: search-jobs
-  career_url: https://careers.woolworthsgroup.com.au/
-- name: Fletcher Building
-  ats: avature
-  url: https://careers.fbcareers.com/careers
-  career_url: https://fletcherbuilding.com/careers
+    - {land: Deutschland, ats: softgarden, url: "https://jobs-tp.career.softgarden.de", default_land: DE}
+- name: Sea Group (Shopee)
+  ats: browser   # Stellenportal career.sea.com (das frühere Workable-Konto hat keine Stellen)
+  career_url: https://career.sea.com/
+  list_url: https://career.sea.com/jobs?keyword=intern
+  job_link: career\.sea\.com/position/J\d+
+- name: Verbund
+  ats: browser
+  career_url: https://jobs.verbund.com/de
+  list_url: https://jobs.verbund.com/de/jobportal/offene-stellen
+  job_link: jobs\.verbund\.com/de/jobportal/[^?#]+/[^/?#]{8,}
+- name: INVERTO
+  ats: browser   # BCG-Tochter (Einkauf/Supply Chain), d.vinci
+  career_url: https://inverto.com/en/careers/search-jobs/
+  list_url: https://inverto.com/en/careers/search-jobs/
+  job_link: inverto\.dvinci-hr\.com/(en|de)/p/homepage_(en|de)/jobs/\d+
+- name: d-fine
+  ats: browser   # d.vinci
+  career_url: https://www.d-fine.com/karriere/stellenportal/
+  list_url: https://jobs.d-fine.com/de/jobs
+  job_link: jobs\.d-fine\.com/(de|en)/jobs/\d+/
+  extra_urls:
+    - https://jobs.d-fine.com/en/jobs
+- name: Ebner Stolz
+  ats: browser   # RSM Ebner Stolz: Wirtschaftsprüfung, Steuer- und Managementberatung
+  career_url: https://www.ebnerstolz.de/de/karriere/stellenangebote/
+  list_url: https://www.ebnerstolz.de/de/karriere/stellenangebote/
+  job_link: ebnerstolz\.de/de/karriere/stellenangebote/[^/?#]+-v\d+\.html
+- name: 4flow
+  ats: browser   # Supply-Chain-Beratung
+  career_url: https://careers.4flow.com/
+  list_url: https://careers.4flow.com/search
+  job_link: careers\.4flow\.com/jobs/[^/?#]+/[0-9a-f-]{36}
+- name: IKEA
+  ats: radancy
+  url: https://jobs.ikea.com/en/search-jobs
+  career_url: https://jobs.ikea.com/
+- name: L'Oréal
+  ats: radancy
+  url: https://careers.loreal.com/en/search-jobs
+  career_url: https://careers.loreal.com/
+- name: Munich Re
+  ats: radancy   # Stellenbörse der Munich-Re-Gruppe inkl. ERGO
+  url: https://careers.munichre.com/de/jobsuche
+  html_search: true   # die Such-Schnittstelle ignoriert Suchbegriffe (liefert nur die 15 neuesten Stellen)
+  career_url: https://careers.munichre.com/de/jobsuche
+  unterfirmen:
+    ERGO: \bERGO\b
+- name: British American Tobacco
+  ats: radancy
+  url: https://careers.bat.com/en/search-jobs
+  career_url: https://careers.bat.com/
+- name: Takeda
+  ats: radancy
+  url: https://jobs.takeda.com/search-jobs
+  career_url: https://jobs.takeda.com/
+- name: Adecco Group
+  ats: radancy
+  url: https://careers.adeccogroup.com/en/search-jobs
+  career_url: https://careers.adeccogroup.com/en
+- name: Intuit
+  ats: radancy
+  url: https://jobs.intuit.com/search-jobs
+  career_url: https://jobs.intuit.com/
+- name: Arm
+  ats: radancy
+  url: https://careers.arm.com/search-jobs
+  career_url: https://careers.arm.com/
+- name: Beiersdorf
+  ats: browser   # die internationale Suche enthält alle Länder, die deutsche nur Deutschland
+  career_url: https://www.beiersdorf.com/career/your-application/job-search
+  list_url: https://www.beiersdorf.com/career/your-application/job-search
+  job_link: /(karriere|career)/jobs/[0-9a-f]{32}
+  extra_urls:
+    - https://www.beiersdorf.de/karriere/deine-bewerbung/jobsuche
