@@ -1,18 +1,12 @@
-  P 3x jobs.volkswagen-group.com/content/Privacy-Policy/?locale | Privacy Policy -> https://jobs.volkswagen-group.com/content/Privacy-Policy/?locale=en_US
-  J 130 POST https://jobs.volkswagen-group.com/services/jobs/options/facetValues/ BODY {"page":0,"keywords":"","locationsearch":"","sortby":"referencedate","sortdir":"desc","sortfield":"title","recordsperpage":25,"startrow":0,"facetquery":{"facet":true,"mincount":1,"limit":5000,"fields":["city","facility","department","customfield2","shifttype","customfield3"],"sort":"index","showPick REC {"translated": "", "name": "Full-time", "count": 157}
-  J 130 POST https://jobs.volkswagen-group.com/services/jobs/options/facetValues/ BODY {"page":0,"keywords":"","locationsearch":"","sortby":"referencedate","sortdir":"desc","sortfield":"title","recordsperpage":25,"startrow":0,"facetquery":{"facet":true,"mincount":1,"limit":5000,"fields":["city","facility","department","customfield2","shifttype","customfield3"],"sort":"index","showPick REC {"translated": "", "name": "Full-time", "count": 157}
-  J 192 GET https://www.pwc.ch/en/careers-with-pwc/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  J 192 GET https://www.pwc.ch/en/careers-with-pwc/_jcr_content.dynamic.json BODY  REC {"code": "af", "domain": "https://www.pwc.com/af/en.html", "name": "Afghanistan", "territoryFinder": false}
-  J 2 GET https://c.go-mpulse.net/api/config.json?key=GZCM9-CJ7UJ-QXSTX-ZGJFD-8QHDY&d=www.pwc.ch&t=5993214&v=1.815.70&sl=0&si=745f5568-ad95-4dd2-b2ba-11f08bc37210-tqglys&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
-  P 4x apply.deloitte.com/en_US/careers/SearchJobs?3_5_3&sort | Entry level -> https://apply.deloitte.com/en_US/careers/SearchJobs?3_5_3=477%2C478%2C480&sort=relevancy
-  P 3x www2.deloitte.com/us/en/footerlinks1/~ | Terms of use -> https://www2.deloitte.com/us/en/footerlinks1/terms-of-use.html
-  T Skip to content Deloitte US Home Jobs Events Login Welcome to careers at Deloitte What impact will you make? At Deloitte, you'll have the opportunity to enhance your experience or launch your career working side-by-side with talented professionals and thought leaders. Search and apply for a job today. Search jobs Search for open positions Search Student & entry level opportunities Launch your care
-  P 15x www.mtu.de/maintenance/commercial-maintenance/~/ | MTUPlus Intelligent Solutions -> https://www.mtu.de/maintenance/commercial-maintenance/mtuplus-intelligent-solutions/
-  P 13x www.mtu.de/investors/ | Investors -> https://www.mtu.de/investors/
-  P 11x www.mtu.de/about-us/ | About us -> https://www.mtu.de/about-us/
-  P 10x careers.hilti.group/en/~/ | WHO WE ARE -> https://careers.hilti.group/en/who-we-are/
-  P 10x careers.hilti.group/en/jobs/?page&search | 2 -> https://careers.hilti.group/en/jobs/?page=2&search=intern#results
-  P 3x careers.hilti.group/en/jobs/ | Go to jobs page -> https://careers.hilti.group/en/jobs/
-  P 3x karriere-at.forvismazars.com/tax/ |  -> https://karriere-at.forvismazars.com/tax/
-  P 3x karriere-at.forvismazars.com/audit/ |  -> https://karriere-at.forvismazars.com/audit/
-  P 3x karriere-at.forvismazars.com/financial-advisory/ |  -> https://karriere-at.forvismazars.com/financial-advisory/
+  J 9 GET https://unpkg.com/emoji-mart-vue-fast@15.0.5/data/google.json BODY  REC {"id": "smileys", "name": "Smileys & Emotion", "emojis": ["grinning", "smiley", "smile", "grin", "laughing", "sweat_smile", "rolling_on_the_floor_laughing", "joy", "slightly_smiling_face", "upside_down_face", "melting_face", "wink", "blush", "innocent", "smiling_face_with_3_hearts", "heart_eyes", "star-struck", "kissing_heart", "kissing", "relaxed", "kissing_closed_eyes", "kissing_smiling_eyes", "smiling_face_with_tear", "yum", "stuck_out_tongue", "stuck_out_tongue_winking_eye", "zany_face", "stuck_out_tongue_closed_eyes", "money_mouth_face", "hugging_face", "face_with_hand_over_mouth", "face_with_open_eyes_and_hand_over_mouth", "face_with_peeking_eye", "shushing_face", "thinking_face", "sal
+  J 4 GET https://api.paradox.ai/api/v3/widget/eijeslqgmgqqosnfewif/w/rules?widget_page_url=https:%2F%2Fkpmg.com%2Fsg%2Fen%2Fcareers.html BODY  REC {"id": 157740, "name": "Page URL", "type": 0, "matching": "", "default_value": ""}
+  J 3 GET https://api.paradox.ai/api/v3/widget/eijeslqgmgqqosnfewif/w/init?widget_page_url=https:%2F%2Fkpmg.com%2Fsg%2Fen%2Fcareers.html&source=2&conversation_id=0&widget_apply_type=0&init_widget=1&catch_all_on=0&kb_on=1&ec_on=0&j BODY  REC {"code": "en", "name": "English"}
+  P 11x www.deloitte.com/be/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/be/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview
+  P 10x www.deloitte.com/be/en/Industries/~?icid | Banking & Capital Markets -> https://www.deloitte.com/be/en/Industries/banking-capital-markets.html?icid=top_banking-capital-markets
+  P 7x www.deloitte.com/be/en/about/story/impact.html | World Impact Collection -> https://www.deloitte.com/be/en/about/story/impact.html
+  P 3x www.audi.com/de/warenkorb |  -> https://www.audi.com/de/warenkorb
+  P 3x www.audi.com/de/~?set_locale | DE -> https://www.audi.com/de/karriere-bei-audidriven-by-tech-driven-by-people-17124?set_locale=true
+  P 3x www.audi.com/en/~?set_locale | EN -> https://www.audi.com/en/careers-at-audidriven-by-tech-driven-by-people-17124?set_locale=true
+  P 18x www.bearingpoint.com/en/services/~/~/ |  -> https://www.bearingpoint.com/en/services/people-and-strategy/new-ways-of-working-change/
+  P 16x www.bearingpoint.com/en/services/spotlight/~/ |  -> https://www.bearingpoint.com/en/services/spotlight/corporate-sustainability-reporting-directive/
+  P 14x www.bearingpoint.com/en/industries/telecommunications/~/ |  -> https://www.bearingpoint.com/en/industries/telecommunications/marketing-and-customer-experience/
