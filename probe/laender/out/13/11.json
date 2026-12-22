@@ -1,0 +1,253 @@
+[
+ {
+  "name": "Equinor",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.equinor.com/careers/jobs",
+     "status": 200,
+     "titel": "Equinor",
+     "url": "https://www.equinor.com/careers/jobs"
+    }
+   ],
+   "sigs": {},
+   "hosts": {
+    "www.equinor.com": 39,
+    "www.cookiebot.com": 3,
+    "vimeo.com": 3,
+    "business.safety.google": 2,
+    "www.cloudflare.com": 1,
+    "siteimprove.com": 1,
+    "www.facebook.com": 1,
+    "www.instagram.com": 1,
+    "www.linkedin.com": 1,
+    "www.youtube.com": 1,
+    "consentcdn.cookiebot.com": 1
+   },
+   "laenderlinks": {
+    "HL en-GB": "https://www.equinor.com/careers/jobs"
+   }
+  },
+  "basis": {
+   "stellen": 6,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 3,
+    "fremd": 1,
+    "NO": 1,
+    "GB": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "robots"
+   ],
+   "aktiv": "EQNR",
+   "sites": {
+    "EQCONF": {
+     "treffer": {
+      "intern": 0,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 6,
+   "laender_facette": []
+  },
+  "sek": 26
+ },
+ {
+  "name": "Pliant",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.getpliant.com/en/careers",
+     "status": 200,
+     "titel": "Careers | Pliant",
+     "url": "https://www.getpliant.com/en/careers"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/pliant",
+     "status": 200,
+     "titel": "Pliant Jobs",
+     "block": "captcha",
+     "url": "https://jobs.ashbyhq.com/pliant"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "pliant"
+    ]
+   },
+   "hosts": {
+    "www.getpliant.com": 114,
+    "jobs.ashbyhq.com": 53,
+    "www.linkedin.com": 18,
+    "customer-api.getpliant.com": 4,
+    "partner.getpliant.com": 4,
+    "www.ashbyhq.com": 4,
+    "help.getpliant.com": 2,
+    "app.getpliant.com": 1,
+    "www.youtube.com": 1,
+    "apps.apple.com": 1,
+    "play.google.com": 1,
+    "web.cmp.usercentrics.eu": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.getpliant.com/en/careers",
+    "HL en-gb": "https://www.getpliant.com/en-gb/careers",
+    "HL en-us": "https://www.getpliant.com/en-us/careers",
+    "HL x-default": "https://www.getpliant.com/en/careers",
+    "FX & global Transfers": "https://www.getpliant.com/en/products/fx-global-transfers",
+    "OPT Austria (Remote) (1)": "adaf10fa-4c3c-4993-8f3f-38c298811915",
+    "OPT Berlin, Germany (Hybrid) (6)": "e32a827e-adf6-4c09-b521-6ed3807a7165",
+    "OPT Germany (Remote) (2)": "e4b3c79a-1139-4750-acc6-676b79078534",
+    "OPT London, United Kingdom (Hybrid) (8)": "ccbc70ff-64e3-40c9-99ef-f4d913c78dd0"
+   }
+  },
+  "basis": {
+   "stellen": 26,
+   "praktika": 0,
+   "laender_alle": {
+    "DE": 14,
+    "GB": 8,
+    "fremd": 4,
+    "AT": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 7
+ },
+ {
+  "name": "Under Armour",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.underarmour.com/",
+     "status": 200,
+     "url": "https://careers.underarmour.com/"
+    },
+    {
+     "final": "https://careers.underarmour.com/",
+     "status": 200,
+     "url": "https://careers.underarmour.com"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "career8.successfactors.com",
+     "career8.successfactors.com/career?site=&amp;company=ua&amp;lang=en%5FUS&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE",
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "careers.underarmour.com": 146,
+    "privacy.underarmour.com": 6,
+    "player.vimeo.com": 4,
+    "about.underarmour.com": 2,
+    "www.underarmour.com": 2,
+    "www.facebook.com": 2,
+    "www.instagram.com": 2,
+    "www.linkedin.com": 2,
+    "www.youtube.com": 2
+   },
+   "laenderlinks": {
+    "Deutsch (Deutschland)": "https://careers.underarmour.com/?locale=de_DE",
+    "Español (España)": "https://careers.underarmour.com/?locale=es_ES",
+    "Français (France)": "https://careers.underarmour.com/?locale=fr_FR",
+    "Italiano (Italia)": "https://careers.underarmour.com/?locale=it_IT",
+    "Nederlands (Nederland)": "https://careers.underarmour.com/?locale=nl_NL",
+    "Português (Portugal)": "https://careers.underarmour.com/?locale=pt_PT"
+   }
+  },
+  "basis": {
+   "stellen": 181,
+   "praktika": 13,
+   "laender_alle": {
+    "unbekannt": 181
+   },
+   "laender_praktika": {
+    "unbekannt": 13
+   }
+  },
+  "spezial": {
+   "aktiv": [
+    "en_US",
+    "de_DE"
+   ],
+   "sprachen": [
+    "de_DE",
+    "en_US",
+    "es_ES",
+    "es_MX",
+    "fr_CA",
+    "fr_FR",
+    "it_IT",
+    "nl_NL",
+    "pt_PT"
+   ],
+   "weitere": {
+    "es_ES": {
+     "stellen": 5,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es_MX": {
+     "stellen": 4,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr_CA": {
+     "stellen": 3,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr_FR": {
+     "stellen": 8,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "it_IT": {
+     "stellen": 1,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "nl_NL": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt_PT": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": []
+  },
+  "sek": 34
+ }
+]
