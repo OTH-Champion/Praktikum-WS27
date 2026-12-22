@@ -1,74 +1,58 @@
 
-## KPMG UK | https://www.kpmgcareers.co.uk/search/
-  -> https://www.kpmgcareers.co.uk/search/ 200 Search
+## Audi | https://careers.audi.com/desktop.html#/SEARCH/RESULTS/
+  -> https://careers.audi.com/desktop.html#/SEARCH/RESULTS/ 200 Audi Job Portal
   FRAME about:blank
-  L Applying to KPMG -> https://www.kpmgcareers.co.uk/apprentice/applying-to-kpmg/
-  L Applying to KPMG -> https://www.kpmgcareers.co.uk/undergraduate/applying-to-kpmg/
-  L Applying to KPMG -> https://www.kpmgcareers.co.uk/graduate/applying-to-kpmg/
-  L Applying to KPMG -> https://www.kpmgcareers.co.uk/experienced-professional/applying-to-kpmg/
-  L Search and apply -> https://www.kpmgcareers.co.uk/search/
-  P 10x www.kpmgcareers.co.uk/undergraduate/~/ | Abilities Talent Insight -> https://www.kpmgcareers.co.uk/undergraduate/abilities-talent-insight/
-  P 5x www.kpmgcareers.co.uk/people-culture/~/ | About our firm -> https://www.kpmgcareers.co.uk/people-culture/about-our-firm/
-  P 4x www.kpmgcareers.co.uk/search/ | Skip to main content -> https://www.kpmgcareers.co.uk/search/#bypass-block-anchor
-  P 4x www.kpmgcareers.co.uk/apprentice/~/ | Applying to KPMG -> https://www.kpmgcareers.co.uk/apprentice/applying-to-kpmg/
-  J 2 GET https://content.hotjar.io/cs/tag/settings/95f6de26e07d6.json?r=1997738 BODY  REC {"name": "ArtificialPageview", "args": {}}
-
-## KPMG CZ | https://kpmg.com/cz/cs/careers.html
-  -> https://kpmg.com/cz/cs/careers.html 404 Error 404 – Stránka nenalezena
   FRAME about:blank
-  P 6x kpmg.com/cz/cs/sluzby/poradenske-sluzby/~ | Rodinné firmy -> https://kpmg.com/cz/cs/sluzby/poradenske-sluzby/transformace-rodinnych-firem-a-zajisteni-business-continuity.html
-  P 5x kpmg.com/cz/cs/odvetvi/~ | Cestovní ruch, sport a volný čas -> https://kpmg.com/cz/cs/odvetvi/cestovni-ruch-sport-volny-cas.html
-  P 4x kpmg.com/cz/cs/misc/kontaktujte-nas.html | contact_mail Kontaktujte nás -> https://kpmg.com/cz/cs/misc/kontaktujte-nas.html
-  P 4x kpmg.com/cz/cs.html |  -> https://kpmg.com/cz/cs.html
-  P 4x kpmg.com/cz/cs/sluzby/danove-poradenstvi/~ | Zdanění fyzických osob a imigrační služby -> https://kpmg.com/cz/cs/sluzby/danove-poradenstvi/zdaneni-fyzickych-osob-a-imigracni-sluzby.html
-  P 4x kpmg.com/cz/cs/o-nas.html | Zobrazit vše -> https://kpmg.com/cz/cs/o-nas.html
-  J 163 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/cz/cs BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Czech Republic", "linkURL": "/cz/en.html"}
+  X GET https://careers.audi.com/commons/libs/sapui5/resources/sap/ui/core/EventBus.js 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/pages/Index.view.xml 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/pages/Index.controller.js 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/dialog/DialogReceiver.controller.js 
+  X GET https://careers.audi.com/commons/sap/erecruiting/view/AbstractViewController.js 
+  X GET https://dcs.audi.com/id?d_visid_ver=4.5.2&d_fieldgroup=A&mcorgid=097B467352782F130A490D45%40AdobeOrg&mid=60946965168474731170915395539685984927&ts=1797965298897 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/navigation/Breadcrumbs.view.xml 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/navigation/Breadcrumbs.controller.js 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/search/filter/MySearchDetails.view.xml 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/search/filter/MySearchDetails.controller.js 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/search/filter/AbstractDetails.js 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/user/Login.view.xml 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/user/Login.controller.js 
+  X GET https://careers.audi.com/commons/sap/erecruiting/view/components/user/Login.controller.js 
+  X GET https://careers.audi.com/commons/resources/lang/resourcebundle_en.json 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/hcmx/echo_hdr 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/LocationSet?sap-client=200&sap-language=en 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/HierarchyLevelSet?sap-client=200&sap-language=en 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/LanguageSet?sap-client=200&sap-language=en 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/ContractTypeSet?sap-client=200&sap-language=en 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/FunctionalAreaSet?sap-client=200&sap-language=en 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/CompanySet?sap-client=200&sap-language=en 
+  X GET https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/SalutationSet?sap-client=200&sap-language=en 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/share/ShareSearch.view.xml 
+  X GET https://careers.audi.com/desktop/sap/erecruiting/view/components/share/ShareSearch.controller.js 
+  T Audi Careers Audi Job Portal My Search DE | EN My Profile Career Status Functional Area Posted date Location Language Favorites Reset Search Audi as an employer We create and promote an environment in which you can contribute and develop your potential. With diverse perspectives and additional benefits for every situation. Learn more about us Audi Benefits Audi offers you a strong and comprehensive package of benefits for flexible work schedule, personal development, mobiliy programs and, above all, enjoyment in what you do. Audi Benefits 97 Jobs found + Praktikum - Digitale Plattformen & Technologie, UX & UI (w/m/d) Production Published on 12/22/2026 I-P-114969 + Praktikum - Produktionsplan
+  P 5x careers.audi.com/desktop.html | Audi -> https://careers.audi.com/desktop.html#/SEARCH/SIMPLE
+  P 3x www.audi.com/careers | Audi Careers -> https://www.audi.com/careers
+  J 3 POST https://prod3-live-chat.sprinklr.com/api/livechat/handshake/v2/appHandshake BODY p=%7B%22appId%22%3A%2265eac51a4aeff56c86ee54f1_app_300186998%22%2C%22page%22%3A%22https%3A%2F%2Fcareers.audi.com%2Fdesktop.html%23%2FSEARCH%2FRESULTS%2F%22%2C%22pageTitle%22%3A%22Audi%20Job%20Portal%22%2C%22referralPage%22%3A%22%22%2C%22timezone%22%3A%22UTC%22%2C%22userAgent%22%3A%22Mozilla%2F5.0%20 REC {"name": "AudiType-WideNormal", "default": true, "src": {"regular": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')", "bold": "url(https://live-chat-static.sprinklr.com/prod3-161276-2002492/fonts/AudiType-WideNormal_4.03.woff) format('woff')"}}
 
-## Deloitte SEA | https://www.deloitte.com/southeast-asia/en/careers.html
-  -> https://www.deloitte.com/southeast-asia/en/careers.html 200 Careers | Deloitte Southeast Asia
-  SIG successfactors: ['career10.successfactors.com/careers?company=deloitteseP']
-  L Job search -> https://www.deloitte.com/southeast-asia/en/careers/job-search.html?icid=top_job-search
-  L Search jobs -> https://jobs.sea.deloitte.com/?utm_source=careersite
-  L Experienced professionals -> https://jobs.sea.deloitte.com/?utm_source=careersite
-  L Experienced professionals Take the next step. Bring your expertise and -> https://jobs.sea.deloitte.com/?utm_source=careersite
-  P 83x www.deloitte.com/southeast-asia/en/careers.html | Who we are -> https://www.deloitte.com/southeast-asia/en/careers.html#
-  P 22x www.deloitte.com/southeast-asia/en/services/consulting/services/~?icid | Risk, Regulatory & Forensic -> https://www.deloitte.com/southeast-asia/en/services/consulting/services/risk-regulatory-forensic.html?icid=top_risk-regulatory-forensic
-  P 10x www.deloitte.com/southeast-asia/en/Industries/~?icid | Banking & Capital Markets -> https://www.deloitte.com/southeast-asia/en/Industries/banking-capital-markets.html?icid=top_banking-capital-markets
-  P 7x www.deloitte.com/southeast-asia/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/southeast-asia/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions
-  P 7x www.deloitte.com/southeast-asia/en/Industries/~/about.html?icid | Life Sciences & Health Care -> https://www.deloitte.com/southeast-asia/en/Industries/life-sciences-health-care/about.html?icid=top_about
-  P 7x www.deloitte.com/southeast-asia/en/careers.html?icid | Overview -> https://www.deloitte.com/southeast-asia/en/careers.html?icid=top_careers
-
-## MTU Polska | https://www.mtu.de/mtupolska/career/
-  -> https://www.mtu.de/mtupolska/career/ 200 Career - MTU Aero Engines
-  L Jump to main navigation -> https://www.mtu.de/mtupolska/career/#mainnav
-  L Jump to main content -> https://www.mtu.de/mtupolska/career/#mainContent
-  L Jump to main page footer -> https://www.mtu.de/mtupolska/career/#pageFooter
-  L EN -> https://www.mtu.de/mtupolska/career/
-  L Career -> https://www.mtu.de/mtupolska/career/
-  L to overview page -> https://www.mtu.de/mtupolska/career/
-  L Learners/Students -> https://www.mtu.de/mtupolska/career/learners/students/
-  L Professionals -> https://www.mtu.de/mtupolska/career/professionals/
-  L Online job market -> https://www.mtu.de/mtupolska/career/online-job-market/
-  L aleksandra.rzucek@mtupolska.com -> https://www.mtu.de/mtupolska/career/#
-  L aleksandra.rzucek@remove-this.mtupolska.com -> https://www.mtu.de/mtupolska/career/#
-  L To top of page -> https://www.mtu.de/mtupolska/career/#
-  L Show cookie information -> https://www.mtu.de/mtupolska/career/#
-  L Show more information -> https://www.mtu.de/mtupolska/career/#
-  P 15x www.mtu.de/mtupolska/career/ | Jump to main navigation -> https://www.mtu.de/mtupolska/career/#mainnav
-
-## Siemens Seiten | https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship
-  -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship 200 Job Search | Careers Marketplace - Siemens
-  L Go to the homepage -> https://jobs.siemens.com/en_US/externaljobs
-  L 2 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=6
-  L 3 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=12
-  L 4 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=18
-  L 5 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=24
-  L 6 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=30
-  L Next >> -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=6
-  P 12x jobs.siemens.com/en_US/externaljobs/JobDetail/# | Strategic Student Program: Learning & Development  -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/528877
-  P 6x jobs.siemens.com/en_US/externaljobs/SearchJobs/internship | Skip to content -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship#main
-  P 6x ?subject&body | Email -> mailto:?subject=Strategic%20Student%20Program%3A%20Learning%20%26%20Development%20Internship%20(Summer%202027%2C%20GSCS)%20-%20Siemens%20Careers%20Mar
-  P 6x jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url | WeChat -> https://jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877
-  P 6x wa.me/?text | WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877
-  P 6x twitter.com/intent/tweet?url&text | X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877&text=Strategic+Student+Program%3A+Learn
-  J 158 GET https://api.usercentrics.eu/settings/GXj83XOdm/latest/en.json BODY  REC {"name": "Usercentrics Consent Management Platform + Bridge"}
+## BMW EN | https://www.bmwgroup.jobs/en/search.html
+  -> https://www.bmwgroup.jobs/en/search.html 200 Search
+  FRAME 
+  FRAME about:blank
+  FRAME about:blank
+  X GET https://c.go-mpulse.net/api/config.json?key=***&d=www.bmwgroup.jobs&t=5993218&v=1.720.0&if=&sl=0&si=5169d04d-406a-4bc4-958c-404be62ec037-tqgmwx&plugins=AK,ConfigOverride,Continuity,PageParams,IFrameDelay,AutoXHR,SPA,History,Angular,Ba 
+  X GET https://www.bmw.com/epaas/prod/dataversion/bmwgroup_jobs/2026-12-22T18:40:00Z.epaas.json 
+  X GET https://www.bmw.com/epaas/prod/consentcontroller/bmwgroup_jobs/v105x51x104x694x3547x8x1.epaas.json 
+  X GET https://trial-eum-clientnsv4-s.akamaihd.net/eum/getdns.txt?c=pzcs85wiz 
+  X GET https://trial-eum-clienttons-s.akamaihd.net/eum/getdns.txt?c=pzcs85wiz 
+  X GET https://amvj2xyx3nhew2zkyyba-pzcs85-e15a0ecee-clientnsv4-s.akamaihd.net/eum/results.txt 
+  X GET https://3-42-157-95_s-23-219-78-205_ts-1797965314-clienttons-s.akamaihd.net/eum/results.txt 
+  X GET https://www.bmw.com/epaas/prod/consentdrawer/bmwgroup_jobs/v105x51x104x694x3547x8x1-tv2189x2189x5/en.epaas.json 
+  X GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:40:00Z.epaas.json 
+  X POST https://www.bmw.com/epaas/onlineaudit/producer/ingest-events {"api":[{"na":"epaas","mo":"consentcontroller","me":"registerOnInitialized"},{"na":"epaas","mo":"consentcontroller","me":"initialize"},{"na":"epaas","mo":"consentcontroller","me":"getApiInfo"},{"na":"epaas","mo":"consentcontroller","me":"registerOnUserConsentChange"},{"na":"epaas","mo":"consentcontroller","me":"addEventListener"},{"na":"epaas","mo":"consentcontroller","me":"isUsageAllowed"},{"na":"epaas","mo":"consentcontroller","me":"getPersistence"},{"na":"epaas","mo":"consentcontroller","me":
+  T SKIP TO MAIN CONTENT Our Locations Worldwide Our Trainee Programme Application Tips Benefits Our Corporate Culture Search Search Search query OUR BRANDS BMW MINI Rolls-Royce Motor Cars BMW Motorrad EXPERIENCE THE BMW GROUP BMW Group BMW Welt BMW Museum BMW Group Classic SERVICES BMW Group Newsroom BMW Group Financial Services Sitemap Legal Disclaimer Cookies Imprint Contact Data protection information Terms of use
+  P 3x www.bmwgroup.jobs/en.html |  -> https://www.bmwgroup.jobs/en.html
+  P 3x www.bmwgroup.jobs/en/locations-worldwide.html | Our Locations Worldwide -> https://www.bmwgroup.jobs/en/locations-worldwide.html
+  P 3x www.bmwgroup.jobs/en/~ | Our Trainee Programme -> https://www.bmwgroup.jobs/en/trainee-programme-acceleration.html
+  P 3x www.bmwgroup.jobs/en/application-tips.html | Application Tips -> https://www.bmwgroup.jobs/en/application-tips.html
+  P 3x www.bmwgroup.jobs/en/benefits.html | Benefits -> https://www.bmwgroup.jobs/en/benefits.html
+  P 3x www.bmwgroup.jobs/en/our-culture.html | Our Corporate Culture -> https://www.bmwgroup.jobs/en/our-culture.html
+  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:40:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}
