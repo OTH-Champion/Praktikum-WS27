@@ -67,6 +67,17 @@ def telekom():
 def puma():
     d = h.json("https://about.puma.com/dd_job_search", method="POST", json={"q": "intern", "area": "all", "location": [], "from": 0})
     p(json.dumps(d, ensure_ascii=False)[:5000])
+def audi3():
+    pg = seite("https://careers.audi.com/desktop.html#/SEARCH/SIMPLE", r"zaudi_ui_open_srv/JobSet.'|download_na")
+    p("KLASSEN", pg.evaluate("[...document.querySelectorAll('.title')].slice(0,3).map(e=>{let o='';let x=e;for(let i=0;i<5&&x;i++){o+=x.outerHTML.slice(0,300)+' ^ ';x=x.parentElement}return o}).join('\\n')")[:4000])
+    vis = pg.locator(".title:visible")
+    p("SICHTBAR", vis.count())
+    for i in range(min(vis.count(), 6)):
+        t = vis.nth(i).inner_text()
+        if "raktikum" in t or "ntern" in t:
+            vis.nth(i).click(force=True, timeout=5000); pg.wait_for_timeout(5000); p("KLICK", t, pg.url, pg.evaluate("document.body.innerText")[-2500:]); break
+    base = pg.url
+    q = br.page(); q.goto(base, wait_until="domcontentloaded"); q.wait_for_timeout(9000); p("NEU GELADEN", q.url, q.evaluate("document.body.innerText")[:1200])
 def fresenius2():
     par = json.dumps({"language": "de-DE", "limit": 100, "offset": 0, "include_term_counts": True, "term_ids": ["fdfe488f-befc-5ac9-be80-ea59356f3a73"]}, separators=(",", ":")).encode().hex()
     pg = seite("https://karriere.fresenius.de/job-suche?encodedParameters=" + par, r"api.careers")
@@ -82,7 +93,7 @@ def bmw2():
     p("LINKS", pg.evaluate("[...new Set([...document.querySelectorAll('a[href]')].map(a=>a.innerText.trim().slice(0,30)+' '+a.href))].filter(x=>/bmwgroup.jobs|career|job/.test(x)).slice(0,80)"))
     for u in ("https://www.bmwgroup.jobs/de/de/jobs/_jcr_content/main/layoutcontainer_copy_565949652/jobfinder30_copy.jobfinder_table.content.html?rowIndex=0&blockCount=1000",):
         pg.goto(u, timeout=60000); t = pg.content(); p("BROWSER", len(t), len(set(re.findall(r"job-description[^\"]+", t)))); p(t[:3000])
-for i, f in enumerate((audi, bmw2, fresenius2)):
+for i, f in enumerate((audi3,)):
     if i % 6 == T:
         try: f()
         except Exception as e: p("FEHLER", f.__name__, repr(e)[:500])
