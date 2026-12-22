@@ -1233,6 +1233,7 @@ class Radancy:
                         loc, dt = self.LOC.search(li), self.DATE.search(li)
                         out.append({
                             "url": urljoin(base, m.group(1)),
+                            "key": m.group(1).rstrip("/").rsplit("/", 1)[-1],  # Stellen-Nummer: gleiche Stelle in zwei Sprachen einmal
                             "title": clean(html_to_text(title.group(1) if title else m.group(2))),
                             "locations": [clean(html_to_text(loc.group(1)))] if loc else [],
                             "posted": parse_date(html_to_text(dt.group(1))) if dt else None,
@@ -1270,6 +1271,7 @@ class Radancy:
                     dt = self.DATE.search(li)
                     out.append({
                         "url": urljoin(base, m.group(1)),
+                        "key": m.group(1).rstrip("/").rsplit("/", 1)[-1],  # Stellen-Nummer: gleiche Stelle in zwei Sprachen einmal
                         "title": clean(html_to_text(title.group(1) if title else m.group(2))),
                         "locations": [clean(html_to_text(loc.group(1)))] if loc else [],
                         "posted": parse_date(html_to_text(dt.group(1))) if dt else None,

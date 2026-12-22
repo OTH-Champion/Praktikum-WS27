@@ -95,7 +95,7 @@
   ats: successfactors
   url: https://jobs.volkswagen-group.com   # alle Konzerngesellschaften auf dem Portal, nicht nur die VW AG
   # Deutsche Stellen erscheinen nur mit locale de_DE (mit en_US nur USA/Kanada/Mexiko)
-  locales: [de_DE, en_US]
+  locales: [de_DE, en_US, en_GB]
   career_url: https://jobs.volkswagen-group.com/
 
 - name: Audi
@@ -176,6 +176,7 @@
   ats: successfactors
   url: https://basf.jobs
   career_url: https://basf.jobs/
+  locales: [en_US, de_DE, fr_FR, es_ES]
 
 - name: Trade Republic
   ats: greenhouse
@@ -479,13 +480,11 @@
   career_url: https://www.lvmh.com/en/join-us
 
 - name: Reckitt (Durex)
-  ats: browser
-  list_url: https://careers.reckitt.com/search/?q=intern&locale=en_US
-  job_link: /job/[^/?#]+/\d+
-  extra_urls:
-    - https://careers.reckitt.com/search/?q=praktikum&locale=de_DE
-  may_be_empty: true   # Dez. 2026: Suchseite lädt, zeigt aber keine Treffer für intern/praktikum
+  ats: successfactors
+  url: https://careers.reckitt.com
+  locales: [en_US, en_GB, de_DE]
   career_url: https://careers.reckitt.com/
+  may_be_empty: true
 
 - name: Nokia
   ats: oracle
@@ -546,6 +545,7 @@
   ats: successfactors   # Stellen liegen auf jobs.ferrari.com, nicht auf der Konzernseite
   url: https://jobs.ferrari.com
   career_url: https://jobs.ferrari.com/
+  locales: [en_US, it_IT]
 
 - name: airBaltic
   ats: browser
@@ -569,7 +569,9 @@
 
 - name: ING
   ats: radancy
-  url: https://careers.ing.com/en/search-jobs
+  urls:
+    - https://careers.ing.com/en/search-jobs
+    - https://careers.ing.com/de/search-jobs
   career_url: https://careers.ing.com/
 
 - name: Philips
@@ -744,11 +746,9 @@
   job_link: industry\.panasonic\.eu/careers/job-listing[^?#]*_jd\d+
 
 - name: Hyundai
-  ats: browser
-  list_url: https://jobs.hyundai-europe.com/search/?q=intern&locale=en_US
-  job_link: /job/[^/?#]+/\d+
-  extra_urls:
-    - https://jobs.hyundai-europe.com/search/?q=praktikum&locale=de_DE
+  ats: successfactors
+  url: https://jobs.hyundai-europe.com
+  locales: [en_US, en_GB, de_DE]
   career_url: https://jobs.hyundai-europe.com/
 
 - name: Kia
@@ -1102,6 +1102,7 @@
   ats: successfactors
   url: https://jobs.telefonica.com
   career_url: https://jobs.telefonica.com/
+  locales: [en_US, en_GB, es_ES]
 
 - name: Santander
   ats: workday
@@ -1209,6 +1210,7 @@
   ats: successfactors
   url: https://jobs.engie.com
   career_url: https://jobs.engie.com/
+  locales: [en_US, fr_FR]
 
 - name: Schneider Electric
   enabled: false   # Firewall sperrt automatische Abrufe (Access Denied)
@@ -1348,6 +1350,7 @@
   ats: successfactors
   url: https://jobs.standardchartered.com
   career_url: https://jobs.standardchartered.com/
+  locales: [en_GB, en_US]
 
 - name: Rakuten
   ats: workday
@@ -1505,6 +1508,12 @@
   ats: smartrecruiters
   url: https://jobs.smartrecruiters.com/Wavestone1
   career_url: https://www.wavestone.com/en/careers/our-offers/
+  weitere_quellen:
+    - {land: Deutschland, ats: browser, list_url: "https://germany-career.wavestone.com/", job_link: 'germany-career\.wavestone\.com/jobs/\d+/', default_land: DE}
+    - {land: Österreich, ats: browser, list_url: "https://austria-career.wavestone.com/", job_link: 'austria-career\.wavestone\.com/jobs/\d+/', default_land: AT}
+    - {land: Schweiz, ats: browser, list_url: "https://switzerland-career.wavestone.com/", job_link: 'switzerland-career\.wavestone\.com/jobs/\d+/', default_land: CH}
+    - {land: Polen, ats: browser, list_url: "https://poland-career.wavestone.com/", job_link: 'poland-career\.wavestone\.com/jobs/\d+/', default_land: PL}
+    - {land: Rumänien, ats: browser, list_url: "https://romania-career.wavestone.com/", job_link: 'romania-career\.wavestone\.com/jobs/\d+/', default_land: RO}
 
 - name: d-fine
   ats: browser   # d.vinci
@@ -1639,11 +1648,15 @@
   career_url: https://www.brenntag.com/de-de/karriere/
 - name: Heidelberg Materials
   ats: workday
-  url: https://heidelbergmaterials.wd3.myworkdayjobs.com/hm_career_introduce_yourself
+  urls:
+    - https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site
+    - https://heidelbergmaterials.wd3.myworkdayjobs.com/hm_career_introduce_yourself
   career_url: https://karriere.heidelbergmaterials.com/
 - name: TUI
   ats: radancy
-  url: https://careers.tuigroup.com/en/search-jobs
+  urls:
+    - https://careers.tuigroup.com/en/search-jobs
+    - https://careers.tuigroup.com/de/search-jobs
   career_url: https://careers.tuigroup.com/
 - name: Fraport
   ats: browser
@@ -1691,9 +1704,10 @@
   locales: [de_DE, en_US]
   career_url: https://www.jobs.mahle.com/
 - name: Webasto
-  ats: personio
-  url: https://webasto.jobs.personio.de
-  career_url: https://www.webasto.com/de-de/karriere/jobs.html
+  ats: successfactors
+  url: https://jobs.webasto.com
+  locales: [de_DE, en_US]
+  career_url: https://jobs.webasto.com/
 - name: Voith
   ats: successfactors
   url: https://jobs.voith.com
@@ -2149,9 +2163,12 @@
   url: https://jobs.ashbyhq.com/clark
   career_url: https://www.clark.de/karriere/
 - name: adesso
-  ats: recruitee
-  url: https://adesso.recruitee.com
-  career_url: https://www.adesso.de/de/jobs-karriere/
+  ats: successfactors   # Konzernportal; das bisherige Portal zeigte nur die Niederlande
+  url: https://jobs.adesso-group.com
+  locales: [de_DE, en_US]
+  career_url: https://jobs.adesso-group.com/
+  weitere_quellen:
+    - {land: Niederlande, ats: recruitee, url: "https://adesso.recruitee.com", default_land: NL}
 - name: Experian
   ats: smartrecruiters
   url: https://jobs.smartrecruiters.com/Experian
@@ -2223,7 +2240,7 @@
   ats: successfactors
   url: https://careers.carlsberg.com
   career_url: https://careers.carlsberg.com/
-  locales: [en_US, de_DE]
+  locales: [en_US, de_DE, sv_SE]
 - name: Pernod Ricard
   ats: workday
   url: https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard
@@ -2242,7 +2259,7 @@
   ats: successfactors
   url: https://jobs.danfoss.com
   career_url: https://www.danfoss.com/en/about-danfoss/careers/
-  locales: [en_US, de_DE]
+  locales: [en_US, en_GB, de_DE]
 - name: State Street
   ats: workday
   url: https://statestreet.wd1.myworkdayjobs.com/Global
@@ -2332,7 +2349,7 @@
   career_url: https://www.zendesk.com/jobs/
 - name: CrowdStrike
   ats: workday
-  url: https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers
+  url: https://crowdstrike.wd5.myworkdayjobs.com/CrowdstrikeCareers
   career_url: https://www.crowdstrike.com/careers/
 - name: Palo Alto Networks
   ats: workday
@@ -2442,7 +2459,7 @@
 - name: Colgate-Palmolive
   ats: successfactors
   url: https://jobs.colgate.com
-  locales:
+  locales: [en_US, en_GB, de_DE]
   - en_US
   - de_DE
   career_url: https://jobs.colgate.com/
@@ -2511,6 +2528,8 @@
   ats: ashby
   url: https://jobs.ashbyhq.com/miro
   career_url: https://miro.com/careers/
+  weitere_quellen:
+    - {land: Zweites Portal, ats: greenhouse, url: "https://boards.greenhouse.io/realtimeboardglobal"}
 - name: Back Market
   ats: ashby
   url: https://jobs.ashbyhq.com/backmarket
@@ -2677,7 +2696,7 @@
 - name: STADA
   ats: successfactors
   url: https://jobs.stada.com
-  locales:
+  locales: [en_US, de_DE, fr_FR]
   - en_US
   - de_DE
   career_url: https://jobs.stada.com/
@@ -2826,7 +2845,9 @@
   career_url: https://jobs.fielmann.com/
 - name: FTI Consulting
   ats: workday
-  url: https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers
+  urls:
+    - https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers
+    - https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers
   career_url: https://www.fticonsulting.com/careers
 - name: Guidehouse
   ats: workday
@@ -2839,7 +2860,7 @@
 - name: FUCHS
   ats: successfactors
   url: https://jobs.fuchs.com
-  locales:
+  locales: [en_US, de_DE, fr_FR]
   - de_DE
   - en_US
   career_url: https://jobs.fuchs.com/
@@ -2924,7 +2945,9 @@
   career_url: https://www.hengeler.com/de/karriere
 - name: Noerr
   ats: workday
-  url: https://noerr.wd3.myworkdayjobs.com/Careers_Business_Professionals
+  urls:
+    - https://noerr.wd3.myworkdayjobs.com/Careers_Business_Professionals
+    - https://noerr.wd3.myworkdayjobs.com/Careers_Legal_Tax_Advisory
   career_url: https://www.noerr.com/de/karriere
 - name: Richemont (Montblanc, Cartier, IWC …)
   ats: workday
@@ -2950,7 +2973,9 @@
   career_url: https://jobs.bechtle.com/
 - name: A&O Shearman
   ats: radancy
-  url: https://careers.aoshearman.com/en/search-jobs
+  urls:
+    - https://careers.aoshearman.com/en/search-jobs
+    - https://careers.aoshearman.com/de/search-jobs
   career_url: https://careers.aoshearman.com/en
 - name: Infront Consulting
   ats: greenhouse
@@ -3066,7 +3091,9 @@
   career_url: https://jobs.proximus.com/
 - name: VINCI
   ats: radancy
-  url: https://jobs.vinci.com/en/search-jobs
+  urls:
+    - https://jobs.vinci.com/en/search-jobs
+    - https://jobs.vinci.com/de/search-jobs
   career_url: https://jobs.vinci.com/
 - name: Securitas
   ats: smartrecruiters
@@ -3362,8 +3389,8 @@
   url: https://jobs.ashbyhq.com/statista
   career_url: https://www.statista.com/careers/
 - name: Cleo
-  ats: greenhouse
-  url: https://boards.greenhouse.io/cleo
+  ats: ashby   # greenhouse/cleo gehört einer gleichnamigen US-Softwarefirma
+  url: https://jobs.ashbyhq.com/cleo-2
   career_url: https://web.meetcleo.com/careers
 - name: Holded
   ats: recruitee
