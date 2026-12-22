@@ -1,13 +1,18 @@
-  P 6x www.raiffeisenbank.jobs/de/~/stellenangebote.html |  -> https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/stellenangebote.html#skiplinks
-  P 5x www.raiffeisenbank.jobs/de/~/~ |  -> https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/raiffeisen-als-arbeitgeber.html
-  P 5x www.raiffeisenbank.jobs/de/~/bewerbung-.html | Bewerbung -> https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/bewerbung-.html
-
-## BDO CH | https://app.jobportal.abaservices.ch/job-advertisement/3505fa5b-0c08-49ef-852b-1a20eab2630e/4db738da-371f-6830-e5dd-91f40bb6ef8e?jp=ABACUS
-  -> https://app.jobportal.abaservices.ch/job-advertisement/3505fa5b-0c08-49ef-852b-1a20eab2630e/4db738da-371f-6830-e5dd-91f40bb6ef8e?jp=ABACUS 200 Stelleninserat - Portal
-  T Mandatsleiter Treuhand (w/m/d) 80-100% Muri AG Treuhand sofort oder n. V. Deine Karriere im Treuhand Der Beruf des Treuhänders hat sich zum interdisziplinären Berater und Sparringpartner für unsere Kunden entwickelt. Möchtest du dich in diesen spannenden Wandel einbringen, entfalten und mitgestalten? Dann werde Teil des Teams von BDO. Das bewegst du Du betreust und koordinierst die Abwicklung von 
-  J 5 GET https://ehzq.fa.us2.oraclecloud.com/hcmRestApi/CandidateExperience/en/siteSettings/CX_1001 BODY  REC {"visibleOnMobile": true, "sublinks": [], "text": "About Us", "url": "https://www.grantthornton.ie/about/", "name": null}
-  J 3 GET https://ehzq.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations,requisitionList.secondaryLocations,flexFiel BODY  REC {"rel": "self", "href": "https://ehzq.fa.us2.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions", "name": "recruitingCEJobRequisitions", "kind": "collection"}
-  J 1 GET https://ehzq.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCESites?onlyData=true BODY  REC {"rel": "self", "href": "https://ehzq.fa.us2.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCESites", "name": "recruitingCESites", "kind": "collection"}
-  P 5x www.oaklins.com/cookie-policy/ | Manage options -> https://www.oaklins.com/cookie-policy/#cmplz-manage-consent-container
-  P 3x www.oaklins.com/pt/en/careers/ | Careers -> https://www.oaklins.com/pt/en/careers/
-  P 3x www.oaklins.com/baltics/en/ | Estonia -> https://www.oaklins.com/baltics/en/
+  P 4x www.bmwgroup.jobs/de/en/job-fields.html | Overview -> https://www.bmwgroup.jobs/de/en/job-fields.html
+  P 4x www.bmwgroup.jobs/de/en/job-fields/it/artificial-intelligence.html | Artificial Intelligence -> https://www.bmwgroup.jobs/de/en/job-fields/it/artificial-intelligence.html
+  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:20:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}
+  P 6x www.werkenbijkpmg.nl/ | Overslaan en naar de inhoud gaan -> https://www.werkenbijkpmg.nl/#main-content
+  P 4x www.werkenbijkpmg.nl/vacatures | Alle vacatures -> https://www.werkenbijkpmg.nl/vacatures
+  J 210 GET https://www.werkenbijkpmg.nl/_lunr/search_nl BODY  REC {"title": "Test I am interested In", "location": {"": ""}, "url": "", "_itemsjs_id": "d1793a05-ef0a-4c16-8c6b-c9957d1db2a8"}
+  P 15x www.deloitte.com/uk/en/about/governance/content/annual-review.html | Deloitte UK Yearbook 2026 -> https://www.deloitte.com/uk/en/about/governance/content/annual-review.html
+  P 12x www.deloitte.com/uk/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/uk/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview
+  P 10x www.deloitte.com/uk/en/~/capabilities/~?icid | Digital business -> https://www.deloitte.com/uk/en/what-we-do/capabilities/digital-business-transformation.html?icid=top_digital-business-transformation
+  J 74 GET https://config.eu.usercentrics.eu/settings/ipmlalhY8/latest/en.json BODY  REC {"name": "Optin"}
+  J 46 GET https://aggregator.eu.usercentrics.eu/aggregate/en?templates=-CRbjonRd@17.10.29,1L-Rpd6cFmOVqs@1.0.0,2FWKyVsr7@10.5.8,3kCQnSlAw@25.10.42,57TiV9UxA@8.3.1,5WjkDJNIi@15.5.35,6PNi88i8w@17.5.37,6ZuPyprcf@14.4.28,8N9MTHoYu@13. BODY  REC {"identifier": "", "name": "s_ecid", "maxAgeSeconds": 63115200, "domain": "", "description": "This cookie is used to allow persistent ID tracking in the 1st party state and is used as a reference ID if the AMCV cookie has expired. ", "type": "cookie"}
+  J 4 GET https://jobs.porsche.com/assets/js/jobboard-pag.config.json BODY  REC {"uri": "PositionShortURI", "id": "ID", "title": "PositionTitle", "job_id": "PositionID", "date": "PublicationStartDate", "location": "PositionLocation", "organization_id": "ParentOrganization", "channel": "PublicationChannel"}
+  P 3x rewe-group.at/de/ueber-uns/ | Über uns -> https://rewe-group.at/de/ueber-uns/
+  P 3x rewe-group.at/de/ueber-uns/vorstand/ | Vorstand -> https://rewe-group.at/de/ueber-uns/vorstand/
+  P 3x rewe-group.at/de/ueber-uns/zahlen-fakten/ | Zahlen & Fakten -> https://rewe-group.at/de/ueber-uns/zahlen-fakten/
+  P 5x karriere.bakertilly.de/~ | ⚠ HINWEIS ZU FAKE-STELLENANZEIGEN -> https://karriere.bakertilly.de/hinweis-zu-fake-stellenanzeigen
+  P 4x karriere.bakertilly.de/einstieg | EINSTIEG -> https://karriere.bakertilly.de/einstieg
+  P 4x karriere.bakertilly.de/einstieg/~/internationalbakertilly-legal/~ | Erfahrungsbericht Richard Micek -> https://karriere.bakertilly.de/einstieg/referendariat-wissenschaftliche-mitarbeit/internationalbakertilly-legal/erfahrungsbericht-richard-micek
