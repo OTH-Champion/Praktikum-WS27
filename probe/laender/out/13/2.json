@@ -1,0 +1,400 @@
+[
+ {
+  "name": "Samsung",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.samsung.com/de/about-us/jobs/",
+     "status": 200,
+     "titel": "Karriere bei Samsung | Samsung Deutschland",
+     "url": "https://www.samsung.com/de/about-us/careers/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "sec/wd3/Samsung_Careers"
+    ]
+   },
+   "hosts": {
+    "www.samsung.com": 436,
+    "sec.wd3.myworkdayjobs.com": 11,
+    "shop.samsung.com": 7,
+    "www.youtube.com": 3,
+    "www.facebook.com": 3,
+    "twitter.com": 3,
+    "dataact.samsung.com": 2,
+    "de.linkedin.com": 2,
+    "mtf-online.net": 1,
+    "www.deutschlands100.de": 1,
+    "www.frauen-karriere-index.de": 1,
+    "images.samsung.com": 1,
+    "csr.samsung.com": 1,
+    "news.samsung.com": 1,
+    "design.samsung.com": 1,
+    "samsungshop.onelink.me": 1,
+    "www.instagram.com": 1,
+    "api.whatsapp.com": 1,
+    "gum.criteo.com": 1
+   },
+   "laenderlinks": {
+    "OPT Deutschland / Deutsch": "de",
+    "OPT Other Countries": "other",
+    "Deutschland­stipendien": "https://www.samsung.com/de/about-us/jobs/studierende/#deutschlandstipendien",
+    "Deutschland/Deutsch": "https://www.samsung.com/de/function/ipredirection/ipredirectionLocalList/"
+   }
+  },
+  "basis": {
+   "stellen": 188,
+   "praktika": 25,
+   "laender_alle": {
+    "fremd": 146,
+    "DE": 8,
+    "unbekannt": 7,
+    "SG": 6,
+    "RO": 5,
+    "GB": 4,
+    "BR": 3,
+    "FR": 2,
+    "SI": 2,
+    "CO": 1,
+    "NL": 1,
+    "PE": 1,
+    "CL": 1,
+    "ID": 1
+   },
+   "laender_praktika": {
+    "fremd": 24,
+    "unbekannt": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Samsung_Careers",
+   "sites": {},
+   "gesamt": 615,
+   "laender_facette": [
+    "United States of America=436",
+    "India=32",
+    "Brazil=18",
+    "Singapore=15",
+    "Germany=13",
+    "United Kingdom=13",
+    "Malaysia=9",
+    "Egypt=8",
+    "Canada=8",
+    "Vietnam=7",
+    "Philippines=6",
+    "Romania=5",
+    "Israel=4",
+    "Myanmar=4",
+    "Ukraine=3",
+    "Indonesia=3",
+    "Thailand=2",
+    "France=2",
+    "Poland=2",
+    "Netherlands=2",
+    "Slovenia=2",
+    "Cambodia=2",
+    "Croatia=1",
+    "Peru=1",
+    "Austria=1",
+    "Colombia=1",
+    "Switzerland=1",
+    "Chile=1",
+    "Hungary=1",
+    "North Macedonia=1",
+    "Korea, Republic of=1"
+   ]
+  },
+  "sek": 79
+ },
+ {
+  "name": "TRUMPF",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.trumpf.com/de_DE/karriere/",
+     "status": 200,
+     "titel": "Karriere | TRUMPF",
+     "url": "https://www.trumpf.com/de_DE/karriere/"
+    }
+   ],
+   "sigs": {
+    "phenom": [
+     "/widgets"
+    ]
+   },
+   "hosts": {
+    "www.trumpf.com": 270,
+    "www.my.trumpf.com": 4,
+    "www.trumpf.cn": 2,
+    "account.trumpf.com": 1,
+    "www.sponsoring.trumpf.com": 1,
+    "trumpf.integrityline.app": 1,
+    "x.com": 1,
+    "www.facebook.com": 1,
+    "www.youtube.com": 1,
+    "www.xing.com": 1,
+    "www.linkedin.com": 1,
+    "www.instagram.com": 1
+   },
+   "laenderlinks": {
+    "HL de-DE": "https://www.trumpf.com/de_DE/karriere/",
+    "HL de-AT": "https://www.trumpf.com/de_AT/karriere/",
+    "HL de-CH": "https://www.trumpf.com/de_CH/karriere/",
+    "HL en-US": "https://www.trumpf.com/en_US/careers/",
+    "HL en-GB": "https://www.trumpf.com/en_GB/careers/",
+    "HL en-IN": "https://www.trumpf.com/en_IN/careers/",
+    "HL en-CA": "https://www.trumpf.com/en_CA/careers/",
+    "HL en-SG": "https://www.trumpf.com/en_SG/careers/",
+    "HL en-CN": "https://www.trumpf.cn/en_CN/careers/",
+    "HL fr-FR": "https://www.trumpf.com/fr_FR/carriere/",
+    "HL fr-CH": "https://www.trumpf.com/fr_CH/carriere/",
+    "HL es-ES": "https://www.trumpf.com/es_ES/carrera-profesional/",
+    "HL es-MX": "https://www.trumpf.com/es_MX/carrera-profesional/",
+    "HL it-IT": "https://www.trumpf.com/it_IT/carriera/",
+    "HL nl-NL": "https://www.trumpf.com/nl_NL/carriere/",
+    "HL pl-PL": "https://www.trumpf.com/pl_PL/kariera/",
+    "HL sv-SE": "https://www.trumpf.com/sv_SE/karriaer/",
+    "HL sk-SK": "https://www.trumpf.com/sk_SK/kariera/",
+    "HL pt-PT": "https://www.trumpf.com/pt_PT/carreira/",
+    "HL pt-BR": "https://www.trumpf.com/pt_BR/carreira/",
+    "HL cs-CZ": "https://www.trumpf.com/cs_CZ/kariera/",
+    "HL tr-TR": "https://www.trumpf.com/tr_TR/kariyer/",
+    "HL hu-HU": "https://www.trumpf.com/hu_HU/karrier/",
+    "HL bg-BG": "https://www.trumpf.com/bg_BG/karieri/",
+    "HL ro-RO": "https://www.trumpf.com/ro_RO/cariera/",
+    "HL id-ID": "https://www.trumpf.com/id_ID/careers/",
+    "HL ja-JP": "https://www.trumpf.com/ja_JP/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2/",
+    "HL ko-KR": "https://www.trumpf.com/ko_KR/karriere/",
+    "HL th-TH": "https://www.trumpf.com/th_TH/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%B5%E0%B8%9E/",
+    "HL vi-VN": "https://www.trumpf.com/vi_VN/su-nghiep/",
+    "HL zh-TW": "https://www.trumpf.com/zh_TW/%E8%81%B7%E6%A5%AD%E7%99%BC%E5%B1%95/",
+    "HL zh-CN": "https://www.trumpf.cn/zh_CN/karriere/",
+    "HL de": "https://www.trumpf.com/de_INT/karriere/",
+    "HL en": "https://www.trumpf.com/en_INT/careers/",
+    "HL fr": "https://www.trumpf.com/fr_INT/carriere/",
+    "HL es": "https://www.trumpf.com/es_INT/carrera-profesional/",
+    "HL zh": "https://www.trumpf.com/zh_INT/karriere/",
+    "HL x-default": "https://www.trumpf.com/de_INT/karriere/"
+   }
+  },
+  "basis": {
+   "stellen": 212,
+   "praktika": 65,
+   "laender_alle": {
+    "unbekannt": 189,
+    "fremd": 20,
+    "FR": 2,
+    "PT": 1
+   },
+   "laender_praktika": {
+    "unbekannt": 60,
+    "fremd": 5
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "TRUMPF_Students",
+   "sites": {},
+   "gesamt": 151,
+   "laender_facette": [
+    "Austria=4",
+    "Germany=123",
+    "India=3",
+    "Italy=3",
+    "Mexico=13",
+    "United States of America=5"
+   ]
+  },
+  "sek": 98
+ },
+ {
+  "name": "Houlihan Lokey",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://hl.com/careers/",
+     "status": 200,
+     "titel": "Careers and Internships | Houlihan Lokey",
+     "url": "https://hl.com/careers/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "hl/wd1/Campus",
+     "hl/wd1/Corporate",
+     "hl/wd1/Lateral"
+    ],
+    "taleo": [
+     "tbe.taleo.net"
+    ],
+    "oracle": [
+     "ejnd.fa.us2.oraclecloud.com"
+    ]
+   },
+   "hosts": {
+    "hl.com": 196,
+    "investors.hl.com": 5,
+    "hl.wd1.myworkdayjobs.com": 3,
+    "player.vimeo.com": 1,
+    "www.eeoc.gov": 1,
+    "www.dol.gov": 1,
+    "www.linkedin.com": 1,
+    "alumni.hl.com": 1,
+    "www.requesteasy.com": 1
+   },
+   "laenderlinks": {
+    "Australia": "https://hl.com/worldwide/australia/",
+    "Brazil": "https://hl.com/worldwide/brazil/",
+    "China": "https://hl.com/worldwide/china/",
+    "France": "https://hl.com/worldwide/france/",
+    "Germany": "https://hl.com/worldwide/germany/",
+    "Hong Kong SAR": "https://hl.com/worldwide/hong-kong-sar/",
+    "Italy": "https://hl.com/worldwide/italy/",
+    "Japan": "https://hl.com/worldwide/japan/",
+    "Singapore": "https://hl.com/worldwide/singapore/",
+    "Spain": "https://hl.com/worldwide/spain/",
+    "Sweden": "https://hl.com/worldwide/sweden/",
+    "Switzerland": "https://hl.com/worldwide/switzerland/",
+    "United Kingdom": "https://hl.com/worldwide/united-kingdom/",
+    "Worldwide": "https://hl.com/careers/#mm-15"
+   }
+  },
+  "basis": {
+   "stellen": 51,
+   "praktika": 6,
+   "laender_alle": {
+    "fremd": 17,
+    "unbekannt": 14,
+    "DE": 7,
+    "GB": 6,
+    "FR": 2,
+    "CH": 1,
+    "AU": 1,
+    "IT": 1,
+    "BR": 1,
+    "JP": 1
+   },
+   "laender_praktika": {
+    "DE": 4,
+    "GB": 1,
+    "FR": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Campus",
+   "sites": {
+    "Corporate": {
+     "treffer": {
+      "intern": 19,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "External": {
+     "treffer": {
+      "intern": 0,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "Lateral": {
+     "treffer": {
+      "intern": 84,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 32,
+   "laender_facette": []
+  },
+  "sek": 71
+ },
+ {
+  "name": "Johnson Matthey",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://matthey.com/careers",
+     "status": 200,
+     "titel": "Careers | Johnson Matthey",
+     "url": "https://matthey.com/careers"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "matthey/wd3/Ext_Career_Site"
+    ]
+   },
+   "hosts": {
+    "matthey.com": 147,
+    "matthey.wd3.myworkdayjobs.com": 3,
+    "www.youtube-nocookie.com": 1,
+    "app.convercent.com": 1,
+    "www.instagram.com": 1,
+    "www.linkedin.com": 1,
+    "www.youtube.com": 1
+   },
+   "laenderlinks": {
+    "HL en-GB": "https://matthey.com/careers",
+    "HL x-default": "https://matthey.com/careers"
+   }
+  },
+  "basis": {
+   "stellen": 25,
+   "praktika": 1,
+   "laender_alle": {
+    "fremd": 17,
+    "DE": 3,
+    "GB": 2,
+    "LT": 2,
+    "PL": 1
+   },
+   "laender_praktika": {
+    "GB": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "Ext_Career_Site",
+   "sites": {},
+   "gesamt": 82,
+   "laender_facette": [
+    "Germany=6",
+    "India=2",
+    "Lithuania=2",
+    "Malaysia=11",
+    "Mexico=12",
+    "North Macedonia=1",
+    "Poland=1",
+    "United Kingdom=21",
+    "United States of America=28"
+   ]
+  },
+  "sek": 63
+ }
+]
