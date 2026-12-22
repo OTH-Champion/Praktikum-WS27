@@ -18,13 +18,20 @@ def seite(u, muster):
     pg.goto(u, wait_until="domcontentloaded", timeout=60000); _settle(pg); dismiss_cookies(pg); _settle(pg, 1500)
     return pg
 def audi():
-    pg = seite("https://careers.audi.com/desktop.html#/SEARCH/SIMPLE", r"zaudi_ui_open_srv/(?!Location|Hier|Lang|Contract|Func|Company|Salut)")
-    p("INPUTS", pg.evaluate("[...document.querySelectorAll('input,button,[role=button]')].map(e=>e.tagName+'#'+e.id+' '+(e.placeholder||e.innerText||'').slice(0,40)).slice(0,60)"))
-    pg.locator("input").first.fill("Praktikum"); pg.keyboard.press("Enter"); pg.wait_for_timeout(8000)
-    p("URL", pg.url, pg.evaluate("document.body.innerText")[:1500])
-    r = h.get("https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/$metadata?sap-client=200")
-    p("META", re.findall(r'EntitySet Name="([^"]+)"', r.text), r.text[:200])
-    i = r.text.find('EntityType Name="Job'); p(r.text[i:i+5000])
+    r = h.json("https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/JobSet?sap-client=200&sap-language=de&$select=JobID,Title,Location,ContractType,Company,HierarchyLevel,Posting&$expand=Location,ContractType,Company,HierarchyLevel&$format=json")["d"]["results"]
+    p("ANZAHL", len(r)); 
+    from collections import Counter
+    p(Counter(str((x.get("ContractType") or {}).get("Text")) for x in r), Counter(str((x.get("HierarchyLevel") or {}).get("Text")) for x in r), Counter(str((x.get("Company") or {}).get("Text")) for x in r))
+    p(json.dumps(r[0], ensure_ascii=False)[:2500])
+    d = h.json(f"https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/JobSet('{r[0]['JobID']}')?sap-client=200&sap-language=de&$format=json")
+    p("DETAIL", json.dumps(d, ensure_ascii=False)[:5000])
+    pg = seite("https://careers.audi.com/desktop.html#/SEARCH/SIMPLE", r"zaudi_ui_open_srv/Job")
+    t = r[0]["Title"][:25]
+    try:
+        pg.get_by_text(re.compile("Praktikum|Internship")).nth(3).click(timeout=8000); pg.wait_for_timeout(6000)
+    except Exception as e: p(str(e)[:200])
+    p("URL", pg.url, pg.evaluate("document.body.innerText")[:3000])
+    p(pg.evaluate("[...document.querySelectorAll('a[href]')].map(a=>a.innerText.trim().slice(0,50)+' '+a.href).join('\\n')")[:3000])
 def bmw():
     u = "https://www.bmwgroup.jobs/de/de/jobs/_jcr_content/main/layoutcontainer_copy_565949652/jobfinder30_copy.jobfinder_table.content.html?filterSearch=location_DE&rowIndex=0&blockCount=200"
     try:
@@ -60,7 +67,22 @@ def telekom():
 def puma():
     d = h.json("https://about.puma.com/dd_job_search", method="POST", json={"q": "intern", "area": "all", "location": [], "from": 0})
     p(json.dumps(d, ensure_ascii=False)[:5000])
-for i, f in enumerate((audi, bmw, fresenius, kpmguk, telekom, puma)):
+def fresenius2():
+    par = json.dumps({"language": "de-DE", "limit": 100, "offset": 0, "include_term_counts": True, "term_ids": ["fdfe488f-befc-5ac9-be80-ea59356f3a73"]}, separators=(",", ":")).encode().hex()
+    pg = seite("https://karriere.fresenius.de/job-suche?encodedParameters=" + par, r"api.careers")
+    p(len(pg.evaluate("[...new Set([...document.querySelectorAll('a[href*=job-detail]')].map(a=>a.href))]")))
+    r = h.get("https://api.careers.fresenius.com/job-search?termIds=~(~'fdfe488f-befc-5ac9-be80-ea59356f3a73)&limit=100"); p(r.status_code, r.text[:300])
+def bmw2():
+    for u in ("https://www.bmwgroup.jobs/de/de/jobs/_jcr_content/main/layoutcontainer_copy_565949652/jobfinder30_copy.jobfinder_table.content.html?filterSearch=location_DE&rowIndex=0&blockCount=300",
+              "https://www.bmwgroup.jobs/de/de/jobs/_jcr_content/main/layoutcontainer_copy_565949652/jobfinder30_copy.jobfinder_table.content.html?rowIndex=0&blockCount=1000"):
+        try:
+            r = h.get(u); p("HTTP", r.status_code, len(r.text), len(re.findall(r"job-description", r.text))); p(r.text[:4000])
+        except Exception as e: p("HTTP", repr(e)[:200])
+    pg = br.page(); pg.goto("https://www.bmwgroup.jobs/en/locations-worldwide.html", wait_until="domcontentloaded", timeout=60000); pg.wait_for_timeout(4000)
+    p("LINKS", pg.evaluate("[...new Set([...document.querySelectorAll('a[href]')].map(a=>a.innerText.trim().slice(0,30)+' '+a.href))].filter(x=>/bmwgroup.jobs|career|job/.test(x)).slice(0,80)"))
+    for u in ("https://www.bmwgroup.jobs/de/de/jobs/_jcr_content/main/layoutcontainer_copy_565949652/jobfinder30_copy.jobfinder_table.content.html?rowIndex=0&blockCount=1000",):
+        pg.goto(u, timeout=60000); t = pg.content(); p("BROWSER", len(t), len(set(re.findall(r"job-description[^\"]+", t)))); p(t[:3000])
+for i, f in enumerate((audi, bmw2, fresenius2)):
     if i % 6 == T:
         try: f()
         except Exception as e: p("FEHLER", f.__name__, repr(e)[:500])
