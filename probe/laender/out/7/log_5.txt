@@ -1,0 +1,124 @@
+== Munich Re (radancy)
+    [radancy] HTML-Suche /de/jobsuche?k=…
+    [radancy] HTML-Suche /en/search-jobs?k=…
+   25s {'stellen': 54, 'praktika': 42, 'laender_alle': {'unbekannt': 54}, 'laender_praktika': {'unbekannt': 42}}
+== PwC (phenom)
+    [phenom] refNum PWFPGKGB, page10, Seite 1: 11 Stellen
+    [phenom] refNum PWFPGKGB, page10, Seite 1: 11 Stellen
+   16s {'stellen': 78, 'praktika': 62, 'laender_alle': {'DE': 78}, 'laender_praktika': {'DE': 62}}
+== DHL (phenom)
+    [phenom] refNum DPDHGLOBAL, page17, Seite 1: 50 Stellen
+   23s {'stellen': 160, 'praktika': 95, 'laender_alle': {'fremd': 85, 'DE': 27, 'CN': 14, 'NL': 10, 'PE': 5, 'CO': 4, 'unbekannt': 4, 'BE': 3, 'ID': 1, 'SG': 1, 'CL': 1, 'HK': 1, 'AT': 1, 'IT': 1, 'BG': 1, 'ES': 1}, 'laender_praktika': {'fremd': 54, 'DE': 19, 'CN': 14, 'unbekannt': 2, 'ID': 1, 'SG': 1, 'CL': 1, 'HK': 1, 'AT': 1, 'IT': 1}}
+== Red Bull (smartrecruiters)
+   16s {'stellen': 204, 'praktika': 40, 'laender_alle': {'fremd': 85, 'AT': 49, 'IT': 10, 'FR': 9, 'GB': 8, 'RO': 5, 'CO': 5, 'JP': 4, 'AU': 4, 'GR': 3, 'DK': 3, 'TW': 2, 'AR': 2, 'NZ': 2, 'DE': 2, 'PT': 2, 'CL': 2, 'HU': 2, 'NL': 2, 'PE': 1, 'ES': 1, 'HK': 1}, 'laender_praktika': {'AT': 18, 'fremd': 11, 'IT': 7, 'CO': 2, 'AR': 1, 'PT': 1}}
+== Eni (oracle)
+   27s {'stellen': 52, 'praktika': 0, 'laender_alle': {'fremd': 19, 'GB': 11, 'FR': 5, 'ES': 4, 'DE': 2, 'CY': 2, 'CN': 2, 'IT': 2, 'MT': 2, 'SG': 1, 'AT': 1, 'BE': 1}, 'laender_praktika': {}}
+== Roche (phenom)
+    [phenom] refNum ROCHGLOBAL, page11, Seite 1: 50 Stellen
+   22s {'stellen': 125, 'praktika': 96, 'laender_alle': {'fremd': 50, 'DE': 25, 'CH': 21, 'CN': 14, 'ES': 9, 'SG': 3, 'GB': 2, 'CO': 1, 'PL': 1, 'HU': 1}, 'laender_praktika': {'fremd': 32, 'DE': 24, 'CH': 20, 'CN': 9, 'ES': 7, 'SG': 3, 'CO': 1, 'PL': 1, 'HU': 1}}
+== ANZ (successfactors)
+   44s {'stellen': 90, 'praktika': 2, 'laender_alle': {'AU': 62, 'fremd': 16, 'GB': 3, 'CN': 3, 'NZ': 2, 'JP': 1, 'FR': 1, 'HK': 1, 'SG': 1}, 'laender_praktika': {'NZ': 1, 'AU': 1}}
+== L'Osteria (browser)
+   18s {'stellen': 6, 'praktika': 0, 'laender_alle': {'unbekannt': 3, 'DE': 3}, 'laender_praktika': {}}
+== IFAW (ultipro)
+   14s {'stellen': 3, 'praktika': 0, 'laender_alle': {'NL': 2, 'fremd': 1}, 'laender_praktika': {}}
+== Plan International (successfactors)
+   23s {'stellen': 65, 'praktika': 3, 'laender_alle': {'unbekannt': 65}, 'laender_praktika': {'unbekannt': 3}}
+== Acciona (workday)
+   92s {'stellen': 258, 'praktika': 59, 'laender_alle': {'unbekannt': 105, 'ES': 70, 'fremd': 27, 'PE': 24, 'BR': 12, 'CL': 6, 'AU': 6, 'NZ': 4, 'IT': 2, 'FR': 1, 'PT': 1}, 'laender_praktika': {'ES': 31, 'unbekannt': 15, 'fremd': 7, 'CL': 6}}
+== Booking.com (jibe)
+   13s {'fehler': "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&"}
+== Grab (smartrecruiters)
+   9s {'stellen': 133, 'praktika': 14, 'laender_alle': {'fremd': 81, 'SG': 30, 'ID': 21, 'CN': 1}, 'laender_praktika': {'fremd': 9, 'SG': 4, 'ID': 1}}
+== Capgemini (inkl. Capgemini Invent) (capgemini)
+   139s {'fehler': "ReadTimeout: HTTPSConnectionPool(host='cg-jobstream-api.azurewebsites.net', port=443): Read timed out. (read timeout=40)"}
+== Deutsche Bank (workday)
+   45s {'stellen': 159, 'praktika': 24, 'laender_alle': {'unbekannt': 57, 'RO': 19, 'DE': 15, 'ES': 13, 'SG': 8, 'fremd': 8, 'CH': 7, 'BR': 5, 'CN': 5, 'IT': 4, 'NL': 3, 'BE': 3, 'GB': 3, 'HK': 2, 'JP': 2, 'PT': 1, 'FR': 1, 'TW': 1, 'KR': 1, 'PL': 1}, 'laender_praktika': {'unbekannt': 5, 'BR': 5, 'SG': 4, 'IT': 4, 'CN': 2, 'CH': 2, 'NL': 1, 'PT': 1}}
+== Fraport (browser)
+    [auto-next] 2 Seite(n) weitergeblättert -> 0 neu
+    [extra] https://www.jobs-fraport.com/search?query=praktikum -> 89 neu
+   27s {'stellen': 106, 'praktika': 15, 'laender_alle': {'DE': 77, 'unbekannt': 29}, 'laender_praktika': {'DE': 15}}
+== Scout24 (greenhouse)
+   15s {'stellen': 10, 'praktika': 0, 'laender_alle': {'DE': 10}, 'laender_praktika': {}}
+== Raisin (greenhouse)
+   7s {'stellen': 29, 'praktika': 3, 'laender_alle': {'DE': 19, 'fremd': 6, 'GB': 5, 'ES': 1}, 'laender_praktika': {'DE': 3}}
+== Mastercard (workday)
+Traceback (most recent call last):
+  File "/home/runner/work/Praktikum-WS27/Praktikum-WS27/probe/laender/pruefen.py", line 331, in main
+    e["spezial"] = SPEZIAL[ats](http, comp, ids, sigs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Praktikum-WS27/Praktikum-WS27/probe/laender/pruefen.py", line 69, in workday
+    base, tenant, site, prefix = ad._parts(comp)
+                                 ^^^^^^^^^^^^^^^
+  File "/home/runner/work/Praktikum-WS27/Praktikum-WS27/scraper/adapters.py", line 57, in _parts
+    u = urlparse(comp["url"])
+                 ~~~~^^^^^^^
+KeyError: 'url'
+   47s {'stellen': 189, 'praktika': 14, 'laender_alle': {'fremd': 92, 'unbekannt': 40, 'GB': 8, 'GR': 5, 'CO': 4, 'PT': 4, 'BR': 4, 'TW': 3, 'AR': 3, 'HU': 3, 'SG': 3, 'JP': 3, 'ID': 3, 'RO': 2, 'FR': 2, 'PE': 2, 'HK': 2, 'ES': 1, 'SE': 1, 'PL': 1, 'FI': 1, 'IE': 1, 'AU': 1}, 'laender_praktika': {'fremd': 10, 'GR': 2, 'HU': 2}}
+== Coca-Cola (workday)
+   69s {'stellen': 135, 'praktika': 5, 'laender_alle': {'fremd': 87, 'JP': 12, 'CN': 12, 'unbekannt': 8, 'SG': 3, 'CL': 2, 'FR': 2, 'GB': 2, 'IT': 1, 'CZ': 1, 'KR': 1, 'IE': 1, 'AR': 1, 'BE': 1, 'BG': 1}, 'laender_praktika': {'CL': 2, 'FR': 2, 'IT': 1}}
+== Wolt (greenhouse)
+   8s {'stellen': 184, 'praktika': 2, 'laender_alle': {'fremd': 36, 'DE': 32, 'FI': 24, 'GB': 15, 'CY': 14, 'GR': 12, 'MT': 10, 'DK': 9, 'HU': 7, 'CZ': 7, 'NO': 7, 'RO': 5, 'PL': 4, 'HR': 4, 'LV': 4, 'BG': 3, 'SE': 3, 'LT': 2, 'SK': 2, 'SI': 2, 'teils fremd': 1, 'EE': 1, 'unbekannt': 1, 'AT': 1, 'IS': 1}, 'laender_praktika': {'DE': 1, 'FI': 1}}
+== GSK (workday)
+   97s {'stellen': 289, 'praktika': 60, 'laender_alle': {'unbekannt': 85, 'fremd': 53, 'SG': 48, 'BE': 28, 'GB': 20, 'DE': 11, 'FR': 8, 'IT': 8, 'JP': 8, 'HK': 4, 'PL': 2, 'PE': 2, 'ES': 2, 'NZ': 2, 'AR': 1, 'NL': 1, 'PT': 1, 'CH': 1, 'TW': 1, 'AT': 1, 'KR': 1, 'ID': 1}, 'laender_praktika': {'SG': 43, 'unbekannt': 5, 'BE': 3, 'fremd': 3, 'AR': 1, 'PT': 1, 'DE': 1, 'GB': 1, 'NZ': 1, 'IT': 1}}
+== Hitachi (workday)
+   114s {'stellen': 403, 'praktika': 149, 'laender_alle': {'fremd': 212, 'unbekannt': 39, 'PL': 31, 'DE': 21, 'FR': 18, 'BR': 15, 'CN': 9, 'SG': 7, 'ES': 7, 'GB': 6, 'CH': 6, 'IT': 6, 'SE': 4, 'JP': 3, 'PE': 3, 'PT': 3, 'CZ': 3, 'CL': 2, 'AT': 2, 'CO': 2, 'KR': 1, 'AR': 1, 'NO': 1, 'NL': 1}, 'laender_praktika': {'fremd': 104, 'PL': 13, 'CN': 6, 'SG': 6, 'CH': 4, 'unbekannt': 3, 'JP': 2, 'DE': 2, 'FR': 2, 'KR': 1, 'PE': 1, 'AR': 1, 'ES': 1, 'CL': 1, 'IT': 1, 'CO': 1}}
+== adesso (recruitee)
+   16s {'stellen': 19, 'praktika': 0, 'laender_alle': {'NL': 19}, 'laender_praktika': {}}
+== Lloyds Banking Group (workday)
+   63s {'stellen': 59, 'praktika': 0, 'laender_alle': {'unbekannt': 41, 'GB': 18}, 'laender_praktika': {}}
+== AB InBev (greenhouse)
+   14s {'stellen': 46, 'praktika': 0, 'laender_alle': {'BR': 34, 'CH': 7, 'fremd': 4, 'AU': 1}, 'laender_praktika': {}}
+== Palo Alto Networks (workday)
+   53s {'stellen': 85, 'praktika': 22, 'laender_alle': {'fremd': 51, 'unbekannt': 13, 'FR': 7, 'GB': 3, 'SG': 3, 'BG': 2, 'CH': 1, 'JP': 1, 'CZ': 1, 'ES': 1, 'TW': 1, 'DK': 1}, 'laender_praktika': {'fremd': 22}}
+== Formula 1 (workday)
+   14s {'stellen': 14, 'praktika': 0, 'laender_alle': {'unbekannt': 14}, 'laender_praktika': {}}
+== British American Tobacco (radancy)
+    [radancy] Suchpfad /search-jobs
+    [radancy] Seite 1: 38 Stellen
+    [radancy] Suchpfad /search-jobs
+    [radancy] Seite 1: 38 Stellen
+    [radancy] Suchpfad /search-jobs
+    [radancy] Seite 1: 38 Stellen
+    [radancy] Suchpfad /search-jobs
+    [radancy] Seite 1: 38 Stellen
+    [radancy] Suchpfad /search-jobs
+    [radancy] Seite 1: 38 Stellen
+    [radancy] Suchpfad /search-jobs
+    [radancy] Seite 1: 38 Stellen
+   29s {'stellen': 38, 'praktika': 22, 'laender_alle': {'unbekannt': 21, 'DK': 4, 'RO': 3, 'FR': 3, 'ID': 2, 'BG': 2, 'JP': 1, 'CN': 1, 'fremd': 1}, 'laender_praktika': {'unbekannt': 16, 'RO': 2, 'ID': 2, 'JP': 1, 'FR': 1}}
+== NielsenIQ (smartrecruiters)
+   17s {'stellen': 220, 'praktika': 13, 'laender_alle': {'fremd': 100, 'GB': 19, 'PL': 16, 'CO': 14, 'CN': 9, 'PT': 8, 'JP': 6, 'HR': 6, 'BG': 5, 'FR': 5, 'DE': 4, 'RO': 3, 'NL': 3, 'SG': 3, 'CZ': 3, 'ES': 2, 'CH': 2, 'AU': 2, 'HU': 2, 'HK': 2, 'BE': 1, 'LV': 1, 'DK': 1, 'CL': 1, 'LT': 1, 'KR': 1}, 'laender_praktika': {'fremd': 7, 'PL': 4, 'PT': 1, 'CL': 1}}
+== Zebra Technologies (workday)
+   61s {'stellen': 142, 'praktika': 11, 'laender_alle': {'fremd': 79, 'unbekannt': 16, 'GB': 16, 'CZ': 12, 'SG': 5, 'CN': 3, 'CO': 3, 'FR': 2, 'TW': 2, 'PL': 1, 'DE': 1, 'KR': 1, 'BR': 1}, 'laender_praktika': {'fremd': 8, 'SG': 2, 'CZ': 1}}
+== VF Corporation (The North Face, Vans, Timberland) (workday)
+   62s {'stellen': 91, 'praktika': 0, 'laender_alle': {'fremd': 61, 'unbekannt': 20, 'BE': 4, 'DE': 2, 'SG': 2, 'PL': 1, 'NZ': 1}, 'laender_praktika': {}}
+== Grafana Labs (greenhouse)
+   14s {'stellen': 102, 'praktika': 0, 'laender_alle': {'fremd': 45, 'DE': 42, 'GB': 42, 'ES': 37, 'SE': 35, 'IE': 33, 'NL': 5, 'AU': 5, 'FR': 2, 'teils fremd': 2, 'IT': 1, 'SG': 1}, 'laender_praktika': {}}
+== ASOS (smartrecruiters)
+   34s {'stellen': 16, 'praktika': 0, 'laender_alle': {'GB': 16}, 'laender_praktika': {}}
+== Baringa (greenhouse)
+   7s {'stellen': 100, 'praktika': 0, 'laender_alle': {'GB': 56, 'BG': 23, 'fremd': 11, 'DE': 6, 'AU': 3, 'NL': 2, 'SG': 1, 'NO': 1}, 'laender_praktika': {}}
+== Hengeler Mueller (workday)
+   61s {'stellen': 8, 'praktika': 0, 'laender_alle': {'DE': 5, 'unbekannt': 3}, 'laender_praktika': {}}
+== Essity (workday)
+   72s {'stellen': 159, 'praktika': 4, 'laender_alle': {'fremd': 62, 'unbekannt': 41, 'DE': 14, 'NL': 11, 'FR': 7, 'ES': 5, 'PT': 4, 'SE': 3, 'SK': 2, 'PE': 2, 'AT': 2, 'GB': 2, 'DK': 1, 'BE': 1, 'BR': 1, 'NZ': 1}, 'laender_praktika': {'PT': 1, 'unbekannt': 1, 'DE': 1, 'fremd': 1}}
+== Bel Group (successfactors)
+    [successfactors] CSB-API: 56 Stellen
+    [successfactors] CSB-API: 0 Stellen
+    [successfactors] keine Tabellenzeilen; 0 /job/-Links; Seite 138580 Zeichen, Anfang: '• • • Intern - BEL Jobs • • • • • • • • • • • We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your b'
+    [successfactors] CSB-API: 30 Stellen
+   31s {'stellen': 57, 'praktika': 5, 'laender_alle': {'FR': 32, 'fremd': 14, 'unbekannt': 4, 'ES': 4, 'GB': 2, 'SG': 1}, 'laender_praktika': {'FR': 4, 'unbekannt': 1}}
+== Vestiaire Collective (lever)
+   7s {'stellen': 14, 'praktika': 1, 'laender_alle': {'FR': 8, 'DE': 3, 'fremd': 1, 'GB': 1, 'IT': 1}, 'laender_praktika': {'FR': 1}}
+== T. Rowe Price (workday)
+   83s {'stellen': 17, 'praktika': 2, 'laender_alle': {'GB': 7, 'JP': 4, 'HK': 2, 'unbekannt': 2, 'SG': 1, 'AU': 1}, 'laender_praktika': {'SG': 1, 'HK': 1}}
+== CLAAS (successfactors)
+   42s {'stellen': 101, 'praktika': 27, 'laender_alle': {'DE': 48, 'fremd': 42, 'FR': 6, 'unbekannt': 3, 'HU': 2}, 'laender_praktika': {'DE': 22, 'fremd': 4, 'FR': 1}}
+== Thüga (browser)
+   36s {'stellen': 11, 'praktika': 1, 'laender_alle': {'DE': 11}, 'laender_praktika': {'DE': 1}}
+== Jobandtalent (lever)
+   13s {'stellen': 29, 'praktika': 0, 'laender_alle': {'ES': 16, 'fremd': 8, 'CO': 3, 'GB': 2}, 'laender_praktika': {}}
+== GROHE (browser)
+    [auto-next] 2 Seite(n) weitergeblättert -> 0 neu
+   18s {'stellen': 53, 'praktika': 0, 'laender_alle': {'unbekannt': 41, 'DE': 8, 'IT': 1, 'NL': 1, 'GB': 1, 'AT': 1}, 'laender_praktika': {}}
