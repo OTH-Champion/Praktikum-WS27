@@ -1,105 +1,74 @@
 
-## BMW | https://www.bmwgroup.jobs/de/de/jobs.html?textSearch=praktikum
-  -> https://www.bmwgroup.jobs/de/de/jobs.html?textSearch=praktikum 200 Jobs
-  FRAME 
+## KPMG UK | https://www.kpmgcareers.co.uk/search/
+  -> https://www.kpmgcareers.co.uk/search/ 200 Search
   FRAME about:blank
-  FRAME about:blank
-  SIG successfactors: ['career5.successfactors.eu/career?company=bmwag&amp;lang=de_DE&amp;site=&amp;loginFlowRequired=true', 'career5.successfactors.eu/career?company=bmwag&lang=de_DE&site=&loginFlowRequired=true']
-  L EN -> https://www.bmwgroup.jobs/de/en/jobs.html
-  L more information -> https://www.bmwgroup.jobs/de/de/jobs.html?textSearch=praktikum
-  L Praktikant Absicherung Karosserie, Tür- und Dachsysteme, Glas und Sich -> https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203907.html
-  L Werkstudent KI-gestützte Softwareentwicklung und E/E-Architektur (w/m/ -> https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203901.html
-  L Praktikant Fahrzeugmontage und Projektmanagement (w/m/x) Veröffentlich -> https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203741.html
-  L Praktikant Berufsausbildung und Veranstaltungsmanagement (w/m/x) Veröf -> https://www.bmwgroup.jobs/de/de/jobfinder/job-description.200594.html
-  L Praktikant Gastronomie und Qualitätsmanagement (w/m/x) Veröffentlicht: -> https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203904.html
-  P 7x www.bmwgroup.jobs/de/de/ueber-uns.html | Beyond The Road -> https://www.bmwgroup.jobs/de/de/ueber-uns.html
-  P 5x www.bmwgroup.jobs/de/de/jobfinder/# | Praktikant Absicherung Karosserie, Tür- und Dachsy -> https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203907.html
-  P 4x www.bmwgroup.jobs/de/de.html |  -> https://www.bmwgroup.jobs/de/de.html
-  P 4x www.bmwgroup.jobs/de/de/standorte/niederlassungen-deutschland.html | Niederlassungen in Deutschland -> https://www.bmwgroup.jobs/de/de/standorte/niederlassungen-deutschland.html
-  P 4x www.bmwgroup.jobs/de/de/arbeitsbereiche.html | Zur Übersicht -> https://www.bmwgroup.jobs/de/de/arbeitsbereiche.html
-  P 4x www.bmwgroup.jobs/de/de/arbeitsbereiche/~ | Forschung & Entwicklung -> https://www.bmwgroup.jobs/de/de/arbeitsbereiche/forschung-und-entwicklung.html
-  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:20:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}
-
-## KPMG UK | https://www.kpmgcareers.co.uk/
-  -> https://www.kpmgcareers.co.uk/ 200 Home
-  FRAME about:blank
+  L Applying to KPMG -> https://www.kpmgcareers.co.uk/apprentice/applying-to-kpmg/
+  L Applying to KPMG -> https://www.kpmgcareers.co.uk/undergraduate/applying-to-kpmg/
+  L Applying to KPMG -> https://www.kpmgcareers.co.uk/graduate/applying-to-kpmg/
+  L Applying to KPMG -> https://www.kpmgcareers.co.uk/experienced-professional/applying-to-kpmg/
   L Search and apply -> https://www.kpmgcareers.co.uk/search/
-  L Search / apply for a job -> https://www.kpmgcareers.co.uk/search/
-  L Advanced Search -> https://www.kpmgcareers.co.uk/search/
-  P 11x www.kpmgcareers.co.uk/ |  -> https://www.kpmgcareers.co.uk/
   P 10x www.kpmgcareers.co.uk/undergraduate/~/ | Abilities Talent Insight -> https://www.kpmgcareers.co.uk/undergraduate/abilities-talent-insight/
-  P 8x www.kpmgcareers.co.uk/people-culture/~/ | About our firm -> https://www.kpmgcareers.co.uk/people-culture/about-our-firm/
-  P 8x www.kpmgcareers.co.uk/~/ | View more -> https://www.kpmgcareers.co.uk/student-talent-community/
-  P 6x www.instagram.com/kpmgukcareers/ | kpmgukcareers - visit profile -> https://www.instagram.com/kpmgukcareers/
-  P 5x www.kpmgcareers.co.uk/search/ | Search and apply -> https://www.kpmgcareers.co.uk/search/
-  J 2 GET https://content.hotjar.io/cs/tag/settings/95f6de26e07d6.json?r=1997737 BODY  REC {"name": "ArtificialPageview", "args": {}}
-  J 1 GET https://api.curator.io/restricted/feeds/ed715ba6-a694-4f47-9612-5f547c49afbf/posts?limit=25&hasPoweredBy=true&image_width=480 BODY  REC {"name": "@kpmgukcareers", "id": 213371, "network_id": 2, "post_field_overrides": null, "source_type_id": 33}
+  P 5x www.kpmgcareers.co.uk/people-culture/~/ | About our firm -> https://www.kpmgcareers.co.uk/people-culture/about-our-firm/
+  P 4x www.kpmgcareers.co.uk/search/ | Skip to main content -> https://www.kpmgcareers.co.uk/search/#bypass-block-anchor
+  P 4x www.kpmgcareers.co.uk/apprentice/~/ | Applying to KPMG -> https://www.kpmgcareers.co.uk/apprentice/applying-to-kpmg/
+  J 2 GET https://content.hotjar.io/cs/tag/settings/95f6de26e07d6.json?r=1997738 BODY  REC {"name": "ArtificialPageview", "args": {}}
 
-## PwC ES | https://www.pwc.es/es/talento.html
-  -> https://www.pwc.es/es/talento.html 404 Page Not Found (404)
-  P 3x www.pwc.com/ | pwc.com home page -> http://www.pwc.com/
-  J 2 GET https://c.go-mpulse.net/api/config.json?key=***&d=www.pwc.es&t=5993214&v=1.815.70&sl=0&si=9ef869bd-4a6b-432d-a936-54a2ed37ecad-tqglz0&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
-
-## GT DE2 | https://grantthornton-de.recruitee.com/
-  -> https://recruitee.com/ 200 Customizable ATS & hiring software | Tellent Recruitee
-  FRAME https://web.cmp.usercentrics.eu/cdcs/v/1.1.0/index.html
-  SIG recruitee: ['landing', 'support', 'tagging-server']
-  P 31x recruitee.com/~ | Hire faster, stay aligned, and make better hiring  -> https://recruitee.com/why-tellent-recruitee
-  P 6x cta-eu1.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload&portalId&__hst | Get a demo -> https://cta-eu1.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=***
-  P 6x cta-eu1.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload&portalId&webIn | Get a demo -> https://cta-eu1.hubspot.com/web-interactives/public/v1/track/click?encryptedPayload=AVxigLLyU6tQp2JkUoBKxizB%***
-  P 5x recruitee.com/ |  -> https://recruitee.com/
-  P 5x recruitee.com/blog/~ | Your guide to Applicant Tracking Systems (ATS) Lea -> https://recruitee.com/blog/applicant-tracking-system-guide
-  P 4x recruitee.com/reporting | Reporting & Insights -> https://recruitee.com/reporting
-
-## PUMA | https://about.puma.com/en/careers/job-openings
-  -> https://about.puma.com/en/careers/job-openings 200 Job Openings | PUMA®
+## KPMG CZ | https://kpmg.com/cz/cs/careers.html
+  -> https://kpmg.com/cz/cs/careers.html 404 Error 404 – Stránka nenalezena
   FRAME about:blank
-  L Skip to main content -> https://about.puma.com/en/careers/job-openings#main-content
-  L  -> https://about.puma.com/en/careers/job-openings
-  L  -> https://about.puma.com/de/careers/job-openings
-  L  -> https://about.puma.com/en/careers/job-openings/puma-application-tips#faq
-  L FAQ -> https://about.puma.com/en/careers/job-openings/puma-application-tips#faq
-  L  -> https://about.puma.com/en/careers/job-openings/puma-application-tips
-  L Application tips -> https://about.puma.com/en/careers/job-openings/puma-application-tips
-  L Start Your Career at PUMA -> https://about.puma.com/en/careers/job-openings
-  P 10x about.puma.com/node/# | Somerville, United States of America Lead Marketin -> https://about.puma.com/node/29440
-  P 6x about.puma.com/en/careers/job-openings/~ |  -> https://about.puma.com/en/careers/job-openings/puma-application-tips#faq
-  P 5x about.puma.com/en/~ |  -> https://about.puma.com/en/share-buyback-2024-2025
-  P 4x about.puma.com/en/careers/job-openings | Skip to main content -> https://about.puma.com/en/careers/job-openings#main-content
-  P 3x about.puma.com/en/sustainability/~ |  -> https://about.puma.com/en/sustainability/our-targets-0
-  P 3x about.puma.com/en/careers/teams |  -> https://about.puma.com/en/careers/teams
-  J 10 POST https://about.puma.com/dd_job_search BODY {"q":"","area":"all","location":[],"from":0} REC {"type": "node", "bundle": "dd_job", "entity_id": "29440", "language": "en", "id": "node_29440_en", "created": "1797962401", "changed": 1797962401, "title": "Lead Marketing, Key Accounts", "body": "Home Marketing, Somerville, United States of America Lead Marketing, Key Accounts SPEED & SPIRIT is what we look for in our candidates, defined by some simple values that inspire us to BE DRIVEN in our performance, BE VIBRANT in our sporting legacy, BE TOGETHER in our team spirit, and BE YOU to let our individual talent and experience shine. Applying for a job at PUMA is easy. Simply click APPLY ONLINE and follow the steps to upload your application. Apply now Your mission The Lead Marketing, Key 
+  P 6x kpmg.com/cz/cs/sluzby/poradenske-sluzby/~ | Rodinné firmy -> https://kpmg.com/cz/cs/sluzby/poradenske-sluzby/transformace-rodinnych-firem-a-zajisteni-business-continuity.html
+  P 5x kpmg.com/cz/cs/odvetvi/~ | Cestovní ruch, sport a volný čas -> https://kpmg.com/cz/cs/odvetvi/cestovni-ruch-sport-volny-cas.html
+  P 4x kpmg.com/cz/cs/misc/kontaktujte-nas.html | contact_mail Kontaktujte nás -> https://kpmg.com/cz/cs/misc/kontaktujte-nas.html
+  P 4x kpmg.com/cz/cs.html |  -> https://kpmg.com/cz/cs.html
+  P 4x kpmg.com/cz/cs/sluzby/danove-poradenstvi/~ | Zdanění fyzických osob a imigrační služby -> https://kpmg.com/cz/cs/sluzby/danove-poradenstvi/zdaneni-fyzickych-osob-a-imigracni-sluzby.html
+  P 4x kpmg.com/cz/cs/o-nas.html | Zobrazit vše -> https://kpmg.com/cz/cs/o-nas.html
+  J 163 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/cz/cs BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Czech Republic", "linkURL": "/cz/en.html"}
 
-## Lenovo | https://jobs.lenovo.com/en_US/careers/SearchJobs/intern
-  -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern# 200 Job Search | Lenovo
-  L 2 -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=10&jobOffset=10
-  L 3 -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=10&jobOffset=20
-  L 4 -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=10&jobOffset=30
-  L 5 -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=10&jobOffset=40
-  L 6 -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=10&jobOffset=50
-  L Next >> -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=10&jobOffset=10
-  L Creative Design Intern - Summer 2027 -> https://jobs.lenovo.com/en_US/careers/JobDetail/Creative-Design-Intern/85062
-  L Apply -> https://jobs.lenovo.com/en_US/careers/JobDetail/Creative-Design-Intern/85062
-  L Share Creative Design Intern - Summer 2027 with LinkedIn -> https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fen_US%2
-  L Share Creative Design Intern - Summer 2027 with a friend via e-mail -> mailto:?body=https://jobs.lenovo.com/en_US/careers/JobDetail/Creative-Design-Intern/85062
-  L Investment Analyst Intern - Summer 2027 -> https://jobs.lenovo.com/en_US/careers/JobDetail/Investment-Analyst-Internship/84762
-  L Apply -> https://jobs.lenovo.com/en_US/careers/JobDetail/Investment-Analyst-Internship/84762
-  L Share Investment Analyst Intern - Summer 2027 with LinkedIn -> https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fen_US%2
-  L Share Investment Analyst Intern - Summer 2027 with a friend via e-mail -> mailto:?body=https://jobs.lenovo.com/en_US/careers/JobDetail/Investment-Analyst-Internship/84762
-  L AI Intern -> https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Intern/81972
-  L Apply -> https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Intern/81972
-  L Share AI Intern with LinkedIn -> https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fen_US%2
-  L Share AI Intern with a friend via e-mail -> mailto:?body=https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Intern/81972
-  L ISG System Internship -> https://jobs.lenovo.com/en_US/careers/JobDetail/Server-Hardware-Development-Intern-ISG-Intern/84990
-  L Apply -> https://jobs.lenovo.com/en_US/careers/JobDetail/Server-Hardware-Development-Intern-ISG-Intern/84990
-  L Share ISG System Internship with LinkedIn -> https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fen_US%2
-  L Share ISG System Internship with a friend via e-mail -> mailto:?body=https://jobs.lenovo.com/en_US/careers/JobDetail/Server-Hardware-Development-Intern-ISG-Intern/84990
-  L Product Management Intern - Summer 2027 -> https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern/84554
-  L Apply -> https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Management-Intern/84554
-  L Share Product Management Intern - Summer 2027 with LinkedIn -> https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fen_US%2
-  P 17x jobs.lenovo.com/en_US/careers/SearchJobs/intern | Skip to content -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern#main
-  P 16x jobs.lenovo.com/en_US/careers/JobDetail/~/# | Creative Design Intern - Summer 2027 -> https://jobs.lenovo.com/en_US/careers/JobDetail/Creative-Design-Intern/85062
-  P 12x jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage&jobOffset | 2 -> https://jobs.lenovo.com/en_US/careers/SearchJobs/intern/?jobRecordsPerPage=10&jobOffset=10
-  P 10x jobs.lenovo.com/_linkedinApiv2?portalUrl&portalUrlPath&action&shareUrl | Share Creative Design Intern - Summer 2027 with Li -> https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.
-  P 10x ?body | Share Creative Design Intern - Summer 2027 with a  -> mailto:?body=https://jobs.lenovo.com/en_US/careers/JobDetail/Creative-Design-Intern/85062
-  J 4 GET https://jobs.lenovo.com/4/_portalCookieUserConsent?method=getAll BODY  REC {"id": 4, "name": "Analytics", "languageId": 1, "description": "We use analytics to improve our website by better understanding how often users visit the site, what pages they visit most, and how long they spend on our site. We'll rely on cookies and third-party partners to track these actions and behaviors.", "variableName": "analytics", "isBuiltin": 0, "sortOrder": 1, "canBeDisabled": true, "isEnabled": false}
+## Deloitte SEA | https://www.deloitte.com/southeast-asia/en/careers.html
+  -> https://www.deloitte.com/southeast-asia/en/careers.html 200 Careers | Deloitte Southeast Asia
+  SIG successfactors: ['career10.successfactors.com/careers?company=deloitteseP']
+  L Job search -> https://www.deloitte.com/southeast-asia/en/careers/job-search.html?icid=top_job-search
+  L Search jobs -> https://jobs.sea.deloitte.com/?utm_source=careersite
+  L Experienced professionals -> https://jobs.sea.deloitte.com/?utm_source=careersite
+  L Experienced professionals Take the next step. Bring your expertise and -> https://jobs.sea.deloitte.com/?utm_source=careersite
+  P 83x www.deloitte.com/southeast-asia/en/careers.html | Who we are -> https://www.deloitte.com/southeast-asia/en/careers.html#
+  P 22x www.deloitte.com/southeast-asia/en/services/consulting/services/~?icid | Risk, Regulatory & Forensic -> https://www.deloitte.com/southeast-asia/en/services/consulting/services/risk-regulatory-forensic.html?icid=top_risk-regulatory-forensic
+  P 10x www.deloitte.com/southeast-asia/en/Industries/~?icid | Banking & Capital Markets -> https://www.deloitte.com/southeast-asia/en/Industries/banking-capital-markets.html?icid=top_banking-capital-markets
+  P 7x www.deloitte.com/southeast-asia/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/southeast-asia/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions
+  P 7x www.deloitte.com/southeast-asia/en/Industries/~/about.html?icid | Life Sciences & Health Care -> https://www.deloitte.com/southeast-asia/en/Industries/life-sciences-health-care/about.html?icid=top_about
+  P 7x www.deloitte.com/southeast-asia/en/careers.html?icid | Overview -> https://www.deloitte.com/southeast-asia/en/careers.html?icid=top_careers
+
+## MTU Polska | https://www.mtu.de/mtupolska/career/
+  -> https://www.mtu.de/mtupolska/career/ 200 Career - MTU Aero Engines
+  L Jump to main navigation -> https://www.mtu.de/mtupolska/career/#mainnav
+  L Jump to main content -> https://www.mtu.de/mtupolska/career/#mainContent
+  L Jump to main page footer -> https://www.mtu.de/mtupolska/career/#pageFooter
+  L EN -> https://www.mtu.de/mtupolska/career/
+  L Career -> https://www.mtu.de/mtupolska/career/
+  L to overview page -> https://www.mtu.de/mtupolska/career/
+  L Learners/Students -> https://www.mtu.de/mtupolska/career/learners/students/
+  L Professionals -> https://www.mtu.de/mtupolska/career/professionals/
+  L Online job market -> https://www.mtu.de/mtupolska/career/online-job-market/
+  L aleksandra.rzucek@mtupolska.com -> https://www.mtu.de/mtupolska/career/#
+  L aleksandra.rzucek@remove-this.mtupolska.com -> https://www.mtu.de/mtupolska/career/#
+  L To top of page -> https://www.mtu.de/mtupolska/career/#
+  L Show cookie information -> https://www.mtu.de/mtupolska/career/#
+  L Show more information -> https://www.mtu.de/mtupolska/career/#
+  P 15x www.mtu.de/mtupolska/career/ | Jump to main navigation -> https://www.mtu.de/mtupolska/career/#mainnav
+
+## Siemens Seiten | https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship
+  -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship 200 Job Search | Careers Marketplace - Siemens
+  L Go to the homepage -> https://jobs.siemens.com/en_US/externaljobs
+  L 2 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=6
+  L 3 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=12
+  L 4 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=18
+  L 5 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=24
+  L 6 -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=30
+  L Next >> -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship/?folderRecordsPerPage=6&folderOffset=6
+  P 12x jobs.siemens.com/en_US/externaljobs/JobDetail/# | Strategic Student Program: Learning & Development  -> https://jobs.siemens.com/en_US/externaljobs/JobDetail/528877
+  P 6x jobs.siemens.com/en_US/externaljobs/SearchJobs/internship | Skip to content -> https://jobs.siemens.com/en_US/externaljobs/SearchJobs/internship#main
+  P 6x ?subject&body | Email -> mailto:?subject=Strategic%20Student%20Program%3A%20Learning%20%26%20Development%20Internship%20(Summer%202027%2C%20GSCS)%20-%20Siemens%20Careers%20Mar
+  P 6x jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url | WeChat -> https://jobs.siemens.com/en_US/externaljobs/wechat/ShareJob?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877
+  P 6x wa.me/?text | WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877
+  P 6x twitter.com/intent/tweet?url&text | X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877&text=Strategic+Student+Program%3A+Learn
+  J 158 GET https://api.usercentrics.eu/settings/GXj83XOdm/latest/en.json BODY  REC {"name": "Usercentrics Consent Management Platform + Bridge"}

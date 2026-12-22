@@ -1,18 +1,15 @@
-  P 4x www.bmwgroup.jobs/de/de/arbeitsbereiche.html | Zur Übersicht -> https://www.bmwgroup.jobs/de/de/arbeitsbereiche.html
-  P 4x www.bmwgroup.jobs/de/de/arbeitsbereiche/~ | Forschung & Entwicklung -> https://www.bmwgroup.jobs/de/de/arbeitsbereiche/forschung-und-entwicklung.html
-  J 39 GET https://www.bmw.com/epaas/onlineaudit/config/2026-12-22T18:20:00Z.epaas.json BODY  REC {"name": "apiName", "shortName": "na", "description": "Name of the overall api", "type": "string", "size": 255}
-  P 5x www.kpmgcareers.co.uk/search/ | Search and apply -> https://www.kpmgcareers.co.uk/search/
-  J 2 GET https://content.hotjar.io/cs/tag/settings/95f6de26e07d6.json?r=1997737 BODY  REC {"name": "ArtificialPageview", "args": {}}
-  J 1 GET https://api.curator.io/restricted/feeds/ed715ba6-a694-4f47-9612-5f547c49afbf/posts?limit=25&hasPoweredBy=true&image_width=480 BODY  REC {"name": "@kpmgukcareers", "id": 213371, "network_id": 2, "post_field_overrides": null, "source_type_id": 33}
-  -> https://www.pwc.es/es/talento.html 404 Page Not Found (404)
-  P 3x www.pwc.com/ | pwc.com home page -> http://www.pwc.com/
-  J 2 GET https://c.go-mpulse.net/api/config.json?key=GZCM9-CJ7UJ-QXSTX-ZGJFD-8QHDY&d=www.pwc.es&t=5993214&v=1.815.70&sl=0&si=9ef869bd-4a6b-432d-a936-54a2ed37ecad-tqglz0&plugins=AK,ConfigOverride,Continuity,PageParams,RT,PaintTimi BODY  REC {"name": "Page Type", "index": 0, "type": "JavaScriptVar", "label": "cdim.Page_Type", "dataType": "Text", "xhr_ok": true, "varName": "digitalData.page.pageInfo.pageType"}
-  P 5x recruitee.com/ |  -> https://recruitee.com/
-  P 5x recruitee.com/blog/~ | Your guide to Applicant Tracking Systems (ATS) Lea -> https://recruitee.com/blog/applicant-tracking-system-guide
-  P 4x recruitee.com/reporting | Reporting & Insights -> https://recruitee.com/reporting
-  P 3x about.puma.com/en/sustainability/~ |  -> https://about.puma.com/en/sustainability/our-targets-0
-  P 3x about.puma.com/en/careers/teams |  -> https://about.puma.com/en/careers/teams
-  J 10 POST https://about.puma.com/dd_job_search BODY {"q":"","area":"all","location":[],"from":0} REC {"type": "node", "bundle": "dd_job", "entity_id": "29440", "language": "en", "id": "node_29440_en", "created": "1797962401", "changed": 1797962401, "title": "Lead Marketing, Key Accounts", "body": "Home Marketing, Somerville, United States of America Lead Marketing, Key Accounts SPEED & SPIRIT is what we look for in our candidates, defined by some simple values that inspire us to BE DRIVEN in our performance, BE VIBRANT in our sporting legacy, BE TOGETHER in our team spirit, and BE YOU to let our individual talent and experience shine. Applying for a job at PUMA is easy. Simply click APPLY ONLINE and follow the steps to upload your application. Apply now Your mission The Lead Marketing, Key 
-  P 10x jobs.lenovo.com/_linkedinApiv2?portalUrl&portalUrlPath&action&shareUrl | Share Creative Design Intern - Summer 2027 with Li -> https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.
-  P 10x ?body | Share Creative Design Intern - Summer 2027 with a  -> mailto:?body=https://jobs.lenovo.com/en_US/careers/JobDetail/Creative-Design-Intern/85062
-  J 4 GET https://jobs.lenovo.com/4/_portalCookieUserConsent?method=getAll BODY  REC {"id": 4, "name": "Analytics", "languageId": 1, "description": "We use analytics to improve our website by better understanding how often users visit the site, what pages they visit most, and how long they spend on our site. We'll rely on cookies and third-party partners to track these actions and behaviors.", "variableName": "analytics", "isBuiltin": 0, "sortOrder": 1, "canBeDisabled": true, "isEnabled": false}
+  P 4x www.kpmgcareers.co.uk/search/ | Skip to main content -> https://www.kpmgcareers.co.uk/search/#bypass-block-anchor
+  P 4x www.kpmgcareers.co.uk/apprentice/~/ | Applying to KPMG -> https://www.kpmgcareers.co.uk/apprentice/applying-to-kpmg/
+  J 2 GET https://content.hotjar.io/cs/tag/settings/95f6de26e07d6.json?r=1997738 BODY  REC {"name": "ArtificialPageview", "args": {}}
+  P 4x kpmg.com/cz/cs/sluzby/danove-poradenstvi/~ | Zdanění fyzických osob a imigrační služby -> https://kpmg.com/cz/cs/sluzby/danove-poradenstvi/zdaneni-fyzickych-osob-a-imigracni-sluzby.html
+  P 4x kpmg.com/cz/cs/o-nas.html | Zobrazit vše -> https://kpmg.com/cz/cs/o-nas.html
+  J 163 GET https://kpmg.com/bin/kpmg/siteSelectorServlet?pagePath=/cz/cs BODY  REC {"parentId": "lang-selector", "type": "kpmg/components/navigation/header/lang-selector", "title": "Czech Republic", "linkURL": "/cz/en.html"}
+  P 7x www.deloitte.com/southeast-asia/en/services/tax/services/~?icid | Business Process Solutions -> https://www.deloitte.com/southeast-asia/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions
+  P 7x www.deloitte.com/southeast-asia/en/Industries/~/about.html?icid | Life Sciences & Health Care -> https://www.deloitte.com/southeast-asia/en/Industries/life-sciences-health-care/about.html?icid=top_about
+  P 7x www.deloitte.com/southeast-asia/en/careers.html?icid | Overview -> https://www.deloitte.com/southeast-asia/en/careers.html?icid=top_careers
+  L Show cookie information -> https://www.mtu.de/mtupolska/career/#
+  L Show more information -> https://www.mtu.de/mtupolska/career/#
+  P 15x www.mtu.de/mtupolska/career/ | Jump to main navigation -> https://www.mtu.de/mtupolska/career/#mainnav
+  P 6x wa.me/?text | WhatsApp -> https://wa.me/?text=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877
+  P 6x twitter.com/intent/tweet?url&text | X -> http://twitter.com/intent/tweet?url=https%3A%2F%2Fjobs.siemens.com%2Fen_US%2Fexternaljobs%2FJobDetail%2F528877&text=Strategic+Student+Program%3A+Learn
+  J 158 GET https://api.usercentrics.eu/settings/GXj83XOdm/latest/en.json BODY  REC {"name": "Usercentrics Consent Management Platform + Bridge"}
