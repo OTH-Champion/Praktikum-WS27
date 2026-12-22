@@ -1,0 +1,287 @@
+[
+ {
+  "name": "Kearney",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.kearney.com/careers",
+     "status": 200,
+     "titel": "Careers – Be a Kearney Original | Kearney",
+     "url": "https://www.kearney.com/careers"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "kearney/wd504/External",
+     "kearney/wd504/external"
+    ]
+   },
+   "hosts": {
+    "www.kearney.com": 112,
+    "kearney.wd504.myworkdayjobs.com": 4,
+    "alumni.kearney.com": 1,
+    "www.linkedin.com": 1,
+    "twitter.com": 1,
+    "www.facebook.com": 1,
+    "www.instagram.com": 1,
+    "www.youtube.com": 1
+   },
+   "laenderlinks": {
+    "HL en": "https://www.kearney.com/careers",
+    "HL x-default": "https://www.kearney.com/careers"
+   }
+  },
+  "basis": {
+   "stellen": 141,
+   "praktika": 12,
+   "laender_alle": {
+    "unbekannt": 74,
+    "FR": 10,
+    "DE": 9,
+    "ID": 7,
+    "IT": 6,
+    "NL": 5,
+    "fremd": 5,
+    "ES": 4,
+    "BE": 4,
+    "CO": 4,
+    "SG": 3,
+    "PT": 2,
+    "PL": 2,
+    "DK": 2,
+    "GB": 1,
+    "RO": 1,
+    "CZ": 1,
+    "CN": 1
+   },
+   "laender_praktika": {
+    "unbekannt": 2,
+    "FR": 2,
+    "ES": 2,
+    "BE": 2,
+    "NL": 1,
+    "DE": 1,
+    "PT": 1,
+    "IT": 1
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "robots"
+   ],
+   "aktiv": "External",
+   "sites": {
+    "Unpublished_Careers_Site": {
+     "treffer": {
+      "intern": 2,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "external": {
+     "treffer": {
+      "intern": 91,
+      "praktikum": 2
+     },
+     "praktika": 12,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 141,
+   "laender_facette": []
+  },
+  "sek": 39
+ },
+ {
+  "name": "Fidelity International",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.fidelityinternational.com/",
+     "status": 200,
+     "titel": "Home",
+     "url": "https://careers.fidelityinternational.com/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "fil/wd3/001"
+    ]
+   },
+   "hosts": {
+    "careers.fidelityinternational.com": 55,
+    "www.fidelityinternational.com": 6,
+    "www.fidelity.co.uk": 1,
+    "retirement.fidelity.co.uk": 1,
+    "mediacentre.fidelity.co.uk": 1,
+    "www.ensighten.com": 1
+   },
+   "laenderlinks": {
+    "Ireland": "https://careers.fidelityinternational.com/locations/ireland/",
+    "Fidelity global sites": "https://www.fidelityinternational.com/"
+   }
+  },
+  "basis": {
+   "stellen": 54,
+   "praktika": 0,
+   "laender_alle": {
+    "unbekannt": 54
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "quelle": [
+    "HTTP 429"
+   ],
+   "aktiv": "001",
+   "sites": {},
+   "gesamt": 73,
+   "laender_facette": [
+    "China=16",
+    "Germany=13",
+    "Hong Kong=6",
+    "Hungary=1",
+    "India=10",
+    "Ireland=2",
+    "Italy=2",
+    "Japan=11",
+    "Korea, Republic of=1",
+    "Poland=1",
+    "Singapore=3",
+    "Taiwan=3",
+    "United Kingdom=10"
+   ]
+  },
+  "sek": 54
+ },
+ {
+  "name": "FUCHS",
+  "ats": "successfactors",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://jobs.fuchs.com/",
+     "status": 200,
+     "titel": "Jobs | FUCHS Group",
+     "url": "https://jobs.fuchs.com/"
+    },
+    {
+     "final": "https://jobs.fuchs.com/",
+     "status": 200,
+     "titel": "Jobs | FUCHS Group",
+     "url": "https://jobs.fuchs.com"
+    }
+   ],
+   "sigs": {
+    "successfactors": [
+     "career5.successfactors.eu",
+     "jobs2web",
+     "rmkcdn.successfactors.com"
+    ]
+   },
+   "hosts": {
+    "jobs.fuchs.com": 86,
+    "policies.google.com": 6,
+    "www.fuchs.com": 4,
+    "rmk-map-12.jobs2web.com": 2,
+    "www.facebook.com": 2,
+    "www.linkedin.com": 2,
+    "www.xing.com": 2
+   },
+   "laenderlinks": {
+    "English (Global)": "https://jobs.fuchs.com/?locale=en_GB"
+   }
+  },
+  "basis": {
+   "stellen": 38,
+   "praktika": 0,
+   "laender_alle": {
+    "fremd": 24,
+    "DE": 13,
+    "IT": 1
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "aktiv": [
+    "de_DE",
+    "en_US"
+   ],
+   "sprachen": [
+    "de_DE",
+    "en_GB",
+    "en_US",
+    "es_ES",
+    "fr_FR",
+    "it_IT",
+    "pl_PL",
+    "pt_PT",
+    "tr_TR"
+   ],
+   "weitere": {
+    "en_GB": {
+     "stellen": 10,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "es_ES": {
+     "stellen": 3,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "fr_FR": {
+     "stellen": 4,
+     "praktika": 1,
+     "neu": 1,
+     "neu_laender": {
+      "FR": 1
+     },
+     "bsp": [
+      "Stagiaire - Assistant Responsable Cycle de Vie Produit | NANTERRE, FR, 92000"
+     ]
+    },
+    "it_IT": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pl_PL": {
+     "stellen": 5,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "pt_PT": {
+     "stellen": 0,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "tr_TR": {
+     "stellen": 4,
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "links": []
+  },
+  "sek": 28
+ }
+]
