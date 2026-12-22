@@ -398,6 +398,7 @@ def main() -> int:
                 q_ats = ats_von(q)
                 try:
                     if q_ats == "browser":
+                        from .detail import fetch_detail
                         from .harvest import LAST_STATS, harvest
                         page = page or browser.page()
                         teil = harvest(page, q, dbg if args.debug else None)

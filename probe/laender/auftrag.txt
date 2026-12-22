@@ -1,43 +1,60 @@
 schau
-BAWAG Prakt|https://www.bawag.at/bawag/ueber-uns/karriere/praktikum|job|bewerb|recruit|stelle
-BAWAG Prof|https://www.bawag.at/bawag/ueber-uns/karriere/professionals|job|bewerb|recruit|stelle
-Volksbank Wien|https://jobs.volksbankwien.at/|job
-Raiffeisen OOE|https://jobs.raiffeisen-ooe.at/Jobs|/job
-Raiffeisen NOEW|https://www.raiffeisenbank.jobs/de/karriere-bei-raiffeisen/stellenangebote.html|/job/
-Raiffeisen NOEW2|https://stellenangebote.raiffeisenbank.jobs/Jobs|/job/
-GT UK early|https://www.grantthornton.co.uk/careers/early-careers-job-search/|workday|job/|apply|vacanc
-BDO NL|https://www.werkenbijbdo.nl/vacatures|/vacature/|vacatures/[a-z]
-BDO NL Stage|https://www.werkenbijbdo.nl/studenten|stage|intern
-BDO DK|https://jobs.bdo.dk/ledige-stillinger|jobs.bdo.dk/
-BDO NO|https://www.bdo.no/nb-no/karriere/ledige-stillinger|jobylon|stilling/
-BDO SE|https://www.bdo.se/sv-se/karriar/lediga-tjanster|jobb|tjanst
-BDO BE|https://jobrevealer.bdo.be/|job
-BDO AU|https://www.bdo.com.au/en-au/about/careers/students-and-graduates|job|apply|vacation|intern
-BDO CH|https://app.jobportal.abaservices.ch/job-advertisement/3505fa5b-0c08-49ef-852b-1a20eab2630e/4db738da-371f-6830-e5dd-91f40bb6ef8e?jp=ABACUS|x
-CSAS|https://csas.jobs.cz/|detail
-RB CZ|https://rb.jobs.cz/|detail
-UniCredit SearchJobs|https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/internship|^https://careers.unicredit.eu/[^ ]*JobDetail
-UniCredit Such2|https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=50|next|pagination|jobOffset
-UniCredit Such3|https://careers.unicredit.eu/en_GB/jobsearch?search=internship|jobOffset|next
-Talents BDO|https://talents.bdo.de/search?q=praktikum|/jobs/
-Talents BDO2|https://talents.bdo.de/search?career_level=Praktikum|/jobs/
-Talents BDO3|https://talents.bdo.de/search|praktik
-GT AT|https://grantthorntonaustria.recruitee.com/|prakt
-GT IE Oracle|https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GrantThorntonIrelandExperiencedHires/requisitions|job/
-GT AU|https://www.grantthornton.com.au/careers/|job|graduate|vacation
-VR Karriere|https://www.vr.de/karriere/stellenangebote.html?search=praktikum|karriere/jobs
-Oaklins NL|https://careers-nl.oaklins.com/?lang=en|careers-nl.oaklins.com/[a-z]
-Oaklins SE|https://www.oaklins.com/se/en/careers/|/career/
-Oaklins FI|https://www.oaklins.com/fi/en/careers/|/career/
-Oaklins NO|https://www.oaklins.com/no/en/careers/|/career/
-Oaklins BE|https://www.oaklins.com/be/en/careers/|/career/
-Oaklins GB|https://www.oaklins.com/gb/en/careers/|/career/
-Oaklins IT|https://www.oaklins.com/it/en/careers/|/career/
-Oaklins PT|https://www.oaklins.com/pt/en/careers/|/career/
-Oaklins PL|https://www.oaklins.com/pl/en/careers/|/career/
-Oaklins CZ|https://www.oaklins.com/cz/en/careers/|/career/
-Oaklins AU|https://www.oaklins.com/au/en/careers/|/career/
-Oaklins SG|https://www.oaklins.com/sg/en/careers/|/career/
-Oaklins JP|https://www.oaklins.com/jp/en/careers/|/career/
-Oaklins BR|https://www.oaklins.com/br/en/careers/|/career/
-Oaklins CN|https://www.oaklins.com/cn/en/careers/|/career/
+BMW|https://www.bmwgroup.jobs/de/de/jobs.html?textSearch=praktikum|job-description|jobs.html
+BMW global|https://www.bmwgroup.jobs/en/en/jobs.html|job-description|jobs.html|/en.html
+BMW start|https://www.bmwgroup.jobs/|bmwgroup.jobs/[a-z]{2}/
+BMW AT|https://www.bmwgroup.jobs/at/de/jobs.html|job-description
+BMW Intern|https://www.bmwgroup.jobs/de/en/jobs.html?textSearch=intern|job-description
+Audi|https://careers.audi.com/|job|search
+Audi2|https://www.audi.com/de/career.html|job|stelle
+VW|https://jobs.volkswagen-group.com/|/[A-Z][a-z]+/|search
+KPMG AT|https://kpmg.com/at/de/karriere.html|job|stelle|karriere
+KPMG CH|https://kpmg.com/ch/en/careers.html|job|apply|vacanc
+KPMG UK|https://www.kpmgcareers.co.uk/|job|search|vacanc
+KPMG ES|https://kpmg.com/es/es/carreras.html|empleo|job|oferta
+KPMG IE|https://kpmg.com/ie/en/careers.html|job|apply|vacanc
+KPMG LU|https://kpmg.com/lu/en/careers.html|job|apply|vacanc
+KPMG NL|https://www.werkenbijkpmg.nl/|vacatur|stage
+KPMG AU|https://kpmg.com/au/en/careers.html|job|apply|vacation
+PwC AT|https://www.pwc.at/de/karriere.html|job|stelle
+PwC CH|https://www.pwc.ch/en/careers-with-pwc.html|job|open
+PwC global|https://www.pwc.com/gx/en/careers.html|job|workday
+PwC UK|https://www.pwc.co.uk/careers.html|job|search|workday
+PwC ES|https://www.pwc.es/es/talento.html|job|oferta|workday
+PwC LU|https://www.pwc.lu/en/careers.html|job|open|workday
+Deloitte AT|https://www.deloitte.com/at/de/careers.html|job|smart
+Deloitte CH|https://www.deloitte.com/ch/en/careers.html|job|apply
+Deloitte UK|https://www.deloitte.com/uk/en/careers.html|job|apply|search
+Deloitte ES|https://www.deloitte.com/es/es/careers.html|job|empleo|oferta
+Deloitte LU|https://www.deloitte.com/lu/en/careers.html|job|apply
+Deloitte global|https://apply.deloitte.com/|job
+BAWAG|https://jobs-talent.bawag.at/|job
+GT DE|https://www.grantthornton.de/karriere/|job|stelle|recruit
+GT DE2|https://grantthornton-de.recruitee.com/|/o/
+EON|https://jobs.eon.com/en?search=intern|/jobs/|job
+Siemens|https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?search=intern|JobDetail|jobOffset|next
+Siemens2|https://jobs.siemens.com/en_US/externaljobs/SearchJobs/intern|JobDetail|jobOffset|next
+Porsche|https://jobs.porsche.com/index.php?ac=search_result&search_criterion_keyword%5B%5D=intern|ac=jobad|next|page
+Telekom|https://careers.telekom.com/en/jobs|job|country
+Magenta|https://karriere.magenta.at/|job
+MTU|https://www.mtu.de/careers/|job|poland|polska
+Fresenius|https://karriere.fresenius.de/job-suche?search=intern|job
+Beiersdorf|https://www.beiersdorf.com/career/your-application/job-search|job
+PUMA|https://about.puma.com/en/careers/job-openings|job
+Honda|https://careers.honda.eu/|job
+Honda2|https://www.hondacareers.eu/|job
+Hyundai|https://jobs.hyundai-europe.com/|job|search
+REWE AT|https://www.rewe-group.at/karriere|job
+Deutsche Bahn|https://db.jobs/en-en/Search?query=intern|job|search
+BearingPoint|https://www.bearingpoint.com/en/careers/open-roles/|country=|open-roles
+Hilti|https://careers.hilti.group/en/jobs/?search=intern|/jobs/|next|page
+Enel|https://jobs.enel.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
+Macquarie|https://recruitment.macquarie.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
+Lenovo|https://jobs.lenovo.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
+Total|https://jobs.totalenergies.com/en_US/careers/SearchJobs/intern|JobDetail|jobOffset
+Woolworths|https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs/intern|JobDetail|job
+Fonterra|https://careers.fonterra.com/careers/SearchJobs/intern|JobDetail|jobOffset
+Baker Tilly|https://www.bakertilly.de/karriere/stellenangebote.html|job|recruitee
+Baker Tilly AT|https://www.bakertilly.at/karriere|job|stelle
+Forvis Mazars|https://www.forvismazars.com/de/de/karriere|job|stelle|greenhouse
+Forvis Mazars AT|https://www.forvismazars.com/at/de/karriere|job|stelle|greenhouse
+Volksbank OOE|https://www.volksbank-ooe.at/karriere|job
