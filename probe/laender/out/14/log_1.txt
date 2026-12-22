@@ -1,0 +1,25 @@
+  P 9x cms.law/de/deu/global-reach/europe/deutschland/expertise?filter | Alle anzeigen Branchen -> https://cms.law/de/deu/global-reach/europe/deutschland/expertise?filter=sectors
+  P 6x cms.law/de/deu/ |  -> https://cms.law/de/deu/
+  P 6x ; | Change to English -> javascript:;
+  P 14x switzerland-career.wavestone.com/jobs/#/~/ | Schweiz + 1 22.12.2026 Neu (Associate) Consultant  -> https://switzerland-career.wavestone.com/jobs/53998091/-Associate-Consultant-Cyber-Security-Management-all-genders-/
+  P 3x www.wavestone.com/de/~/ | Mehr erfahren -> https://www.wavestone.com/de/who-we-are/
+  J 29 POST https://pcw-api.softgarden.de/widgets/job-list/job-ads BODY {"userId":"2c2a4ca7-b744-48bb-a201-898565e05b60","projectId":"f966742b-34e6-4a39-86ec-7975b38a7bba","pageId":"4b50c533-66de-457b-a141-ac699094c15c","locale":"de","listState":{"search":"","disableSearchInDescription":false,"location":{"osmLocation":"","range":100,"coords":[]},"filters":{"careerLevel" REC {"jobPostingId": 53998091, "originalJobPostingId": null, "imageSrc": "https://pcw-cdn.softgarden.de/presets/job-category-manager/general/general-06.jpg", "layoutId": "7913e44d-9bbd-42b6-ab5a-4b8670e62408", "title": "(Associate) Consultant Cyber Security Management (all genders)", "coords": {"lat": "46.818188", "lng": "8.227512"}, "link": "/jobs/53998091/-Associate-Consultant-Cyber-Security-Management-all-genders-/", "date": 1797937588885, "workTime": "Vollzeit", "careerLevel": "Berufserfahrene", "partnership": null, "additionalLocations": ["Zürich, Schweiz"], "geoLocationName": "Schweiz", "region": null, "location": "Schweiz", "hasSocialApply": false, "categories": ["(CYB GSA) Cyber Security
+  -> https://www.sodexo.de/karriere 404 Page not found
+  P 3x www.sodexo.de/ |  -> https://www.sodexo.de/
+  J 16 GET https://www.sodexo.de/_next/data/IyB3dSIhaQSgizZJIVODR/de-DE.json BODY  REC {"menuItems": [{"value": {"text": "Betriebsgastronomie", "anchor": "", "linktype": "internal", "class": "", "title": "", "target": "", "querystring": "", "id": "{1D5BA870-E86F-4DCE-B28C-A795A3E5963E}", "href": "/services-brands/food-services/betriebsgastronomie"}}, {"value": {"class": "", "id": "{42AB949D-82C4-4C3D-9FDC-A3D427CD8E29}", "querystring": "", "anchor": "", "target": "", "title": "", "linktype": "internal", "text": "Modern Recipe", "url": "/Sodexo Corp/Europe/DE/startseite/services/food-services/modern recipe", "href": "/services-brands/food-services/modern-recipe"}}, {"value": {"class": "", "id": "{7D0B5A44-1E8B-472B-B89D-AFFABCDF1EB1}", "querystring": "", "anchor": "", "target":
+  L Speculative Application Finance & Operations • Zürich • Full time • On -> https://jobs.ashbyhq.com/flink/1420bc99-761f-4cec-8c32-6d96281d71db
+  P 14x jobs.ashbyhq.com/flink/~ | Software Engineer - Physical Reasoning Physical Re -> https://jobs.ashbyhq.com/flink/835524c5-d188-4d62-a2fe-bcfef318672a
+  J 18 POST https://jobs.ashbyhq.com/api/non-user-graphql?op=ApiJobBoardWithTeams BODY {"operationName":"ApiJobBoardWithTeams","variables":{"organizationHostedJobsPageName":"flink"},"query":"query ApiJobBoardWithTeams($organizationHostedJobsPageName: String!) {\n  jobBoard: jobBoardWithTeams(\n    organizationHostedJobsPageName: $organizationHostedJobsPageName\n  ) {\n    stealthAcces REC {"id": "0c28b1f3-bf57-42f8-b231-0619ce5b0c0d", "name": "5. Finance & Operations", "externalName": "Finance & Operations", "parentTeamId": null, "__typename": "Team"}
+  P 3x karriere.heidelbergmaterials.com/faq | Unsere FAQs -> https://karriere.heidelbergmaterials.com/faq
+  P 3x karriere.heidelbergmaterials.com/produkte-services | Unsere Produkte & Services -> https://karriere.heidelbergmaterials.com/produkte-services
+  P 3x karriere.heidelbergmaterials.com/search | Jobs ansehen -> https://karriere.heidelbergmaterials.com/search
+  P 8x jobs.webasto.com/ |  -> https://jobs.webasto.com/#content
+  P 3x ; | Employee Login -> javascript:;
+  P 3x jobs.webasto.com/job/~/#/ | Unsolicited application -> https://jobs.webasto.com/job/New-Hudson-General-Applications-NY/34077-en_US/
+  P 3x de.mitsubishielectric.com/en/ | EN -> https://de.mitsubishielectric.com/en/
+  P 3x de.mitsubishielectric.com/de/about/index.html | Über uns -> https://de.mitsubishielectric.com/de/about/index.html
+  P 3x de.mitsubishielectric.com/de/products-solutions/index.html | Produkte und Lösungen -> https://de.mitsubishielectric.com/de/products-solutions/index.html
+
+## LG DE | https://www.lg.com/de/karriere/
+  -> https://www.lg.com/de/karriere/ 403 Access Denied
+  T Access Denied You don't have permission to access "http://www.lg.com/de/karriere/" on this server. Reference #18.72743617.1797968092.8a7d977b https://errors.edgesuite.net/18.72743617.1797968092.8a7d977b
