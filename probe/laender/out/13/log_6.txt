@@ -1,0 +1,10 @@
+== Coles Group (phenom)
+    [phenom] refNum COGRAU, page20, Seite 1: 0 Stellen
+    [phenom] HTML-Daten: 10 Stellen auf Seite 1 (von 288)
+   92s {'stellen': 288, 'praktika': 0, 'laender_alle': {'AU': 288}, 'laender_praktika': {}}
+== Mastercard (workday)
+   53s {'stellen': 189, 'praktika': 14, 'laender_alle': {'fremd': 92, 'unbekannt': 40, 'GB': 8, 'GR': 5, 'CO': 4, 'PT': 4, 'BR': 4, 'TW': 3, 'AR': 3, 'HU': 3, 'SG': 3, 'JP': 3, 'ID': 3, 'RO': 2, 'FR': 2, 'PE': 2, 'HK': 2, 'ES': 1, 'SE': 1, 'PL': 1, 'FI': 1, 'IE': 1, 'AU': 1}, 'laender_praktika': {'fremd': 10, 'GR': 2, 'HU': 2}}
+== UiPath (ashby)
+   24s {'stellen': 105, 'praktika': 0, 'laender_alle': {'teils fremd': 31, 'fremd': 20, 'RO': 16, 'GB': 7, 'JP': 5, 'HK': 4, 'TW': 4, 'AU': 3, 'FR': 3, 'BR': 2, 'SG': 2, 'PL': 2, 'ES': 1, 'KR': 1, 'DE': 1, 'unbekannt': 1, 'IT': 1, 'ID': 1}, 'laender_praktika': {}}
+== SGS (smartrecruiters)
+   10s {'stellen': 527, 'praktika': 26, 'laender_alle': {'fremd': 353, 'CO': 32, 'FR': 29, 'GB': 21, 'BE': 14, 'ES': 13, 'AU': 10, 'NL': 9, 'IE': 8, 'HK': 7, 'IT': 4, 'PE': 4, 'KR': 3, 'DE': 3, 'PL': 3, 'SK': 3, 'RO': 2, 'TW': 2, 'DK': 1, 'FI': 1, 'PT': 1, 'GR': 1, 'SG': 1, 'HR': 1, 'AR': 1}, 'laender_praktika': {'fremd': 24, 'FR': 1, 'CO': 1}}

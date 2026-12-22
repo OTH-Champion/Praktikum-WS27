@@ -1,0 +1,371 @@
+[
+ {
+  "name": "Coles Group",
+  "ats": "phenom",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://colescareers.com.au/au/en/home",
+     "status": 200,
+     "titel": "Coles Group is for Careers",
+     "url": "https://colescareers.com.au/"
+    },
+    {
+     "final": "https://colescareers.com.au/au/en/search-results",
+     "status": 200,
+     "titel": "Search results | Find available job openings at Coles Group",
+     "zahl": [
+      "of 288 jobs"
+     ],
+     "url": "https://colescareers.com.au/au/en/search-results"
+    }
+   ],
+   "sigs": {
+    "phenom": [
+     "/widgets",
+     "cdn.phenompeople",
+     "phApp.",
+     "phenompeople.com"
+    ]
+   },
+   "hosts": {
+    "colescareers.com.au": 128,
+    "www.coles.com.au": 4,
+    "www.instagram.com": 3,
+    "www.linkedin.com": 2,
+    "www.youtube.com": 2,
+    "www.youtube-nocookie.com": 1,
+    "www.w3.org": 1,
+    "australiandisabilitynetwork.org.au": 1,
+    "col.es": 1
+   },
+   "laenderlinks": {
+    "HL en-us": "https://colescareers.com.au/au/en/"
+   }
+  },
+  "basis": {
+   "stellen": 288,
+   "praktika": 0,
+   "laender_alle": {
+    "AU": 288
+   },
+   "laender_praktika": {}
+  },
+  "spezial": {
+   "aktiv": "au/en",
+   "pfade": {
+    "au/en": 21
+   },
+   "weitere": {}
+  },
+  "sek": 92
+ },
+ {
+  "name": "Mastercard",
+  "ats": "workday",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://careers.mastercard.com/us/en/",
+     "status": 200,
+     "titel": "Careers at Mastercard | Search Jobs and Opportunities",
+     "url": "https://careers.mastercard.com/"
+    }
+   ],
+   "sigs": {
+    "workday": [
+     "mastercard/wd1/CorporateCareers"
+    ],
+    "phenom": [
+     "/widgets",
+     "cdn.phenompeople",
+     "phApp.",
+     "phenompeople.com"
+    ]
+   },
+   "hosts": {
+    "careers.mastercard.com": 93,
+    "www.mastercard.com": 6,
+    "mastercard.wd1.myworkdayjobs.com": 3,
+    "www.dol.gov": 2,
+    "urldefense.com": 1,
+    "in.linkedin.com": 1,
+    "www.instagram.com": 1,
+    "www.youtube.com": 1,
+    "www.mastercard.us": 1
+   },
+   "laenderlinks": {
+    "HL en-us": "https://careers.mastercard.com/us/en/"
+   }
+  },
+  "basis": {
+   "stellen": 189,
+   "praktika": 14,
+   "laender_alle": {
+    "fremd": 92,
+    "unbekannt": 40,
+    "GB": 8,
+    "GR": 5,
+    "CO": 4,
+    "PT": 4,
+    "BR": 4,
+    "TW": 3,
+    "AR": 3,
+    "HU": 3,
+    "SG": 3,
+    "JP": 3,
+    "ID": 3,
+    "RO": 2,
+    "FR": 2,
+    "PE": 2,
+    "HK": 2,
+    "ES": 1,
+    "SE": 1,
+    "PL": 1,
+    "FI": 1,
+    "IE": 1,
+    "AU": 1
+   },
+   "laender_praktika": {
+    "fremd": 10,
+    "GR": 2,
+    "HU": 2
+   }
+  },
+  "spezial": {
+   "quelle": [
+    "robots"
+   ],
+   "aktiv": "CorporateCareers",
+   "sites": {
+    "Campus": {
+     "treffer": {
+      "intern": 10,
+      "praktikum": 0
+     },
+     "praktika": 8,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "ContractorConversion": {
+     "treffer": {
+      "intern": 2,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    },
+    "RYC": {
+     "treffer": {
+      "intern": 0,
+      "praktikum": 0
+     },
+     "praktika": 0,
+     "neu": 0,
+     "neu_laender": {},
+     "bsp": []
+    }
+   },
+   "gesamt": 482,
+   "laender_facette": []
+  },
+  "sek": 53
+ },
+ {
+  "name": "UiPath",
+  "ats": "ashby",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.uipath.com/careers/jobs/",
+     "status": 200,
+     "titel": "UiPath Jobs - Join the Leader of Agentic Automation & AI | UiPath",
+     "url": "https://careers.uipath.com/"
+    },
+    {
+     "final": "https://jobs.ashbyhq.com/uipath",
+     "status": 200,
+     "titel": "UiPath Jobs",
+     "url": "https://jobs.ashbyhq.com/uipath"
+    },
+    {
+     "final": "https://www.uipath.com/careers",
+     "status": 200,
+     "titel": "UiPath Careers - Shape the Future of Agentic Automation & AI | UiPath",
+     "url": "https://www.uipath.com/company/careers"
+    },
+    {
+     "final": "https://www.uipath.com/careers/jobs",
+     "status": 200,
+     "titel": "UiPath Jobs - Join the Leader of Agentic Automation & AI | UiPath",
+     "url": "https://www.uipath.com/careers/jobs"
+    },
+    {
+     "final": "https://www.uipath.com/careers",
+     "status": 200,
+     "titel": "UiPath Careers - Shape the Future of Agentic Automation & AI | UiPath",
+     "url": "https://www.uipath.com/careers"
+    }
+   ],
+   "sigs": {
+    "ashby": [
+     "api",
+     "uipath"
+    ]
+   },
+   "hosts": {
+    "www.uipath.com": 745,
+    "jobs.ashbyhq.com": 111,
+    "docs.uipath.com": 16,
+    "cloud.uipath.com": 12,
+    "ir.uipath.com": 8,
+    "customerportal.uipath.com": 8,
+    "partnerportal.uipath.com": 8,
+    "techpartner.uipath.com": 8,
+    "status.uipath.com": 8,
+    "forum.uipath.com": 8,
+    "marketplace.uipath.com": 8,
+    "labs.uipath.com": 4,
+    "community.uipath.com": 4,
+    "www.uipath.com.cn": 4,
+    "communityevents.uipath.com": 4,
+    "uipath.bamkostores.com": 4,
+    "uipathfoundation.com": 4,
+    "secure.ethicspoint.eu": 4,
+    "youtube.com": 4,
+    "facebook.com": 4,
+    "www.linkedin.com": 4,
+    "www.instagram.com": 4,
+    "twitter.com": 4,
+    "www.onetrust.com": 4,
+    "i.liadm.com": 4
+   },
+   "laenderlinks": {
+    "HL en": "https://www.uipath.com/careers/jobs",
+    "HL x-default": "https://www.uipath.com/careers/jobs",
+    "OPT Australia, Sydney": "Sydney",
+    "OPT Brazil, Remote-Sao Paulo": "Remote-Sao Paulo",
+    "OPT France, Paris": "Paris",
+    "OPT Germany, Remote-Germany": "Remote-Germany",
+    "OPT Hong Kong, Hong Kong": "Hong Kong",
+    "OPT Indonesia, Remote-Jakarta": "Remote-Jakarta",
+    "OPT Italy, Milan": "Milan",
+    "OPT Japan, Tokyo": "Tokyo",
+    "OPT Poland, Warsaw": "Warsaw",
+    "OPT Romania, Bucharest": "Bucharest",
+    "OPT Singapore, Singapore": "Singapore",
+    "OPT South Korea, Seoul": "Seoul",
+    "OPT Spain, Madrid": "Madrid",
+    "OPT Taiwan, Remote-Taipei": "Remote-Taipei",
+    "OPT United Kingdom, London": "London",
+    "OPT Hong Kong (4)": "02da844f-4299-4e7c-8dc8-2cb0a78733af",
+    "OPT Remote-Germany (1)": "33e1ec8b-2d85-401b-b289-2402c3623e42",
+    "OPT Singapore (2)": "24883b49-1fa6-44c8-96c5-2e638c1fdfbd",
+    "HL ja": "https://www.uipath.com/ja/careers"
+   }
+  },
+  "basis": {
+   "stellen": 105,
+   "praktika": 0,
+   "laender_alle": {
+    "teils fremd": 31,
+    "fremd": 20,
+    "RO": 16,
+    "GB": 7,
+    "JP": 5,
+    "HK": 4,
+    "TW": 4,
+    "AU": 3,
+    "FR": 3,
+    "BR": 2,
+    "SG": 2,
+    "PL": 2,
+    "ES": 1,
+    "KR": 1,
+    "DE": 1,
+    "unbekannt": 1,
+    "IT": 1,
+    "ID": 1
+   },
+   "laender_praktika": {}
+  },
+  "sek": 24
+ },
+ {
+  "name": "SGS",
+  "ats": "smartrecruiters",
+  "karriere": {
+   "seiten": [
+    {
+     "final": "https://www.sgs.com/en/careers",
+     "status": 403,
+     "titel": "Access Denied",
+     "block": "Access Denied",
+     "url": "https://www.sgs.com/en/careers"
+    },
+    {
+     "final": "https://careers.smartrecruiters.com/SGS",
+     "status": 200,
+     "titel": "Careers at SGS",
+     "url": "https://jobs.smartrecruiters.com/SGS"
+    }
+   ],
+   "sigs": {
+    "smartrecruiters": [
+     "SGS",
+     "cdn-cgi",
+     "oneclick-ui"
+    ]
+   },
+   "hosts": {
+    "jobs.smartrecruiters.com": 15,
+    "careers.smartrecruiters.com": 6,
+    "sgs.com": 1,
+    "www.youtube.com": 1,
+    "help.smartrecruiters.com": 1,
+    "www.smartrecruiters.com": 1
+   },
+   "laenderlinks": {}
+  },
+  "basis": {
+   "stellen": 527,
+   "praktika": 26,
+   "laender_alle": {
+    "fremd": 353,
+    "CO": 32,
+    "FR": 29,
+    "GB": 21,
+    "BE": 14,
+    "ES": 13,
+    "AU": 10,
+    "NL": 9,
+    "IE": 8,
+    "HK": 7,
+    "IT": 4,
+    "PE": 4,
+    "KR": 3,
+    "DE": 3,
+    "PL": 3,
+    "SK": 3,
+    "RO": 2,
+    "TW": 2,
+    "DK": 1,
+    "FI": 1,
+    "PT": 1,
+    "GR": 1,
+    "SG": 1,
+    "HR": 1,
+    "AR": 1
+   },
+   "laender_praktika": {
+    "fremd": 24,
+    "FR": 1,
+    "CO": 1
+   }
+  },
+  "sek": 10
+ }
+]
