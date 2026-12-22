@@ -1,49 +1,203 @@
-# Testlauf: Batch 19
-- name: abrdn
-  ats: workday
-  url: https://abrdn.wd3.myworkdayjobs.com/abrdn
-  career_url: https://www.abrdn.com/en-gb/corporate/careers
-- name: TOM TAILOR
-  ats: workday
-  url: https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor
-  career_url: https://company.tom-tailor.com/karriere/
-- name: Villeroy & Boch
-  ats: workday
-  url: https://villeroyboch.wd3.myworkdayjobs.com/careers
-  career_url: https://www.villeroyboch-group.com/de/karriere.html
-- name: Berner Group
-  ats: workday
-  url: https://bernergroup.wd3.myworkdayjobs.com/Careers_Berner_Group
-  career_url: https://www.berner-group.com/karriere
-- name: Savencia
-  ats: oracle
-  url: https://eoct.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers
-  career_url: https://www.savencia-fromagedairy.com/en/careers
-- name: Nemetschek
-  ats: smartrecruiters
-  url: https://jobs.smartrecruiters.com/NemetschekSE2
-  career_url: https://www.nemetschek.com/de/karriere
-- name: Ontex
-  ats: successfactors
-  url: https://careers.ontex.com
-  locales:
-  - de_DE
-  - en_US
-  career_url: https://ontex.com/careers/
-- name: FUNKE Mediengruppe
-  ats: successfactors
-  url: https://karriere.funkemedien.de
-  locales:
-  - de_DE
-  - en_US
-  career_url: https://www.funkemedien.de/de/karriere/
-- name: GROHE
+# Testlauf 22.12.2026: Wunschfirmen (Österreich, Finanzen) und ihre Länderportale
+- name: Erste Group
+  ats: browser   # eigenes Portal (alle Stellen auf einer Seite); Tochterbanken haben eigene Portale
+  career_url: https://www.erstegroup.com/de/karriere
+  list_url: https://www.erstegroup.com/de/karriere/stellenangebote
+  job_link: erstegroup\.com/de/[^?#]*/job-detail/[^/?#]+/\d+
+  default_land: AT
+  weitere_quellen:
+    - land: Rumänien (BCR)
+      ats: successfactors
+      url: https://erstegroup-careers.com/bcr
+      locales: [en_US, ro_RO]
+      default_land: RO
+    - land: Tschechien (Česká spořitelna)
+      ats: browser
+      list_url: https://csas.jobs.cz/
+      job_link: csas\.jobs\.cz/detail-pozice\?
+      default_land: CZ
+    - land: Slowakei (Slovenská sporiteľňa)
+      ats: browser
+      list_url: https://slsp.topjobs.sk/
+      job_link: slsp\.topjobs\.sk/detail-pozicie\?
+      default_land: SK
+    - land: Ungarn
+      ats: browser
+      list_url: https://karrier.erstebank.hu/gyakornok-munka
+      job_link: karrier\.erstebank\.hu/allas/[^/?#]+-\d+
+      default_land: HU
+- name: Raiffeisen Österreich (Landesbanken und Raiffeisenbanken)
+  ats: browser   # Raiffeisenlandesbank Niederösterreich-Wien
+  career_url: https://www.raiffeisen.at/de/meine-bank/karriere/jobangebote.html
+  list_url: https://stellenangebote.raiffeisenbank.jobs/Jobs
+  job_link: stellenangebote\.raiffeisenbank\.jobs/(de/|en/)?[Jj]ob/\d+
+  default_land: AT
+  weitere_quellen:
+    - land: Oberösterreich
+      ats: browser
+      list_url: https://jobs.raiffeisen-ooe.at/Jobs
+      job_link: jobs\.raiffeisen-ooe\.at/(de/|en/)?[Jj]ob/\d+
+      default_land: AT
+    - land: Österreich gesamt
+      ats: browser
+      list_url: https://www.raiffeisen.at/de/meine-bank/karriere/jobangebote.html
+      job_link: ([Jj]ob/\d+|showJobOfferDetail|umantis\.com/Vacancies/\d+)
+      default_land: AT
+- name: BDO
+  ats: browser   # Deutschland
+  career_url: https://www.bdo.global/en-gb/careers
+  list_url: https://talents.bdo.de/praktikanten_werkstudenten
+  job_link: talents\.bdo\.de/jobs/[^/?#]+/[0-9a-f-]{36}
+  extra_urls:
+    - https://talents.bdo.de/search
+  default_land: DE
+  weitere_quellen:
+    - land: Österreich
+      ats: browser
+      list_url: https://karriere.bdo.at/jobs
+      job_link: karriere\.bdo\.at/jobs/[^/?#]+
+      extra_urls:
+        - https://karriere.bdo.at/praktikumspl%C3%A4tze
+      default_land: AT
+    - land: Schweiz
+      ats: browser
+      list_url: https://www.bdo.ch/de-ch/karriere/offene-stellen
+      job_link: app\.jobportal\.abaservices\.ch/job-advertisement/[0-9a-f-]{36}/[0-9a-f-]{36}
+      default_land: CH
+    - land: Großbritannien
+      ats: radancy
+      url: https://careers.bdo.co.uk/search-jobs
+      default_land: GB
+    - land: Irland
+      ats: pinpoint
+      url: https://bdoireland.pinpointhq.com
+      default_land: IE
+    - land: Niederlande
+      ats: browser
+      list_url: https://www.werkenbijbdo.nl/vacatures
+      job_link: werkenbijbdo\.nl/vacature/\d+/
+      default_land: NL
+    - land: Luxemburg
+      ats: browser
+      list_url: https://app.skeeled.com/board/61e92ef92333ca83d80eecb2
+      job_link: app\.skeeled\.com/offer/c/[0-9a-f]+
+      default_land: LU
+    - land: Dänemark
+      ats: browser
+      list_url: https://jobs.bdo.dk/ledige-stillinger
+      job_link: jobs\.bdo\.dk/ad/[^/?#]+/\w+
+      default_land: DK
+    - land: Norwegen
+      ats: browser
+      list_url: https://cdn.jobylon.com/jobs/companies/3262/embed/v2/?show_filters=1
+      job_link: emp\.jobylon\.com/jobs/\d+
+      default_land: "NO"
+- name: MP Corporate Finance
+  ats: personio
+  url: https://mp-corporate-finance.jobs.personio.com
+  career_url: https://www.mp-corporatefinance.com/careers
+- name: bank99
+  ats: browser   # Stellenbörse der Österreichischen Post, Bereich bank99
+  career_url: https://bank99.at/karriere
+  list_url: https://karriere.post.at/go/bank99/4384101/
+  job_link: karriere\.post\.at/job/[^?#]+/\d+
+  default_land: AT
+- name: Oaklins
+  ats: browser   # je Land eine eigene Karriereseite
+  career_url: https://www.oaklins.com/
+  list_url: https://www.oaklins.com/at/en/careers/
+  job_link: (oaklins\.com/[a-z]{2,8}/[a-z]{2}/career/[^/?#]+|careers-nl\.oaklins\.com/[^/?#]+(/en)?$)
+  extra_urls:
+    - https://www.oaklins.com/de/en/careers/
+    - https://www.oaklins.com/ch/en/careers/
+    - https://careers-nl.oaklins.com/?lang=en
+    - https://www.oaklins.com/fr/en/careers/
+    - https://www.oaklins.com/es/en/careers/
+    - https://www.oaklins.com/it/en/careers/
+    - https://www.oaklins.com/pt/en/careers/
+    - https://www.oaklins.com/be/en/careers/
+    - https://www.oaklins.com/dk/en/careers/
+    - https://www.oaklins.com/se/en/careers/
+    - https://www.oaklins.com/no/en/careers/
+    - https://www.oaklins.com/fi/en/careers/
+    - https://www.oaklins.com/pl/en/careers/
+    - https://www.oaklins.com/baltics/en/careers/
+    - https://www.oaklins.com/au/en/careers/
+    - https://www.oaklins.com/sg/en/careers/
+    - https://www.oaklins.com/jp/en/careers/
+    - https://www.oaklins.com/br/en/careers/
+- name: Oesterreichische Nationalbank (OeNB)
   ats: browser
-  list_url: https://grohe.softgarden.io/de/vacancies
-  job_link: /job/\d+
-  career_url: https://www.grohe.com/de-DE/karriere
-- name: INTERSPORT Deutschland
+  career_url: https://karriere.oenb.at/
+  list_url: https://karriere.oenb.at/Jobs
+  job_link: karriere\.oenb\.at/(de/|en/)?Job/\d+
+  default_land: AT
+- name: Finanzmarktaufsicht (FMA)
   ats: browser
-  list_url: https://karriere.intersport.de/
-  job_link: /job/\d+
-  career_url: https://karriere.intersport.de/
+  career_url: https://www.fma.gv.at/karriere/offene-stellen/
+  list_url: https://karriere.fma.gv.at/
+  job_link: offene-stellen\.html\?yid=\d+
+  default_land: AT
+- name: Volksbank Wien
+  ats: browser   # softgarden
+  career_url: https://karriere.volksbankwien.at/
+  list_url: https://jobs.volksbankwien.at/
+  job_link: jobs\.volksbankwien\.at/jobs/\d+/
+  default_land: AT
+- name: Volksbanken Raiffeisenbanken (Deutschland)
+  ats: browser
+  career_url: https://www.vr.de/karriere.html
+  list_url: https://www.vr.de/karriere/stellenangebote.html
+  job_link: vr\.de/karriere/jobs/[^/?#]+\.html
+  default_land: DE
+- name: BAWAG
+  ats: browser
+  career_url: https://www.bawag.at/bawag/ueber-uns/karriere
+  list_url: https://jobs-talent.bawag.at/
+  job_link: jobs-talent\.bawag\.at/.*\d{3,}
+  default_land: AT
+- name: PAYONE
+  ats: successfactors
+  url: https://jobs.worldline.com/payone
+  locales: [en_US, de_DE]
+  career_url: https://www.payone.com/DE-de/ueber-uns/karriere
+  default_land: DE
+- name: Worldline
+  ats: successfactors
+  url: https://jobs.worldline.com
+  career_url: https://jobs.worldline.com/
+- name: Grant Thornton
+  ats: recruitee   # Deutschland
+  url: https://grantthornton.recruitee.com
+  career_url: https://www.grantthornton.global/en/careers/
+  weitere_quellen:
+    - land: Österreich
+      ats: recruitee
+      url: https://grantthorntonaustria.recruitee.com
+    - land: Großbritannien
+      ats: workday
+      url: https://ukgrantt.wd3.myworkdayjobs.com/CareersGrantThornton
+      default_land: GB
+    - land: Irland
+      ats: oracle
+      url: https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GrantThorntonIrelandExperiencedHires
+      default_land: IE
+    - land: Niederlande
+      ats: browser
+      list_url: https://www.werkenbijgrantthornton.nl/vacatures/
+      job_link: werkenbijgrantthornton\.nl/vacature/[^/?#]+
+      default_land: NL
+    - land: Australien
+      ats: workday
+      url: https://grantthorntonaus.wd105.myworkdayjobs.com/GTA
+      default_land: AU
+- name: UniCredit
+  ats: browser   # Avature
+  career_url: https://careers.unicredit.eu/
+  list_url: https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15
+  job_link: careers\.unicredit\.eu/[a-z]{2}_[A-Z]{2}/jobsearch/JobDetail/[^?#]*\d+
+  auto_next: 0
+  pages: {template: "https://careers.unicredit.eu/en_GB/jobsearch/SearchJobs/?jobRecordsPerPage=15&jobOffset={offset}", step: 15, max_pages: 45}
+  extra_urls:
+    - https://careers.unicredit.eu/de_DE/jobsearch/SearchJobs/praktikum
+    - https://careers.unicredit.eu/de_DE/jobsearch/SearchJobs/praktikant
