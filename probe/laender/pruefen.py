@@ -327,6 +327,7 @@ def main():
         else:
             ids = {kennung(r["url"]) for r in raw}
         if ats in SPEZIAL:
+            comp = {**comp, "url": comp.get("url") or comp["urls"][0]}
             try:
                 e["spezial"] = SPEZIAL[ats](http, comp, ids, sigs)
             except Exception as x:  # noqa: BLE001
