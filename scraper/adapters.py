@@ -1465,7 +1465,7 @@ class BrassRing:
 
     def detail(self, http, comp, job):
         raw = http.get(job["url"], headers={"Accept": "text/html"}).text
-        m = re.search(r'id="preLoadJSON"[^>]*value="([^"]*)"', raw) or re.search(r'value="([^"]*)"[^>]*id="preLoadJSON"', raw)
+        m = re.search(r'id="preLoadJSON"[^>]*?value="([^"]*)"', raw) or re.search(r'value="([^"]*)"[^>]*id="preLoadJSON"', raw)
         if not m:
             raise RuntimeError("keine Stellendaten in der Seite")
         felder, stapel = [], [json.loads(html.unescape(m.group(1)))]
