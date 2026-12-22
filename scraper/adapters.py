@@ -16,6 +16,7 @@ import json
 import re
 import time
 import xml.etree.ElementTree as ET
+from datetime import date
 from urllib.parse import urlencode, urljoin, urlparse
 
 from .common import clean, html_to_text, parse_date
@@ -1009,6 +1010,114 @@ class Avature:
         return fetch_html_detail(http, job["url"], raw=self._html(http, comp, job["url"]))
 
 
+# --------------------------------------------------------------------------- BMW Group
+class BMW:
+    """bmwgroup.jobs: Die weltweite Stellentabelle (alle Länder) kommt als HTML-Baustein der Startseite.
+    ?textSearch= und die Länderseiten zeigen nur die fünf neuesten Stellen. Der Server antwortet nur echten
+    Browsern, deshalb läuft der Abruf über den Browser."""
+
+    TABELLE = ("https://www.bmwgroup.jobs/en/_jcr_content/main/layoutcontainer_5337/"
+               "jobfinder30.jobfinder_table.content.html?rowIndex={ab}&blockCount=200")
+    ZEILE = re.compile(r'<div class="grp-jobfinder__wrapper" data-job-id="(\d+)">(.*?)(?=<div class="grp-jobfinder__wrapper"|$)', re.S)
+
+    @staticmethod
+    def _seite(comp):
+        if comp.get("_browser") is None:
+            raise RuntimeError("Abruf nur im Browser möglich")
+        return comp["_browser"].page()
+
+    def list(self, http, comp, settings):
+        page = self._seite(comp)
+        page.goto("https://www.bmwgroup.jobs/en.html", wait_until="domcontentloaded", timeout=60_000)
+        page.wait_for_timeout(2500)
+        out, ab, gesamt = [], 0, None
+        attr = lambda t, n: clean(html_to_text((re.search(n + r'="([^"]*)"', t) or [None, ""])[1]))  # noqa: E731
+        while gesamt is None or ab < min(gesamt, 5000):
+            raw = page.evaluate("async (u) => { const r = await fetch(u); return await r.text(); }", self.TABELLE.format(ab=ab))
+            gesamt = int((re.search(r'data-counter="(\d+)"', raw) or [None, 0])[1])
+            rows = self.ZEILE.findall(raw)
+            for jid, t in rows:
+                href = (re.search(r'href="([^"]+)"', t) or [None, ""])[1]
+                d = attr(t, "data-posting-date")
+                out.append({
+                    "url": urljoin("https://www.bmwgroup.jobs/", href), "title": attr(t, "data-job-title"),
+                    "locations": [attr(t, "data-job-location")], "department": attr(t, "data-job-field"),
+                    "posted": f"{d[:4]}-{d[4:6]}-{d[6:]}" if re.fullmatch(r"\d{8}", d) else None,
+                    "intern": bool(re.search(r"intern(ship)?\b|praktik", attr(t, "data-job-type"), re.I)),
+                })
+            if not rows:
+                break
+            ab += len(rows)
+        print(f"    [bmw] {gesamt} Stellen weltweit, {len(out)} gelesen")
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        from .detail import fetch_detail
+        page = getattr(self, "_page", None)
+        if page is None or page.is_closed():
+            page = self._page = self._seite(comp)
+        d = fetch_detail(page, job["url"])
+        d["locations"] = [d["location"]] if d.get("location") else []
+        return d
+
+
+# --------------------------------------------------------------------------- Audi
+class Audi:
+    """careers.audi.com (SAP E-Recruiting): alle offenen Stellen der AUDI AG über die Schnittstelle der Seite."""
+
+    API = "https://careers.audi.com/EREC_OPEN_DESTINATION/sap/opu/odata/sap/zaudi_ui_open_srv/"
+    Q = "sap-client=200&sap-language=de&$format=json"
+
+    def list(self, http, comp, settings):
+        felder = "Location,ContractType,Company,HierarchyLevel,FunctionalArea"
+        d = http.json(f"{self.API}JobSet?{self.Q}&$select=JobID,Title,Posting,PostingAge,RefCode,{felder}&$expand={felder}")
+        out = []
+        for j in (d.get("d") or {}).get("results") or []:
+            tx = lambda k: clean((j.get(k) or {}).get("Text"))  # noqa: E731
+            alter = j.get("PostingAge")
+            out.append({
+                "url": f"https://careers.audi.com/desktop.html#/DETAILS/{j['JobID']}",
+                "title": clean(j.get("Title")), "locations": [tx("Location")] if tx("Location") else [],
+                "country_hints": ["DE"], "department": tx("FunctionalArea"), "intern": tx("HierarchyLevel") == "Praktikum",
+                "posted": date.fromordinal(date.today().toordinal() - alter).isoformat() if isinstance(alter, int) else None,
+                "ref": j["JobID"],
+            })
+        return _uniq(out)
+
+    def detail(self, http, comp, job):
+        d = http.json(f"{self.API}JobSet('{job['ref']}')?{self.Q}").get("d") or {}
+        text = "\n".join(html_to_text(d.get(k)) for k in ("CompanyDesc", "DepartmentDesc", "TaskDesc", "ProjectDesc", "AdditionalInfo")
+                         if d.get(k))
+        m = re.search(r"\((\d{12,13})\)", d.get("ZEmploymentStartDate") or "")
+        if m:
+            text += "\nStart: " + (parse_date(int(m.group(1))) or "")
+        return {"text": text}
+
+
+# --------------------------------------------------------------------------- PUMA
+class Puma:
+    """about.puma.com: Stellensuche über POST /dd_job_search (10 Treffer je Abruf)."""
+
+    def list(self, http, comp, settings):
+        out = []
+        for term in _search_terms(comp, settings):
+            for ab in range(0, 200, 10):
+                d = http.json("https://about.puma.com/dd_job_search", method="POST",
+                              json={"q": term, "area": "all", "location": [], "from": ab})
+                hits = (d.get("hits") or {}).get("hits") or []
+                for h in hits:
+                    q = h.get("_source") or {}
+                    kopf = re.match(r"Home\s+(.*?)\s+" + re.escape(clean(q.get("title"))), clean(q.get("body")))
+                    ort = ", ".join(x.strip() for x in kopf.group(1).split(",")[-2:]) if kopf else ""
+                    out.append({"url": urljoin("https://about.puma.com/", q.get("url") or f"/node/{q.get('entity_id')}"),
+                                "title": clean(q.get("title")), "locations": [ort] if ort else [],
+                                "posted": parse_date(int(q["created"])) if str(q.get("created") or "").isdigit() else None,
+                                "text": clean(q.get("body"))[:15000]})
+                if len(hits) < 10:
+                    break
+        return _uniq(out)
+
+
 # --------------------------------------------------------------------------- Pinpoint
 class Pinpoint:
     """Karriereseiten von Pinpoint (…/postings.json)"""
@@ -1291,7 +1400,7 @@ def fetch_html_detail(http, url: str, raw: str | None = None) -> dict:
 
 ADAPTERS = {
     "mercedes": MercedesBenz(), "oracle": OracleHCM(), "phenom": Phenom(), "pinpoint": Pinpoint(),
-    "radancy": Radancy(), "avature": Avature(),
+    "radancy": Radancy(), "avature": Avature(), "bmw": BMW(), "audi": Audi(), "puma": Puma(),
     "workday": Workday(), "greenhouse": Greenhouse(), "lever": Lever(), "smartrecruiters": SmartRecruiters(),
     "ashby": Ashby(), "personio": Personio(), "recruitee": Recruitee(), "successfactors": SuccessFactors(),
     "eightfold": Eightfold(), "telekom": TelekomGCW(), "jibe": Jibe(), "feed": Feed(), "capgemini": Capgemini(), "ultipro": UltiPro(), "globant": Globant(),
