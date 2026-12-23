@@ -116,11 +116,12 @@ jobs:
             git stash -u -q || true   # nicht veröffentlichte Arbeitsdateien (z. B. Zwischenspeicher) beiseite legen
             for i in 1 2 3; do
               git fetch origin main
-              # bei Konflikten mit einem parallelen Lauf gewinnen die neuen Daten
-              if ! git rebase -X theirs origin/main; then
-                git rebase --abort 2>/dev/null || true; mine=$(git rev-parse HEAD)
+              # Datendateien immer ganz übernehmen: zeilenweises Zusammenführen (rebase) hat Stellen verdoppelt
+              if [ "$(git merge-base HEAD origin/main)" != "$(git rev-parse origin/main)" ]; then
+                mine=$(git rev-parse HEAD)
                 git reset -q --hard origin/main
                 git checkout "$mine" -- data docs/data
+                git cat-file -e "$mine:data/TEXTE_SPEICHERN" 2>/dev/null || git rm -q --ignore-unmatch data/TEXTE_SPEICHERN
                 git commit -q -m "Praktika aktualisiert $(date +'%Y-%m-%d')" || true
               fi
               git push origin HEAD:main && break
