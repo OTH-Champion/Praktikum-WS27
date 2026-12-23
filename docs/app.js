@@ -1,7 +1,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
-  const KEYS = ["kont", "stadt", "firma", "von", "bis", "datum", "q", "sf"];
-  const LISTS = ["land", "fach"];
+  const KEYS = ["kont", "stadt", "von", "bis", "datum", "q", "sf"];
+  const LISTS = ["land", "fach", "firma"];
   const FLAGS = ["ohneVisum", "erasmus", "ausland", "neu"];
   const state = { tab: "alle", ohneStart: true };
   KEYS.forEach((k) => (state[k] = ""));
@@ -102,7 +102,8 @@
 
   // ---------------------------------------------------------------- Mehrfachauswahl
   // special: optionaler Eintrag ganz oben (z. B. „Nur Ausland“), unabhängig von der Länderauswahl
-  function multiSelect(el, { allLabel, searchLabel, onChange, special }) {
+  // pinned: Überschriften [ausgewählt, übrige]; bei langen Listen steht die Auswahl beim Öffnen und Suchen oben
+  function multiSelect(el, { allLabel, searchLabel, onChange, special, pinned }) {
     const labelId = el.dataset.label;
     el.innerHTML = `
       <button type="button" class="ms-btn" aria-haspopup="true" aria-expanded="false" aria-labelledby="${labelId} ${el.id}-val">
@@ -136,7 +137,12 @@
         sp.innerHTML = show ? `<label class="ms-opt" title="${esc(special.title || "")}"><input type="checkbox" class="ms-sp"${special.isOn() ? " checked" : ""}><span>${esc(special.label)}</span><span class="ms-n"></span></label>` : "";
       }
       let group = null, html = "";
-      items.filter((i) => !term || i.label.toLowerCase().includes(term)).forEach((i) => {
+      let shown = items.filter((i) => !term || i.label.toLowerCase().includes(term));
+      if (pinned && shown.some((i) => selected.includes(i.v))) {
+        const isSel = (i) => selected.includes(i.v);
+        shown = [...shown.filter(isSel).map((i) => ({ ...i, group: pinned[0] })), ...shown.filter((i) => !isSel(i)).map((i) => ({ ...i, group: pinned[1] }))];
+      }
+      shown.forEach((i) => {
         if (i.group && i.group !== group) { group = i.group; html += `<div class="ms-group">${esc(group)}</div>`; }
         html += `<label class="ms-opt"><input type="checkbox" value="${esc(i.v)}"${selected.includes(i.v) ? " checked" : ""}><span>${esc(i.label)}</span><span class="ms-n">${i.n ?? ""}</span></label>`;
       });
@@ -166,7 +172,7 @@
       repaint() { paintValue(); if (!pop.hidden) paintList(); },
     };
   }
-  let msLand, msFach;
+  let msLand, msFach, msFirma;
 
   // ---------------------------------------------------------------- Filter
   // Ortsfilter aktiv? Dann lassen sich Stellen ohne erkannten Ort nicht zuordnen und fallen heraus.
@@ -184,7 +190,7 @@
 
   function matches(j, st = state) {
     if (!ortePassend(j, st).length) return false;
-    if (st.firma && j.firma !== st.firma) return false;
+    if (st.firma.length && !st.firma.includes(j.firma)) return false;
     if (st.fach.length && !st.fach.includes(j.fachbereich)) return false;
     if (st.neu && !neuSet.has(j.link)) return false;
     if (st.von || st.bis) {
@@ -208,6 +214,7 @@
     state.tab = ["fav", "info"].includes(p.get("tab")) ? p.get("tab") : "alle";
     KEYS.forEach((k) => (state[k] = p.get(k) || ""));
     LISTS.forEach((k) => (state[k] = (p.get(k) || "").split(",").filter(Boolean)));
+    state.firma = [...new Set(p.getAll("firma").filter(Boolean))];   // je Firma ein eigener Eintrag, weil Firmennamen Kommas enthalten
     FLAGS.forEach((k) => (state[k] = p.get(k) === "1"));
     state.ohneStart = p.get("ohneStart") !== "0";
   }
@@ -215,7 +222,8 @@
     const p = new URLSearchParams();
     if (state.tab !== "alle") p.set("tab", state.tab);
     KEYS.forEach((k) => state[k] && p.set(k, state[k]));
-    LISTS.forEach((k) => state[k].length && p.set(k, state[k].join(",")));
+    LISTS.filter((k) => k !== "firma").forEach((k) => state[k].length && p.set(k, state[k].join(",")));
+    state.firma.forEach((f) => p.append("firma", f));
     FLAGS.forEach((k) => state[k] && p.set(k, "1"));
     if (!state.ohneStart) p.set("ohneStart", "0");
     history.replaceState(null, "", p.toString() ? "#" + p : location.pathname + location.search);
@@ -251,6 +259,9 @@
     const names = Object.keys(per).sort((a, b) => a.localeCompare(b, "de"));
     state.fach = msFach.set(names.map((f) => ({ v: f, label: f, n: per[f] })), state.fach);
   }
+
+  let firmenItems = [];
+  const refreshFirma = () => { state.firma = msFirma.set(firmenItems, state.firma); };
 
   // ---------------------------------------------------------------- Favoriten & Bewerbungsstatus
   function snapshot(j) {
@@ -392,7 +403,7 @@
     if (state.kont) add(`Kontinent: ${state.kont}`, (s) => (s.kont = ""));
     if (state.land.length) add(`Land: ${names(state.land, (c) => land(c).name)}`, (s) => (s.land = []));
     if (state.stadt) add(`Stadt: ${state.stadt}`, (s) => (s.stadt = ""));
-    if (state.firma) add(`Firma: ${state.firma}`, (s) => (s.firma = ""));
+    if (state.firma.length) add(`Firma: ${state.firma.length <= 3 ? state.firma.join(", ") : `${state.firma.slice(0, 2).join(", ")} +${state.firma.length - 2}`}`, (s) => (s.firma = []));
     if (state.fach.length) add(`Fachbereich: ${state.fach.join(", ")}`, (s) => (s.fach = []));
     if (state.von || state.bis) add(`Start ${state.von ? "ab " + monthLabel(state.von) : ""}${state.von && state.bis ? " " : ""}${state.bis ? "bis " + monthLabel(state.bis) : ""}`, (s) => (s.von = s.bis = ""));
     if (state.datum) add(`Veröffentlicht: ${DATUM_LABEL[state.datum] || `letzte ${state.datum} Tage`}`, (s) => (s.datum = ""));
@@ -583,7 +594,14 @@
     refreshGeoSelects();
     refreshFach();
     const firmen = uniq([...data.firmen.map((f) => f.name), ...jobs.map((j) => j.firma)]);
-    fillSelect($("f-firma"), firmen.map((n) => [n, `${n} (${jobs.filter((j) => j.firma === n).length})`]), "Alle Firmen", state.firma);
+    const proFirma = {};
+    jobs.forEach((j) => (proFirma[j.firma] = (proFirma[j.firma] || 0) + 1));
+    firmenItems = firmen.map((n) => ({ v: n, label: n, n: proFirma[n] || 0 }));
+    msFirma = multiSelect($("f-firma"), {
+      allLabel: "Alle Firmen", searchLabel: "Firma suchen", pinned: ["Ausgewählt", "Weitere Firmen"],
+      onChange: (v) => { state.firma = v; render(); },
+    });
+    refreshFirma();
     const now = new Date(), months = [];
     for (let i = 0; i < 30; i++) {
       const d = new Date(now.getFullYear(), now.getMonth() + i, 1);
@@ -607,7 +625,8 @@
     function syncInputs() {
       refreshGeoSelects();
       refreshFach();
-      ["firma", "von", "bis", "datum"].forEach((k) => ($("f-" + k).value = state[k]));
+      refreshFirma();
+      ["von", "bis", "datum"].forEach((k) => ($("f-" + k).value = state[k]));
       $("q").value = state.q;
     }
     function resetFilters() {
@@ -764,7 +783,7 @@
       render();
     });
     bind("f-kont", "kont", true); bind("f-stadt", "stadt");
-    bind("f-firma", "firma"); bind("f-von", "von"); bind("f-bis", "bis");
+    bind("f-von", "von"); bind("f-bis", "bis");
     bind("f-datum", "datum");
     let qTimer;
     $("q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; render(); }, 150); });
