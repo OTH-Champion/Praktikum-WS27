@@ -64,6 +64,16 @@ def dismiss_cookies(page: Page) -> None:
 
 def _collect_links(page: Page, link_re: str) -> list[dict]:
     """Liest alle passenden Links samt Text der umgebenden 'Karte' aus."""
+    try:
+        return _links_lesen(page, link_re)
+    except Exception as e:  # noqa: BLE001
+        if "context was destroyed" not in str(e):
+            raise
+        _settle(page, 4000)  # Seite hat sich gerade selbst neu geladen
+        return _links_lesen(page, link_re)
+
+
+def _links_lesen(page: Page, link_re: str) -> list[dict]:
     return page.evaluate(
         """(pattern) => {
             const re = new RegExp(pattern);
@@ -341,10 +351,13 @@ def harvest(page: Page, company: dict, debug: dict | None = None) -> list[dict]:
     start_host = urlparse(page.url).netloc
     auto_max = company.get("auto_next", 25)
     if auto_max and not (company.get("next_click") or company.get("follow") or pages_cfg) and raw_links:
-        stale = 0
+        stale, nummern, seite = 0, False, 1  # erst "Weiter"-Knopf; wirkt er nicht, über die Seitenzahlen
         for i in range(auto_max):
-            if not _click_nummer(page, i + 2) and not _click_next(page):
-                break
+            seite += 1
+            if nummern or not _click_next(page):
+                nummern = True
+                if not _click_nummer(page, seite):
+                    break
             _settle(page, 1500)
             if urlparse(page.url).netloc != start_host:  # Knopf hat woandershin geführt
                 break
@@ -353,7 +366,9 @@ def harvest(page: Page, company: dict, debug: dict | None = None) -> list[dict]:
             stats["auto_next_neu"] += n
             if n == 0:
                 stale += 1
-                if stale >= 2:
+                if not nummern and stats["auto_next_neu"] == 0 and stale >= 2:
+                    nummern, stale, seite = True, 0, 1
+                elif stale >= 2:
                     break
             else:
                 stale = 0

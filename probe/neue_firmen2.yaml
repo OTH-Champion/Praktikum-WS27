@@ -1,7 +1,64 @@
 # Testlauf
-- name: UBS
-  ats: brassring   # Nachwuchs (alle Stellen) und Berufserfahrene (nur Suche nach Praktika), alle Länder
-  url: https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5176
-  career_url: https://www.ubs.com/global/en/careers.html
+- name: Enel
+  ats: browser   # gemeinsame Stellenbörse von Enel und Endesa; Suchseiten bleiben leer, Bereichsseiten sind lesbar
+  career_url: https://jobs.enel.com/en_US/careers
+  list_url: https://jobs.enel.com/en_US/careers/JobOpenings
+  job_link: /careers/JobDetail/\d+
+  extra_urls:
+    - https://jobs.enel.com/en_US/careers/Students
+    - https://jobs.enel.com/en_US/careers/JobOpeningsRenewable
+    - https://jobs.enel.com/en_US/careers/JobOpeningsDigital
+    - https://jobs.enel.com/en_US/careers/JobOpeningsGrids
+    - https://jobs.enel.com/en_US/careers/JobOpeningsCustomer
+    - https://jobs.enel.com/en_US/careers
+    - https://jobs.enel.com/es_ES/careers
+  unterfirmen:
+    Endesa: \bEndesa\b
+- name: ASML
+  ats: browser
+  career_url: https://www.asml.com/en/careers/find-your-job
+  list_url: https://www.asml.com/en/careers/find-your-job?job_type=Internship
+  extra_urls:
+    - https://www.asml.com/en/careers/find-your-job?query=internship
+  job_link: /careers/find-your-job/[a-z0-9-]+-j\d+
+- name: Qantas
+  ats: browser
+  career_url: https://careers.qantas.com/
+  list_url: https://careers.qantas.com/jobs/?search=intern
+  job_link: /jobs/job-details/\d+/
+- name: Goldman Sachs
+  ats: browser
+  career_url: https://higher.gs.com/
+  list_url: https://higher.gs.com/results?search=intern
+  job_link: /roles/\d+
+- name: Tapestry (Coach, Kate Spade)
+  ats: workday
+  url: https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers
+  career_url: https://www.tapestry.com/careers/
+- name: Beiersdorf
+  ats: browser   # die internationale Suche enthält alle Länder, die deutsche nur Deutschland
+  career_url: https://www.beiersdorf.com/career/your-application/job-search
+  list_url: https://www.beiersdorf.com/career/your-application/job-search
+  job_link: /(karriere|career)/jobs/[0-9a-f]{32}
+  extra_urls:
+    - https://www.beiersdorf.de/karriere/deine-bewerbung/jobsuche
+- name: Sea Group (Shopee)
+  ats: browser   # Stellenportal career.sea.com (das frühere Workable-Konto hat keine Stellen)
+  career_url: https://career.sea.com/
+  list_url: https://career.sea.com/jobs?keyword=intern
+  job_link: career\.sea\.com/position/J\d+
+- name: bank99
+  ats: browser   # Stellenbörse der Österreichischen Post, Bereich bank99
+  career_url: https://bank99.at/karriere
+  list_url: https://karriere.post.at/go/bank99/4384101/
+  job_link: karriere\.post\.at/job/[^?#]+/\d+
+  default_land: AT
+- name: DPD Deutschland
+  ats: browser   # recruitee/dpd zeigt nur die Niederlande
+  career_url: https://www.dpd.com/de/de/karriere/
+  list_url: https://www.dpd.com/de/de/karriere/aktuelle-stellenangebote-und-jobs/
+  vorher_klick: a.page-numbers[href*="'All'"]
+  job_link: /karriere/aktuelle-stellenangebote-und-jobs/stellenanzeige/_job/[^/?#]+
+  default_land: DE
   weitere_quellen:
-    - {land: Berufserfahrene, ats: brassring, url: "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5155", suchbegriffe: [intern, praktikum]}
+    - {land: Niederlande, ats: recruitee, url: "https://dpd.recruitee.com", default_land: NL}
